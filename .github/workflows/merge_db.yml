@@ -1,0 +1,69 @@
+name: Merge Car Database
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'batches/**.json'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Merge batches and bump version
+        run: |
+          python3 - << 'EOF'
+          import glob, json, os
+          from datetime import date
+
+          # 1. Читаем текущую версию и увеличиваем на 1
+          version_file = "version.json"
+          version = 1
+          if os.path.exists(version_file):
+              with open(version_file, "r", encoding="utf-8") as f:
+                  version = json.load(f).get("version", 0) + 1
+
+          # 2. Собираем и проверяем все батчи
+          all_cars = []
+          seen_ids = set()
+          for path in sorted(glob.glob("batches/*.json")):
+              with open(path, "r", encoding="utf-8") as f:
+                  data = json.load(f)
+              for car in data.get("cars", []):
+                  car_id = car.get("id")
+                  if car_id in seen_ids:
+                      raise ValueError(f"Найден дубликат id: {car_id} в файле {path}")
+                  seen_ids.add(car_id)
+                  all_cars.append(car)
+
+          # 3. Сохраняем единую базу cars_db.json
+          merged = {
+              "schema_version": 3,
+              "db_version": version,
+              "generated_at": date.today().isoformat(),
+              "cars": all_cars
+          }
+          with open("cars_db.json", "w", encoding="utf-8") as f:
+              json.dump(merged, f, ensure_ascii=False, indent=2)
+
+          # 4. Обновляем version.json
+          with open(version_file, "w", encoding="utf-8") as f:
+              json.dump({"version": version}, f, indent=2)
+
+          print(f"Готово! Собрано авто: {len(all_cars)}, новая версия: {version}")
+          EOF
+
+      - name: Commit merged database
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cars_db.json version.json
+          git diff --staged --quiet || git commit -m "Auto-merge DB v$(python3 -c 'import json; print(json.load(open(\"version.json\"))[\"version\"])')"
+          git push

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "db_version": 11,
+  "db_version": 16,
   "generated_at": "2026-11-29",
   "cars": [
     {

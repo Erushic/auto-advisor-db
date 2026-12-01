@@ -141,7 +141,7 @@
     "peugeot_3008_p84": {
       "ua_usd": {
         "median": 18700,
-        "p25": 16400,
+        "p25": 16300,
         "p75": 20000,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -212,10 +212,10 @@
     },
     "renault_kadjar_ha_hl": {
       "ua_usd": {
-        "median": 14800,
+        "median": 14500,
         "p25": 13700,
-        "p75": 16000,
-        "sample_count": 19,
+        "p75": 15100,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -455,9 +455,9 @@
     },
     "mazda_cx9_tc": {
       "ua_usd": {
-        "median": 20400,
+        "median": 19800,
         "p25": 17600,
-        "p75": 25500,
+        "p75": 24200,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -824,10 +824,10 @@
     },
     "tesla_model_y_juniper": {
       "ua_usd": {
-        "median": 26800,
-        "p25": 25000,
-        "p75": 31000,
-        "sample_count": 20,
+        "median": 26500,
+        "p25": 24800,
+        "p75": 29900,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -912,11 +912,47 @@
         "source": "AUTO.RIA"
       }
     },
+    "ford_bronco_sport_cx430": {
+      "ua_usd": {
+        "median": 19800,
+        "p25": 17000,
+        "p75": 25800,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
     "jeep_compass_mp_rest": {
       "ua_usd": {
         "median": 17700,
         "p25": 15600,
         "p75": 19500,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "porsche_cayenne_e3": {
+      "ua_usd": {
+        "median": 61800,
+        "p25": 41500,
+        "p75": 83900,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "audi_q8_4m8": {
+      "ua_usd": {
+        "median": 53000,
+        "p25": 46400,
+        "p75": 75000,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
+    "bmw_x6_g06": {
+      "ua_usd": {
+        "median": 76000,
+        "p25": 66500,
+        "p75": 85000,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }

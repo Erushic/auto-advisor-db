@@ -106,7 +106,7 @@
       "ua_usd": {
         "median": 18200,
         "p25": 15600,
-        "p75": 21000,
+        "p75": 22000,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -905,9 +905,9 @@
     },
     "peugeot_5008_p87": {
       "ua_usd": {
-        "median": 20000,
-        "p25": 18500,
-        "p75": 20900,
+        "median": 19900,
+        "p25": 17800,
+        "p75": 20500,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }
@@ -954,6 +954,60 @@
         "p25": 66500,
         "p75": 85000,
         "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "bmw_x7_g07": {
+      "ua_usd": {
+        "median": 89400,
+        "p25": 63400,
+        "p75": 119000,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
+    "mercedes_gls_x167": {
+      "ua_usd": {
+        "median": 76500,
+        "p25": 58900,
+        "p75": 86800,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
+    "land_rover_range_rover_sport_l494_l461": {
+      "ua_usd": {
+        "median": 57700,
+        "p25": 38900,
+        "p75": 99000,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "land_rover_range_rover_l405_l460": {
+      "ua_usd": {
+        "median": 68700,
+        "p25": 47700,
+        "p75": 160700,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
+    "land_rover_defender_l663": {
+      "ua_usd": {
+        "median": 66200,
+        "p25": 57800,
+        "p75": 99800,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
+    "land_rover_range_rover_velar_l560": {
+      "ua_usd": {
+        "median": 33500,
+        "p25": 27900,
+        "p75": 51200,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     }

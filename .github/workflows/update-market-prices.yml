@@ -1,0 +1,45 @@
+name: Update Live Market Prices
+
+on:
+  push:
+    paths:
+      - 'cars_db.json'
+      - 'batches/**'
+  schedule:
+    # Runs every 2 days at 04:00 UTC
+    - cron: '0 4 */2 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout auto-advisor-db
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate market_prices.json
+        env:
+          DB_REPO_ROOT: ${{ github.workspace }}
+          ENABLE_UA_SCRAPE: 'true'
+        run: |
+          python scripts/update_market_prices.py
+
+      - name: Commit updated market_prices.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add market_prices.json
+          if git diff --staged --quiet; then
+            echo "No changes to market_prices.json"
+          else
+            git commit -m "chore: update live market_prices.json"
+            git push
+          fi

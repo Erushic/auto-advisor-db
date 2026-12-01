@@ -1,0 +1,323 @@
+#!/usr/bin/env python3
+"""
+Generates market_prices.json for https://erushic.github.io/auto-advisor-db/market_prices.json
+using keyless/free sources and dynamically covering every car in cars_db.json and batches/*.json:
+  - Live ECB EUR -> USD rate from api.frankfurter.app (keyless)
+  - Ukraine (ua_usd): keyless public AUTO.RIA catalog (/api/categories/1/marks & /models)
+    + search PINIA JSON extraction (1 request per model, IQR outlier-trimmed)
+  - USA (us_usd): optional open CarGurus dataset CSV (CARGURUS_CSV_PATH)
+"""
+
+from __future__ import annotations
+
+import csv
+import datetime as dt
+import json
+import os
+import re
+import statistics
+import time
+import unicodedata
+import urllib.request
+from pathlib import Path
+from typing import Any
+
+USER_AGENT = (
+    "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+    "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+)
+FRANKFURTER_URL = "https://api.frankfurter.app/latest?from=EUR&to=USD"
+AUTO_RIA_MARKS_URL = "https://auto.ria.com/api/categories/1/marks"
+
+
+def http_get_text(url: str, headers: dict[str, str] | None = None, timeout: int = 20) -> str:
+    req_headers = {"User-Agent": USER_AGENT, "Accept-Language": "uk,ru;q=0.9,en;q=0.8"}
+    if headers:
+        req_headers.update(headers)
+    req = urllib.request.Request(url, headers=req_headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="replace")
+
+
+def strip_accents(value: str) -> str:
+    return "".join(ch for ch in unicodedata.normalize("NFKD", value) if not unicodedata.combining(ch))
+
+
+def compact(value: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", strip_accents(value).lower())
+
+
+def clean_model_candidates(brand: str, model: str) -> list[str]:
+    m = strip_accents(model).strip()
+    b = strip_accents(brand).strip()
+    m = re.sub(rf"^{re.escape(b)}\s+", "", m, flags=re.I)
+    m = re.sub(r"\(.*?\)", " ", m).strip()
+
+    parts = [p.strip() for p in m.split("/") if p.strip()]
+    candidates: list[str] = []
+    for base in [m] + parts:
+        candidates.append(base)
+        candidates.append(re.sub(r"\belectric\b", "EV", base, flags=re.I))
+        candidates.append(re.sub(r"\bplug-in hybrid\b", "PHEV", base, flags=re.I))
+        stripped = re.sub(r"\b(electric|ev|hybrid|phev|plug-in|e-hybrid)\b", " ", base, flags=re.I)
+        stripped = " ".join(stripped.split())
+        if stripped:
+            candidates.append(stripped)
+        tokens = stripped.split()
+        if len(tokens) >= 2:
+            candidates.append(" ".join(tokens[:-1]))
+    return list(dict.fromkeys(c for c in candidates if c))
+
+
+def fetch_fx_eur_usd() -> float:
+    try:
+        data = json.loads(http_get_text(FRANKFURTER_URL))
+        rate = float(data["rates"]["USD"])
+        if 0.80 <= rate <= 1.50:
+            return round(rate, 4)
+    except Exception as exc:
+        print(f"[FX] Fallback rate used due to: {exc}")
+    return 1.09
+
+
+def trim_outliers_and_summarize(prices: list[int], source: str) -> dict[str, Any] | None:
+    clean = sorted(p for p in prices if 1500 <= p <= 250000)
+    if len(clean) < 3:
+        return None
+    if len(clean) >= 5:
+        quartiles = statistics.quantiles(clean, n=4)
+        q1, _, q3 = quartiles[0], quartiles[1], quartiles[2]
+        iqr = q3 - q1
+        filtered = [p for p in clean if (q1 - 1.5 * iqr) <= p <= (q3 + 1.5 * iqr)]
+        if len(filtered) >= 4:
+            clean = filtered
+    if len(clean) >= 4:
+        fq = statistics.quantiles(clean, n=4)
+        p25, median, p75 = fq[0], fq[1], fq[2]
+    else:
+        median = statistics.median(clean)
+        p25, p75 = clean[0], clean[-1]
+
+    med_rounded = int(round(median, -2))
+    return {
+        "median": med_rounded,
+        "p25": min(int(round(p25, -2)), med_rounded),
+        "p75": max(int(round(p75, -2)), med_rounded),
+        "sample_count": len(clean),
+        "source": source,
+    }
+
+
+def extract_usd_prices_from_search_html(html: str) -> list[int]:
+    m = re.search(r"window\.__PINIA__\s*=\s*(\{.*?\});\s*</script>", html, re.S)
+    if m:
+        try:
+            pinia = json.loads(m.group(1))
+            items = pinia.get("list", {}).get("lists", {}).get("items", {}).get("items", [])
+            seen_links: set[str] = set()
+            prices: list[int] = []
+            for item in items:
+                data = (item.get("component") or {}).get("advertisementCard", {}).get("data", {})
+                link = data.get("link") or f"idx_{len(seen_links)}"
+                if link in seen_links:
+                    continue
+                seen_links.add(link)
+                usd = (data.get("price") or {}).get("USD")
+                if isinstance(usd, (int, float)) and 1500 <= usd <= 250000:
+                    prices.append(int(usd))
+            if prices:
+                return prices
+        except Exception:
+            pass
+
+    pairs = re.findall(r'"price"\s*:\s*\{[^}]*"USD"\s*:\s*(\d+)[^}]{0,500}"link"\s*:\s*"([^"]+)"', html)
+    seen: dict[str, int] = {}
+    for usd_s, link in pairs:
+        usd = int(usd_s)
+        if 1500 <= usd <= 250000 and link not in seen:
+            seen[link] = usd
+    return list(seen.values())
+
+
+def fetch_ua_prices_keyless(
+    brand: str,
+    model: str,
+    year_from: int,
+    year_to: int,
+    mark_by_compact: dict[str, dict[str, Any]],
+    models_cache: dict[int, list[dict[str, Any]]],
+) -> dict[str, Any] | None:
+    b_compact = compact(brand)
+    mark = mark_by_compact.get(b_compact)
+    if not mark:
+        for k, v in mark_by_compact.items():
+            if b_compact and (b_compact in k or k in b_compact):
+                mark = v
+                break
+    if not mark:
+        return None
+
+    mark_id = int(mark["value"])
+    if mark_id not in models_cache:
+        try:
+            models_cache[mark_id] = json.loads(http_get_text(f"{AUTO_RIA_MARKS_URL}/{mark_id}/models"))
+        except Exception as exc:
+            print(f"[UA] Failed loading models for {brand}: {exc}")
+            return None
+
+    ria_models = models_cache[mark_id]
+    ria_by_compact = {compact(rm["name"]): rm for rm in ria_models}
+
+    found_model = None
+    candidates = clean_model_candidates(brand, model)
+    for cand in candidates:
+        c = compact(cand)
+        if c and c in ria_by_compact:
+            found_model = ria_by_compact[c]
+            break
+
+    if not found_model and candidates:
+        c_full = compact(candidates[0])
+        matches = [
+            rm for rm in ria_models
+            if c_full and (c_full in compact(rm["name"]) or compact(rm["name"]) in c_full)
+        ]
+        if matches:
+            found_model = min(matches, key=lambda x: len(x["name"]))
+
+    if not found_model:
+        return None
+
+    model_id = int(found_model["value"])
+    search_url = (
+        f"https://auto.ria.com/uk/search/?indexName=auto"
+        f"&marka_id[0]={mark_id}&model_id[0]={model_id}"
+        f"&year[0].gte={max(1995, year_from)}&year[0].lte={min(2030, max(year_from, year_to))}"
+    )
+    try:
+        html = http_get_text(search_url)
+    except Exception as exc:
+        print(f"[UA] Search fetch failed for {brand} {model}: {exc}")
+        return None
+
+    prices = extract_usd_prices_from_search_html(html)
+    return trim_outliers_and_summarize(prices, source="AUTO.RIA")
+
+
+def load_all_cars_from_repo(repo_root: Path) -> list[dict[str, Any]]:
+    cars_by_id: dict[str, dict[str, Any]] = {}
+    sources: list[Path] = []
+    main_db = repo_root / "cars_db.json"
+    if main_db.exists():
+        sources.append(main_db)
+    batches_dir = repo_root / "batches"
+    if batches_dir.exists():
+        sources.extend(sorted(batches_dir.glob("*.json")))
+
+    for path in sources:
+        try:
+            payload = json.loads(path.read_text(encoding="utf-8-sig"))
+        except Exception as exc:
+            print(f"[WARN] Could not parse {path}: {exc}")
+            continue
+        for car in payload.get("cars", []):
+            cid = str(car.get("id") or "").split("__")[0].strip()
+            if cid and cid not in cars_by_id:
+                cars_by_id[cid] = car
+    return list(cars_by_id.values())
+
+
+def load_us_cargurus_index(csv_path: str | None) -> dict[tuple[str, str], list[tuple[int, int]]]:
+    index: dict[tuple[str, str], list[tuple[int, int]]] = {}
+    if not csv_path or not Path(csv_path).exists():
+        return index
+
+    with open(csv_path, newline="", encoding="utf-8", errors="replace") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            make = (row.get("make_name") or row.get("make") or "").strip().lower()
+            model = (row.get("model_name") or row.get("model") or "").strip().lower()
+            try:
+                year = int(row.get("year") or 0)
+                price = int(float(row.get("price") or 0))
+            except ValueError:
+                continue
+            if make and model and year >= 1995 and price >= 1500:
+                index.setdefault((make, model), []).append((year, price))
+    return index
+
+
+def main() -> None:
+    repo_root = Path(os.getenv("DB_REPO_ROOT", ".")).resolve()
+    out_path = repo_root / "market_prices.json"
+    cars = load_all_cars_from_repo(repo_root)
+    if not cars:
+        raise SystemExit(f"No cars found in cars_db.json or batches/*.json under {repo_root}")
+
+    previous_prices: dict[str, Any] = {}
+    if out_path.exists():
+        try:
+            previous_prices = json.loads(out_path.read_text(encoding="utf-8")).get("prices", {})
+        except Exception:
+            previous_prices = {}
+
+    fx_eur_usd = fetch_fx_eur_usd()
+    us_index = load_us_cargurus_index(os.getenv("CARGURUS_CSV_PATH"))
+    enable_ua_scrape = os.getenv("ENABLE_UA_SCRAPE", "true").lower() == "true"
+
+    mark_by_compact: dict[str, dict[str, Any]] = {}
+    models_cache: dict[int, list[dict[str, Any]]] = {}
+    if enable_ua_scrape:
+        try:
+            marks = json.loads(http_get_text(AUTO_RIA_MARKS_URL))
+            mark_by_compact = {compact(m["name"]): m for m in marks}
+        except Exception as exc:
+            print(f"[UA] Failed loading marks catalog: {exc}")
+
+    result_prices: dict[str, Any] = {}
+    for car in cars:
+        car_id = str(car["id"]).split("__")[0]
+        brand = car["brand"]
+        model = car["model"]
+        year_from = int(car.get("year_from", 2010))
+        year_to = int(car.get("year_to", 2026))
+
+        entry = dict(previous_prices.get(car_id, {}))
+
+        if enable_ua_scrape and mark_by_compact:
+            ua_quote = fetch_ua_prices_keyless(
+                brand=brand,
+                model=model,
+                year_from=year_from,
+                year_to=year_to,
+                mark_by_compact=mark_by_compact,
+                models_cache=models_cache,
+            )
+            if ua_quote:
+                entry["ua_usd"] = ua_quote
+                print(f"[UA] {car_id}: median=${ua_quote['median']} (n={ua_quote['sample_count']})")
+            time.sleep(0.25)
+
+        us_candidates = [
+            p for (yr, p) in us_index.get((brand.lower(), model.lower()), [])
+            if year_from <= yr <= year_to
+        ]
+        us_quote = trim_outliers_and_summarize(us_candidates, source="CarGurus US")
+        if us_quote:
+            entry["us_usd"] = us_quote
+
+        if entry:
+            result_prices[car_id] = entry
+
+    payload = {
+        "schema_version": 1,
+        "updated_at": dt.date.today().isoformat(),
+        "fx_eur_usd": fx_eur_usd,
+        "prices": result_prices,
+    }
+    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Wrote {out_path} with {len(result_prices)}/{len(cars)} car entries (EUR/USD={fx_eur_usd})")
+
+
+if __name__ == "__main__":
+    main()

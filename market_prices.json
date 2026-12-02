@@ -5,7 +5,7 @@
   "prices": {
     "honda_crv_rw": {
       "ua_usd": {
-        "median": 22800,
+        "median": 21600,
         "p25": 18000,
         "p75": 29800,
         "sample_count": 20,
@@ -464,9 +464,9 @@
     },
     "ford_explorer_u625": {
       "ua_usd": {
-        "median": 30600,
+        "median": 28900,
         "p25": 22800,
-        "p75": 36800,
+        "p75": 35300,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -627,9 +627,9 @@
     "lexus_gx460_j150_rest2": {
       "ua_usd": {
         "median": 49900,
-        "p25": 43500,
-        "p75": 60400,
-        "sample_count": 20,
+        "p25": 43000,
+        "p75": 55000,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },

@@ -14,8 +14,8 @@
     },
     "mazda_cx5_kf": {
       "ua_usd": {
-        "median": 22300,
-        "p25": 18200,
+        "median": 21600,
+        "p25": 18000,
         "p75": 24300,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -60,9 +60,9 @@
     "kia_sportage_nq5": {
       "ua_usd": {
         "median": 22500,
-        "p25": 19100,
+        "p25": 19000,
         "p75": 24800,
-        "sample_count": 20,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -131,7 +131,7 @@
     },
     "nissan_qashqai_j11_rest": {
       "ua_usd": {
-        "median": 16700,
+        "median": 17100,
         "p25": 15500,
         "p75": 18500,
         "sample_count": 20,
@@ -519,7 +519,7 @@
     "ford_edge_mk2_rest": {
       "ua_usd": {
         "median": 18000,
-        "p25": 15700,
+        "p25": 16600,
         "p75": 20400,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -536,10 +536,10 @@
     },
     "nissan_murano_z52_rest": {
       "ua_usd": {
-        "median": 18200,
-        "p25": 16100,
-        "p75": 20000,
-        "sample_count": 19,
+        "median": 17600,
+        "p25": 15900,
+        "p75": 19800,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },

@@ -176,10 +176,10 @@
     },
     "subaru_outback_bt": {
       "ua_usd": {
-        "median": 24500,
-        "p25": 21000,
-        "p75": 27800,
-        "sample_count": 19,
+        "median": 24700,
+        "p25": 22100,
+        "p75": 27900,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -428,10 +428,10 @@
     },
     "jeep_grand_cherokee_wk2_rest": {
       "ua_usd": {
-        "median": 24500,
-        "p25": 19900,
-        "p75": 30000,
-        "sample_count": 19,
+        "median": 24200,
+        "p25": 19200,
+        "p75": 30700,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
@@ -538,7 +538,7 @@
       "ua_usd": {
         "median": 18200,
         "p25": 16100,
-        "p75": 19800,
+        "p75": 20000,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }
@@ -726,7 +726,7 @@
     "porsche_macan_95b_rest": {
       "ua_usd": {
         "median": 42800,
-        "p25": 30600,
+        "p25": 32800,
         "p75": 65600,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -1124,6 +1124,69 @@
         "median": 27500,
         "p25": 26000,
         "p75": 32000,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "skoda_enyaq_iv_5a": {
+      "ua_usd": {
+        "median": 22900,
+        "p25": 21700,
+        "p75": 25000,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "audi_etron_q8_etron_ge": {
+      "ua_usd": {
+        "median": 28700,
+        "p25": 26500,
+        "p75": 33700,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
+    "audi_q4_etron_f4": {
+      "ua_usd": {
+        "median": 29000,
+        "p25": 29000,
+        "p75": 29000,
+        "sample_count": 12,
+        "source": "AUTO.RIA"
+      }
+    },
+    "volvo_ex30_1gen": {
+      "ua_usd": {
+        "median": 30000,
+        "p25": 27300,
+        "p75": 32500,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "volvo_xc40_ex40_recharge": {
+      "ua_usd": {
+        "median": 26700,
+        "p25": 24600,
+        "p75": 31200,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
+    "zeekr_x_7x": {
+      "ua_usd": {
+        "median": 29900,
+        "p25": 28600,
+        "p75": 34600,
+        "sample_count": 8,
+        "source": "AUTO.RIA"
+      }
+    },
+    "rivian_r1s_r2": {
+      "ua_usd": {
+        "median": 49900,
+        "p25": 45000,
+        "p75": 57000,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }

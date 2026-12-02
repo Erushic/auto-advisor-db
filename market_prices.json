@@ -42,7 +42,7 @@
     "subaru_forester_sk": {
       "ua_usd": {
         "median": 22200,
-        "p25": 20000,
+        "p25": 18900,
         "p75": 23500,
         "sample_count": 19,
         "source": "AUTO.RIA"
@@ -86,9 +86,9 @@
     },
     "toyota_rav4_xa50": {
       "ua_usd": {
-        "median": 32600,
+        "median": 32200,
         "p25": 27300,
-        "p75": 35900,
+        "p75": 35400,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -176,10 +176,10 @@
     },
     "subaru_outback_bt": {
       "ua_usd": {
-        "median": 24700,
-        "p25": 22100,
-        "p75": 27900,
-        "sample_count": 18,
+        "median": 24500,
+        "p25": 21000,
+        "p75": 27800,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -473,8 +473,8 @@
     },
     "mitsubishi_pajero_sport_ks_rest": {
       "ua_usd": {
-        "median": 28700,
-        "p25": 28300,
+        "median": 28800,
+        "p25": 28500,
         "p75": 33500,
         "sample_count": 19,
         "source": "AUTO.RIA"
@@ -500,10 +500,10 @@
     },
     "nissan_pathfinder_r53": {
       "ua_usd": {
-        "median": 30000,
-        "p25": 26300,
-        "p75": 34200,
-        "sample_count": 10,
+        "median": 28500,
+        "p25": 26100,
+        "p75": 31600,
+        "sample_count": 9,
         "source": "AUTO.RIA"
       }
     },
@@ -581,10 +581,10 @@
     },
     "jeep_wrangler_jl": {
       "ua_usd": {
-        "median": 39800,
-        "p25": 35200,
-        "p75": 47100,
-        "sample_count": 20,
+        "median": 39700,
+        "p25": 35000,
+        "p75": 43900,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -645,7 +645,7 @@
     "bmw_x5_g05": {
       "ua_usd": {
         "median": 53500,
-        "p25": 48000,
+        "p25": 46900,
         "p75": 86700,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -689,7 +689,7 @@
     },
     "mercedes_gle_v167": {
       "ua_usd": {
-        "median": 66600,
+        "median": 67000,
         "p25": 45800,
         "p75": 77200,
         "sample_count": 20,
@@ -824,10 +824,10 @@
     },
     "tesla_model_y_juniper": {
       "ua_usd": {
-        "median": 26300,
-        "p25": 23600,
-        "p75": 29800,
-        "sample_count": 19,
+        "median": 26200,
+        "p25": 23100,
+        "p75": 29900,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
@@ -1040,8 +1040,8 @@
     },
     "infiniti_qx50_qx55_j55": {
       "ua_usd": {
-        "median": 21000,
-        "p25": 18500,
+        "median": 20100,
+        "p25": 18400,
         "p75": 23000,
         "sample_count": 19,
         "source": "AUTO.RIA"
@@ -1104,9 +1104,9 @@
     "kia_ev6_cv": {
       "ua_usd": {
         "median": 25500,
-        "p25": 23800,
-        "p75": 29000,
-        "sample_count": 18,
+        "p25": 22500,
+        "p75": 28900,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -1188,6 +1188,24 @@
         "p25": 45000,
         "p75": 57000,
         "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "alfa_romeo_stelvio_949": {
+      "ua_usd": {
+        "median": 19800,
+        "p25": 18000,
+        "p75": 20500,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "suzuki_jimny_jb74": {
+      "ua_usd": {
+        "median": 23000,
+        "p25": 20100,
+        "p75": 24100,
+        "sample_count": 16,
         "source": "AUTO.RIA"
       }
     }

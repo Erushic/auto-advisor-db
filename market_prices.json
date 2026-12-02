@@ -68,9 +68,9 @@
     },
     "skoda_kodiaq_ns7": {
       "ua_usd": {
-        "median": 30500,
-        "p25": 28500,
-        "p75": 36900,
+        "median": 29900,
+        "p25": 26400,
+        "p75": 36400,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -275,7 +275,7 @@
     },
     "kia_niro_de": {
       "ua_usd": {
-        "median": 17000,
+        "median": 17100,
         "p25": 14000,
         "p75": 19000,
         "sample_count": 19,
@@ -482,9 +482,9 @@
     },
     "skoda_kodiaq_ns7_rest": {
       "ua_usd": {
-        "median": 35200,
-        "p25": 30200,
-        "p75": 37900,
+        "median": 34600,
+        "p25": 29900,
+        "p75": 37500,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -637,7 +637,7 @@
       "ua_usd": {
         "median": 27800,
         "p25": 23700,
-        "p75": 37000,
+        "p75": 37800,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -716,9 +716,9 @@
     },
     "volvo_xc90_spa_rest": {
       "ua_usd": {
-        "median": 40000,
+        "median": 39800,
         "p25": 33800,
-        "p75": 46700,
+        "p75": 45600,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -1041,9 +1041,9 @@
     "infiniti_qx50_qx55_j55": {
       "ua_usd": {
         "median": 21000,
-        "p25": 18400,
-        "p75": 24200,
-        "sample_count": 20,
+        "p25": 18500,
+        "p75": 23000,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -1098,6 +1098,33 @@
         "p25": 61200,
         "p75": 65000,
         "sample_count": 16,
+        "source": "AUTO.RIA"
+      }
+    },
+    "kia_ev6_cv": {
+      "ua_usd": {
+        "median": 25500,
+        "p25": 23800,
+        "p75": 29000,
+        "sample_count": 18,
+        "source": "AUTO.RIA"
+      }
+    },
+    "ford_mustang_mache_cx727": {
+      "ua_usd": {
+        "median": 23900,
+        "p25": 21700,
+        "p75": 26400,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "nissan_ariya_fe0": {
+      "ua_usd": {
+        "median": 27500,
+        "p25": 26000,
+        "p75": 32000,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     }

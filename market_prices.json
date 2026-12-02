@@ -572,7 +572,7 @@
     },
     "suzuki_sx4_scross_jy_ak": {
       "ua_usd": {
-        "median": 15800,
+        "median": 15600,
         "p25": 14000,
         "p75": 19200,
         "sample_count": 20,
@@ -608,7 +608,7 @@
     },
     "lexus_nx_az10_az20": {
       "ua_usd": {
-        "median": 37200,
+        "median": 36800,
         "p25": 30700,
         "p75": 43000,
         "sample_count": 20,
@@ -682,7 +682,7 @@
       "ua_usd": {
         "median": 24600,
         "p25": 20400,
-        "p75": 26900,
+        "p75": 27400,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -977,9 +977,9 @@
     },
     "land_rover_range_rover_sport_l494_l461": {
       "ua_usd": {
-        "median": 55900,
+        "median": 57700,
         "p25": 38500,
-        "p75": 89500,
+        "p75": 99000,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }
@@ -1089,6 +1089,15 @@
         "p25": 21700,
         "p75": 34000,
         "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "li_auto_l7_l9": {
+      "ua_usd": {
+        "median": 62200,
+        "p25": 61200,
+        "p75": 65000,
+        "sample_count": 16,
         "source": "AUTO.RIA"
       }
     }

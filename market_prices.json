@@ -14,19 +14,19 @@
     },
     "mazda_cx5_kf": {
       "ua_usd": {
-        "median": 23000,
+        "median": 22300,
         "p25": 18200,
-        "p75": 24500,
+        "p75": 24300,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
     "volkswagen_tiguan_mk2": {
       "ua_usd": {
-        "median": 20400,
-        "p25": 15600,
+        "median": 21900,
+        "p25": 15500,
         "p75": 24000,
-        "sample_count": 20,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -275,7 +275,7 @@
     },
     "kia_niro_de": {
       "ua_usd": {
-        "median": 17100,
+        "median": 17000,
         "p25": 14000,
         "p75": 19000,
         "sample_count": 19,
@@ -293,7 +293,7 @@
     },
     "volkswagen_troc_a11": {
       "ua_usd": {
-        "median": 21200,
+        "median": 21500,
         "p25": 19000,
         "p75": 25000,
         "sample_count": 20,
@@ -689,7 +689,7 @@
     },
     "mercedes_gle_v167": {
       "ua_usd": {
-        "median": 67000,
+        "median": 66600,
         "p25": 45800,
         "p75": 77200,
         "sample_count": 20,
@@ -725,9 +725,9 @@
     },
     "porsche_macan_95b_rest": {
       "ua_usd": {
-        "median": 39800,
+        "median": 42800,
         "p25": 30600,
-        "p75": 59400,
+        "p75": 65600,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }

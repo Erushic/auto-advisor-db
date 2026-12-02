@@ -383,10 +383,10 @@
     },
     "toyota_highlander_xu70": {
       "ua_usd": {
-        "median": 39000,
-        "p25": 36800,
-        "p75": 45000,
-        "sample_count": 19,
+        "median": 39400,
+        "p25": 37100,
+        "p75": 48100,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
@@ -1049,8 +1049,8 @@
     },
     "infiniti_qx60_l50_l51": {
       "ua_usd": {
-        "median": 23400,
-        "p25": 19500,
+        "median": 22400,
+        "p25": 19300,
         "p75": 30200,
         "sample_count": 20,
         "source": "AUTO.RIA"

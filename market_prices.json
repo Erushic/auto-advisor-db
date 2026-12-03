@@ -232,7 +232,7 @@
       "ua_usd": {
         "median": 23500,
         "p25": 18800,
-        "p75": 28400,
+        "p75": 28500,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -276,7 +276,7 @@
     "kia_niro_de": {
       "ua_usd": {
         "median": 18800,
-        "p25": 15200,
+        "p25": 16000,
         "p75": 20500,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -286,16 +286,16 @@
       "ua_usd": {
         "median": 34900,
         "p25": 30600,
-        "p75": 39100,
+        "p75": 39200,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
     "volkswagen_troc_a11": {
       "ua_usd": {
-        "median": 20800,
-        "p25": 18700,
-        "p75": 23300,
+        "median": 21000,
+        "p25": 19100,
+        "p75": 23400,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -358,7 +358,7 @@
       "ua_usd": {
         "median": 18500,
         "p25": 17000,
-        "p75": 20200,
+        "p75": 20300,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }
@@ -439,7 +439,7 @@
       "ua_usd": {
         "median": 35000,
         "p25": 31000,
-        "p75": 44500,
+        "p75": 44600,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -455,8 +455,8 @@
     },
     "mazda_cx9_tc": {
       "ua_usd": {
-        "median": 20300,
-        "p25": 17000,
+        "median": 21000,
+        "p25": 17600,
         "p75": 26600,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -565,7 +565,7 @@
       "ua_usd": {
         "median": 21700,
         "p25": 19900,
-        "p75": 24800,
+        "p75": 24900,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -970,7 +970,7 @@
       "ua_usd": {
         "median": 62500,
         "p25": 54400,
-        "p75": 80600,
+        "p75": 80700,
         "sample_count": 18,
         "source": "AUTO.RIA"
       }
@@ -1122,7 +1122,7 @@
     "nissan_ariya_fe0": {
       "ua_usd": {
         "median": 27400,
-        "p25": 25200,
+        "p25": 25000,
         "p75": 30500,
         "sample_count": 20,
         "source": "AUTO.RIA"

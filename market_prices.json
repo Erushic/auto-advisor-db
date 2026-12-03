@@ -248,8 +248,8 @@
     },
     "mazda_cx30_dm": {
       "ua_usd": {
-        "median": 21000,
-        "p25": 19900,
+        "median": 20900,
+        "p25": 19000,
         "p75": 21900,
         "sample_count": 19,
         "source": "AUTO.RIA"
@@ -482,9 +482,9 @@
     },
     "skoda_kodiaq_ns7_rest": {
       "ua_usd": {
-        "median": 32900,
+        "median": 32500,
         "p25": 29400,
-        "p75": 37500,
+        "p75": 36900,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -824,9 +824,9 @@
     },
     "tesla_model_y_juniper": {
       "ua_usd": {
-        "median": 27000,
-        "p25": 24000,
-        "p75": 30900,
+        "median": 26700,
+        "p25": 23100,
+        "p75": 30200,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -942,7 +942,7 @@
     "audi_q8_4m8": {
       "ua_usd": {
         "median": 50500,
-        "p25": 42700,
+        "p25": 42000,
         "p75": 58200,
         "sample_count": 18,
         "source": "AUTO.RIA"

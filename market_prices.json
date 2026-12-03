@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-03",
-  "fx_eur_usd": 1.09,
+  "fx_eur_usd": 1.0827,
   "prices": {
     "honda_crv_rw": {
       "ua_usd": {
@@ -88,7 +88,7 @@
       "ua_usd": {
         "median": 30600,
         "p25": 23900,
-        "p75": 35600,
+        "p75": 34500,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -203,8 +203,8 @@
     },
     "mazda_cx50_va": {
       "ua_usd": {
-        "median": 25900,
-        "p25": 24000,
+        "median": 25800,
+        "p25": 23500,
         "p75": 30900,
         "sample_count": 19,
         "source": "AUTO.RIA"
@@ -212,10 +212,10 @@
     },
     "renault_kadjar_ha_hl": {
       "ua_usd": {
-        "median": 15000,
-        "p25": 13700,
-        "p75": 16400,
-        "sample_count": 19,
+        "median": 14700,
+        "p25": 13600,
+        "p75": 15700,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -618,7 +618,7 @@
     "lexus_rx_al20_ala10": {
       "ua_usd": {
         "median": 47200,
-        "p25": 41000,
+        "p25": 41400,
         "p75": 59000,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -968,7 +968,7 @@
     },
     "mercedes_gls_x167": {
       "ua_usd": {
-        "median": 69200,
+        "median": 62500,
         "p25": 53400,
         "p75": 87100,
         "sample_count": 20,
@@ -1195,7 +1195,7 @@
       "ua_usd": {
         "median": 20200,
         "p25": 19200,
-        "p75": 21900,
+        "p75": 22000,
         "sample_count": 18,
         "source": "AUTO.RIA"
       }
@@ -1674,6 +1674,42 @@
         "p25": 27000,
         "p75": 29900,
         "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "toyota_rav4_xa60": {
+      "ua_usd": {
+        "median": 38700,
+        "p25": 34800,
+        "p75": 43700,
+        "sample_count": 20,
+        "source": "AUTO.RIA"
+      }
+    },
+    "toyota_land_cruiser_prado_j250": {
+      "ua_usd": {
+        "median": 59500,
+        "p25": 57500,
+        "p75": 65500,
+        "sample_count": 19,
+        "source": "AUTO.RIA"
+      }
+    },
+    "toyota_chr_ax20": {
+      "ua_usd": {
+        "median": 34500,
+        "p25": 28900,
+        "p75": 38000,
+        "sample_count": 11,
+        "source": "AUTO.RIA"
+      }
+    },
+    "volkswagen_tiguan_mk3": {
+      "ua_usd": {
+        "median": 29700,
+        "p25": 23500,
+        "p75": 37400,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     }

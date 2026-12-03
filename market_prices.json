@@ -7,7 +7,7 @@
       "ua_usd": {
         "median": 21500,
         "p25": 18000,
-        "p75": 29100,
+        "p75": 27900,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -365,8 +365,8 @@
     },
     "nissan_juke_f16": {
       "ua_usd": {
-        "median": 17500,
-        "p25": 14600,
+        "median": 17400,
+        "p25": 14400,
         "p75": 19400,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -635,9 +635,9 @@
     },
     "bmw_x3_g01": {
       "ua_usd": {
-        "median": 29200,
-        "p25": 19200,
-        "p75": 36100,
+        "median": 28300,
+        "p25": 18800,
+        "p75": 33400,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -681,7 +681,7 @@
     "audi_q3_f3": {
       "ua_usd": {
         "median": 24600,
-        "p25": 20600,
+        "p25": 20500,
         "p75": 27400,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -717,7 +717,7 @@
     "volvo_xc90_spa_rest": {
       "ua_usd": {
         "median": 36600,
-        "p25": 30400,
+        "p25": 30300,
         "p75": 45400,
         "sample_count": 20,
         "source": "AUTO.RIA"

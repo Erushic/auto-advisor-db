@@ -88,7 +88,7 @@
       "ua_usd": {
         "median": 30600,
         "p25": 23900,
-        "p75": 36500,
+        "p75": 35600,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -518,10 +518,10 @@
     },
     "ford_edge_mk2_rest": {
       "ua_usd": {
-        "median": 17600,
+        "median": 17500,
         "p25": 16500,
-        "p75": 20000,
-        "sample_count": 19,
+        "p75": 18800,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -610,7 +610,7 @@
       "ua_usd": {
         "median": 35900,
         "p25": 29500,
-        "p75": 42200,
+        "p75": 41500,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -1049,10 +1049,10 @@
     },
     "infiniti_qx60_l50_l51": {
       "ua_usd": {
-        "median": 22000,
-        "p25": 20000,
-        "p75": 29700,
-        "sample_count": 19,
+        "median": 22400,
+        "p25": 21000,
+        "p75": 31700,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },

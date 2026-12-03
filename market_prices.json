@@ -51,7 +51,7 @@
     "hyundai_tucson_nx4": {
       "ua_usd": {
         "median": 24400,
-        "p25": 22300,
+        "p25": 21900,
         "p75": 29300,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -140,7 +140,7 @@
     },
     "peugeot_3008_p84": {
       "ua_usd": {
-        "median": 18000,
+        "median": 18200,
         "p25": 16000,
         "p75": 19400,
         "sample_count": 20,
@@ -212,10 +212,10 @@
     },
     "renault_kadjar_ha_hl": {
       "ua_usd": {
-        "median": 14500,
-        "p25": 13200,
-        "p75": 15600,
-        "sample_count": 19,
+        "median": 14700,
+        "p25": 13100,
+        "p75": 15700,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -275,9 +275,9 @@
     },
     "kia_niro_de": {
       "ua_usd": {
-        "median": 18100,
-        "p25": 14800,
-        "p75": 20000,
+        "median": 18800,
+        "p25": 15200,
+        "p75": 20500,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -572,8 +572,8 @@
     },
     "suzuki_sx4_scross_jy_ak": {
       "ua_usd": {
-        "median": 15600,
-        "p25": 14000,
+        "median": 16000,
+        "p25": 14100,
         "p75": 19200,
         "sample_count": 20,
         "source": "AUTO.RIA"

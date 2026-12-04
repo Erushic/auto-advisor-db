@@ -1,0 +1,58 @@
+name: Sync Car Images (WebP + CC Licenses)
+
+on:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "cars_db.json"
+      - "batches/*.json"
+      - "images_blacklist.json"
+  workflow_dispatch:
+    inputs:
+      max_cars_per_run:
+        description: "Сколько новых авто обработать за один запуск (0 = все)"
+        required: false
+        default: "100"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-car-images
+  cancel-in-progress: false
+
+jobs:
+  sync-images:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: ".github/scripts/requirements.txt"
+
+      - name: Install dependencies
+        run: pip install -r .github/scripts/requirements.txt
+
+      - name: Run image sync bot
+        env:
+          MAX_CARS_PER_RUN: ${{ github.event.inputs.max_cars_per_run || '100' }}
+        run: python .github/scripts/sync_images.py
+
+      - name: Commit and push updated images and DB
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/ images_manifest.json version.json cars_db.json batches/ || true
+          if git diff --cached --quiet; then
+            echo "Нет изменений для коммита."
+            exit 0
+          fi
+          git commit -m "chore(images): sync compressed WebP images and licenses [skip ci]"
+          git push

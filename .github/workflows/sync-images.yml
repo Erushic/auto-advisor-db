@@ -1,13 +1,15 @@
 name: Sync Car Images (WebP + CC Licenses)
 
 on:
+  workflow_run:
+    workflows: ["Merge Car Database"]
+    types:
+      - completed
   push:
     branches:
       - main
       - master
     paths:
-      - "cars_db.json"
-      - "batches/*.json"
       - "images_blacklist.json"
   workflow_dispatch:
     inputs:
@@ -25,10 +27,13 @@ concurrency:
 
 jobs:
   sync-images:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5

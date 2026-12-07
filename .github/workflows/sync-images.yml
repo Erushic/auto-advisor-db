@@ -16,7 +16,7 @@ on:
       max_cars_per_run:
         description: "Сколько новых авто обработать за один запуск (0 = все)"
         required: false
-        default: "100"
+        default: "0"
 
 permissions:
   contents: write
@@ -47,7 +47,7 @@ jobs:
 
       - name: Run image sync bot
         env:
-          MAX_CARS_PER_RUN: ${{ github.event.inputs.max_cars_per_run || '100' }}
+          MAX_CARS_PER_RUN: ${{ github.event.inputs.max_cars_per_run || '0' }}
         run: python .github/scripts/sync_images.py
 
       - name: Commit and push updated images and DB

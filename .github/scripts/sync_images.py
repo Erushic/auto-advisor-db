@@ -29,6 +29,7 @@ MAX_IMAGE_WIDTH_PX = 800
 MIN_SOURCE_WIDTH_PX = 600
 WEBP_QUALITY = 80
 REQUEST_DELAY_SEC = 0.4
+
 # 0 = обработать всю базу за один запуск, >0 = ограничить число новых авто за запуск
 MAX_CARS_PER_RUN = int(os.getenv("MAX_CARS_PER_RUN", "100"))
 
@@ -40,13 +41,19 @@ VERSION_PATH = Path("version.json")
 CARS_DB_PATH = Path("cars_db.json")
 BATCHES_DIR = Path("batches")
 
-# === СТОП-СЛОВА (как в CarImageResolver.kt) ===
 EXCLUDED_KEYWORDS = [
     "logo", "emblem", "badge", "wordmark", "monogram", "nameplate",
     "diagram", "schematic", "blueprint", "patent", "sketch", "chart", "graph", "flag", "map",
-    "headlight", "headlamp", "taillight", "taillamp", "fog light", "foglamp", "lamp",
-    "bladescan", "lens", "reflector", "cluster", "detail", "close up", "closeup",
-    "door handle", "side mirror", "wing mirror", "grille", "tailpipe", "exhaust tip",
+    "headlight", "headlamp", "taillight", "taillamp", "fog light", "foglamp",
+    "front light", "rear light", "brake light", "daytime running", "running light",
+    "signal light", "turn signal", "blinker", "indicator", "drl",
+    "led headlight", "led headlamp", "led taillight", "led light", "led lamp",
+    "matrix led", "laser light", "lamp", "bladescan", "lens", "reflector",
+    "cluster", "optic", "detail", "close up", "closeup",
+    "door handle", "door card", "door panel", "side mirror", "wing mirror",
+    "grille", "tailpipe", "exhaust tip", "bumper", "fender", "bonnet", "hood",
+    "spoiler", "diffuser", "splitter", "sunroof", "panoramic roof", "wiper",
+    "windshield", "pillar", "tailgate", "trunk lid", "alloy", "hubcap",
     "engine", "cutaway", "transaxle", "powertrain", "drivetrain", "gearbox", "transmission",
     "chassis", "underbody", "undercarriage", "suspension", "exhaust", "manifold", "throttle",
     "turbocharger", "supercharger", "intercooler", "radiator", "alternator", "crankshaft",
@@ -55,24 +62,30 @@ EXCLUDED_KEYWORDS = [
     "interior", "interieur", "innenraum", "lenkrad",
     "steering", "steering wheel", "dashboard", "instrument panel",
     "center console", "centre console", "console",
-    "cargo", "cargo space", "trunk", "luggage", "boot", "seat", "seats", "backseat", "armrest",
+    "cargo", "cargo space", "trunk", "luggage", "boot", "seat", "backseat", "armrest",
     "infotainment", "gear lever", "shifter", "pedal", "glovebox", "cockpit", "cabin",
-    "speedometer", "odometer", "tachometer", "instrument cluster", "gauge",
+    "speedometer", "odometer", "tachometer", "speedo", "tacho",
+    "instrument cluster", "gauge", "keyfob", "fob",
     "wheel", "rim", "tire", "tyre",
     "electric motor", "traction motor", "drive unit", "power unit", "control unit",
-    "hybrid system", "hybrid synergy", "power split", "tnga", "dynamic force",
+    "hybrid system", "hybrid synergy", "power split", "tnga", "dynamic force", "a25a",
     "diecast", "tomica", "hot wheels", "matchbox", "lego", "scale model", "toy", "miniature",
     "crash", "wreck", "damaged", "salvage", "accident", "rust", "corrosion",
 ]
 
 EXCLUDED_REGEX = re.compile(
-    r"(?:^|[^a-z0-9])(?:" + "|".join(re.escape(k) for k in EXCLUDED_KEYWORDS) + r")\d*(?:[^a-z0-9]|$)"
+    r"(?:^|[^a-z0-9])(?:" + "|".join(re.escape(k) for k in EXCLUDED_KEYWORDS) + r")(?:e?s)?\d*(?:[^a-z0-9]|$)"
 )
 
 GENERIC_MODEL_WORDS = {
     "class", "series", "generation", "hybrid", "electric",
     "allspace", "phev", "awd", "4wd", "fwd", "rwd",
 }
+
+EXTERIOR_BOOST_KEYWORDS = (
+    "front", "rear", "quarter", "side", "facelift",
+    "sedan", "suv", "crossover", "wagon", "hatchback",
+)
 
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT})
@@ -114,7 +127,6 @@ def evaluate_license(extmetadata: dict) -> dict | None:
     if not norm:
         return None
 
-    # Явно запрещённые для коммерческих модифицированных (WebP) копий:
     forbidden_tokens = [
         "nc", "nd", "non-commercial", "noncommercial",
         "no-derivatives", "noderivs", "fair use", "copyrighted",
@@ -123,11 +135,9 @@ def evaluate_license(extmetadata: dict) -> dict | None:
     if any(re.search(rf"(?:^|[^a-z]){re.escape(tok)}(?:[^a-z]|$)", norm) for tok in forbidden_tokens):
         return None
 
-    # GFDL без CC BY-SA неудобна для мобильных приложений
     if "gfdl" in norm and "cc" not in norm:
         return None
 
-    # Public Domain / CC0
     if norm == "cc0" or "cc-zero" in norm or "public domain" in norm or norm.startswith("pd"):
         return {
             "license": raw_short or "Public Domain / CC0",
@@ -136,7 +146,6 @@ def evaluate_license(extmetadata: dict) -> dict | None:
             "share_alike": False,
         }
 
-    # CC BY-SA (разрешено для коммерции с указанием автора и сохранением лицензии на сам файл)
     if re.search(r"cc[\s\-]*by[\s\-]*sa", norm):
         return {
             "license": raw_short,
@@ -145,7 +154,6 @@ def evaluate_license(extmetadata: dict) -> dict | None:
             "share_alike": True,
         }
 
-    # CC BY (разрешено для коммерции с указанием автора)
     if re.search(r"cc[\s\-]*by", norm):
         return {
             "license": raw_short,
@@ -261,13 +269,14 @@ def search_wikimedia_candidates(
         for page in pages:
             title = page.get("title", "")
             lower_title = title.lower()
+
             if not lower_title.endswith((".jpg", ".jpeg", ".png", ".webp")):
                 continue
             if is_junk_title(title):
                 continue
 
             filename = title.removeprefix("File:")
-            if filename in blacklist_filenames or lower_title in blacklist_filenames:
+            if filename.lower() in blacklist_filenames or lower_title in blacklist_filenames:
                 continue
 
             infos = page.get("imageinfo") or []
@@ -291,11 +300,12 @@ def search_wikimedia_candidates(
                 continue
 
             author = strip_html(extmetadata.get("Artist", {}).get("value", "")) or "Wikimedia Commons contributor"
-            identity_ok = matches_identity(title, brand, model, generation)
-            if not identity_ok:
+            if not matches_identity(title, brand, model, generation):
                 continue
 
-            score = width + (50_000 if year_from and str(year_from) in lower_title else 0)
+            exterior_bonus = 25_000 if any(w in lower_title for w in EXTERIOR_BOOST_KEYWORDS) else 0
+            year_bonus = 50_000 if year_from and str(year_from) in lower_title else 0
+            score = width + exterior_bonus + year_bonus
             if title not in candidates_by_title or score > candidates_by_title[title]["score"]:
                 candidates_by_title[title] = {
                     "title": title,
@@ -310,8 +320,7 @@ def search_wikimedia_candidates(
                     "score": score,
                 }
 
-    ranked = sorted(candidates_by_title.values(), key=lambda x: x["score"], reverse=True)
-    return ranked
+    return sorted(candidates_by_title.values(), key=lambda x: x["score"], reverse=True)
 
 
 def download_and_convert_webp(url: str, dest_path: Path) -> str | None:
@@ -338,11 +347,9 @@ def download_and_convert_webp(url: str, dest_path: Path) -> str | None:
                 img = img.resize((MAX_IMAGE_WIDTH_PX, new_height), Image.Resampling.LANCZOS)
 
             dest_path.parent.mkdir(parents=True, exist_ok=True)
-            # Сохраняем без EXIF/GPS для минимального веса и приватности
             img.save(dest_path, format="WEBP", quality=WEBP_QUALITY, method=6)
 
-        sha256 = hashlib.sha256(dest_path.read_bytes()).hexdigest()
-        return sha256
+        return hashlib.sha256(dest_path.read_bytes()).hexdigest()
     except Exception as exc:
         print(f"  [WARN] Failed to convert {url}: {exc}")
         if dest_path.exists():
@@ -385,10 +392,8 @@ def main() -> None:
     manifest["base_url"] = f"{REPO_BASE_PAGES_URL}/images/"
     manifest_cars: dict = manifest.setdefault("cars", {})
 
-    # Загружаем все JSON-файлы базы
     parsed_dbs = [(path, load_json(path, {})) for path in db_files]
 
-    # Собираем уникальные машины по id (или brand|model|generation)
     unique_cars: dict[str, dict] = {}
     for _, db_data in parsed_dbs:
         for car in db_data.get("cars", []):
@@ -399,15 +404,19 @@ def main() -> None:
     processed_new = 0
     manifest_changed = False
 
-    # 1. Проверка заблокированных или удалённых файлов в существующем манифесте
+    # 1. Удаляем заблокированные, битые или отфильтрованные (фары/детали) фото из манифеста
     for cid, entries in list(manifest_cars.items()):
         valid_entries = []
         for entry in entries:
             rel_file = entry.get("file", "")
             src_url = entry.get("source_url", "")
-            orig_name = unquote(src_url.rsplit("/", 1)[-1]).removeprefix("File:").lower()
+            orig_name = unquote(src_url.rsplit("/", 1)[-1]).removeprefix("File:")
             file_path = IMAGES_DIR / rel_file
-            is_blocked = src_url in blocked_urls or orig_name in blocked_filenames
+            is_blocked = (
+                src_url in blocked_urls
+                or orig_name.lower() in blocked_filenames
+                or is_junk_title(orig_name)
+            )
             if is_blocked:
                 if file_path.exists():
                     file_path.unlink()

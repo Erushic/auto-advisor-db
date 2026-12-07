@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года Haval H6 получил увеличенную чешуйчатую решётку радиатора, вертикальные светодиодные «клыки» ДХО, новый салон с 14.6-дюймовым экраном и подрулевым селектором КПП, а мощность 2-литрового мотора GW4N20A выросла до 238 л.с. в паре с новым 9-ступенчатым роботом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/1.webp|https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/2.webp|https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/3.webp|https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/4.webp|https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["chery_tiggo7_tiggo8_pro", "hyundai_tucson_nx4", "kia_sportage_nq5"]
+        "competitor_ids": [
+          "chery_tiggo7_tiggo8_pro",
+          "hyundai_tucson_nx4",
+          "kia_sportage_nq5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 Turbo GW4N20 (204 л.с.) + «мокрый» 7-ступенчатый робот 7DCT + полный привод AWD (официальный дилерский экземпляр 2021–2024 гг.) — тяговитый мотор с циклом Миллера, отличное оснащение и понятная сервисная история.",
@@ -316,13 +323,20 @@
       "restyling_year": 2023,
       "restyling_note": "В обновлениях Pro Max (с 2023–2024 гг.) оба кроссовера получили новую решётку радиатора со светящейся эмблемой, сдвоенный изогнутый дисплей 24.6 дюйма в салоне и опциональный полный привод на мощных версиях.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/1.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/2.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/3.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/4.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 27500,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["haval_h6_gen3", "renault_duster_hm", "suzuki_vitara_ly"]
+        "competitor_ids": [
+          "haval_h6_gen3",
+          "renault_duster_hm",
+          "suzuki_vitara_ly"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Tiggo 8 Pro / 7 Pro Max 1.6 TGDI (186–197 л.с.) + «мокрый» 7-ступенчатый робот Getrag 7DCT300 — очень бодрый, цепной, ресурсный мотор серии Acteco с хорошей динамикой, либо базовый Tiggo 7 Pro 1.5 Turbo (147 л.с.) с чугунным блоком и распределённым впрыском под простое ГБО для спокойной езды.",
@@ -541,13 +555,19 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге середины 2023 года (Champion Edition / Seal U) кроссовер получил новую аэродинамическую морду в стиле серии Ocean (без решётки радиатора на электроверсии EV), увеличенную батарею 87 кВт·ч на топ-версии Flagship Plus и более современную прошивку мультимедиа DiLink.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/byd_song_plus/1.webp|https://erushic.github.io/auto-advisor-db/images/byd_song_plus/2.webp|https://erushic.github.io/auto-advisor-db/images/byd_song_plus/3.webp|https://erushic.github.io/auto-advisor-db/images/byd_song_plus/4.webp|https://erushic.github.io/auto-advisor-db/images/byd_song_plus/5.webp",
       "market_context": {
         "price_min_usd": 18500,
         "price_max_usd": 29500,
-        "common_origins": ["CHINA_IMPORT"],
+        "common_origins": [
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_id4_crozz", "hyundai_kona_electric_os", "kia_niro_de_sg2"]
+        "competitor_ids": [
+          "volkswagen_id4_crozz",
+          "hyundai_kona_electric_os",
+          "kia_niro_de_sg2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Song Plus EV Champion Edition 71.8 или 87.04 кВт·ч (204–218 л.с.) в комплектации Flagship / Flagship Plus (с тепловым насосом в базе) — сверхнадёжная, пожаробезопасная литий-железо-фосфатная батарея Blade Battery LFP, мягкая подвеска и лучший запас хода за свои деньги.",
@@ -776,13 +796,20 @@
       "restyling_year": 2024,
       "restyling_note": "В масштабном техническом рестайлинге 2024 года (2024 MY) Zeekr 001 перевели с 400-вольтовой на сверхбыструю 800-вольтовую архитектуру, увеличили мощность до 422 л.с. (RWD) и 789 л.с. (AWD, разгон до 100 км/ч за 3.3 с!), поставили двухкамерную пневмоподвеску, чип Snapdragon 8295, лидар на крыше и новые батареи CATL Qilin 100 кВт·ч или Shenxing 95 кВт·ч.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/zeekr_001/1.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_001/2.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_001/3.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_001/4.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_001/5.webp",
       "market_context": {
         "price_min_usd": 29500,
         "price_max_usd": 52000,
-        "common_origins": ["CHINA_IMPORT", "EUROPE"],
+        "common_origins": [
+          "CHINA_IMPORT",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["bmw_x5_g05", "porsche_macan_95b_rest", "byd_song_plus"]
+        "competitor_ids": [
+          "bmw_x5_g05",
+          "porsche_macan_95b_rest",
+          "byd_song_plus"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Dual Motor AWD 100 кВт·ч (батарея CATL Qilin NMC, 544 л.с. на дорестайлинге 2022–2023 гг. или 789 л.с. на рестайлинге 2024+ года) в комплектации YOU / ME — феноменальная динамика, эталонная управляемость шасси от инженеров Lotus/Volvo, богатейшее оснащение и реальный пробег 450–550 км.",

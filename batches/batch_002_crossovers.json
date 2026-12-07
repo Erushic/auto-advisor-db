@@ -13,13 +13,19 @@
       "restyling_year": 2023,
       "restyling_note": "В 2023 модельном году обновили мультимедиа (появился экран 12.3 дюйма с беспроводным CarPlay), добавили комплекс Toyota Safety Sense 2.5+ и улучшили защиту высоковольтного разъёма заднего мотора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/5.webp",
       "market_context": {
         "price_min_usd": 27000,
         "price_max_usd": 39000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Модель выпускалась только для Северной Америки (японский аналог — Harrier). Почти все машины на рынке — с аукционов США: кузовные детали и оптика дороже и реже в наличии, чем на RAV4.",
-        "competitor_ids": ["toyota_rav4_xa50", "lexus_nx_az20", "honda_crv_rs"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "lexus_nx_az20",
+          "honda_crv_rs"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2023–2024 год в комплектации XLE или Limited без электрохромной панорамной крыши — тише и мягче RAV4, при этом та же неубиваемая техника.",
@@ -169,13 +175,21 @@
       "restyling_year": 2021,
       "restyling_note": "В 2021 году (2022 MY в США) обновили решётку и фары, перенастроили подвеску, внедрили более точный комплекс EyeSight 4.0 и доработали проблемный терморегулирующий клапан (TCV).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 33000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин из США с атмосферником 2.5. Проверяй работоспособность стереокамеры EyeSight под лобовым стеклом — после замены стекла на дешёвый аналог система часто отказывается калиброваться.",
-        "competitor_ids": ["toyota_rav4_xa50", "honda_crv_rw", "mazda_cx5_kf"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "honda_crv_rw",
+          "mazda_cx5_kf"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2022–2024 год, 2.5 FB25D (182–185 л.с.) AWD — решена проблема с термоклапаном TCV, честный постоянный полный привод и отличный обзор.",
@@ -400,13 +414,22 @@
       "restyling_year": 2024,
       "restyling_note": "В 2024 году полностью переделали салон: вернули физические крутилки климата, поставили единый изогнутый экран, перенесли селектор КПП на рулевую колонку и улучшили шумоизоляцию.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/5.webp",
       "market_context": {
         "price_min_usd": 21000,
         "price_max_usd": 38000,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE", "KOREA"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": "Американский Tucson NX4 имеет удлинённую колёсную базу (+85 мм, как в Корее) и идёт в основном с 2.5 GDI 8AT или 1.6T Hybrid. В Европе база короче.",
-        "competitor_ids": ["kia_sportage_nq5", "toyota_rav4_xa50", "volkswagen_tiguan_mk2"]
+        "competitor_ids": [
+          "kia_sportage_nq5",
+          "toyota_rav4_xa50",
+          "volkswagen_tiguan_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 T-GDI Hybrid (230 л.с.) с классическим 6-ступенчатым автоматом (лучшая динамика и расход) либо 2.5 Smartstream 8AT из США для любителей атмосферников.",

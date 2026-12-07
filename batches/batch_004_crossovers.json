@@ -13,13 +13,21 @@
       "restyling_year": 2022,
       "restyling_note": "В 2022 году обновили переднюю LED-оптику, поставили новую мультимедиа с экраном 8–10.5 дюйма и цифровой приборкой, а с 2023 модельного года доработали защиту высоковольтного разъёма заднего электромотора от коррозии.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 38000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (LE, XLE, XSE, Limited). Из-за высокой ликвидности битые экземпляры часто восстанавливают на скорую руку с дешёвым китайским железом и оптикой — проверяй геометрию лонжеронов, подушки безопасности и калибровку радара TSS.",
-        "competitor_ids": ["honda_crv_rw", "mazda_cx5_kf", "toyota_venza_xu80"]
+        "competitor_ids": [
+          "honda_crv_rw",
+          "mazda_cx5_kf",
+          "toyota_venza_xu80"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Hybrid (218–222 л.с.) AWD-i 2022–2025 гг. — эталонный ресурс, расход 6 литров в городе, отличная динамика и минимальная потеря стоимости при перепродаже.",
@@ -319,13 +327,21 @@
       "restyling_year": 2023,
       "restyling_note": "В 2023 году (Escape в США) и 2024 году (Kuga в Европе) обновили решётку, добавили светодиодную перемычку между фарами и поставили большой 13.2-дюймовый экран SYNC 4, убрав физические кнопки климата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/5.webp",
       "market_context": {
         "price_min_usd": 17000,
         "price_max_usd": 31000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Очень выгодный по цене кроссовер на аукционах США (Escape). В Америке чаще всего встречаются версии 1.5 EcoBoost, 2.0 EcoBoost и 2.5 Hybrid; из Европы везут дизели 2.0 EcoBlue и гибриды.",
-        "competitor_ids": ["toyota_rav4_xa50", "honda_crv_rw", "volkswagen_tiguan_mk2"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "honda_crv_rw",
+          "volkswagen_tiguan_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Hybrid (190–200 л.с.) eCVT — здесь стоит простой атмосферник и лицензионная планетарная коробка конструкции Toyota, поэтому по надёжности он на голову выше версий EcoBoost.",
@@ -703,13 +719,21 @@
       "restyling_year": 2018,
       "restyling_note": "В третьем рестайлинге (с конца 2018 года) поставили полностью светодиодные фары, обновили решётку и бамперы, улучшили шумоизоляцию арок, добавили дефлекторы обдува для задних пассажиров и перенастроили подвеску.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 24500,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Один из самых простых и дешёвых в восстановлении японских кроссоверов из США (встречаются даже 7-местные версии). В Европе очень популярна гибридная версия Outlander PHEV 2.4.",
-        "competitor_ids": ["nissan_xtrail_t32", "honda_crv_rw", "toyota_rav4_xa50"]
+        "competitor_ids": [
+          "nissan_xtrail_t32",
+          "honda_crv_rw",
+          "toyota_rav4_xa50"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.4 MIVEC (167 л.с.) 4WD (особенно в версии S-AWC) — простой чугунно-алюминиевый атмосферник под ГБО и более крепкий вариатор Jatco JF016E с радиатором охлаждения в базе.",

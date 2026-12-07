@@ -13,13 +13,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) обновили фирменную 7-прорезную решётку радиатора, перенесли антенну в лобовое стекло, поставили широкий 12.3-дюймовый экран Uconnect 5 в базе, добавили боковые шторки безопасности, а версия Rubicon получила усиленный задний мост Dana 44 с полностью разгруженными полуосями.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/5.webp",
       "market_context": {
         "price_min_usd": 31000,
         "price_max_usd": 62000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "90% машин на рынке — с аукционов США (Sport, Sahara, Willys, Rubicon, High Altitude, 4xe) с 4-дверным кузовом Unlimited (реже 2-дверным). На американских авто 2018–2020 гг. выпуска проверяй замену алюминиевого рулевого редуктора на чугунный по бюллетеню TSB 08-074-20 (устраняет люфт и рысканье на трассе).",
-        "competitor_ids": ["toyota_4runner_n280_rest", "toyota_prado_150_rest2", "mitsubishi_pajero_sport_ks_rest"]
+        "competitor_ids": [
+          "toyota_4runner_n280_rest",
+          "toyota_prado_150_rest2",
+          "mitsubishi_pajero_sport_ks_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.6 Pentastar V6 (285 л.с.) с классическим 8-ступенчатым автоматом ZF 850RE (без системы мягкого гибрида eTorque) в комплектации Sahara или Rubicon — неубиваемый атмосферник под простое ГБО, эталонный автомат ZF и огромная ликвидность.",
@@ -317,13 +325,20 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге 2018 года (2019 MY) убрали спорную «трёхэтажную» оптику в пользу классических светодиодных фар, поставили лёгкий алюминиевый капот и композитную дверь багажника (увеличив объём багажника на 110 литров), перенастроили прошивку 9-ступенчатого автомата ZF и добавили бодрый турбомотор 2.0 Hurricane.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 27500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Latitude, Latitude Lux, Limited, Overland, Trailhawk, Trailhawk Elite). Особо ценится внедорожная версия Trailhawk: у неё скошенные бамперы с красными буксировочными проушинами, стальная защита днища, увеличенный до 221 мм клиренс, понижающая передача и принудительная блокировка заднего дифференциала.",
-        "competitor_ids": ["subaru_forester_sk", "ford_escape_mk4", "toyota_rav4_xa50"]
+        "competitor_ids": [
+          "subaru_forester_sk",
+          "ford_escape_mk4",
+          "toyota_rav4_xa50"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.2 Pentastar V6 (271 л.с.) ZF 9AT 4x4 в комплектации Trailhawk или Limited — неубиваемый атмосферный V6 с гидрокомпенсаторами под простое ГБО 4-го поколения, честный полный привод (на Trailhawk — с блокировкой заднего дифференциала) и выгодная цена покупки.",
@@ -617,13 +632,19 @@
       "restyling_year": 2020,
       "restyling_note": "В обновлении 2020 модельного года легендарный рамный внедорожник получил комплекс систем безопасности Toyota Safety Sense-P (адаптивный круиз и автоторможение), новый 8-дюймовый экран мультимедиа с Apple CarPlay / Android Auto, а с 2022 года — полностью светодиодные фары.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/5.webp",
       "market_context": {
         "price_min_usd": 31000,
         "price_max_usd": 54000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (SR5, TRD Off-Road, TRD Pro, Limited, Nightshade; чистая японская сборка на заводе Тахара!). Это американский технический брат-близнец Toyota Land Cruiser Prado 150, но с более брутальным кузовом и опускающимся стеклом пятой двери.",
-        "competitor_ids": ["toyota_prado_150_rest2", "jeep_wrangler_jl", "mitsubishi_pajero_sport_ks_rest"]
+        "competitor_ids": [
+          "toyota_prado_150_rest2",
+          "jeep_wrangler_jl",
+          "mitsubishi_pajero_sport_ks_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "4.0 V6 1GR-FE (270 л.с.) 5AT 4WD в комплектации TRD Off-Road Premium (с подключаемым полным приводом Part-Time, принудительной блокировкой заднего дифференциала и системой Crawl Control) или Limited (с постоянным полным приводом Torsen как у Prado 150) 2020–2024 гг. — абсолютный чемпион надёжности с ресурсом за 500 тыс. км.",

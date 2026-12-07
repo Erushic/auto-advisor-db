@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года (2025 MY) обновили переднюю решётку и оптику, убрали вертикальный «планшет» в пользу широкого 13.2-дюймового экрана на новой системе Ford Digital Experience и улучшили материалы отделки салона.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 45000,
-        "common_origins": ["USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Base, XLT, Limited, Timberline, ST, King Ranch, Platinum), из Европы изредка везут мощный 3.0 EcoBoost Plug-in Hybrid (457 л.с.). В 6-м поколении Explorer вернулся на продольную платформу с базовым задним или подключаемым полным приводом (раздатка с многодисковой муфтой).",
-        "competitor_ids": ["hyundai_palisade_lx2", "toyota_highlander_xu70", "mazda_cx9_tc"]
+        "competitor_ids": [
+          "hyundai_palisade_lx2",
+          "toyota_highlander_xu70",
+          "mazda_cx9_tc"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.3 EcoBoost (300 л.с.) 10AT AWD 2021–2024 гг. в комплектации XLT или Limited — лёгкий передок, отличная динамика (разгон за 6.8 с), адекватный расход и минимум детских болезней первых партий 2020 модельного года.",
@@ -318,13 +325,21 @@
       "restyling_year": 2019,
       "restyling_note": "В рестайлинге 2019 года (2020 MY) полностью переработали переднюю часть в стиле Dynamic Shield с высоким капотом и двухэтажной оптикой, укоротили спорные длинные задние фонари, поставили цифровую приборку 8 дюймов, электропривод багажника и розетку 220В в салоне.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 45000,
-        "common_origins": ["OFFICIAL", "ARAB_GULF", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "ARAB_GULF",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_prado_150_rest2", "jeep_grand_cherokee_wk2_rest", "volkswagen_touareg_cr"]
+        "competitor_ids": [
+          "toyota_prado_150_rest2",
+          "jeep_grand_cherokee_wk2_rest",
+          "volkswagen_touareg_cr"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.4 DI-D MIVEC (181 л.с.) с японским 8-ступенчатым гидроавтоматом Aisin и трансмиссией Super Select 4WD-II — феноменальная проходимость (понижайка, блокировки центра и заднего моста, можно ездить на полном приводе по сухому асфальту), неубиваемая рамная подвеска и расход 8.5–10.5 л.",
@@ -549,13 +564,20 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге середины 2021 года Kodiaq получил более вертикальную решётку радиатора, узкие матричные фары TOP LED, новый двухспицевый руль, улучшенную шумоизоляцию, новый топовый дизель 2.0 TDI Evo (200 л.с.) и заряженную версию RS с мотором 2.0 TSI (245 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 41000,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["hyundai_santafe_tm_rest", "kia_sorento_mq4", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "hyundai_santafe_tm_rest",
+          "kia_sorento_mq4",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 TDI (150 или 200 л.с.) + «мокрая» 7-ступенчатая DSG DQ381 + полный привод 4x4 — эталонный семейный кроссовер для трассы и города с расходом 6–8 л дизеля, огромным багажником и высочайшей ликвидностью.",

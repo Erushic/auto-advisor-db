@@ -13,13 +13,19 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге конца 2021 года (2022 MY) улучшили шумоизоляцию (добавили активное шумоподавление и акустические стёкла), перенастроили прошивку 10-ступенчатого автомата и адаптивных амортизаторов, а также добавили беспроводной Apple CarPlay / Android Auto.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/1.webp|https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/2.webp|https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/3.webp|https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/4.webp|https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 43000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Base, Technology, A-Spec, Advance, PMC Edition; сборка США, завод в Огайо). Оригинальная светодиодная оптика Jewel Eye LED, бамперы A-Spec и радар за передней эмблемой стоят дорого — проверяй качество восстановления после ДТП.",
-        "competitor_ids": ["lexus_nx_az10_az20", "bmw_x3_g01", "audi_q5_fy"]
+        "competitor_ids": [
+          "lexus_nx_az10_az20",
+          "bmw_x3_g01",
+          "audi_q5_fy"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 VTEC Turbo (272 л.с.) 10AT SH-AWD в комплектации A-Spec или Advance (особенно рестайлинг 2022–2026 гг.) — дефорсированный мотор от заряженного Civic Type R, собственный классический 10-ступенчатый автомат Honda и выдающийся полный привод SH-AWD с реальным вектором тяги.",
@@ -165,13 +171,20 @@
       "restyling_year": 2021,
       "restyling_note": "После рестайлинга 3-го поколения YD3 в 2017 году (фирменная пятиугольная решётка Diamond Pentagon и комплекс AcuraWatch в базе) в начале 2021 года вышло новое 4-е поколение YD4 (2022 MY): перешли на переднюю двухрычажную подвеску, поставили собственный 10-ступенчатый автомат Honda вместо капризного ZF 9HP и добавили спортивную версию Type S с мотором 3.0 V6 Turbo (355 л.с.) и пневмоподвеской.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/1.webp|https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/2.webp|https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/3.webp|https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/4.webp|https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 56000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Base, Technology, A-Spec, Advance, Type S; сборка США, завод в Огайо). На дорестайлинговых 3.5 V6 2017–2020 гг. критически важно проверить по VIN прохождение масштабной отзывной кампании Honda/Acura по шатунным вкладышам коленвала (23V751 / 24V110)!",
-        "competitor_ids": ["honda_pilot_yf6_rest", "lexus_rx_al20_ala10", "hyundai_palisade_lx2"]
+        "competitor_ids": [
+          "honda_pilot_yf6_rest",
+          "lexus_rx_al20_ala10",
+          "hyundai_palisade_lx2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.5 V6 i-VTEC (290 л.с.) с собственным 10-ступенчатым автоматом Honda и полным приводом SH-AWD в новом поколении YD4 (2022–2026 гг., комплектация A-Spec или Advance) — идеальная управляемость благодаря передней двухрычажке, отсутствие коробки ZF 9HP и бракованных вкладышей, либо ухоженный рестайлинг YD3 (2017–2020 гг.) после проверки отзыва по вкладышам.",
@@ -391,13 +404,20 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге 2020 модельного года XT5 получил новую решётку радиатора, светодиодные фары в базе, современный 9-ступенчатый автомат GM 9T65 (вместо старого 8AT Aisin) и дополнительный турбомотор 2.0 LSY; компактный XT4 обновился в 2024 году, получив огромный изогнутый 33-дюймовый LED-экран в салоне.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/1.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/2.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/3.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/4.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 38500,
-        "common_origins": ["USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Luxury, Premium Luxury, Sport). Обе модели максимально унифицированы по моторам, коробкам и ходовой с массовыми Chevrolet Blazer и GMC Acadia, поэтому все расходники по механике стоят разумно и есть в наличии, а оригинальные вертикальные LED-фары и бамперы заказываются из США.",
-        "competitor_ids": ["lexus_rx_al20_ala10", "lexus_nx_az10_az20", "chevrolet_blazer_mk1"]
+        "competitor_ids": [
+          "lexus_rx_al20_ala10",
+          "lexus_nx_az10_az20",
+          "chevrolet_blazer_mk1"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "XT5 3.6 V6 LGX (310 л.с.) с 9-ступенчатым автоматом GM 9T65 и полным приводом Twin-Clutch (рестайлинг 2020–2024 гг. в комплектации Premium Luxury или Sport) — мягкий, тихий, солидный американский кроссовер с ресурсным атмосферным V6, либо компактный XT4 2.0 Turbo LSY (235 л.с.) 9AT AWD для города.",

@@ -13,13 +13,21 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY) обновили массивную решётку радиатора и вертикальные светодиодные ходовые огни, поставили цифровой салонный зеркало-экран, улучшили шумоизоляцию задних арок и добавили массаж водительского сиденья Ergo-Motion.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/5.webp",
       "market_context": {
         "price_min_usd": 28500,
         "price_max_usd": 47000,
-        "common_origins": ["USA_AUCTION", "KOREA", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "KOREA",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Абсолютное большинство бензиновых Palisade 3.8 V6 привезены с аукционов США (SE, SEL, Limited, Calligraphy), а из Кореи и от официалов везут дизельные 2.2 CRDi. Кузовщина, массивная решётка радиатора и нижние LED-фары в бампере стоят дорого — проверяй качество восстановления морды.",
-        "competitor_ids": ["toyota_highlander_xu70", "honda_pilot_yf6_rest", "mazda_cx9_tc"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "honda_pilot_yf6_rest",
+          "mazda_cx9_tc"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.2 CRDi (200–202 л.с.) с классическим 8-ступенчатым гидроавтоматом AWD (из Кореи или от официалов) — чугунный блок с цепью, обычный автомат вместо робота, тяга 440 Н·м и расход 8–10.5 л, либо американский 3.8 V6 (295 л.с.) 8AT в комплектации Limited / Calligraphy.",
@@ -244,13 +252,20 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге 2018 года (2019 MY в США) обновили бамперы и светодиодные фары, добавили комплекс безопасности Honda Sensing в базу, перенастроили прошивку 9-ступенчатого автомата ZF (убрав дёрганье на малых скоростях) и обновили мультимедиа.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 37500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Абсолютное большинство машин на рынке — с аукционов США (LX, EX, EX-L, Touring, Elite, Black Edition) с неубиваемым атмосферником 3.5 V6 и фирменным полным приводом i-VTM4. Оригинальная LED-оптика и радар за эмблемой дорогие — проверяй качество восстановления после ДТП.",
-        "competitor_ids": ["toyota_highlander_xu70", "hyundai_palisade_lx2", "mazda_cx9_tc"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "hyundai_palisade_lx2",
+          "mazda_cx9_tc"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.5 V6 i-VTEC (280 л.с.) с классическим 6-ступенчатым автоматом Honda и полным приводом i-VTM4 (американские комплектации EX-L 2019–2020 гг.) — максимально простая, ресурсная связка, идеально работающая на ГБО.",
@@ -470,13 +485,20 @@
       "restyling_year": 2020,
       "restyling_note": "В обновлении 2020 года (2021 MY) увеличили экран мультимедиа до 10.25 дюйма с новой графикой Mazda Connect, добавили беспроводную зарядку, улучшили шумоизоляцию и окончательно исправили заводской дефект отливки головки блока цилиндров.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 36500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Sport, Touring, Carbon Edition, Grand Touring, Signature). При выборе экземпляра 2016–2020 гг. выпуска критически важно проверить VIN по техническому бюллетеню TSB 01-013/21 (риск трещины ГБЦ у шпилек выпускного коллектора с утечкой антифриза).",
-        "competitor_ids": ["toyota_highlander_xu70", "hyundai_palisade_lx2", "honda_pilot_yf6_rest"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "hyundai_palisade_lx2",
+          "honda_pilot_yf6_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Skyactiv-G Turbo (231–250 л.с.) 6AT AWD 2021–2023 гг. (или 2018–2020 гг. с уже заменённой модернизированной ГБЦ) — самый драйверский, тихий и благородный по отделке салона 7-местный кроссовер в классе.",

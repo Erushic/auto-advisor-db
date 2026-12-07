@@ -13,13 +13,19 @@
       "restyling_year": 2021,
       "restyling_note": "В 2021 году вышло 2-е поколение на платформе E2XX (от Cadillac XT4): ниже и шире кузов, полностью переработанный интерьер с развёрнутым к водителю экраном и переход на единый турбомотор 2.0 LSY в паре с 9-ступенчатым автоматом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/1.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/2.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/3.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/4.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/5.webp",
       "market_context": {
         "price_min_usd": 17000,
         "price_max_usd": 31000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (сборка Китай для рынка США — завод SAIC-GM). Технически полностью унифицирован с Chevrolet Equinox / Cadillac XT4, но кузовные панели, бамперы и фары придётся заказывать из США.",
-        "competitor_ids": ["chevrolet_equinox_mk3", "toyota_venza_xu80", "ford_kuga_mk3"]
+        "competitor_ids": [
+          "chevrolet_equinox_mk3",
+          "toyota_venza_xu80",
+          "ford_kuga_mk3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1-е поколение рестайлинг 2019–2020 гг. в комплектации Premium с 2.0 Turbo LTG (252 л.с.) и 9AT AWD (очень мягкий, тихий, с шикарным полным приводом Twin-Clutch) либо 2-е поколение 2021–2024 гг. Avenir / Essence.",
@@ -240,13 +246,19 @@
       "restyling_year": 2024,
       "restyling_note": "В 2024 году (2025 MY) обновили мультимедиа (добавили интеграцию Alexa и сенсорное управление в CarPlay/Android Auto на ходу), улучшили пакет безопасности i-Activsense и запустили гибридную версию с силовой установкой от Toyota RAV4 Hybrid.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 39500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Модель создана специально для Северной Америки (выпускается на совместном заводе Mazda-Toyota в Алабаме). Вся техническая начинка совпадает с Mazda CX-5 KF (и RAV4 у гибрида), но кузовные детали и оптика заказываются из США.",
-        "competitor_ids": ["mazda_cx5_kf", "subaru_outback_bt", "toyota_rav4_xa50"]
+        "competitor_ids": [
+          "mazda_cx5_kf",
+          "subaru_outback_bt",
+          "toyota_rav4_xa50"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Skyactiv-G (187 л.с.) 6AT AWD — эталонная надёжность связки «атмосферник + классический автомат» в более широком, длинном и драйверском кузове, чем у CX-5.",
@@ -466,13 +478,20 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге конца 2018 года обновили решётку радиатора и бамперы, добавили светодиодные фары Pure Vision, улучшили блок климата (появились удобные крутилки с экранчиками внутри), заменили 1.2 TCe на удачный 1.3 TCe, а 1.6 dCi — на 1.7 Blue dCi.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 22500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["nissan_qashqai_j11_rest", "peugeot_3008_p84", "seat_ateca_kh7"]
+        "competitor_ids": [
+          "nissan_qashqai_j11_rest",
+          "peugeot_3008_p84",
+          "seat_ateca_kh7"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 dCi (110 / 115 л.с.) на 6-ступенчатой механике или «мокром» роботе EDC (Getrag 7DCT300) — сверхэкономичный, ресурсный и дешёвый в обслуживании семейный кроссовер.",

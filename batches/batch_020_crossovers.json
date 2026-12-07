@@ -13,13 +13,20 @@
       "restyling_year": 2018,
       "restyling_note": "В масштабном рестайлинге конца 2018 года (2019 MY) обновили переднюю часть с шестиугольной решёткой и светодиодными фарами, убрали рычаг КПП в пользу поворотной шайбы нового 8-ступенчатого автомата, а спортивную версию Sport переименовали в Edge ST (335 л.с.). С 2021 года в салоне появился вертикальный 12-дюймовый экран SYNC 4A.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 33500,
-        "common_origins": ["USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "90% машин на рынке — с аукционов США (SE, SEL, ST-Line, Titanium, ST) с моторами 2.0 EcoBoost (250 л.с.) или 2.7 V6 ST (335 л.с.), а из Европы везут экономичные дизели 2.0 EcoBlue. При покупке американского 2.0 EcoBoost 2019–2020 гг. критически важно проверить отсутствие течи антифриза в цилиндры (отзывная/TSB по блоку цилиндров до середины 2019 г.).",
-        "competitor_ids": ["chevrolet_blazer_mk1", "nissan_murano_z52_rest", "hyundai_santafe_tm_rest"]
+        "competitor_ids": [
+          "chevrolet_blazer_mk1",
+          "nissan_murano_z52_rest",
+          "hyundai_santafe_tm_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 EcoBoost (250 л.с.) 8AT AWD выпуска с конца 2019 по 2024 год (с доработанным блоком цилиндров с прорезями вместо сквозных отверстий) в комплектации SEL или Titanium либо 2.7 V6 EcoBoost ST (335 л.с.) для любителей ураганной динамики.",
@@ -318,13 +325,19 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY) обновили решётку радиатора, светодиодные фары и задние фонари, добавили 10-дюймовый сенсорный экран мультимедиа в базу, беспроводную зарядку и убрали базовый атмосферник 2.5.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 35500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (LT, RS, Premier; сборка Мексика для рынка Северной Америки). Технически унифицирован с GMC Acadia и Cadillac XT5 (платформа C1XX), поэтому все расходники по моторам, подвеске и 9-ступенчатому автомату есть в наличии, а кузовные детали и LED-фары заказываются из США.",
-        "competitor_ids": ["ford_edge_mk2_rest", "nissan_murano_z52_rest", "buick_envision_mk1_mk2"]
+        "competitor_ids": [
+          "ford_edge_mk2_rest",
+          "nissan_murano_z52_rest",
+          "buick_envision_mk1_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.6 V6 LGX (310 л.с.) 9AT AWD в комплектации RS (с продвинутым полным приводом Twin-Clutch с двумя муфтами на задней оси) или 2.0 Turbo LSY (230 л.с.) 9AT AWD (с 2020 года) — яркий дизайн в стиле Camaro, классический 9-ступенчатый автомат и понятная техника GM.",
@@ -544,13 +557,20 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге конца 2018 года (2019 MY) обновили решётку радиатора V-Motion, светодиодные фары и бамперы, улучшили отделку салона (появилась стёганая полуанилиновая кожа в комплектации Platinum), добавили комплекс Nissan Safety Shield 360 и модернизировали цепной вариатор.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 31000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (S, SV, SL, Platinum; сборка США, завод в Кантоне) с легендарным неубиваемым атмосферником 3.5 V6 VQ35DE. Главное при покупке Murano из США — проверить историю обслуживания вариатора Jatco JF017E и отсутствие течей углового редуктора.",
-        "competitor_ids": ["ford_edge_mk2_rest", "chevrolet_blazer_mk1", "toyota_venza_xu80"]
+        "competitor_ids": [
+          "ford_edge_mk2_rest",
+          "chevrolet_blazer_mk1",
+          "toyota_venza_xu80"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.5 V6 VQ35DE (249–260 л.с.) CVT AWD в комплектации SL или Platinum 2020–2024 гг. — эталонный диванный комфорт, шикарные анатомические сиденья Zero Gravity, ресурсный атмосферник V6 (отлично работает на ГБО) и доработанный цепной вариатор.",

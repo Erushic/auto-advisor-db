@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге середины 2024 года Formentor получил агрессивный «акулий нос» без верхней решётки радиатора, треугольные матричные фары Matrix LED, светящуюся заднюю эмблему Cupra, новый 12.9-дюймовый экран с подсвечиваемыми слайдерами климата, а мощность топ-версии VZ 2.0 TSI выросла с 310 до 333 л.с. (с задним дифференциалом Torque Splitter от Golf R).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/1.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/2.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/3.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/4.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 43500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_troc_a11", "bmw_x1_f48_u11", "audi_q3_f3"]
+        "competitor_ids": [
+          "volkswagen_troc_a11",
+          "bmw_x1_f48_u11",
+          "audi_q3_f3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 TSI (190 л.с.) + «мокрый» робот 7-DSG DQ381 + полный привод 4Drive — золотая середина с чугунным блоком EA888 Gen3B, отличной динамикой (7.1 с до 100 км/ч), полным приводом и расходом 8–9.5 л, либо заряженный VZ 2.0 TSI (310–333 л.с.) для любителей драйва.",
@@ -313,13 +320,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге середины 2023 года европейская Arkana (сборка Южная Корея на заводе Renault Korea Motors в Пусане, платформа CMF-B) получила новую ромбовидную решётку радиатора с обновлённой плоской эмблемой Renault, притемнённые задние фонари и спортивную комплектацию Esprit Alpine вместо R.S. Line.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
-        "common_origins": ["OFFICIAL", "EUROPE", "KOREA"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["renault_captur_mk2", "skoda_karoq_nu7", "toyota_chr_ax10_ax20"]
+        "competitor_ids": [
+          "renault_captur_mk2",
+          "skoda_karoq_nu7",
+          "toyota_chr_ax10_ax20"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.3 TCe H5Ht (140 / 158 л.с.) + «мокрый» 7-ступенчатый робот Getrag 7DCT300 (европейская или корейская версия XM3 на платформе CMF-B) — совместный мотор Renault-Nissan и Mercedes-Benz с отличной тягой (260–270 Н·м), низким расходом 6.5–8 л и надёжным роботом Getrag.",
@@ -547,9 +562,17 @@
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 35500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Из США везут крупные американские HR-V (кузов RZ — аналог европейского ZR-V; комплектации LX, Sport, EX-L; сборка Мексика) с простым атмосферным мотором 2.0 K20Z5 (160 л.с.), а у официалов и в Европе продаются экономичные гибриды ZR-V 2.0 e:HEV (184 л.с.) и компактные HR-V 1.5 e:HEV (131 л.с.).",
-        "competitor_ids": ["toyota_corolla_cross_xg10", "mazda_cx30_dm", "honda_crv_rw_rs"]
+        "competitor_ids": [
+          "toyota_corolla_cross_xg10",
+          "mazda_cx30_dm",
+          "honda_crv_rw_rs"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Официальный/европейский ZR-V 2.0 e:HEV Hybrid (184 л.с.) — феноменальная плавность хода, управляемость на уровне Civic, расход 4.8–5.8 л и отсутствие вариатора/робота, либо американский HR-V 2.0 атмосферный (160 л.с.) CVT AWD (2023–2026 гг.) с распределённым впрыском MPI под простое ГБО.",

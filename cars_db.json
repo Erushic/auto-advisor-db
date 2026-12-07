@@ -13,7 +13,7 @@
       "restyling_year": 2020,
       "restyling_note": "В 2020 году обновили бамперы, добавили беспроводную зарядку, расширили список ассистентов Honda Sensing, а на рынке США появилась гибридная версия 2.0 i-MMD.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/5.webp",
       "market_context": {
         "price_min_usd": 19000,
         "price_max_usd": 30000,
@@ -329,7 +329,7 @@
       "restyling_year": 2022,
       "restyling_note": "В 2022 году обновили оптику и бамперы, перенастроили подвеску (стала мягче), улучшили шумоизоляцию, добавили режимы Mi-Drive и убрали ранние детские болячки турбомотора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/5.webp",
       "market_context": {
         "price_min_usd": 18500,
         "price_max_usd": 36000,
@@ -719,7 +719,7 @@
       "restyling_year": 2020,
       "restyling_note": "В 2020 году (в США с 2021) обновили оптику (появились матричные IQ.Light), руль и блок климата стали сенсорными, а на дизелях 2.0 TDI Evo внедрили двойной впрыск AdBlue.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/5.webp",
       "market_context": {
         "price_min_usd": 18000,
         "price_max_usd": 35000,
@@ -1037,7 +1037,7 @@
       "restyling_year": 2023,
       "restyling_note": "В 2023 модельном году обновили мультимедиа (появился экран 12.3 дюйма с беспроводным CarPlay), добавили комплекс Toyota Safety Sense 2.5+ и улучшили защиту высоковольтного разъёма заднего мотора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_xu80/5.webp",
       "market_context": {
         "price_min_usd": 27000,
         "price_max_usd": 39000,
@@ -1199,7 +1199,7 @@
       "restyling_year": 2021,
       "restyling_note": "В 2021 году (2022 MY в США) обновили решётку и фары, перенастроили подвеску, внедрили более точный комплекс EyeSight 4.0 и доработали проблемный терморегулирующий клапан (TCV).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sk/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 33000,
@@ -1438,7 +1438,7 @@
       "restyling_year": 2024,
       "restyling_note": "В 2024 году полностью переделали салон: вернули физические крутилки климата, поставили единый изогнутый экран, перенесли селектор КПП на рулевую колонку и улучшили шумоизоляцию.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_tucson_nx4/5.webp",
       "market_context": {
         "price_min_usd": 21000,
         "price_max_usd": 38000,
@@ -1831,7 +1831,7 @@
       "restyling_year": 2025,
       "restyling_note": "В 2025 модельном году обновили переднюю оптику (ушли от «бумерангов» в стиле EV9), поставили новый руль, доработали мультимедиа и заменили «сухой» робот 7DCT на 8AT на части турбоверсий.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/5.webp",
       "market_context": {
         "price_min_usd": 22000,
         "price_max_usd": 39000,
@@ -2224,7 +2224,7 @@
       "restyling_year": 2021,
       "restyling_note": "В 2021 году обновили решётку и фары (появились матричные LED), поставили двухспицевый руль, улучшили шумоизоляцию и перевели дизели на семейство EA288 Evo (150 и 200 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 38000,
@@ -2539,7 +2539,7 @@
       "restyling_year": 2017,
       "restyling_note": "В рестайлинге 2017 года (в США как Rogue 2017–2020) обновили оптику и бамперы, улучшили шумоизоляцию, добавили подогрев руля и комплекс ProPILOT, а также доработали прошивку вариатора Jatco.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 23500,
@@ -2852,7 +2852,7 @@
       "restyling_year": 2022,
       "restyling_note": "В 2022 году обновили переднюю LED-оптику, поставили новую мультимедиа с экраном 8–10.5 дюйма и цифровой приборкой, а с 2023 модельного года доработали защиту высоковольтного разъёма заднего электромотора от коррозии.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa50/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 38000,
@@ -3166,7 +3166,7 @@
       "restyling_year": 2023,
       "restyling_note": "В 2023 году (Escape в США) и 2024 году (Kuga в Европе) обновили решётку, добавили светодиодную перемычку между фарами и поставили большой 13.2-дюймовый экран SYNC 4, убрав физические кнопки климата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_kuga_mk3/5.webp",
       "market_context": {
         "price_min_usd": 17000,
         "price_max_usd": 31000,
@@ -3558,7 +3558,7 @@
       "restyling_year": 2018,
       "restyling_note": "В третьем рестайлинге (с конца 2018 года) поставили полностью светодиодные фары, обновили решётку и бамперы, улучшили шумоизоляцию арок, добавили дефлекторы обдува для задних пассажиров и перенастроили подвеску.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_rest/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 24500,
@@ -3872,7 +3872,7 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 года (2022 MY в США) полностью переделали переднюю панель: появился современный планшет Uconnect 5 (10.1 дюйма), новый руль, улучшенная шумоизоляция и доработанная прошивка 9-ступенчатого автомата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 28000,
@@ -4184,7 +4184,7 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге 2018 года (2019 MY в США) убрали спорную «двухэтажную» оптику в пользу классических LED-фар, облегчили кузов, добавили бодрый турбомотор 2.0 Hurricane и обновили прошивку 9-ступенчатого автомата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
@@ -4491,7 +4491,7 @@
       "restyling_year": 2017,
       "restyling_note": "В рестайлинге 2017 года обновили морду (решётка V-Motion и адаптивные LED-фары), поставили новый руль со скошенным низом, улучшили шумоизоляцию и перенастроили амортизаторы с электроусилителем руля.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/5.webp",
       "market_context": {
         "price_min_usd": 14000,
         "price_max_usd": 22500,
@@ -4803,7 +4803,7 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге 2020 года обновили решётку радиатора без рамки, добавили светодиодные «клыки» ДХО, увеличили экран мультимедиа до 10 дюймов и заменили старый дизель 1.6 BlueHDi на 1.5 BlueHDi в паре с 8-ступенчатым автоматом Aisin EAT8.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/1.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/2.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/3.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/4.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/5.webp",
       "market_context": {
         "price_min_usd": 16000,
         "price_max_usd": 28500,
@@ -5119,7 +5119,7 @@
       "restyling_year": 2019,
       "restyling_note": "В рестайлинге 2019 года обновили бамперы, добавили полностью светодиодные фары Pure Vision, улучшили поддержку Apple CarPlay/Android Auto на вертикальном экране R-Link 2 и перевели европейские дизели на моторы 1.7 и 2.0 Blue dCi с AdBlue.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29000,
@@ -5357,7 +5357,7 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 года (2022 MY в США) обновили переднюю часть с двухъярусными светодиодными фарами, добавили спортивную версию RS, убрали мощный 2.0 Turbo и улучшили пакет систем безопасности.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
@@ -5590,7 +5590,7 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 43000,
@@ -5829,7 +5829,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY в США) обновили передний бампер с массивными пластиковыми накладками вокруг противотуманок, добавили широкоугольную монокамеру в комплекс EyeSight и беспроводной Apple CarPlay/Android Auto.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 37000,
@@ -6378,7 +6378,7 @@
       "restyling_year": 2021,
       "restyling_note": "В 2021 году вышло 2-е поколение на платформе E2XX (от Cadillac XT4): ниже и шире кузов, полностью переработанный интерьер с развёрнутым к водителю экраном и переход на единый турбомотор 2.0 LSY в паре с 9-ступенчатым автоматом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/1.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/2.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/3.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/4.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_mk1_mk2/5.webp",
       "market_context": {
         "price_min_usd": 17000,
         "price_max_usd": 31000,
@@ -6611,7 +6611,7 @@
       "restyling_year": 2024,
       "restyling_note": "В 2024 году (2025 MY) обновили мультимедиа (добавили интеграцию Alexa и сенсорное управление в CarPlay/Android Auto на ходу), улучшили пакет безопасности i-Activsense и запустили гибридную версию с силовой установкой от Toyota RAV4 Hybrid.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx50_va/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 39500,
@@ -6843,7 +6843,7 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге конца 2018 года обновили решётку радиатора и бамперы, добавили светодиодные фары Pure Vision, улучшили блок климата (появились удобные крутилки с экранчиками внутри), заменили 1.2 TCe на удачный 1.3 TCe, а 1.6 dCi — на 1.7 Blue dCi.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_kadjar_ha_hl/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 22500,
@@ -7081,7 +7081,7 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 года обновили фары и задние фонари (появился Y-образный светодиодный рисунок), улучшили шумоизоляцию, поставили экран мультимедиа 8 дюймов с беспроводным CarPlay и новый селектор робота EDC.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 21500,
@@ -7393,7 +7393,7 @@
       "restyling_year": 2019,
       "restyling_note": "В рестайлинге конца 2019 года обновили передний бампер и оптику (появились полностью светодиодные фары с динамическими поворотниками), добавили поддержку Apple CarPlay/Android Auto и улучшили шумоизоляцию колёсных арок.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 27500,
@@ -7705,7 +7705,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) получил новый фирменный стиль Wildcat с узкими двухэтажными фарами, обновлённый логотип Buick, спортивную версию Sport Touring (ST), роскошную Avenir и единый изогнутый экран 11 дюймов.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/1.webp|https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/2.webp|https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/3.webp|https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/4.webp|https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/5.webp",
       "market_context": {
         "price_min_usd": 15000,
         "price_max_usd": 25500,
@@ -7937,7 +7937,7 @@
       "restyling_year": 2023,
       "restyling_note": "В 2023 году (2024 MY в США) увеличили экран мультимедиа до 10.25 дюйма (добавив сенсорный ввод в CarPlay/Android Auto на ходу), обновили ассистенты безопасности и ввели версии Carbon Turbo.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
@@ -8245,7 +8245,7 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге конца 2018 года обновили решётку радиатора и задние LED-фонари, поставили мягкую верхнюю накладку передней панели, цветной экран в приборке, убрали атмосферник 1.6 в Европе в пользу турбомоторов Boosterjet и добавили пакет систем безопасности.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/1.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/2.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 23500,
@@ -8478,7 +8478,7 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге конца 2020 года обновили переднюю часть (убрали чёрную пластиковую вставку между фарами), удлинили кузов на 40 мм, поставили цифровую приборку 10.25 дюйма, перенастроили подвеску и доработали электрическую версию Kona Electric.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 25500,
@@ -8797,7 +8797,7 @@
       "restyling_year": 2019,
       "restyling_note": "В рестайлинге 2019 года обновили бамперы и светодиодные ДХО («двойные стрелы»), поставили новый экран мультимедиа 10.25 дюйма, цифровую приборку, электронный ручник и подрулевые лепестки (регулируют рекуперацию в эко-режиме и переключают передачи в спорте).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_niro_de/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
@@ -9119,7 +9119,7 @@
       "restyling_year": 2025,
       "restyling_note": "В рестайлинге 2025 года обновили передний бампер с безрамочной решёткой радиатора в стиле новых Toyota, улучшили шумоизоляцию моторного щита и добавили цифровую приборную панель 12.3 дюйма.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 34500,
@@ -9435,7 +9435,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года полностью исправили главный недостаток дорестайлинга — заменили жёсткий пластик торпедо на мягкий с прострочкой, поставили матричные фары IQ.Light, цифровую приборку в базе и новый сенсорный блок климата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 30500,
@@ -9748,7 +9748,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года обновили морду (тройные вертикальные «когти» ДХО вместо одиночных «клыков»), поставили новый логотип, улучшили экран мультимедиа до 10 дюймов, а у электрического e-2008 увеличили батарею до 54 кВт·ч (156 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/1.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/2.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/3.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/4.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 25500,
@@ -10064,7 +10064,7 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге 2020 года (2021 MY в США) обновили передний бампер и решётку, перенастроили подвеску, а для американского рынка в версиях Sport и Limited добавили долгожданный мощный атмосферник 2.5 FB25D (182 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 25500,
@@ -10299,7 +10299,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года обновили решётку радиатора и двухэтажную оптику (появились матричные фары TOP LED), добавили цифровую приборку в базе, вернули физическую крутилку скорости вентилятора климата и доработали моторы семейства evo2.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 25500,
@@ -10610,7 +10610,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге конца 2022 года (2024 MY в США) обновили решётку радиатора и светодиодную оптику, поставили единый изогнутый блок из двух экранов по 10.25 дюйма, шайбу селектора КПП и заменили спорный робот 7DCT на версиях 1.6 Turbo на классический 8-ступенчатый гидроавтомат.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 27500,
@@ -10923,7 +10923,7 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге 2018 года (2019 MY в США) обновили переднюю часть с массивной хромированной планкой и светодиодными фарами, улучшили шумоизоляцию, вернули физическую крутилку громкости на экран мультимедиа и обновили прошивку вариатора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 23500,
@@ -11157,7 +11157,7 @@
       "restyling_year": 2019,
       "restyling_note": "В масштабном рестайлинге 2019 года (2020 MY) машина получила агрессивную морду в стиле Pajero Sport/Outlander со светодиодными фарами, новые задние фонари и увеличенный 8-дюймовый экран мультимедиа с поддержкой CarPlay/Android Auto.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 22500,
@@ -11465,7 +11465,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге конца 2024 года обновили передний бампер, фирменный логотип Blitz и светодиодную графику фар, поставили новый руль и мультимедиа с улучшенным голосовым управлением, а у электрической версии закрепили батарею 54 кВт·ч (156 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/1.webp|https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/2.webp|https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/3.webp|https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/4.webp|https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
@@ -11780,7 +11780,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года полностью переработали салон: установили два крупных 12.3-дюймовых дисплея, улучшили шумоизоляцию и материалы отделки, а также вернули в палитру фирменный жёлтый цвет.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
@@ -12018,7 +12018,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY в США) убрали двухэтажную оптику в пользу классических широких фар, обновили бамперы, убрали турбомотор 1.6 T-GDI и добавили пакет систем безопасности в базовые комплектации.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
@@ -12332,7 +12332,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге конца 2022 года (2023 MY) сняли легендарный атмосферник 3.5 V6, заменив его на турбомотор 2.4 Turbo (269 л.с.), обновили мультимедиа до 12.3 дюйма, поставили цифровую приборку, а на гибридах с 2023 года доработали защиту заднего высоковольтного кабеля.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/5.webp",
       "market_context": {
         "price_min_usd": 31000,
         "price_max_usd": 52000,
@@ -12645,7 +12645,7 @@
       "restyling_year": 2020,
       "restyling_note": "Масштабнейший рестайлинг в истории Hyundai: машина переехала на новую платформу N3 (как у Sorento MQ4), получила Т-образные ДХО, парящую центральную консоль с кнопками вместо рычага КПП, новый алюминиевый дизель 2.2 CRDi с «мокрым» роботом 8DCT и бензиновый 2.5 Smartstream.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 37500,
@@ -12963,7 +12963,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге конца 2023 года (2024 MY) кардинально обновили морду (вертикальные узкие LED-фары в стиле флагманского EV9), поставили изогнутую панорамную панель из двух экранов по 12.3 дюйма и улучшили шумоизоляцию.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 42000,
@@ -13354,7 +13354,7 @@
       "restyling_year": 2020,
       "restyling_note": "Во втором рестайлинге (с конца 2017 г.) полностью переработали переднюю часть, капот с выштамповкой для лучшего обзора и интерьер, а в 2020 году модернизировали дизель 2.8 D-4D (подняли мощность со 177 до 204 л.с. и тягу до 500 Н·м) и обновили мультимедиа.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/5.webp",
       "market_context": {
         "price_min_usd": 33000,
         "price_max_usd": 56000,
@@ -13668,7 +13668,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года обновили оптику (появились матричные фары IQ.Light HD с 38 400 микродиодами и светящаяся задняя эмблема VW), улучшили материалы отделки центральной консоли и обновили мультимедиа Innovision Cockpit.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/5.webp",
       "market_context": {
         "price_min_usd": 36000,
         "price_max_usd": 65000,
@@ -13981,7 +13981,7 @@
       "restyling_year": 2017,
       "restyling_note": "В первом рестайлинге (2014 MY) поставили классический 8-ступенчатый автомат ZF, во втором обновлении (2017 MY) убрали капризный нефиксируемый джойстик АКПП в пользу удобного классического селектора и модернизировали мотор 3.6 Pentastar.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 36000,
@@ -14294,7 +14294,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY) обновили массивную решётку радиатора и вертикальные светодиодные ходовые огни, поставили цифровой салонный зеркало-экран, улучшили шумоизоляцию задних арок и добавили массаж водительского сиденья Ergo-Motion.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_palisade_lx2/5.webp",
       "market_context": {
         "price_min_usd": 28500,
         "price_max_usd": 47000,
@@ -14533,7 +14533,7 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге 2018 года (2019 MY в США) обновили бамперы и светодиодные фары, добавили комплекс безопасности Honda Sensing в базу, перенастроили прошивку 9-ступенчатого автомата ZF (убрав дёрганье на малых скоростях) и обновили мультимедиа.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_yf6_rest/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 37500,
@@ -14766,7 +14766,7 @@
       "restyling_year": 2020,
       "restyling_note": "В обновлении 2020 года (2021 MY) увеличили экран мультимедиа до 10.25 дюйма с новой графикой Mazda Connect, добавили беспроводную зарядку, улучшили шумоизоляцию и окончательно исправили заводской дефект отливки головки блока цилиндров.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx9_tc/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 36500,
@@ -14925,7 +14925,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года (2025 MY) обновили переднюю решётку и оптику, убрали вертикальный «планшет» в пользу широкого 13.2-дюймового экрана на новой системе Ford Digital Experience и улучшили материалы отделки салона.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_explorer_u625/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 45000,
@@ -15237,7 +15237,7 @@
       "restyling_year": 2019,
       "restyling_note": "В рестайлинге 2019 года (2020 MY) полностью переработали переднюю часть в стиле Dynamic Shield с высоким капотом и двухэтажной оптикой, укоротили спорные длинные задние фонари, поставили цифровую приборку 8 дюймов, электропривод багажника и розетку 220В в салоне.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_pajero_sport_ks_rest/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 45000,
@@ -15476,7 +15476,7 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге середины 2021 года Kodiaq получил более вертикальную решётку радиатора, узкие матричные фары TOP LED, новый двухспицевый руль, улучшенную шумоизоляцию, новый топовый дизель 2.0 TDI Evo (200 л.с.) и заряженную версию RS с мотором 2.0 TSI (245 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7_rest/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 41000,
@@ -15787,7 +15787,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY) обновили бамперы, решётку радиатора и светодиодную оптику (убрали фирменные янтарные «квадраты» ДХО), поставили изогнутую панель с двумя экранами по 12.3 дюйма, цифровой салонный экран-зеркало и внедорожные версии X-Line / X-Pro.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 45000,
@@ -15946,7 +15946,7 @@
       "restyling_year": null,
       "restyling_note": "В 5-м поколении (2022 MY) Pathfinder кардинально преобразился: получил брутальный квадратный кузов в стиле первых поколений, полную шумоизоляцию и главное — Nissan наконец-то выбросил капризный вариатор Jatco, заменив его на классический 9-ступенчатый гидроавтомат ZF.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/5.webp",
       "market_context": {
         "price_min_usd": 26500,
         "price_max_usd": 44000,
@@ -16105,7 +16105,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY) обновили решётку радиатора, фары и задние фонари, поставили вертикальный 11.6-дюймовый экран мультимедиа с беспроводным CarPlay/Android Auto и модернизировали широкоугольную камеру системы EyeSight.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 38500,
@@ -16262,7 +16262,7 @@
       "restyling_year": 2018,
       "restyling_note": "В масштабном рестайлинге конца 2018 года (2019 MY) обновили переднюю часть с шестиугольной решёткой и светодиодными фарами, убрали рычаг КПП в пользу поворотной шайбы нового 8-ступенчатого автомата, а спортивную версию Sport переименовали в Edge ST (335 л.с.). С 2021 года в салоне появился вертикальный 12-дюймовый экран SYNC 4A.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_edge_mk2_rest/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 33500,
@@ -16574,7 +16574,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY) обновили решётку радиатора, светодиодные фары и задние фонари, добавили 10-дюймовый сенсорный экран мультимедиа в базу, беспроводную зарядку и убрали базовый атмосферник 2.5.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_mk1/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 35500,
@@ -16806,7 +16806,7 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге конца 2018 года (2019 MY) обновили решётку радиатора V-Motion, светодиодные фары и бамперы, улучшили отделку салона (появилась стёганая полуанилиновая кожа в комплектации Platinum), добавили комплекс Nissan Safety Shield 360 и модернизировали цепной вариатор.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_rest/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 31000,
@@ -16964,7 +16964,7 @@
       "restyling_year": 2015,
       "restyling_note": "Во втором рестайлинге (с конца 2015 года) машина получила массивную хромированную решётку, светодиодную оптику, новый интерьер с 9-дюймовым экраном, комплекс безопасности Toyota Safety Sense, а в 2018 году появилась спецверсия Executive Lounge с ромбовидной кожей и гидропневматической подвеской.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/5.webp",
       "market_context": {
         "price_min_usd": 48000,
         "price_max_usd": 82000,
@@ -17203,7 +17203,7 @@
       "restyling_year": null,
       "restyling_note": "В новом поколении J300 (с середины 2021 года) внедорожник переехал на модульную раму GA-F, сбросил около 200 кг массы, получил алюминиевые кузовные панели (кроме задних крыльев), новый 10-ступенчатый автомат Aisin и полностью отказался от атмосферных моторов V8 в пользу битурбо-V6.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/5.webp",
       "market_context": {
         "price_min_usd": 74000,
         "price_max_usd": 118000,
@@ -17441,7 +17441,7 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года убрали двухэтажную оптику в пользу цельных LED-фар с двойными полосками ДХО, поставили 10-дюймовый экран мультимедиа, кнопочный селектор КПП e-Toggle вместо джойстика и улучшили шумоизоляцию.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/1.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/2.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/3.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/4.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
@@ -17756,7 +17756,7 @@
       "restyling_year": 2021,
       "restyling_note": "После первого рестайлинга 2016 года (хромированная вертикальная решётка и турбомотор 1.4 BoosterJet) в конце 2021 года вышло глубоко обновлённое 3-е поколение S-Cross (AK) на той же проверенной платформе и агрегатах, но с новым строгим кузовом, светодиодной оптикой и камерами кругового обзора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/1.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/2.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 25500,
@@ -17990,7 +17990,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) обновили фирменную 7-прорезную решётку радиатора, перенесли антенну в лобовое стекло, поставили широкий 12.3-дюймовый экран Uconnect 5 в базе, добавили боковые шторки безопасности, а версия Rubicon получила усиленный задний мост Dana 44 с полностью разгруженными полуосями.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wrangler_jl/5.webp",
       "market_context": {
         "price_min_usd": 31000,
         "price_max_usd": 62000,
@@ -18302,7 +18302,7 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге 2018 года (2019 MY) убрали спорную «трёхэтажную» оптику в пользу классических светодиодных фар, поставили лёгкий алюминиевый капот и композитную дверь багажника (увеличив объём багажника на 110 литров), перенастроили прошивку 9-ступенчатого автомата ZF и добавили бодрый турбомотор 2.0 Hurricane.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl_rest/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 27500,
@@ -18609,7 +18609,7 @@
       "restyling_year": 2020,
       "restyling_note": "В обновлении 2020 модельного года легендарный рамный внедорожник получил комплекс систем безопасности Toyota Safety Sense-P (адаптивный круиз и автоторможение), новый 8-дюймовый экран мультимедиа с Apple CarPlay / Android Auto, а с 2022 года — полностью светодиодные фары.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_rest/5.webp",
       "market_context": {
         "price_min_usd": 31000,
         "price_max_usd": 54000,
@@ -18767,7 +18767,7 @@
       "restyling_year": 2021,
       "restyling_note": "После первого рестайлинга 2017 года (обновлённая оптика, подвеска и переименование NX 200t в NX 300) в конце 2021 года вышло 2-е поколение AZ20 на платформе TNGA-K: убрали неудобный тачпад в пользу большого сенсорного экрана 9.8 или 14 дюймов, поставили электронные замки дверей e-Latch и полностью обновили линейку моторов (NX 350h, NX 350 Turbo, NX 450h+).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 52000,
@@ -19080,7 +19080,7 @@
       "restyling_year": 2022,
       "restyling_note": "После глубокого рестайлинга 4-го поколения в 2019 году (сенсорный экран 12.3 дюйма, жёсткий кузов с лазерной сваркой и адаптивные фары BladeScan) в конце 2022 года вышло 5-е поколение ALA10 на платформе TNGA-K: убрали атмосферные V6 в пользу гибрида RX 350h (2.5 л), турбоверсии RX 350 (2.4 Turbo) и мощного RX 500h F Sport Performance.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/5.webp",
       "market_context": {
         "price_min_usd": 35000,
         "price_max_usd": 72000,
@@ -19397,7 +19397,7 @@
       "restyling_year": 2019,
       "restyling_note": "Во втором рестайлинге (с конца 2019 года, 2020 MY) GX 460 получил фирменную решётку радиатора в виде веретена с 3D-рисунком, тройные светодиодные фары, новый руль, комплекс безопасности Lexus Safety System+, а с 2022 модельного года — долгожданный современный 10.3-дюймовый сенсорный экран мультимедиа с Apple CarPlay / Android Auto.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/5.webp",
       "market_context": {
         "price_min_usd": 44000,
         "price_max_usd": 74000,
@@ -19557,7 +19557,7 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге середины 2021 года (LCI) обновили решётку радиатора (ноздри объединили общей рамкой), сузили светодиодные фары, поставили новый центральный экран 12.3 дюйма, переработали блок климата и добавили 48-вольтовый мягкий гибрид на все основные моторы.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 48000,
@@ -19871,7 +19871,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (LCI) X5 получил узкие стреловидные фары, подсвечиваемую решётку радиатора Iconic Glow, изогнутый двойной экран iDrive 8 (12.3 + 14.9 дюйма) с минимумом физических кнопок, а также прибавку мощности у всех моторов (xDrive30d вырос до 286 л.с., xDrive40i — до 381 л.с., а гибрид xDrive50e — до 489 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/5.webp",
       "market_context": {
         "price_min_usd": 45000,
         "price_max_usd": 92000,
@@ -20189,7 +20189,7 @@
       "restyling_year": 2022,
       "restyling_note": "После рестайлинга 2-го поколения F48 в 2019 году (увеличенные ноздри, новая LED-оптика и экран 10.25 дюйма) в конце 2022 года вышло крупное 3-е поколение U11: кроссовер заметно вырос в габаритах, получил изогнутую панель iDrive 8 с двумя экранами, выдвижные дверные ручки и роботизированную коробку 7DCT вместо классического автомата Aisin.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 42000,
@@ -20501,7 +20501,7 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге середины 2020 года (2021 MY) Q5 получил широкую восьмиугольную решётку радиатора, новую светодиодную оптику (включая задние фонари с органическими светодиодами OLED), 10.1-дюймовый сенсорный экран MIB 3 без шайбы на тоннеле и 12-вольтовый/48-вольтовый мягкий гибрид на всех основных моторах.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 45000,
@@ -20814,7 +20814,7 @@
       "restyling_year": 2024,
       "restyling_note": "После глубокого рестайлинга 2019 года (новая решётка, матричные фары HD Matrix с лазером, салон с двумя сенсорными экранами как у Q8 и 48-вольтовый мягкий гибрид на всех моторах) в 2024 году прошло второе обновление с пиксельными ДХО и задними фонарями OLED.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/5.webp",
       "market_context": {
         "price_min_usd": 44000,
         "price_max_usd": 88000,
@@ -21127,7 +21127,7 @@
       "restyling_year": null,
       "restyling_note": "Во 2-м поколении (с конца 2018 года, в США — с 2019 MY) Q3 переехал на модульную платформу MQB, заметно вырос в длину (+97 мм), получил сдвижной на 15 см задний диван, виртуальную приборку в базе, сенсорный экран MMI и стильную купеобразную версию Sportback.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 38500,
@@ -21439,7 +21439,7 @@
       "restyling_year": 2022,
       "restyling_note": "После рестайлинга 1-го поколения X253 в середине 2019 года (новые фары, мультимедиа MBUX с тачпадом, дизели OM654 и бензиновый M264) в конце 2022 года вышло 2-е поколение X254: салон в стиле нового C-Class W206 с вертикальным 11.9-дюймовым планшетом, увеличением багажника до 620 л и 48-вольтовым стартер-генератором на всех модификациях.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 58000,
@@ -21677,7 +21677,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) обновили бамперы и светодиодную оптику (появились четыре световые точки в фарах и горизонтальные полосы в фонарях), поставили новый руль с сенсорными спицами, свежую прошивку MBUX и 48-вольтовый мягкий гибрид на все дизельные и бензиновые версии.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/5.webp",
       "market_context": {
         "price_min_usd": 49000,
         "price_max_usd": 98000,
@@ -21994,7 +21994,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) обновили решётку радиатора, бамперы и светодиодную оптику, убрали неудобный тачпад с центрального тоннеля, поставили новый руль и добавили 48-вольтовый мягкий гибрид на все бензиновые версии.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 44000,
@@ -22232,7 +22232,7 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге середины 2021 года (2022 MY) обновили передний бампер, решётку радиатора (скрыли радар за новой гладкой эмблемой), перевели мультимедиа на систему Google Android Automotive OS с цифровыми сервисами и добавили 48-вольтовый мягкий гибрид (индексы B4 / B5 / B6 вместо D4 / T5 / T6).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/1.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/2.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/3.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/4.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/5.webp",
       "market_context": {
         "price_min_usd": 26500,
         "price_max_usd": 52000,
@@ -22549,7 +22549,7 @@
       "restyling_year": 2024,
       "restyling_note": "После первого рестайлинга середины 2019 года (вогнутая решётка радиатора, 48-вольтовый мягкий гибрид на всех моторах и мультимедиа Google с 2022 MY) в конце 2024 года прошло второе крупное обновление: узкие фары «Молот Тора», диагональная решётка, улучшенная шумоизоляция и новый широкий 11.2-дюймовый экран.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/5.webp",
       "market_context": {
         "price_min_usd": 36000,
         "price_max_usd": 78000,
@@ -22787,7 +22787,7 @@
       "restyling_year": 2021,
       "restyling_note": "После первого рестайлинга 2018 года (сплошная светодиодная полоса задних фонарей, 10.9-дюймовый экран PCM и переход на моторы V6 семейства EA839 без старых задиров) в середине 2021 года прошло второе обновление: сенсорная центральная консоль без россыпи кнопок, новый руль в стиле 911 и прибавка мощности (базовый Macan вырос до 265 л.с., S — до 380 л.с., GTS — до 440 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/5.webp",
       "market_context": {
         "price_min_usd": 36500,
         "price_max_usd": 76000,
@@ -23022,7 +23022,7 @@
       "restyling_year": 2020,
       "restyling_note": "В глубоком рестайлинге конца 2020 года (2021 MY) полностью переработали интерьер (убрали дешёвый пластик дорестайлинга, поставили изогнутый 11.4-дюймовый экран Pivi Pro и джойстик КПП вместо выдвижной шайбы), обновили оптику Double-J LED и заменили старый V6 с компрессором на новую рядную шестёрку P400 с мягким гибридом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/5.webp",
       "market_context": {
         "price_min_usd": 31500,
         "price_max_usd": 58000,
@@ -23334,7 +23334,7 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге конца 2020 года (2021 MY) E-Pace перевели на модернизированную платформу PTA, обновили оптику Double-J LED, поставили новый 11.4-дюймовый экран Pivi Pro, обычный селектор КПП вместо рычага в стиле F-Type и добавили 48-вольтовый мягкий гибрид.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/1.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/2.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/3.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/4.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 36500,
@@ -23571,7 +23571,7 @@
       "restyling_year": 2023,
       "restyling_note": "Оба соплатформенных кроссовера на архитектуре PTA вышли в 2019 году (Evoque в новом 2-м поколении L551 с выдвижными ручками дверей в стиле Velar, а Discovery Sport — в глубоком рестайлинге с новым салоном и опциональным 3-м рядом сидений), а в 2023 году оба получили минималистичный салон с одним изогнутым 11.4-дюймовым экраном Pivi Pro.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/1.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/2.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/3.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/4.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 49000,
@@ -23808,7 +23808,7 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге конца 2021 года (2022 MY) улучшили шумоизоляцию (добавили активное шумоподавление и акустические стёкла), перенастроили прошивку 10-ступенчатого автомата и адаптивных амортизаторов, а также добавили беспроводной Apple CarPlay / Android Auto.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/1.webp|https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/2.webp|https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/3.webp|https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/4.webp|https://erushic.github.io/auto-advisor-db/images/acura_rdx_tc/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 43000,
@@ -23966,7 +23966,7 @@
       "restyling_year": 2021,
       "restyling_note": "После рестайлинга 3-го поколения YD3 в 2017 году (фирменная пятиугольная решётка Diamond Pentagon и комплекс AcuraWatch в базе) в начале 2021 года вышло новое 4-е поколение YD4 (2022 MY): перешли на переднюю двухрычажную подвеску, поставили собственный 10-ступенчатый автомат Honda вместо капризного ZF 9HP и добавили спортивную версию Type S с мотором 3.0 V6 Turbo (355 л.с.) и пневмоподвеской.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/1.webp|https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/2.webp|https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/3.webp|https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/4.webp|https://erushic.github.io/auto-advisor-db/images/acura_mdx_yd3_yd4/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 56000,
@@ -24199,7 +24199,7 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге 2020 модельного года XT5 получил новую решётку радиатора, светодиодные фары в базе, современный 9-ступенчатый автомат GM 9T65 (вместо старого 8AT Aisin) и дополнительный турбомотор 2.0 LSY; компактный XT4 обновился в 2024 году, получив огромный изогнутый 33-дюймовый LED-экран в салоне.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/1.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/2.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/3.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/4.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt5_xt4/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 38500,
@@ -24432,7 +24432,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года Haval H6 получил увеличенную чешуйчатую решётку радиатора, вертикальные светодиодные «клыки» ДХО, новый салон с 14.6-дюймовым экраном и подрулевым селектором КПП, а мощность 2-литрового мотора GW4N20A выросла до 238 л.с. в паре с новым 9-ступенчатым роботом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/1.webp|https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/2.webp|https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/3.webp|https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/4.webp|https://erushic.github.io/auto-advisor-db/images/haval_h6_gen3/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
@@ -24742,7 +24742,7 @@
       "restyling_year": 2023,
       "restyling_note": "В обновлениях Pro Max (с 2023–2024 гг.) оба кроссовера получили новую решётку радиатора со светящейся эмблемой, сдвоенный изогнутый дисплей 24.6 дюйма в салоне и опциональный полный привод на мощных версиях.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/1.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/2.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/3.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/4.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo7_tiggo8_pro/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 27500,
@@ -24974,7 +24974,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге середины 2023 года (Champion Edition / Seal U) кроссовер получил новую аэродинамическую морду в стиле серии Ocean (без решётки радиатора на электроверсии EV), увеличенную батарею 87 кВт·ч на топ-версии Flagship Plus и более современную прошивку мультимедиа DiLink.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/byd_song_plus/1.webp|https://erushic.github.io/auto-advisor-db/images/byd_song_plus/2.webp|https://erushic.github.io/auto-advisor-db/images/byd_song_plus/3.webp|https://erushic.github.io/auto-advisor-db/images/byd_song_plus/4.webp|https://erushic.github.io/auto-advisor-db/images/byd_song_plus/5.webp",
       "market_context": {
         "price_min_usd": 18500,
         "price_max_usd": 29500,
@@ -25215,7 +25215,7 @@
       "restyling_year": 2024,
       "restyling_note": "В масштабном техническом рестайлинге 2024 года (2024 MY) Zeekr 001 перевели с 400-вольтовой на сверхбыструю 800-вольтовую архитектуру, увеличили мощность до 422 л.с. (RWD) и 789 л.с. (AWD, разгон до 100 км/ч за 3.3 с!), поставили двухкамерную пневмоподвеску, чип Snapdragon 8295, лидар на крыше и новые батареи CATL Qilin 100 кВт·ч или Shenxing 95 кВт·ч.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/zeekr_001/1.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_001/2.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_001/3.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_001/4.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_001/5.webp",
       "market_context": {
         "price_min_usd": 29500,
         "price_max_usd": 52000,
@@ -25458,7 +25458,7 @@
       "restyling_year": 2025,
       "restyling_note": "В масштабном рестайлинге начала 2025 года (Juniper) кроссовер получил сплошные светодиодные полосы спереди и сзади в стиле Cybertruck, перенастроенную более мягкую подвеску с частотно-селективными амортизаторами, двойные акустические стёкла вкруг, 8-дюймовый экран для задних пассажиров, вентиляцию передних кресел и возврат левого подрулевого рычажка поворотников.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/1.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/2.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/3.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/4.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 49000,
@@ -25703,7 +25703,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года (2025 MY) наконец-то добавили задний стеклоочиститель, увеличили ёмкость батарей (с 58 до 63 кВт·ч и с 77.4 до 84 кВт·ч), вернули физические кнопки подогрева/вентиляции сидений на центральную консоль и усилили шумоизоляцию задней оси.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 44000,
@@ -25948,7 +25948,7 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении 2024 года (2024–2026 MY) появилась более мощная модификация Hybrid 130 (130 л.с. вместо 116 л.с.), улучшили шумоизоляцию (более толстое лобовое и боковые стёкла, дополнительные вибродемпферы на моторе), поставили цифровую приборку до 12.3 дюйма и мультимедиа 10.5 дюйма с беспроводным CarPlay.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
@@ -26185,7 +26185,7 @@
       "restyling_year": 2023,
       "restyling_note": "После первого рестайлинга 2020 года (2021 MY — обновлённые бамперы и фары) в середине 2023 года прошло второе крупное обновление (2024 MY): сплошные светодиодные полосы спереди и сзади со светящимися эмблемами VW, новый салон с парящим 12-дюймовым экраном, а атмосферный 3.6 VR6 полностью заменили на тяговитый турбомотор 2.0 TSI Evo4 (273 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 44000,
@@ -26418,7 +26418,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге конца 2024 года (2025 MY) Taos получил узкую световую перемычку спереди в стиле Tiguan 3-го поколения, новый 8-дюймовый парящий экран мультимедиа, улучшенную шумоизоляцию, прибавку мощности 1.5 TSI до 177 л.с. и главное — на полноприводных версиях 4Motion в США заменили дёрганый робот 7-DSG на классический 8-ступенчатый автомат Aisin!",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
@@ -26650,7 +26650,7 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге конца 2021 года (2022 MY) Karoq получил новую шестиугольную решётку радиатора, зауженные матричные фары Matrix LED, улучшенную аэродинамику, цифровую приборку в базе и экологичную отделку салона в комплектациях Ambition, Style и Sportline.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 29500,
@@ -26962,7 +26962,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге середины 2024 года Formentor получил агрессивный «акулий нос» без верхней решётки радиатора, треугольные матричные фары Matrix LED, светящуюся заднюю эмблему Cupra, новый 12.9-дюймовый экран с подсвечиваемыми слайдерами климата, а мощность топ-версии VZ 2.0 TSI выросла с 310 до 333 л.с. (с задним дифференциалом Torque Splitter от Golf R).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/1.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/2.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/3.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/4.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km7/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 43500,
@@ -27269,7 +27269,7 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге середины 2023 года европейская Arkana (сборка Южная Корея на заводе Renault Korea Motors в Пусане, платформа CMF-B) получила новую ромбовидную решётку радиатора с обновлённой плоской эмблемой Renault, притемнённые задние фонари и спортивную комплектацию Esprit Alpine вместо R.S. Line.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_arkana_ljl/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,

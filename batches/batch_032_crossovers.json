@@ -13,13 +13,20 @@
       "restyling_year": 2023,
       "restyling_note": "После первого рестайлинга 2020 года (2021 MY — обновлённые бамперы и фары) в середине 2023 года прошло второе крупное обновление (2024 MY): сплошные светодиодные полосы спереди и сзади со светящимися эмблемами VW, новый салон с парящим 12-дюймовым экраном, а атмосферный 3.6 VR6 полностью заменили на тяговитый турбомотор 2.0 TSI Evo4 (273 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_ca1/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 44000,
-        "common_origins": ["USA_AUCTION", "CHINA_IMPORT"],
+        "common_origins": [
+          "USA_AUCTION",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (S, SE, SE w/ Technology, SEL, SEL R-Line, SEL Premium, Peak Edition; сборка США, завод в Чаттануге). Оригинальная LED-оптика, активные жалюзи радиатора и радар дистроника за эмблемой стоят дорого — проверяй качество восстановления морды после ДТП.",
-        "competitor_ids": ["toyota_highlander_xu70", "kia_telluride_on", "honda_pilot_yf6_rest"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "kia_telluride_on",
+          "honda_pilot_yf6_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.6 VR6 FSI (280 л.с.) + классический 8-ступенчатый гидроавтомат Aisin 4Motion (2018–2023 гг. в комплектации SEL или SEL Premium) — простой, ресурсный атмосферный 6-цилиндровый мотор без турбины и робота, огромный салон и проверенная связка агрегатов, либо рестайлинговый 2.0 TSI Evo4 (273 л.с.) 2024–2026 гг.",
@@ -239,13 +246,20 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге конца 2024 года (2025 MY) Taos получил узкую световую перемычку спереди в стиле Tiguan 3-го поколения, новый 8-дюймовый парящий экран мультимедиа, улучшенную шумоизоляцию, прибавку мощности 1.5 TSI до 177 л.с. и главное — на полноприводных версиях 4Motion в США заменили дёрганый робот 7-DSG на классический 8-ступенчатый автомат Aisin!",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos_cp1/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "90% машин на рынке — с аукционов США (S, SE, SE Black, SEL; сборка Мексика) с турбомотором 1.5 TSI (160 / 177 л.с.), а также встречаются официальные дилерские экземпляры с проверенным 1.4 TSI (150 л.с.). На американских машинах 2022–2023 гг. критически важно проверить отсутствие течи антифриза из-под прокладки ГБЦ (заводской брак уплотнения 1.5 TSI ранних выпусков в США).",
-        "competitor_ids": ["skoda_karoq_nu7", "toyota_corolla_cross_xg10", "hyundai_kona_os_sx2"]
+        "competitor_ids": [
+          "skoda_karoq_nu7",
+          "toyota_corolla_cross_xg10",
+          "hyundai_kona_os_sx2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Американский 1.5 TSI (160 / 177 л.с.) с классическим 8-ступенчатым гидроавтоматом Aisin (на переднем приводе 2021–2026 гг. или на полном приводе 4Motion с 2025 модельного года!) после проверки прокладки ГБЦ либо официальный 1.4 TSI CZDA (150 л.с.) 8AT.",
@@ -464,13 +478,20 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге конца 2021 года (2022 MY) Karoq получил новую шестиугольную решётку радиатора, зауженные матричные фары Matrix LED, улучшенную аэродинамику, цифровую приборку в базе и экологичную отделку салона в комплектациях Ambition, Style и Sportline.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_karoq_nu7/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 29500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_taos_cp1", "seat_ateca_kh7", "hyundai_tucson_nx4"]
+        "competitor_ids": [
+          "volkswagen_taos_cp1",
+          "seat_ateca_kh7",
+          "hyundai_tucson_nx4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Официальный 1.4 TSI CZDA (150 л.с.) с классическим японским 8-ступенчатым гидроавтоматом Aisin (для города) либо европейский 2.0 TDI (150 л.с.) с «мокрой» 7-DSG DQ381 и полным приводом 4x4 (для трассы и дальних поездок) — эталонная эргономика, практичность и высокая ликвидность.",

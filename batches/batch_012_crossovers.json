@@ -13,13 +13,20 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года обновили морду (тройные вертикальные «когти» ДХО вместо одиночных «клыков»), поставили новый логотип, улучшили экран мультимедиа до 10 дюймов, а у электрического e-2008 увеличили батарею до 54 кВт·ч (156 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/1.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/2.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/3.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/4.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_2008_p24/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 25500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["renault_duster_hm", "volkswagen_troc_a11", "skoda_kamiq_nw4"]
+        "competitor_ids": [
+          "renault_duster_hm",
+          "volkswagen_troc_a11",
+          "skoda_kamiq_nw4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 BlueHDi (130 л.с.) с классическим 8-ступенчатым автоматом Aisin EAT8 (после замены цепи распредвалов на усиленную 8 мм) либо электрический e-2008 (50–54 кВт·ч) для города.",
@@ -322,13 +329,21 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге 2020 года (2021 MY в США) обновили передний бампер и решётку, перенастроили подвеску, а для американского рынка в версиях Sport и Limited добавили долгожданный мощный атмосферник 2.5 FB25D (182 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_crosstrek_gt/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 25500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (под именем Crosstrek — комплектации Base, Premium, Sport, Limited). На машинах из США проверяй работоспособность стереокамеры EyeSight под лобовым стеклом — после замены стекла на дешёвый аналог система часто отказывается калиброваться.",
-        "competitor_ids": ["mazda_cx30_dm", "toyota_chr_ax10", "subaru_forester_sk"]
+        "competitor_ids": [
+          "mazda_cx30_dm",
+          "toyota_chr_ax10",
+          "subaru_forester_sk"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5i FB25D (182 л.с.) AWD 2021–2023 гг. (американские комплектации Sport или Limited) — едет намного бодрее двухлитрового мотора при том же расходе и оснащён постоянным симметричным полным приводом.",
@@ -549,13 +564,20 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года обновили решётку радиатора и двухэтажную оптику (появились матричные фары TOP LED), добавили цифровую приборку в базе, вернули физическую крутилку скорости вентилятора климата и доработали моторы семейства evo2.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kamiq_nw4/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 25500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_troc_a11", "peugeot_2008_p24", "suzuki_vitara_ly"]
+        "competitor_ids": [
+          "volkswagen_troc_a11",
+          "peugeot_2008_p24",
+          "suzuki_vitara_ly"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 TSI (150 л.с.) + 7-DSG (DQ200) — лёгкий, быстрый (8.3 с до 100 км/ч), экономичный и намного просторнее сзади, чем одноклассники T-Roc и C-HR.",

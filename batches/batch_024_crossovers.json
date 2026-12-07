@@ -13,13 +13,21 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге середины 2021 года (LCI) обновили решётку радиатора (ноздри объединили общей рамкой), сузили светодиодные фары, поставили новый центральный экран 12.3 дюйма, переработали блок климата и добавили 48-вольтовый мягкий гибрид на все основные моторы.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g01/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 48000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (sDrive30i, xDrive30i, M40i; сборка США, завод в Спартанберге) и пригнанных дизелей из Европы/от официалов (xDrive20d, xDrive30d). Кузовщина, лазерная/адаптивная оптика и активные жалюзи радиатора стоят дорого — проверяй качество сборки морды после ДТП.",
-        "competitor_ids": ["audi_q5_fy", "mercedes_glc_x253_x254", "lexus_nx_az10_az20"]
+        "competitor_ids": [
+          "audi_q5_fy",
+          "mercedes_glc_x253_x254",
+          "lexus_nx_az10_az20"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "xDrive20d 2.0 Diesel B47 (190 л.с.) ZF 8AT AWD (из Европы или от официалов) — феноменальный баланс динамики, управляемости и расхода 6–7.5 л дизеля, либо американский xDrive30i (2.0 Turbo B48, 252 л.с.) 2020–2024 гг. с обновлённой системой охлаждения.",
@@ -319,13 +327,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (LCI) X5 получил узкие стреловидные фары, подсвечиваемую решётку радиатора Iconic Glow, изогнутый двойной экран iDrive 8 (12.3 + 14.9 дюйма) с минимумом физических кнопок, а также прибавку мощности у всех моторов (xDrive30d вырос до 286 л.с., xDrive40i — до 381 л.с., а гибрид xDrive50e — до 489 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x5_g05/5.webp",
       "market_context": {
         "price_min_usd": 45000,
         "price_max_usd": 92000,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Большой выбор официальных/европейских дизелей (xDrive30d, xDrive40d, M50d) и бензиновых/гибридных машин с аукционов США (xDrive40i, xDrive45e, M50i; сборка США, завод в Спартанберге). Оригинальная лазерная оптика BMW Laserlight, пневмостойки и радары стоят огромных денег — проверяй комплектацию и качество ремонта по ISTA+.",
-        "competitor_ids": ["volkswagen_touareg_cr", "audi_q7_4m", "mercedes_gle_v167"]
+        "competitor_ids": [
+          "volkswagen_touareg_cr",
+          "audi_q7_4m",
+          "mercedes_gle_v167"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "xDrive30d 3.0 Diesel B57 (249 / 265 / 286 л.с.) ZF 8AT AWD — золотой стандарт сегмента с паровозной тягой 620–650 Н·м и расходом 7.5–9.5 л солярки, либо американский/официальный xDrive40i (3.0 Turbo B58, 340–381 л.с.) для любителей тишины и быстрого прогрева зимой.",
@@ -629,13 +645,21 @@
       "restyling_year": 2022,
       "restyling_note": "После рестайлинга 2-го поколения F48 в 2019 году (увеличенные ноздри, новая LED-оптика и экран 10.25 дюйма) в конце 2022 года вышло крупное 3-е поколение U11: кроссовер заметно вырос в габаритах, получил изогнутую панель iDrive 8 с двумя экранами, выдвижные дверные ручки и роботизированную коробку 7DCT вместо классического автомата Aisin.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x1_f48_u11/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 42000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Из США везут мощные 2-литровые версии xDrive28i (231–245 л.с.), а из Европы и от официалов — популярнейшие экономичные дизели sDrive18d / xDrive20d и бензиновые sDrive18i / sDrive20i. В отличие от старших X3/X5, здесь поперечная платформа UKL2/FAAR с основным передним приводом и муфтой подключения задней оси.",
-        "competitor_ids": ["audi_q3_f3", "mercedes_glb_x247", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "audi_q3_f3",
+          "mercedes_glb_x247",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "xDrive20d / sDrive18d 2.0 Diesel B47 (150 / 190 л.с.) с классическим 8-ступенчатым автоматом Aisin в рестайлинге F48 (2019–2022 гг.) — сверхнадёжная связка без робота с расходом 5–6.5 л дизеля и просторным салоном, либо американский xDrive28i (2.0 Turbo B48, 231 л.с.) 8AT.",

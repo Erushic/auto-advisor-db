@@ -13,13 +13,21 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге середины 2020 года (2021 MY) Q5 получил широкую восьмиугольную решётку радиатора, новую светодиодную оптику (включая задние фонари с органическими светодиодами OLED), 10.1-дюймовый сенсорный экран MIB 3 без шайбы на тоннеле и 12-вольтовый/48-вольтовый мягкий гибрид на всех основных моторах.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_fy/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 45000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (45 TFSI 2.0 Turbo, 55 TFSI e Plug-in Hybrid, SQ5; сборка Мексика) и пригнанных дизелей из Европы/от официалов (35 TDI, 40 TDI, 50 TDI). Оригинальные фары Matrix LED, задние OLED-фонари и радары дистроника стоят дорого — проверяй комплектацию и качество восстановления после ДТП.",
-        "competitor_ids": ["bmw_x3_g01", "mercedes_glc_x253_x254", "volvo_xc60_spa"]
+        "competitor_ids": [
+          "bmw_x3_g01",
+          "mercedes_glc_x253_x254",
+          "volvo_xc60_spa"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "40 TDI 2.0 Diesel (190 / 204 л.с.) + «мокрый» робот 7-S tronic (DL382) quattro ultra (из Европы или от официалов) — экономичный, тихий и надёжный семейный кроссовер с расходом 6–7.5 л, либо американский 45 TFSI (2.0 Turbo EA888 Gen3/Gen4, 249–265 л.с.) для любителей быстрого разгона и прогрева зимой.",
@@ -318,13 +326,21 @@
       "restyling_year": 2024,
       "restyling_note": "После глубокого рестайлинга 2019 года (новая решётка, матричные фары HD Matrix с лазером, салон с двумя сенсорными экранами как у Q8 и 48-вольтовый мягкий гибрид на всех моторах) в 2024 году прошло второе обновление с пиксельными ДХО и задними фонарями OLED.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m_rest/5.webp",
       "market_context": {
         "price_min_usd": 44000,
         "price_max_usd": 88000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Большой выбор официальных/европейских дизелей (45 TDI, 50 TDI, SQ7) и американских бензиновых версий (45 TFSI 2.0 Turbo и 55 TFSI 3.0 V6 Turbo — почти все из США идут в 7-местном исполнении). Оригинальная оптика HD Matrix Laser, пневмостойки и датчики ассистентов стоят огромных денег.",
-        "competitor_ids": ["volkswagen_touareg_cr", "bmw_x5_g05", "mercedes_gle_v167"]
+        "competitor_ids": [
+          "volkswagen_touareg_cr",
+          "bmw_x5_g05",
+          "mercedes_gle_v167"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "50 TDI 3.0 V6 Diesel (286 л.с.) + ZF 8AT + постоянный Torsen + пневмоподвеска — эталонный семейный лайнер для дальних путешествий с тягой 600 Н·м, расходом 7.5–9.5 л дизеля и феноменальной плавностью хода, либо американский/официальный 55 TFSI (3.0 V6 Turbo, 340 л.с.) для города.",
@@ -623,13 +639,21 @@
       "restyling_year": null,
       "restyling_note": "Во 2-м поколении (с конца 2018 года, в США — с 2019 MY) Q3 переехал на модульную платформу MQB, заметно вырос в длину (+97 мм), получил сдвижной на 15 см задний диван, виртуальную приборку в базе, сенсорный экран MMI и стильную купеобразную версию Sportback.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q3_f3/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 38500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (40 TFSI и 45 TFSI 2.0 Turbo с классическим японским 8-ступенчатым автоматом Aisin и полным приводом quattro!) и пригнанных дизелей/бензинов из Европы (35 TDI, 35 TFSI, 40 TFSI на роботе S tronic).",
-        "competitor_ids": ["bmw_x1_f48_u11", "mercedes_glb_x247", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "bmw_x1_f48_u11",
+          "mercedes_glb_x247",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Американский 45 TFSI 2.0 Turbo (228–231 л.с.) с классическим 8-ступенчатым гидроавтоматом Aisin и полным приводом quattro — едет быстро (7.0 с до 100 км/ч), не имеет робота S tronic и надёжнее базовых версий, либо европейский 35 TDI / 40 TDI 2.0 Diesel с «мокрой» 7-DSG DQ381.",

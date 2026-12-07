@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге конца 2024 года обновили передний бампер, фирменный логотип Blitz и светодиодную графику фар, поставили новый руль и мультимедиа с улучшенным голосовым управлением, а у электрической версии закрепили батарею 54 кВт·ч (156 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/1.webp|https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/2.webp|https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/3.webp|https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/4.webp|https://erushic.github.io/auto-advisor-db/images/opel_mokka_b/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["peugeot_2008_p24", "volkswagen_troc_a11", "skoda_kamiq_nw4"]
+        "competitor_ids": [
+          "peugeot_2008_p24",
+          "volkswagen_troc_a11",
+          "skoda_kamiq_nw4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 Diesel (110 л.с.) 6MT (после замены цепи распредвалов с 7 мм на усиленную 8 мм) для трассы либо электрический Mokka-e (50–54 кВт·ч) для города, где вообще нет проблемных ДВС Stellantis.",
@@ -321,13 +328,20 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года полностью переработали салон: установили два крупных 12.3-дюймовых дисплея, улучшили шумоизоляцию и материалы отделки, а также вернули в палитру фирменный жёлтый цвет.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_juke_f16/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_chr_ax10", "mazda_cx30_dm", "renault_duster_hm"]
+        "competitor_ids": [
+          "toyota_chr_ax10",
+          "mazda_cx30_dm",
+          "renault_duster_hm"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 Hybrid (143 л.с.) Multi-Mode DHT (с 2022 года) — беспроблемный атмосферник и кулачковая коробка без сцеплений и вариатора с расходом 4.5–5.5 л либо 1.0 DIG-T на «мокром» 7-ступенчатом роботе Getrag для города.",
@@ -552,13 +566,21 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY в США) убрали двухэтажную оптику в пользу классических широких фар, обновили бамперы, убрали турбомотор 1.6 T-GDI и добавили пакет систем безопасности в базовые комплектации.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_soul_sk3/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "KOREA"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": "Абсолютное большинство бензиновых Soul SK3 (2.0 MPI) привезены с аукционов США (LX, S, EX, GT-Line), а из Европы и Кореи везут сверхпопулярный электрический Soul EV 64 кВт·ч. На американских авто 2020–2021 гг. с мотором 2.0 обязательно проверяй отзывную кампанию SC209 по поршневым кольцам!",
-        "competitor_ids": ["kia_niro_de", "hyundai_kona_os", "kia_seltos_sp2"]
+        "competitor_ids": [
+          "kia_niro_de",
+          "hyundai_kona_os",
+          "kia_seltos_sp2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Soul EV 64 кВт·ч (204 л.с.) для города/пригорода (технический близнец Kona/Niro EV с лучшей обзорностью и посадкой) либо 2.0 MPI (149 л.с.) 2022+ года (или после замены ДВС по отзывной кампании) под простое ГБО.",

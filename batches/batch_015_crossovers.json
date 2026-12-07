@@ -13,13 +13,21 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге конца 2022 года (2023 MY) сняли легендарный атмосферник 3.5 V6, заменив его на турбомотор 2.4 Turbo (269 л.с.), обновили мультимедиа до 12.3 дюйма, поставили цифровую приборку, а на гибридах с 2023 года доработали защиту заднего высоковольтного кабеля.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_highlander_xu70/5.webp",
       "market_context": {
         "price_min_usd": 31000,
         "price_max_usd": 52000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Абсолютное большинство Highlander XU70 на рынке — с аукционов США (L, LE, XLE, XSE, Limited, Platinum), бывают на 7 мест (с капитанскими креслами на втором ряду) или на 8 мест (со сплошным диваном). Оригинальная оптика, кузовщина и радары дорогие — проверяй качество восстановления после ДТП.",
-        "competitor_ids": ["hyundai_palisade_lx2", "kia_sorento_mq4", "honda_pilot_yf6"]
+        "competitor_ids": [
+          "hyundai_palisade_lx2",
+          "kia_sorento_mq4",
+          "honda_pilot_yf6"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Hybrid (243–245 л.с.) AWD-i 2023+ года (или 2020–2022 гг. после проверки/замены заднего высоковольтного кабеля) — большой 7-местный кроссовер с расходом 6.5–7.5 л в городе и вечной планетарной коробкой e-CVT.",
@@ -318,13 +326,22 @@
       "restyling_year": 2020,
       "restyling_note": "Масштабнейший рестайлинг в истории Hyundai: машина переехала на новую платформу N3 (как у Sorento MQ4), получила Т-образные ДХО, парящую центральную консоль с кнопками вместо рычага КПП, новый алюминиевый дизель 2.2 CRDi с «мокрым» роботом 8DCT и бензиновый 2.5 Smartstream.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santafe_tm_rest/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 37500,
-        "common_origins": ["OFFICIAL", "KOREA", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "KOREA",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Из США везут бензиновые версии 2.5 GDI (194 л.с.), мощные 2.5 T-GDI (281 л.с.) и гибриды 1.6 T-GDI Hybrid; из Кореи и от официалов — популярнейший дизель 2.2 CRDi (202 л.с.) с полным приводом HTRAC.",
-        "competitor_ids": ["kia_sorento_mq4", "skoda_kodiaq_ns7", "toyota_highlander_xu70"]
+        "competitor_ids": [
+          "kia_sorento_mq4",
+          "skoda_kodiaq_ns7",
+          "toyota_highlander_xu70"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.2 Smartstream CRDi (199–202 л.с.) 8-DCT (мокрый робот) AWD — паровозная тяга (440 Н·м), расход 6.5–8 л дизеля и отсутствие проблем старых корейских моторов с проверкой вкладышей.",
@@ -627,13 +644,22 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге конца 2023 года (2024 MY) кардинально обновили морду (вертикальные узкие LED-фары в стиле флагманского EV9), поставили изогнутую панорамную панель из двух экранов по 12.3 дюйма и улучшили шумоизоляцию.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_sorento_mq4/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 42000,
-        "common_origins": ["USA_AUCTION", "KOREA", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "KOREA",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (LX, S, EX, SX, X-Line, SX Prestige — почти все 3-рядные на 6 или 7 мест) и из Южной Кореи/Европы (с дизелем 2.2 CRDi). На американских версиях 2.5 T-GDI 2021–2022 гг. обязательно проверяй отзывную кампанию SC254 по отказу маслонасоса «мокрой» 8-DCT!",
-        "competitor_ids": ["hyundai_santafe_tm_rest", "skoda_kodiaq_ns7", "toyota_highlander_xu70"]
+        "competitor_ids": [
+          "hyundai_santafe_tm_rest",
+          "skoda_kodiaq_ns7",
+          "toyota_highlander_xu70"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.2 Smartstream CRDi (199–202 л.с.) 8-DCT AWD (из Кореи, Европы или от официалов) — идеальный семейный 7-местный дизель с тягой 440 Н·м и расходом 6.5–8 л, либо 1.6 T-GDI Hybrid (230 л.с.) 6AT AWD из США.",

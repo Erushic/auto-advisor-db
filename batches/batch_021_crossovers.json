@@ -13,13 +13,21 @@
       "restyling_year": 2015,
       "restyling_note": "Во втором рестайлинге (с конца 2015 года) машина получила массивную хромированную решётку, светодиодную оптику, новый интерьер с 9-дюймовым экраном, комплекс безопасности Toyota Safety Sense, а в 2018 году появилась спецверсия Executive Lounge с ромбовидной кожей и гидропневматической подвеской.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/5.webp",
       "market_context": {
         "price_min_usd": 48000,
         "price_max_usd": 82000,
-        "common_origins": ["OFFICIAL", "ARAB_GULF", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "ARAB_GULF",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_land_cruiser_300", "toyota_prado_150_rest2", "lexus_gx460_j150_rest2"]
+        "competitor_ids": [
+          "toyota_land_cruiser_300",
+          "toyota_prado_150_rest2",
+          "lexus_gx460_j150_rest2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "4.6 V8 1UR-FE (309 л.с.) 6AT 4WD на обычной пружинной подвеске с гидравликой KDSS — самый беспроблемный, тихий и неубиваемый LC 200, который легко работает на ГБО и не боится плохой солярки.",
@@ -244,13 +252,21 @@
       "restyling_year": null,
       "restyling_note": "В новом поколении J300 (с середины 2021 года) внедорожник переехал на модульную раму GA-F, сбросил около 200 кг массы, получил алюминиевые кузовные панели (кроме задних крыльев), новый 10-ступенчатый автомат Aisin и полностью отказался от атмосферных моторов V8 в пользу битурбо-V6.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_300/5.webp",
       "market_context": {
         "price_min_usd": 74000,
         "price_max_usd": 118000,
-        "common_origins": ["OFFICIAL", "ARAB_GULF", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "ARAB_GULF",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_land_cruiser_200_rest2", "lexus_lx600_j310", "bmw_x5_g05"]
+        "competitor_ids": [
+          "toyota_land_cruiser_200_rest2",
+          "lexus_lx600_j310",
+          "bmw_x5_g05"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.3 V6 Twin-Turbo Diesel (299–309 л.с.) 10AT 4WD в комплектации Prestige или GR Sport (с тремя жёсткими блокировками дифференциалов и электронной системой стабилизации E-KDSS) — феноменальная тяга 700 Н·м, расход 9.5–12 л и высочайшая ликвидность.",
@@ -474,13 +490,20 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года убрали двухэтажную оптику в пользу цельных LED-фар с двойными полосками ДХО, поставили 10-дюймовый экран мультимедиа, кнопочный селектор КПП e-Toggle вместо джойстика и улучшили шумоизоляцию.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/1.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/2.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/3.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/4.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c5_aircross_c84/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["peugeot_3008_p84", "skoda_kodiaq_ns7_rest", "hyundai_tucson_nx4"]
+        "competitor_ids": [
+          "peugeot_3008_p84",
+          "skoda_kodiaq_ns7_rest",
+          "hyundai_tucson_nx4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 BlueHDi DW10FC (177–180 л.с.) с японским 8-ступенчатым гидроавтоматом Aisin EAT8 — эталонный по комфорту и ресурсу семейный дизель с чугунным блоком, огромной тягой и расходом 6–7.5 л, либо 1.5 BlueHDi после замены цепи распредвалов с 7 мм на 8 мм.",
@@ -782,13 +805,20 @@
       "restyling_year": 2021,
       "restyling_note": "После первого рестайлинга 2016 года (хромированная вертикальная решётка и турбомотор 1.4 BoosterJet) в конце 2021 года вышло глубоко обновлённое 3-е поколение S-Cross (AK) на той же проверенной платформе и агрегатах, но с новым строгим кузовом, светодиодной оптикой и камерами кругового обзора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/1.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/2.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 25500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["suzuki_vitara_ly", "skoda_kamiq_nw4", "renault_duster_hm"]
+        "competitor_ids": [
+          "suzuki_vitara_ly",
+          "skoda_kamiq_nw4",
+          "renault_duster_hm"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.4 BoosterJet (140 л.с., K14C без мягкого гибрида) с классическим 6-ступенчатым гидроавтоматом Aisin и полным приводом AllGrip — лёгкий (1240 кг), шустрый, экономичный и предельно надёжный кроссовер.",

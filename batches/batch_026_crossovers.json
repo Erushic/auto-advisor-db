@@ -13,13 +13,21 @@
       "restyling_year": 2022,
       "restyling_note": "После рестайлинга 1-го поколения X253 в середине 2019 года (новые фары, мультимедиа MBUX с тачпадом, дизели OM654 и бензиновый M264) в конце 2022 года вышло 2-е поколение X254: салон в стиле нового C-Class W206 с вертикальным 11.9-дюймовым планшетом, увеличением багажника до 620 л и 48-вольтовым стартер-генератором на всех модификациях.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glc_x253_x254/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 58000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Из США везут бензиновые GLC 300 4MATIC (258 л.с., сборка Германия или Финляндия), а из Европы и от официалов — популярнейшие экономичные дизели GLC 220d и GLC 300d. Оригинальная оптика Multibeam LED / Digital Light, пневмостойки Air Body Control и радары стоят очень дорого.",
-        "competitor_ids": ["bmw_x3_g01", "audi_q5_fy", "volvo_xc60_spa"]
+        "competitor_ids": [
+          "bmw_x3_g01",
+          "audi_q5_fy",
+          "volvo_xc60_spa"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GLC 220d 4MATIC (2.0 Diesel OM654, 194–197 л.с.) с 9-ступенчатым автоматом 9G-Tronic на обычной пружинной подвеске — феноменальная экономичность (5.5–7 л дизеля), тихая работа, отличная плавность хода и высокая ликвидность, либо американский GLC 300 4MATIC (2.0 Turbo, 258 л.с.).",
@@ -243,13 +251,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) обновили бамперы и светодиодную оптику (появились четыре световые точки в фарах и горизонтальные полосы в фонарях), поставили новый руль с сенсорными спицами, свежую прошивку MBUX и 48-вольтовый мягкий гибрид на все дизельные и бензиновые версии.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gle_v167/5.webp",
       "market_context": {
         "price_min_usd": 49000,
         "price_max_usd": 98000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Вся линейка GLE V167 для всего мира собирается исключительно на заводе в США (Вэнс, Алабама). Из США везут бензиновые GLE 350 (2.0 Turbo) и GLE 450 (3.0 Turbo 6 цилиндров), а из Европы и от официалов — популярнейшие дизели GLE 300d и GLE 400d / 450d. Оригинальная оптика Multibeam LED, пневмоподвеска Airmatic и кузовщина стоят очень дорого.",
-        "competitor_ids": ["bmw_x5_g05", "audi_q7_4m_rest", "volkswagen_touareg_cr"]
+        "competitor_ids": [
+          "bmw_x5_g05",
+          "audi_q7_4m_rest",
+          "volkswagen_touareg_cr"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GLE 400d / 450d 4MATIC (3.0 Diesel OM656, 330–367 л.с.) 9G-Tronic + пневмоподвеска Airmatic — выдающийся рядный 6-цилиндровый дизель с тягой 700–750 Н·м и расходом 8–10 л солярки, либо американский/официальный GLE 450 4MATIC (3.0 Turbo M256, 367–381 л.с.) для любителей тишины и быстрого прогрева зимой.",
@@ -552,13 +568,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) обновили решётку радиатора, бамперы и светодиодную оптику, убрали неудобный тачпад с центрального тоннеля, поставили новый руль и добавили 48-вольтовый мягкий гибрид на все бензиновые версии.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_glb_x247/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 44000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Из США везут мощные бензиновые GLB 250 / GLB 250 4MATIC (2.0 Turbo, 224 л.с., сборка Мексика), а из Европы и от официалов — сверхэкономичные дизели GLB 200d и GLB 220d. В отличие от старших GLC/GLE, здесь поперечная платформа MFA2 с основным передним приводом и роботизированной коробкой 8G-DCT.",
-        "competitor_ids": ["bmw_x1_f48_u11", "audi_q3_f3", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "bmw_x1_f48_u11",
+          "audi_q3_f3",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GLB 220d / GLB 200d 4MATIC (2.0 Diesel OM654q, 150 / 190 л.с.) + «мокрый» 8-ступенчатый робот 8G-DCT — уникальный компактный премиум-кроссовер с квадратным просторным кузовом (встречаются даже 7-местные версии!), тягой 400 Н·м и расходом 5–6.5 л дизеля.",

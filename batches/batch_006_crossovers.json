@@ -13,13 +13,20 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге 2020 года обновили решётку радиатора без рамки, добавили светодиодные «клыки» ДХО, увеличили экран мультимедиа до 10 дюймов и заменили старый дизель 1.6 BlueHDi на 1.5 BlueHDi в паре с 8-ступенчатым автоматом Aisin EAT8.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/1.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/2.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/3.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/4.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_3008_p84/5.webp",
       "market_context": {
         "price_min_usd": 16000,
         "price_max_usd": 28500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_tiguan_mk2", "hyundai_tucson_nx4", "nissan_qashqai_j11_rest"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk2",
+          "hyundai_tucson_nx4",
+          "nissan_qashqai_j11_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 BlueHDi (150 / 180 л.с.) с классическим 6- или 8-ступенчатым автоматом Aisin — ресурсный чугунный дизель, отличная динамика и расход 5–6 литров на трассе.",
@@ -322,13 +329,21 @@
       "restyling_year": 2019,
       "restyling_note": "В рестайлинге 2019 года обновили бамперы, добавили полностью светодиодные фары Pure Vision, улучшили поддержку Apple CarPlay/Android Auto на вертикальном экране R-Link 2 и перевели европейские дизели на моторы 1.7 и 2.0 Blue dCi с AdBlue.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_koleos_hzg/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29000,
-        "common_origins": ["OFFICIAL", "EUROPE", "KOREA"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["nissan_xtrail_t32", "skoda_kodiaq_ns7", "hyundai_santa_fe_tm"]
+        "competitor_ids": [
+          "nissan_xtrail_t32",
+          "skoda_kodiaq_ns7",
+          "hyundai_santa_fe_tm"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Официальный 2.5 бензин (171 л.с.) CVT 4WD с подтверждённой заменой масла в вариаторе каждые 40 тыс. км либо европейский/официальный 2.0 dCi (177 л.с.) 4WD.",
@@ -552,13 +567,19 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 года (2022 MY в США) обновили переднюю часть с двухъярусными светодиодными фарами, добавили спортивную версию RS, убрали мощный 2.0 Turbo и улучшили пакет систем безопасности.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_mk3/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Почти 100% машин на рынке — с аукционов США (LS, LT, RS, Premier). Очень доступный входной билет в класс среднеразмерных кроссоверов, но важно проверять качество восстановления подушек, радиаторов и работу активных жалюзи.",
-        "competitor_ids": ["ford_kuga_mk3", "nissan_xtrail_t32", "jeep_compass_mp"]
+        "competitor_ids": [
+          "ford_kuga_mk3",
+          "nissan_xtrail_t32",
+          "jeep_compass_mp"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2018–2020 год в комплектации Premier или LT с мотором 2.0 Turbo (252 л.с.) и классическим 9-ступенчатым автоматом — едет на уровне премиума, стоит недорого и не имеет проблем с цепью.",

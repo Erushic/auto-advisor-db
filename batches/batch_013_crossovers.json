@@ -13,13 +13,21 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге конца 2022 года (2024 MY в США) обновили решётку радиатора и светодиодную оптику, поставили единый изогнутый блок из двух экранов по 10.25 дюйма, шайбу селектора КПП и заменили спорный робот 7DCT на версиях 1.6 Turbo на классический 8-ступенчатый гидроавтомат.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_seltos_sp2/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 27500,
-        "common_origins": ["USA_AUCTION", "KOREA", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "KOREA",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (LX, S, EX, Nightfall, SX) и из Южной Кореи (часто с дизелем 1.6 CRDi). На американских машинах 2021 модельного года с мотором 2.0 обязательно проверяй по VIN выполнение отзывной кампании SC212 по поршневым кольцам.",
-        "competitor_ids": ["hyundai_kona_os", "mazda_cx30_dm", "suzuki_vitara_ly"]
+        "competitor_ids": [
+          "hyundai_kona_os",
+          "mazda_cx30_dm",
+          "suzuki_vitara_ly"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Рестайлинг 2023+ года с 1.6 T-GDI (195 л.с.) и классическим 8-ступенчатым автоматом AWD либо дорестайлинг 2.0 MPI (149 л.с.) с подтверждённой заменой мотора/колец по отзывной кампании под установку ГБО.",
@@ -318,13 +326,21 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге 2018 года (2019 MY в США) обновили переднюю часть с массивной хромированной планкой и светодиодными фарами, улучшили шумоизоляцию, вернули физическую крутилку громкости на экран мультимедиа и обновили прошивку вариатора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_ru_rest/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 23500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Абсолютное большинство HR-V этого поколения на рынке — с аукционов США (LX, Sport, EX, EX-L) с атмосферником 1.8 R18Z9; из Европы везут версии 1.5 i-VTEC (130 л.с.). Проверяй историю замены масла в вариаторе.",
-        "competitor_ids": ["toyota_chr_ax10", "mazda_cx30_dm", "suzuki_vitara_ly"]
+        "competitor_ids": [
+          "toyota_chr_ax10",
+          "mazda_cx30_dm",
+          "suzuki_vitara_ly"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.8 i-VTEC (141 л.с.) CVT 2019–2022 гг. (рестайлинг из США, особенно в версиях EX / EX-L) — простой неубиваемый атмосферник с распределённым впрыском под простое ГБО, феноменальная трансформация салона Magic Seats и огромный багажник.",
@@ -544,13 +560,21 @@
       "restyling_year": 2019,
       "restyling_note": "В масштабном рестайлинге 2019 года (2020 MY) машина получила агрессивную морду в стиле Pajero Sport/Outlander со светодиодными фарами, новые задние фонари и увеличенный 8-дюймовый экран мультимедиа с поддержкой CarPlay/Android Auto.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_asx_ga0_rest/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 22500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "В США продаётся под именем Mitsubishi Outlander Sport исключительно с неубиваемыми атмосферниками 2.0 (4B11) и 2.4 (4B12) на вариаторе; у нас у официалов чаще всего встречается 2.0 CVT или базовый 1.6 на механике.",
-        "competitor_ids": ["suzuki_vitara_ly", "renault_duster_hm", "nissan_qashqai_j11_rest"]
+        "competitor_ids": [
+          "suzuki_vitara_ly",
+          "renault_duster_hm",
+          "nissan_qashqai_j11_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 MIVEC (150 л.с.) CVT 4WD или 2.4 MIVEC (168 л.с.) CVT 4WD из США — простейшие чугунно-алюминиевые атмосферники с ресурсом за 350 тыс. км, идеально работающие на простом ГБО 4-го поколения.",

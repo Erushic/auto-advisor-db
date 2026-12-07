@@ -13,13 +13,21 @@
       "restyling_year": 2020,
       "restyling_note": "В 2020 году обновили бамперы, добавили беспроводную зарядку, расширили список ассистентов Honda Sensing, а на рынке США появилась гибридная версия 2.0 i-MMD.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rw/5.webp",
       "market_context": {
         "price_min_usd": 19000,
         "price_max_usd": 30000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Львиная доля машин на рынке — из США после ДТП. Особое внимание к состоянию лонжеронов, радиаторов интеркулера и калибровке радара Honda Sensing за передней эмблемой.",
-        "competitor_ids": ["toyota_rav4_xa50", "mazda_cx5_kf", "volkswagen_tiguan_mk2"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "mazda_cx5_kf",
+          "volkswagen_tiguan_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2020–2022 год, 2.0 Hybrid (e:HEV) либо атмосферный 2.4 i-VTEC 2018–2019 гг. — максимум ресурса без болячек раннего 1.5 Turbo.",
@@ -321,13 +329,21 @@
       "restyling_year": 2022,
       "restyling_note": "В 2022 году обновили оптику и бамперы, перенастроили подвеску (стала мягче), улучшили шумоизоляцию, добавили режимы Mi-Drive и убрали ранние детские болячки турбомотора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx5_kf/5.webp",
       "market_context": {
         "price_min_usd": 18500,
         "price_max_usd": 36000,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Много машин с американских аукционов в отличных комплектациях (Grand Touring, Signature). При ударе в переднюю часть дорого обходятся адаптивные LED-фары и радар за эмблемой.",
-        "competitor_ids": ["toyota_rav4_xa50", "honda_crv_rw", "volkswagen_tiguan_mk2"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "honda_crv_rw",
+          "volkswagen_tiguan_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 SkyActiv-G (194 л.с.) + классический 6-ступенчатый автомат + AWD — лучший баланс динамики, тишины и ресурса.",
@@ -703,13 +719,21 @@
       "restyling_year": 2020,
       "restyling_note": "В 2020 году (в США с 2021) обновили оптику (появились матричные IQ.Light), руль и блок климата стали сенсорными, а на дизелях 2.0 TDI Evo внедрили двойной впрыск AdBlue.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk2/5.webp",
       "market_context": {
         "price_min_usd": 18000,
         "price_max_usd": 35000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Американские Tiguan — это всегда удлинённый кузов Allspace с дефорсированным мотором 2.0 TSI (184 л.с.) и классическим 8-ступенчатым автоматом Aisin вместо DSG.",
-        "competitor_ids": ["skoda_kodiaq_ns7", "toyota_rav4_xa50", "mazda_cx5_kf"]
+        "competitor_ids": [
+          "skoda_kodiaq_ns7",
+          "toyota_rav4_xa50",
+          "mazda_cx5_kf"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Европейский 2.0 TDI (150 или 190 л.с.) с мокрой DSG DQ500/DQ381 и 4Motion — эталон по ресурсу и расходу, либо американский Allspace 2.0 TSI + 8AT для любителей классического автомата.",

@@ -13,13 +13,21 @@
       "restyling_year": 2020,
       "restyling_note": "В глубоком рестайлинге конца 2020 года (2021 MY) полностью переработали интерьер (убрали дешёвый пластик дорестайлинга, поставили изогнутый 11.4-дюймовый экран Pivi Pro и джойстик КПП вместо выдвижной шайбы), обновили оптику Double-J LED и заменили старый V6 с компрессором на новую рядную шестёрку P400 с мягким гибридом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_fpace_x761_rest/5.webp",
       "market_context": {
         "price_min_usd": 31500,
         "price_max_usd": 58000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Из США везут бензиновые версии P250 (2.0 Turbo, 250 л.с.) и мощные P400 (3.0 Turbo 6 цилиндров, 400 л.с.), а из Европы и от официалов — популярные дизели D200 (204 л.с.) и D300 (300 л.с.). Алюминиевые кузовные панели и оригинальная оптика Pixel LED стоят очень дорого — проверяй качество восстановления после ДТП.",
-        "competitor_ids": ["bmw_x3_g01", "porsche_macan_95b_rest", "alfa_romeo_stelvio_949"]
+        "competitor_ids": [
+          "bmw_x3_g01",
+          "porsche_macan_95b_rest",
+          "alfa_romeo_stelvio_949"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "P250 2.0 Turbo (250 л.с.) ZF 8AT AWD в рестайлинге 2021–2026 гг. — лёгкий алюминиевый кузов, эталонная управляемость в классе, неубиваемый 8-ступенчатый автомат ZF и отсутствие хронических проблем дизелей Ingenium с растяжением цепей и разжижением масла, либо рестайлинговый дизель D200 (204 л.с. MHEV) с прозрачной историей.",
@@ -317,13 +325,21 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге конца 2020 года (2021 MY) E-Pace перевели на модернизированную платформу PTA, обновили оптику Double-J LED, поставили новый 11.4-дюймовый экран Pivi Pro, обычный селектор КПП вместо рычага в стиле F-Type и добавили 48-вольтовый мягкий гибрид.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/1.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/2.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/3.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/4.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_epace_x540/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 36500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Из США везут мощные бензиновые версии P250 (2.0 Turbo, 249 л.с.) и P300 (300 л.с.) с полным приводом, а из Европы и от официалов — дизели D150, D180 и D200. Поперечная платформа JLR (родная с Range Rover Evoque) с 9-ступенчатым автоматом ZF.",
-        "competitor_ids": ["bmw_x1_f48_u11", "audi_q3_f3", "land_rover_evoque_l551_discovery_sport"]
+        "competitor_ids": [
+          "bmw_x1_f48_u11",
+          "audi_q3_f3",
+          "land_rover_evoque_l551_discovery_sport"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "P250 2.0 Turbo (249 л.с.) ZF 9AT AWD (особенно в рестайлинге 2021–2024 гг. или ухоженный экземпляр из США) — яркий дизайн «младшего F-Type», отличная управляемость, богатые комплектации и куда меньше проблем, чем у дизелей 2.0 Ingenium.",
@@ -546,13 +562,21 @@
       "restyling_year": 2023,
       "restyling_note": "Оба соплатформенных кроссовера на архитектуре PTA вышли в 2019 году (Evoque в новом 2-м поколении L551 с выдвижными ручками дверей в стиле Velar, а Discovery Sport — в глубоком рестайлинге с новым салоном и опциональным 3-м рядом сидений), а в 2023 году оба получили минималистичный салон с одним изогнутым 11.4-дюймовым экраном Pivi Pro.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/1.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/2.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/3.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/4.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_evoque_l551_discovery_sport/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 49000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Из США везут бензиновые версии P250 (2.0 Turbo, 249 л.с.) с полным приводом, а из Европы и от официалов — дизели D150, D180 и D200. Оригинальная LED-оптика, бамперы R-Dynamic и кузовные панели (алюминиевый капот и крыша, композитная пятая дверь) стоят очень дорого.",
-        "competitor_ids": ["bmw_x1_f48_u11", "audi_q3_f3", "jaguar_epace_x540"]
+        "competitor_ids": [
+          "bmw_x1_f48_u11",
+          "audi_q3_f3",
+          "jaguar_epace_x540"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "P250 2.0 Turbo (249 л.с.) ZF 9AT AWD (особенно в версии R-Dynamic SE / HSE) — роскошный интерьер уровня старшего Range Rover, лучшая проходимость в компактном классе (клиренс 212 мм, брод до 530–600 мм, система Terrain Response 2) и заметно меньше проблем по мотору, чем у дизелей 2.0 Ingenium.",

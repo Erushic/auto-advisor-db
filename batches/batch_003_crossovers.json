@@ -13,13 +13,22 @@
       "restyling_year": 2025,
       "restyling_note": "В 2025 модельном году обновили переднюю оптику (ушли от «бумерангов» в стиле EV9), поставили новый руль, доработали мультимедиа и заменили «сухой» робот 7DCT на 8AT на части турбоверсий.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_sportage_nq5/5.webp",
       "market_context": {
         "price_min_usd": 22000,
         "price_max_usd": 39000,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE", "KOREA"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": "Машины из США и Кореи — длиннобазные (+75 мм к базе европейской версии, заметно больше места сзади и багажник). При ударе в переднюю часть дорого обходятся сложные LED-фары и радар.",
-        "competitor_ids": ["hyundai_tucson_nx4", "toyota_rav4_xa50", "volkswagen_tiguan_mk2"]
+        "competitor_ids": [
+          "hyundai_tucson_nx4",
+          "toyota_rav4_xa50",
+          "volkswagen_tiguan_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 T-GDI Hybrid (230 л.с.) с классическим 6-ступенчатым автоматом либо длиннобазный 2.5 Smartstream 8AT из США.",
@@ -397,13 +406,20 @@
       "restyling_year": 2021,
       "restyling_note": "В 2021 году обновили решётку и фары (появились матричные LED), поставили двухспицевый руль, улучшили шумоизоляцию и перевели дизели на семейство EA288 Evo (150 и 200 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_ns7/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 38000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_tiguan_mk2", "hyundai_santa_fe_tm", "kia_sorento_mq4"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk2",
+          "hyundai_santa_fe_tm",
+          "kia_sorento_mq4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 TDI (150 или 190/200 л.с.) + «мокрая» DSG (DQ500 / DQ381) + 4x4 — идеальный семейный универсал повышенной проходимости с огромным багажником.",
@@ -705,13 +721,21 @@
       "restyling_year": 2017,
       "restyling_note": "В рестайлинге 2017 года (в США как Rogue 2017–2020) обновили оптику и бамперы, улучшили шумоизоляцию, добавили подогрев руля и комплекс ProPILOT, а также доработали прошивку вариатора Jatco.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_t32/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 23500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Один из самых массовых и доступных кроссоверов с аукционов США (под именем Rogue). Из-за низкой цены многие авто восстанавливают максимально дёшево — обязательно проверять геометрию, подушки и радиаторы охлаждения вариатора.",
-        "competitor_ids": ["toyota_rav4_xa40", "honda_crv_rw", "mazda_cx5_kf"]
+        "competitor_ids": [
+          "toyota_rav4_xa40",
+          "honda_crv_rw",
+          "mazda_cx5_kf"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2018–2020 год, 2.5 QR25DE (170 л.с.) с подтверждённой заменой масла в вариаторе каждые 40 тыс. км — просторный, мягкий, недорогой и отлично дружит с ГБО.",

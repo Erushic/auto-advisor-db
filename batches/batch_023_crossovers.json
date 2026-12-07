@@ -13,13 +13,21 @@
       "restyling_year": 2021,
       "restyling_note": "После первого рестайлинга 2017 года (обновлённая оптика, подвеска и переименование NX 200t в NX 300) в конце 2021 года вышло 2-е поколение AZ20 на платформе TNGA-K: убрали неудобный тачпад в пользу большого сенсорного экрана 9.8 или 14 дюймов, поставили электронные замки дверей e-Latch и полностью обновили линейку моторов (NX 350h, NX 350 Turbo, NX 450h+).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_nx_az10_az20/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 52000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (NX 300, NX 300h, NX 350, NX 350h, F Sport) и официальных дилерских экземпляров. Оригинальная тройная светодиодная оптика Triple-Beam LED, бамперы F Sport и радары безопасности стоят очень дорого — проверяй качество восстановления морды и калибровку дистроника.",
-        "competitor_ids": ["toyota_rav4_xa50", "toyota_venza_xu80", "bmw_x3_g01"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "toyota_venza_xu80",
+          "bmw_x3_g01"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "NX 350h (2.5 Hybrid, 243–244 л.с.) e-CVT AWD во 2-м поколении (2022–2026 гг.) либо NX 300 (2.0 Turbo, 238 л.с.) 6AT AWD рестайлинг 1-го поколения (2018–2021 гг.) — тихие, комфортные, ресурсные и максимально ликвидные.",
@@ -318,13 +326,21 @@
       "restyling_year": 2022,
       "restyling_note": "После глубокого рестайлинга 4-го поколения в 2019 году (сенсорный экран 12.3 дюйма, жёсткий кузов с лазерной сваркой и адаптивные фары BladeScan) в конце 2022 года вышло 5-е поколение ALA10 на платформе TNGA-K: убрали атмосферные V6 в пользу гибрида RX 350h (2.5 л), турбоверсии RX 350 (2.4 Turbo) и мощного RX 500h F Sport Performance.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_rx_al20_ala10/5.webp",
       "market_context": {
         "price_min_usd": 35000,
         "price_max_usd": 72000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (RX 350, RX 450h, RX 350h, F Sport; сборка Канада или Япония) и официальных дилерских экземпляров. Оригинальная оптика BladeScan / Triple-Beam LED и радары безопасности стоят огромных денег — проверяй качество восстановления после ДТП.",
-        "competitor_ids": ["toyota_highlander_xu70", "bmw_x5_g05", "volkswagen_touareg_cr"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "bmw_x5_g05",
+          "volkswagen_touareg_cr"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "RX 450h (3.5 V6 Hybrid, 313 л.с.) e-CVT AWD в рестайлинге 4-го поколения (2019–2022 гг.) — вечный атмосферный V6 и планетарная коробка с расходом 7.5–8.5 л в городе, либо новый RX 350h (2.5 Hybrid, 250 л.с.) 2023–2026 гг.",
@@ -627,13 +643,21 @@
       "restyling_year": 2019,
       "restyling_note": "Во втором рестайлинге (с конца 2019 года, 2020 MY) GX 460 получил фирменную решётку радиатора в виде веретена с 3D-рисунком, тройные светодиодные фары, новый руль, комплекс безопасности Lexus Safety System+, а с 2022 модельного года — долгожданный современный 10.3-дюймовый сенсорный экран мультимедиа с Apple CarPlay / Android Auto.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx460_j150_rest2/5.webp",
       "market_context": {
         "price_min_usd": 44000,
         "price_max_usd": 74000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "ARAB_GULF"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "ARAB_GULF"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (Base, Premium, Luxury, Black Line Special Edition; чистая японская сборка на заводе Тахара) и официальных дилерских экземпляров. По технике это люксовый брат Toyota Land Cruiser Prado 150, но с неубиваемым мотором V8 и гидравлической стабилизацией KDSS в базе на всех комплектациях.",
-        "competitor_ids": ["toyota_prado_150_rest2", "toyota_land_cruiser_200_rest2", "volkswagen_touareg_cr"]
+        "competitor_ids": [
+          "toyota_prado_150_rest2",
+          "toyota_land_cruiser_200_rest2",
+          "volkswagen_touareg_cr"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "4.6 V8 1UR-FE (296–305 л.с.) 6AT 4WD в комплектации Premium 2022–2023 гг. (с новым широким экраном мультимедиа и обычной пружинной подвеской спереди и сзади без задних пневмобаллонов) — абсолютный эталон надёжности с ресурсом за 500 тыс. км.",

@@ -13,13 +13,20 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 года обновили фары и задние фонари (появился Y-образный светодиодный рисунок), улучшили шумоизоляцию, поставили экран мультимедиа 8 дюймов с беспроводным CarPlay и новый селектор робота EDC.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_duster_hm/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 21500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["suzuki_vitara_ly", "renault_kadjar_ha_hl", "nissan_qashqai_j11_rest"]
+        "competitor_ids": [
+          "suzuki_vitara_ly",
+          "renault_kadjar_ha_hl",
+          "nissan_qashqai_j11_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 dCi (110 / 115 л.с.) 6MT 4WD — феноменальная проходимость, неубиваемая подвеска, расход 5–6 литров и максимальная ликвидность на вторичном рынке.",
@@ -318,13 +325,21 @@
       "restyling_year": 2019,
       "restyling_note": "В рестайлинге конца 2019 года обновили передний бампер и оптику (появились полностью светодиодные фары с динамическими поворотниками), добавили поддержку Apple CarPlay/Android Auto и улучшили шумоизоляцию колёсных арок.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax10/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 27500,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Американский C-HR шёл исключительно с атмосферником 2.0 (3ZR-FAE) и передним приводом (полного привода в США не было). В Европе и у официалов бестселлер — сверхэкономичный 1.8 Hybrid.",
-        "competitor_ids": ["mazda_cx30_dm", "hyundai_kona_os", "toyota_corolla_cross_xg10"]
+        "competitor_ids": [
+          "mazda_cx30_dm",
+          "hyundai_kona_os",
+          "toyota_corolla_cross_xg10"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.8 Hybrid (122 л.с.) e-CVT — неубиваемая техника от Prius 4-го поколения, расход 4.5–5.5 л в городе и почти нулевая потеря стоимости при перепродаже.",
@@ -622,13 +637,19 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) получил новый фирменный стиль Wildcat с узкими двухэтажными фарами, обновлённый логотип Buick, спортивную версию Sport Touring (ST), роскошную Avenir и единый изогнутый экран 11 дюймов.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/1.webp|https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/2.webp|https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/3.webp|https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/4.webp|https://erushic.github.io/auto-advisor-db/images/buick_encore_gx_mk1/5.webp",
       "market_context": {
         "price_min_usd": 15000,
         "price_max_usd": 25500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (сборка Южная Корея для рынка США — завод GM Korea). Полный технический близнец Chevrolet Trailblazer (нового поколения), но с лучшей шумоизоляцией и оснащением; кузовщина и фары заказываются из США.",
-        "competitor_ids": ["jeep_compass_mp", "mazda_cx30_dm", "hyundai_kona_os"]
+        "competitor_ids": [
+          "jeep_compass_mp",
+          "mazda_cx30_dm",
+          "hyundai_kona_os"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.3 Ecotec Turbo (155 л.с.) с классическим 9-ступенчатым автоматом GM 9T45 и подключаемым полным приводом AWD (в комплектациях Select, Essence или Avenir).",

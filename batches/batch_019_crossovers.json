@@ -13,13 +13,20 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY) обновили бамперы, решётку радиатора и светодиодную оптику (убрали фирменные янтарные «квадраты» ДХО), поставили изогнутую панель с двумя экранами по 12.3 дюйма, цифровой салонный экран-зеркало и внедорожные версии X-Line / X-Pro.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_telluride_on/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 45000,
-        "common_origins": ["USA_AUCTION", "KOREA"],
+        "common_origins": [
+          "USA_AUCTION",
+          "KOREA"
+        ],
         "us_auction_risk_note": "Модель создана специально для рынка Северной Америки (сборка США, завод в Джорджии), поэтому 99% машин на рынке — с аукционов США (LX, S, EX, SX, SX Prestige, X-Line, X-Pro). Оригинальная LED-оптика, бамперы и датчик дистроника дорогие — проверяй качество восстановления морды.",
-        "competitor_ids": ["hyundai_palisade_lx2", "toyota_highlander_xu70", "nissan_pathfinder_r53"]
+        "competitor_ids": [
+          "hyundai_palisade_lx2",
+          "toyota_highlander_xu70",
+          "nissan_pathfinder_r53"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.8 V6 GDI (295 л.с.) 8AT AWD 2023–2025 гг. (рестайлинг в комплектации EX или SX) — проверенный атмосферник V6, классический 8-ступенчатый гидроавтомат без вариатора и робота, огромный салон и высокая ликвидность.",
@@ -165,13 +172,20 @@
       "restyling_year": null,
       "restyling_note": "В 5-м поколении (2022 MY) Pathfinder кардинально преобразился: получил брутальный квадратный кузов в стиле первых поколений, полную шумоизоляцию и главное — Nissan наконец-то выбросил капризный вариатор Jatco, заменив его на классический 9-ступенчатый гидроавтомат ZF.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_pathfinder_r53/5.webp",
       "market_context": {
         "price_min_usd": 26500,
         "price_max_usd": 44000,
-        "common_origins": ["USA_AUCTION", "ARAB_GULF"],
+        "common_origins": [
+          "USA_AUCTION",
+          "ARAB_GULF"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (S, SV, SL, Rock Creek, Platinum; сборка США, завод в Теннесси). Внедорожная версия Rock Creek имеет увеличенный клиренс, форсированный до 295 л.с. мотор, 7-местный салон с капитанскими креслами и камеры кругового обзора с внедорожным режимом.",
-        "competitor_ids": ["toyota_highlander_xu70", "honda_pilot_yf6_rest", "kia_telluride_on"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "honda_pilot_yf6_rest",
+          "kia_telluride_on"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.5 V6 VQ35DD (284–295 л.с.) с классическим 9-ступенчатым автоматом ZF 9HP и полным приводом 4WD (в комплектациях SL, Rock Creek или Platinum) — легендарный неубиваемый V6 серии VQ без вариатора по цене заметно ниже Toyota Highlander.",
@@ -317,13 +331,19 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY) обновили решётку радиатора, фары и задние фонари, поставили вертикальный 11.6-дюймовый экран мультимедиа с беспроводным CarPlay/Android Auto и модернизировали широкоугольную камеру системы EyeSight.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_ascent_wm/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 38500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Модель выпускается исключительно в США (завод в Индиане) для североамериканского рынка (Base, Premium, Onyx Edition, Limited, Touring). При покупке машин 2019–2020 гг. выпуска критически важно проверить по VIN замену/перепрошивку вариатора по отзывной кампании WUM-99 (риск проскальзывания цепи и обрыва).",
-        "competitor_ids": ["toyota_highlander_xu70", "honda_pilot_yf6_rest", "mazda_cx9_tc"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "honda_pilot_yf6_rest",
+          "mazda_cx9_tc"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.4 Turbo FA24F (260 л.с.) High-Torque CVT AWD 2021–2026 гг. в комплектации Limited или Touring — тяговитый турбомотор без старого масложора Subaru, постоянный симметричный полный привод, клиренс 220 мм и доработанный вариатор.",

@@ -13,13 +13,21 @@
       "restyling_year": 2019,
       "restyling_note": "В рестайлинге 2019 года обновили бамперы и светодиодные ДХО («двойные стрелы»), поставили новый экран мультимедиа 10.25 дюйма, цифровую приборку, электронный ручник и подрулевые лепестки (регулируют рекуперацию в эко-режиме и переключают передачи в спорте).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_niro_de/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 24500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "KOREA"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": "Огромный выбор гибридов и подзаряжаемых PHEV с аукционов США (FE, LX, EX, Touring), а из Европы и Кореи массово везут электрические e-Niro 64 кВт·ч. Обязательно пробивай VIN на отзывную кампанию по гидравлическому актуатору сцепления (SC276).",
-        "competitor_ids": ["hyundai_kona_os", "toyota_chr_ax10", "toyota_corolla_cross_xg10"]
+        "competitor_ids": [
+          "hyundai_kona_os",
+          "toyota_chr_ax10",
+          "toyota_corolla_cross_xg10"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 GDI Hybrid (141 л.с.) 6DCT 2020–2022 гг. (рестайлинг) — реальный расход 4.5–5.5 л в городе, просторнее на заднем ряду, чем C-HR и Kona, и понятный 6-ступенчатый робот вместо вариатора.",
@@ -327,13 +335,21 @@
       "restyling_year": 2025,
       "restyling_note": "В рестайлинге 2025 года обновили передний бампер с безрамочной решёткой радиатора в стиле новых Toyota, улучшили шумоизоляцию моторного щита и добавили цифровую приборную панель 12.3 дюйма.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_corolla_cross_xg10/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 34500,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "В США продаются в основном версии 2.0 бензин (169 л.с.) и 2.0 Hybrid (196 л.с.) с полным приводом; у нас у официалов и в Европе главные версии — 2.0 Hybrid (197 л.с.) и 1.8 Hybrid (122–140 л.с.).",
-        "competitor_ids": ["toyota_chr_ax10", "toyota_rav4_xa50", "mazda_cx30_dm"]
+        "competitor_ids": [
+          "toyota_chr_ax10",
+          "toyota_rav4_xa50",
+          "mazda_cx30_dm"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 Hybrid (197 л.с.) e-CVT 5-го поколения (2023+ гг.) — идеальный баланс: на голову бодрее 1.8 Hybrid (разгон до 100 км/ч за 7.6 с), расходует 5 литров в городе и практичнее тесного C-HR.",
@@ -635,13 +651,20 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года полностью исправили главный недостаток дорестайлинга — заменили жёсткий пластик торпедо на мягкий с прострочкой, поставили матричные фары IQ.Light, цифровую приборку в базе и новый сенсорный блок климата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_troc_a11/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 30500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["seat_ateca_kh7", "mazda_cx30_dm", "toyota_chr_ax10"]
+        "competitor_ids": [
+          "seat_ateca_kh7",
+          "mazda_cx30_dm",
+          "toyota_chr_ax10"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Рестайлинг 2022+ года с 1.5 TSI (150 л.с.) для города либо 2.0 TDI (150 л.с.) + «мокрая» DSG DQ381 + 4Motion для трассы и дальних поездок.",

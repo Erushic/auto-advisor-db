@@ -13,13 +13,21 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 года (2022 MY в США) полностью переделали переднюю панель: появился современный планшет Uconnect 5 (10.1 дюйма), новый руль, улучшенная шумоизоляция и доработанная прошивка 9-ступенчатого автомата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 28000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Один из самых доступных полноприводных кроссоверов с аукционов США. Важно проверять работу двух аккумуляторов (основного и вспомогательного Start-Stop) и калибровку 9-ступенчатого автомата ZF.",
-        "competitor_ids": ["jeep_cherokee_kl", "nissan_xtrail_t32", "ford_kuga_mk3"]
+        "competitor_ids": [
+          "jeep_cherokee_kl",
+          "nissan_xtrail_t32",
+          "ford_kuga_mk3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Рестайлинг 2022+ года с 2.4 Tigershark 9AT 4x4 (в комплектациях Limited или Trailhawk) либо европейский 2.0 MultiJet II 9AT 4x4.",
@@ -317,13 +325,20 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге 2018 года (2019 MY в США) убрали спорную «двухэтажную» оптику в пользу классических LED-фар, облегчили кузов, добавили бодрый турбомотор 2.0 Hurricane и обновили прошивку 9-ступенчатого автомата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_kl/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Почти все Cherokee KL на рынке — с аукционов США (Latitude, Limited, Overland, Trailhawk). Кузовные детали (особенно на редкий Trailhawk с другими бамперами и крыльями) стоят дороже массовых японцев.",
-        "competitor_ids": ["toyota_rav4_xa50", "subaru_forester_sk", "jeep_compass_mp"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "subaru_forester_sk",
+          "jeep_compass_mp"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.2 Pentastar V6 (271 л.с.) 4x4 (особенно в версии Trailhawk с понижающей передачей и блокировкой заднего дифференциала) либо 2.0 Turbo (270 л.с.) 4x4 для максимальной динамики.",
@@ -617,13 +632,21 @@
       "restyling_year": 2017,
       "restyling_note": "В рестайлинге 2017 года обновили морду (решётка V-Motion и адаптивные LED-фары), поставили новый руль со скошенным низом, улучшили шумоизоляцию и перенастроили амортизаторы с электроусилителем руля.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j11_rest/5.webp",
       "market_context": {
         "price_min_usd": 14000,
         "price_max_usd": 22500,
-        "common_origins": ["OFFICIAL", "EUROPE", "USA_AUCTION"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "В США продавался как Nissan Rogue Sport исключительно с атмосферником 2.0 MR20DD (141 л.с.) и вариатором; в Европе и у официалов встречаются также дизели 1.5/1.6/1.7 dCi и турбобензин 1.3 DIG-T.",
-        "competitor_ids": ["nissan_xtrail_t32", "kia_sportage_nq5", "mazda_cx5_kf"]
+        "competitor_ids": [
+          "nissan_xtrail_t32",
+          "kia_sportage_nq5",
+          "mazda_cx5_kf"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Официальный или американский 2.0 MR20DD (141–144 л.с.) CVT с подтверждённой заменой масла в вариаторе каждые 40 тыс. км либо европейский 1.5 dCi (K9K) на механике/роботе.",

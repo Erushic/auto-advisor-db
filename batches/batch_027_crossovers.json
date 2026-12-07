@@ -13,13 +13,21 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге середины 2021 года (2022 MY) обновили передний бампер, решётку радиатора (скрыли радар за новой гладкой эмблемой), перевели мультимедиа на систему Google Android Automotive OS с цифровыми сервисами и добавили 48-вольтовый мягкий гибрид (индексы B4 / B5 / B6 вместо D4 / T5 / T6).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/1.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/2.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/3.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/4.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc60_spa/5.webp",
       "market_context": {
         "price_min_usd": 26500,
         "price_max_usd": 52000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Из США везут бензиновые версии T5, T6, B5 и гибриды T8 (Momentum, R-Design, Inscription, Plus, Ultimate), а из Европы и от официалов — популярнейшие дизели D4, D5 и B4. Оригинальная оптика «Молот Тора», пневмостойки и радар за эмблемой стоят очень дорого.",
-        "competitor_ids": ["bmw_x3_g01", "audi_q5_fy", "mercedes_glc_x253_x254"]
+        "competitor_ids": [
+          "bmw_x3_g01",
+          "audi_q5_fy",
+          "mercedes_glc_x253_x254"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "D4 / B4 2.0 Diesel (190 / 197 л.с.) с классическим японским 8-ступенчатым автоматом Aisin и полным приводом AWD на обычной пружинной подвеске — спокойный, безопасный, экономичный (6–7.5 л дизеля) и очень ресурсный кроссовер, либо американский T5 / B5 (2.0 Turbo, 250 л.с.) для города.",
@@ -322,13 +330,21 @@
       "restyling_year": 2024,
       "restyling_note": "После первого рестайлинга середины 2019 года (вогнутая решётка радиатора, 48-вольтовый мягкий гибрид на всех моторах и мультимедиа Google с 2022 MY) в конце 2024 года прошло второе крупное обновление: узкие фары «Молот Тора», диагональная решётка, улучшенная шумоизоляция и новый широкий 11.2-дюймовый экран.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc90_spa_rest/5.webp",
       "market_context": {
         "price_min_usd": 36000,
         "price_max_usd": 78000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (T5, T6, B5, B6, T8 Recharge — почти все из США в 7-местном исполнении) и пригнанных дизелей из Европы/от официалов (D5 / B5 Diesel). Оригинальная LED-оптика, пневмостойки и радар безопасности стоят очень дорого.",
-        "competitor_ids": ["bmw_x5_g05", "audi_q7_4m_rest", "volkswagen_touareg_cr"]
+        "competitor_ids": [
+          "bmw_x5_g05",
+          "audi_q7_4m_rest",
+          "volkswagen_touareg_cr"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "D5 / B5 2.0 Diesel (235 л.с.) с классическим 8-ступенчатым автоматом Aisin и полным приводом AWD на обычных пружинах — солидный, безопасный и экономичный 7-местный семейный лайнер (7.5–9 л дизеля), либо американский T5 / B5 (2.0 Turbo, 250 л.с.) как самый простой бензиновый вариант.",
@@ -552,13 +568,21 @@
       "restyling_year": 2021,
       "restyling_note": "После первого рестайлинга 2018 года (сплошная светодиодная полоса задних фонарей, 10.9-дюймовый экран PCM и переход на моторы V6 семейства EA839 без старых задиров) в середине 2021 года прошло второе обновление: сенсорная центральная консоль без россыпи кнопок, новый руль в стиле 911 и прибавка мощности (базовый Macan вырос до 265 л.с., S — до 380 л.с., GTS — до 440 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_95b_rest/5.webp",
       "market_context": {
         "price_min_usd": 36500,
         "price_max_usd": 76000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большой выбор машин с аукционов США (базовый Macan 2.0 Turbo, Macan T, Macan S, Macan GTS) и официальных/европейских экземпляров. Оригинальная оптика PDLS+, пневмоподвеска PASM, капот во всю ширину передних крыльев и датчики ассистентов стоят космических денег — проверяй качество ремонта по PIWIS.",
-        "competitor_ids": ["bmw_x3_g01", "audi_q5_fy", "jaguar_fpace_x761_rest"]
+        "competitor_ids": [
+          "bmw_x3_g01",
+          "audi_q5_fy",
+          "jaguar_fpace_x761_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Базовый Macan 2.0 Turbo (245 / 252 / 265 л.с.) PDK 7AT AWD (мотор EA888 Gen3/Gen4 с чугунным блоком и комбинированным впрыском — простой, надёжный, с лёгким передком и идеальной развесовкой) либо рестайлинговый Macan S / GTS (2.9 V6 Twin-Turbo EA839, 380 / 440 л.с.) с 2021 года.",

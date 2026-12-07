@@ -13,13 +13,21 @@
       "restyling_year": 2020,
       "restyling_note": "Во втором рестайлинге (с конца 2017 г.) полностью переработали переднюю часть, капот с выштамповкой для лучшего обзора и интерьер, а в 2020 году модернизировали дизель 2.8 D-4D (подняли мощность со 177 до 204 л.с. и тягу до 500 Н·м) и обновили мультимедиа.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_prado_150_rest2/5.webp",
       "market_context": {
         "price_min_usd": 33000,
         "price_max_usd": 56000,
-        "common_origins": ["OFFICIAL", "EUROPE", "ARAB_GULF"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE",
+          "ARAB_GULF"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_highlander_xu70", "volkswagen_touareg_cr", "jeep_grand_cherokee_wk2_rest"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "volkswagen_touareg_cr",
+          "jeep_grand_cherokee_wk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "4.0 V6 (249 / 282 л.с.) 6AT 4WD для максимального ресурса и беспроблемной работы на ГБО либо обновлённый 2.8 D-4D (204 л.с.) 6AT 2020–2023 гг. для трассы и экономии топлива.",
@@ -319,13 +327,20 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года обновили оптику (появились матричные фары IQ.Light HD с 38 400 микродиодами и светящаяся задняя эмблема VW), улучшили материалы отделки центральной консоли и обновили мультимедиа Innovision Cockpit.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_touareg_cr/5.webp",
       "market_context": {
         "price_min_usd": 36000,
         "price_max_usd": 65000,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_prado_150_rest2", "audi_q7_4m", "bmw_x5_g05"]
+        "competitor_ids": [
+          "toyota_prado_150_rest2",
+          "audi_q7_4m",
+          "bmw_x5_g05"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.0 V6 TDI (231 / 286 л.с.) + классический 8-ступенчатый автомат ZF 8HP + пневмоподвеска — построен на одной платформе MLB Evo с Audi Q7 и Porsche Cayenne, дарит великолепную плавность хода, тишину и расход 7–9.5 л дизеля.",
@@ -625,13 +640,21 @@
       "restyling_year": 2017,
       "restyling_note": "В первом рестайлинге (2014 MY) поставили классический 8-ступенчатый автомат ZF, во втором обновлении (2017 MY) убрали капризный нефиксируемый джойстик АКПП в пользу удобного классического селектора и модернизировали мотор 3.6 Pentastar.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wk2_rest/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 36000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (Laredo, Limited, Trailhawk, Overland, Summit, SRT) и официальных дилерских экземпляров. Покупать предпочтительнее экземпляры с 2016–2017 модельного года (с обычным селектором АКПП и обновлённым 3.6 Pentastar).",
-        "competitor_ids": ["toyota_prado_150_rest2", "volkswagen_touareg_cr", "toyota_highlander_xu70"]
+        "competitor_ids": [
+          "toyota_prado_150_rest2",
+          "volkswagen_touareg_cr",
+          "toyota_highlander_xu70"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.6 Pentastar V6 (286–295 л.с.) 8AT 4x4 на обычной пружинной подвеске (версии Limited или Laredo) 2017–2021 гг. — неубиваемый атмосферник под ГБО, эталонный 8-ступенчатый автомат ZF, мягкий ход и минимум дорогих поломок.",

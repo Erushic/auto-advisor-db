@@ -13,13 +13,21 @@
       "restyling_year": 2023,
       "restyling_note": "В 2023 году (2024 MY в США) увеличили экран мультимедиа до 10.25 дюйма (добавив сенсорный ввод в CarPlay/Android Auto на ходу), обновили ассистенты безопасности и ввели версии Carbon Turbo.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx30_dm/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (Select, Preferred, Carbon Edition, Premium, Turbo) — в Америке все CX-30 с 2022 года идут с полным приводом в базе и мотором 2.5. Кузовщина и фары дорогие, поэтому проверяй оригинальность оптики и калибровку радара.",
-        "competitor_ids": ["toyota_chr_ax10", "subaru_crosstrek_gt", "buick_encore_gx_mk1"]
+        "competitor_ids": [
+          "toyota_chr_ax10",
+          "subaru_crosstrek_gt",
+          "buick_encore_gx_mk1"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Skyactiv-G (186–191 л.с.) 6AT AWD из США или официальный 2.0 Skyactiv-G (150 л.с.) 6AT — неубиваемая связка атмосферника и классического автомата с отделкой салона почти премиального уровня.",
@@ -313,13 +321,20 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлинге конца 2018 года обновили решётку радиатора и задние LED-фонари, поставили мягкую верхнюю накладку передней панели, цветной экран в приборке, убрали атмосферник 1.6 в Европе в пользу турбомоторов Boosterjet и добавили пакет систем безопасности.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/1.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/2.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_ly/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 23500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["renault_duster_hm", "toyota_chr_ax10", "hyundai_kona_os"]
+        "competitor_ids": [
+          "renault_duster_hm",
+          "toyota_chr_ax10",
+          "hyundai_kona_os"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 M16A (117 л.с.) + японский 6-ступенчатый автомат Aisin + полный привод AllGrip (2015–2021 гг. у официалов) — феноменально надёжный, лёгкий и экономичный кроссовер под простое ГБО.",
@@ -539,13 +554,22 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге конца 2020 года обновили переднюю часть (убрали чёрную пластиковую вставку между фарами), удлинили кузов на 40 мм, поставили цифровую приборку 10.25 дюйма, перенастроили подвеску и доработали электрическую версию Kona Electric.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_os/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 25500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "KOREA", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин из США (2.0 MPI с 6AT или вариатором, либо 1.6 Turbo 7DCT) и из Европы/Кореи (сверхпопулярная электрическая Kona Electric 64 кВт·ч и экономичный 1.6 Hybrid). На авто из США проверяй оригинальность нижней двухэтажной оптики — фары в бампере страдают при любом мелком ударе.",
-        "competitor_ids": ["toyota_chr_ax10", "kia_niro_de", "mazda_cx30_dm"]
+        "competitor_ids": [
+          "toyota_chr_ax10",
+          "kia_niro_de",
+          "mazda_cx30_dm"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Kona Electric 64 кВт·ч (после замены тяговой батареи по отзывной кампании LG) для города/пригорода либо 2.0 MPI (149 л.с.) с классическим 6-ступенчатым автоматом (2018–2021 гг. из США) под установку ГБО.",

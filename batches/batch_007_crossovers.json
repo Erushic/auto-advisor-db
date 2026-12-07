@@ -13,13 +13,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_crv_rs/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 43000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Машины с аукционов США (LX, EX, Sport, EX-L, Sport-L, Sport Touring) очень популярны, но кузовщина, оригинальная оптика и радар за эмблемой стоят дорого, а недорогих аналогов пока мало.",
-        "competitor_ids": ["toyota_rav4_xa50", "toyota_venza_xu80", "hyundai_tucson_nx4"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "toyota_venza_xu80",
+          "hyundai_tucson_nx4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 e:HEV Hybrid (204 л.с.) AWD (в США — комплектации Sport-L и Sport Touring) — феноменальная плавность хода, отсутствие классической коробки передач, расход 5.5–6.5 л и отличная шумоизоляция.",
@@ -244,13 +252,21 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге 2022 года (2023 MY в США) обновили передний бампер с массивными пластиковыми накладками вокруг противотуманок, добавили широкоугольную монокамеру в комплекс EyeSight и беспроводной Apple CarPlay/Android Auto.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_outback_bt/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 37000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (Premium, Limited, Touring, Onyx Edition, Wilderness). Важно проверять работу комплекса EyeSight после замены лобового стекла и состояние вертикального 11.6-дюймового планшета мультимедиа.",
-        "competitor_ids": ["subaru_forester_sk", "toyota_venza_xu80", "skoda_kodiaq_ns7"]
+        "competitor_ids": [
+          "subaru_forester_sk",
+          "toyota_venza_xu80",
+          "skoda_kodiaq_ns7"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5i FB25D (182–188 л.с.) AWD 2022–2025 гг. (решена проблема термоклапана TCV) для спокойной и долговечной езды либо 2.4 Turbo XT / Wilderness (260 л.с.) для трассы и динамики.",
@@ -475,9 +491,16 @@
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 29000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_tiguan_mk2", "skoda_kodiaq_ns7", "peugeot_3008_p84"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk2",
+          "skoda_kodiaq_ns7",
+          "peugeot_3008_p84"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 TDI (150 или 190 л.с.) + «мокрая» DSG (DQ381 / DQ500) + полный привод 4Drive — фактически более лёгкий, драйверский и доступный по цене аналог VW Tiguan.",

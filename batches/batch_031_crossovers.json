@@ -13,13 +13,21 @@
       "restyling_year": 2025,
       "restyling_note": "В масштабном рестайлинге начала 2025 года (Juniper) кроссовер получил сплошные светодиодные полосы спереди и сзади в стиле Cybertruck, перенастроенную более мягкую подвеску с частотно-селективными амортизаторами, двойные акустические стёкла вкруг, 8-дюймовый экран для задних пассажиров, вентиляцию передних кресел и возврат левого подрулевого рычажка поворотников.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/1.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/2.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/3.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/4.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_y_juniper/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 49000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "CHINA_IMPORT"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (порт зарядки Tesla NACS), из Европы (порт CCS2, сборка Германия/Китай) и из Китая (порт GB/T). На авто из США после ДТП обязательно проверяй наличие сертификатов для работы Supercharger/приложения Tesla и отсутствие программного ограничения быстрой зарядки (BMS_a066 / пиропатрон ВВБ).",
-        "competitor_ids": ["byd_song_plus", "volkswagen_id4_crozz", "hyundai_ioniq5_ne"]
+        "competitor_ids": [
+          "byd_song_plus",
+          "volkswagen_id4_crozz",
+          "hyundai_ioniq5_ne"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Long Range Dual Motor AWD 78–82 кВт·ч (выпуска с конца 2021 года с тепловым насосом, процессором AMD Ryzen, двойными стёклами и матричными фарами — или рестайлинг Juniper 2025–2026 гг.) либо заднеприводный RWD 60–62.5 кВт·ч с вечной батареей LFP CATL для города.",
@@ -250,13 +258,22 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года (2025 MY) наконец-то добавили задний стеклоочиститель, увеличили ёмкость батарей (с 58 до 63 кВт·ч и с 77.4 до 84 кВт·ч), вернули физические кнопки подогрева/вентиляции сидений на центральную консоль и усилили шумоизоляцию задней оси.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq5_ne/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 44000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "KOREA", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Массово везут из Европы (порт CCS2), США (SE, SEL, Limited; порт Type 1 / CCS1, с 2025 MY — NACS) и Южной Кореи. На всех машинах на платформе E-GMP (2021–2024 гг.) критически важно проверить по VIN прохождение отзывной кампании по блоку ICCU (интегрированный блок управления зарядкой и 12В АКБ — при выходе из строя машина перестаёт заряжаться от сети 220В и сажает 12-вольтовый аккумулятор).",
-        "competitor_ids": ["tesla_model_y_juniper", "kia_ev6_cv", "volkswagen_id4_crozz"]
+        "competitor_ids": [
+          "tesla_model_y_juniper",
+          "kia_ev6_cv",
+          "volkswagen_id4_crozz"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Long Range 77.4 / 84 кВт·ч AWD (305–325 л.с.) или RWD (218–229 л.с.) в комплектации Limited / Top с тепловым насосом и подтверждённой заменой/перепрошивкой блока ICCU — сверхбыстрая 800-вольтовая зарядка, огромный салон с колёсной базой 3 метра, мягкая подвеска и функция питания дома V2L.",
@@ -486,13 +503,20 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении 2024 года (2024–2026 MY) появилась более мощная модификация Hybrid 130 (130 л.с. вместо 116 л.с.), улучшили шумоизоляцию (более толстое лобовое и боковые стёкла, дополнительные вибродемпферы на моторе), поставили цифровую приборку до 12.3 дюйма и мультимедиа 10.5 дюйма с беспроводным CarPlay.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_yaris_cross_xp210/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_corolla_cross_xg10", "hyundai_kona_os_sx2", "renault_captur_mk2"]
+        "competitor_ids": [
+          "toyota_corolla_cross_xg10",
+          "hyundai_kona_os_sx2",
+          "renault_captur_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 Hybrid 130 (130 л.с., с 2024 г.) или 1.5 Hybrid (116 л.с., 2020–2023 гг.) e-CVT — абсолютный чемпион экономичности в городе (3.8–4.8 л бензина!) с вечной планетарной трансмиссией e-CVT и минимальным падением цены на вторичном рынке.",

@@ -1,7 +1,7 @@
 {
-  "manifest_version": 3,
+  "manifest_version": 4,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-08T10:16:14Z",
+  "generated_at": "2026-12-08T10:17:46Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8146,30 +8146,6 @@
         "attribution_required": false,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "porsche_cayenne_electric_ppe/4.webp",
-        "sha256": "e10aa6558effdc80e05071e6c5d8fe8f439bc51a7249a2d24e0ddbf80b4f4da0",
-        "size_bytes": 96856,
-        "author": "Trop86",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Electric_165718503.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_cayenne_electric_ppe/5.webp",
-        "sha256": "31f03f57597043fcb00e325e5630b2b7190c9da36d4c953c4458ec35b6c736cf",
-        "size_bytes": 95942,
-        "author": "Alexander Migl",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Cayenne_Coup%C3%A9_Electric_Turbo_IMG_7070.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
     "jeep_cherokee_km_2026": [
@@ -12551,18 +12527,6 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Kodiaq_1.4_TSi_Ambiente_2023_(53538227695).jpg",
         "attribution_required": true,
         "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "skoda_kodiaq_gen2/5.webp",
-        "sha256": "94245ea8817b75a44127d7458ebaaa010d6727d1ac6bf76e51113a1ad780cb61",
-        "size_bytes": 105282,
-        "author": "Renée Kools",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:White_%C5%A0koda_Kodiaq_front_view.jpg",
-        "attribution_required": true,
-        "share_alike": false,
         "modified": true
       }
     ],

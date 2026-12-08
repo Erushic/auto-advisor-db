@@ -1,7 +1,7 @@
 {
-  "version": 81,
-  "db_version": 81,
-  "images_manifest_version": 3,
+  "version": 82,
+  "db_version": 82,
+  "images_manifest_version": 4,
   "images_manifest_url": "https://erushic.github.io/auto-advisor-db/images_manifest.json",
   "updated_at": "2026-12-08"
 }

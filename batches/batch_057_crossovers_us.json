@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении 2024–2025 гг. Ford сделал большой 12-дюймовый экран SYNC 4 стандартным для всех комплектаций (убрав маленький 8-дюймовый), вернул в гамму базовую версию Free Wheeling / Base и доработал жёсткую съёмную крышу MIC (Molded-In-Color), устранив проблему расслоения и трещин пластиковых панелей первых выпусков.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_bronco_u725/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_bronco_u725/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_bronco_u725/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_bronco_u725/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_bronco_u725/5.webp",
       "market_context": {
         "price_min_usd": 31500,
         "price_max_usd": 68000,
-        "common_origins": ["USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Big Bend, Black Diamond, Outer Banks, Badlands, Wildtrak, Heritage, Raptor; сборка США, завод в Уэйне, Мичиган). В отличие от мостового Jeep Wrangler, здесь спереди стоит независимая двухрычажная подвеска HOSS (High-Performance Off-Road Stability Suspension) и рулевая рейка — на асфальте и грунтовках Bronco рулится на две головы точнее и комфортнее Wrangler!",
-        "competitor_ids": ["jeep_wrangler_jl", "toyota_4runner_n280_n300", "land_rover_defender_l663"]
+        "competitor_ids": [
+          "jeep_wrangler_jl",
+          "toyota_4runner_n280_n300",
+          "land_rover_defender_l663"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.7 V6 EcoBoost (330 л.с.) + 10AT 4WD (или проверенный 2.3 EcoBoost 300 л.с.) в комплектации Badlands или Wildtrak с пакетом Sasquatch (35-дюймовые колёса, стойки Bilstein / Fox, блокировки переднего и заднего дифференциалов Dana и размыкаемый передний стабилизатор) — харизматичный рамный вездеход со съёмными крышей и дверьми.",
@@ -313,13 +320,19 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге конца 2022 года (2023 MY) Blazer получил обновлённую переднюю оптику с узкими светодиодными ДХО, новую решётку радиатора и увеличенный 10.2-дюймовый сенсорный экран мультимедиа в базе для всех комплектаций (параллельно в 2024 году вышел полностью электрический Blazer EV на платформе Ultium).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_suv/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_suv/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_suv/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_suv/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_blazer_suv/5.webp",
       "market_context": {
         "price_min_usd": 18500,
         "price_max_usd": 36000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (LT, True North, RS, Premier; сборка Мексика, завод в Рамос-Ариспе). Построен на глобальной кроссоверной платформе GM C1XX (совместной с Cadillac XT5 и GMC Acadia) с фирменным интерьером в стиле спорткара Camaro (круглые дефлекторы обдува с регулировкой температуры вращением ободка!).",
-        "competitor_ids": ["ford_edge_cd539_rest", "jeep_grand_cherokee_wk2_wl", "honda_passport_yf"]
+        "competitor_ids": [
+          "ford_edge_cd539_rest",
+          "jeep_grand_cherokee_wk2_wl",
+          "honda_passport_yf"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.6 V6 LGX (308 л.с.) + 9-ступенчатый гидроавтомат GM 9T65 + двухмуфтовый полный привод Twin-Clutch AWD в комплектации RS (особенно в рестайлинге 2023–2026 гг. с 10.2-дюймовым экраном, вентиляцией сидений и музыкой Bose) — ресурсный атмосферник V6, динамика 6.5 с до 100 км/ч и умный задний дифференциал с двумя муфтами (как на Ford Focus RS / Range Rover Evoque!).",
@@ -539,13 +552,19 @@
       "restyling_year": 2025,
       "restyling_note": "В рестайлинге середины 2024 года (2025 MY) Aviator получил более крупную решётку радиатора, узкие светодиодные фары, новый 13.2-дюймовый сенсорный экран на базе Google / Lincoln Digital Experience (вместо старого 10.1-дюймового SYNC 3), цифровую приборку 12.4 дюйма и трассовый автопилот BlueCruise в базе.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lincoln_aviator_u611/1.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_aviator_u611/2.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_aviator_u611/3.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_aviator_u611/4.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_aviator_u611/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 56000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Standard, Premiere, Reserve, Black Label, Grand Touring; сборка США, завод в Чикаго, Иллинойс). Построен на продольной заднеприводной платформе Ford CD6 (совместной с Ford Explorer VI), но отличается пневмоподвеской Air Glide, роскошным тихим салоном с двойными стёклами и аудиосистемой Revel Ultima 3D на 28 динамиков при очень выгодной цене на вторичке США!",
-        "competitor_ids": ["ford_explorer_u625", "cadillac_xt6", "genesis_gv80_jx1"]
+        "competitor_ids": [
+          "ford_explorer_u625",
+          "cadillac_xt6",
+          "genesis_gv80_jx1"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.0 V6 Twin-Turbo (400 л.с.) + классический 10-ступенчатый гидроавтомат 10R60 + полный привод AWD в комплектации Reserve или Black Label (с адаптивной пневмоподвеской Air Glide, креслами Perfect Position на 30 регулировок с массажем и камерой сканирования ям Road Preview) — ураганная динамика 5.5 с до 100 км/ч, роскошный интерьер и цена на $8000–12000 ниже сопоставимого BMW X5 / Mercedes GLE.",

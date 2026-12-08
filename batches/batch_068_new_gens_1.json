@@ -13,13 +13,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa60/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa60/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa60/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa60/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_rav4_xa60/5.webp",
       "market_context": {
         "price_min_usd": 31000,
         "price_max_usd": 52000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "В новом поколении XA60 (2025–2026 MY) на ключевых рынках (США и Европа) модель перешла на гибридные установки HEV и PHEV 5-го поколения (с увеличенной мощностью до 226–236 л.с. на HEV и до 324 л.с. на PHEV), сохранив планетарную трансмиссию e-CVT и версии Woodland / GR Sport. При покупке после аукциона США важно проверять геометрию передней оптики, радара Safety Sense и целостность элементов гибридной системы.",
-        "competitor_ids": ["volkswagen_tiguan_mk3", "skoda_kodiaq_gen2", "honda_crv"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk3",
+          "skoda_kodiaq_gen2",
+          "honda_crv"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Hybrid HEV (226 л.с. FWD или 236 л.с. AWD) + планетарная трансмиссия e-CVT в комплектациях XLE Premium, XSE или Limited — сочетание высокой экономичности, плавности планетарной передачи, проверенной архитектуры и высокой ликвидности.",
@@ -245,13 +253,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_prado_j250/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_prado_j250/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_prado_j250/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_prado_j250/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_prado_j250/5.webp",
       "market_context": {
         "price_min_usd": 48000,
         "price_max_usd": 82000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "На аукционах США модель продаётся как Toyota Land Cruiser (250) с гибридной установкой 2.4 i-FORCE MAX (326 л.с., 630 Н·м) + 8AT, а на официальном/европейском рынке — как Land Cruiser Prado с турбодизелем 2.8 D-4D (204 л.с., 500 Н·м) + 8AT (в ряде регионов также встречаются бензиновые 2.4T / 2.7). При покупке после ДТП важно проверять геометрию рамы, мостов и дорогой оптики.",
-        "competitor_ids": ["lexus_gx_550_j250", "nissan_armada_patrol_y62_y63", "jeep_wagoneer_grand_wagoneer_ws"]
+        "competitor_ids": [
+          "lexus_gx_550_j250",
+          "nissan_armada_patrol_y62_y63",
+          "jeep_wagoneer_grand_wagoneer_ws"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Официальный/европейский 2.8 D-4D (204 л.с., 500 Н·м) + 8AT 4WD для дальних поездок и высокой ликвидности либо американский 2.4 i-FORCE MAX (326 л.с., 630 Н·м) + 8AT 4WD (в версиях 1958 / Land Cruiser) для высокой тяги и динамики.",
@@ -477,13 +493,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax20/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax20/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax20/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax20/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_chr_ax20/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 38500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_yaris_cross_xp210", "nissan_qashqai_j12", "peugeot_3008_2008_p84_p64"]
+        "competitor_ids": [
+          "toyota_yaris_cross_xp210",
+          "nissan_qashqai_j12",
+          "peugeot_3008_2008_p84_p64"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.8 Hybrid (140 л.с.) или 2.0 Hybrid (198 л.с. FWD или AWD-i) + планетарная трансмиссия e-CVT — низкий расход топлива в городе, плавность работы, отсутствие ремня вариатора и сцеплений и высокая ликвидность.",
@@ -631,13 +654,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk3/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk3/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk3/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk3/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tiguan_mk3/5.webp",
       "market_context": {
         "price_min_usd": 26500,
         "price_max_usd": 46000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "В Европе и на официальном рынке Tiguan III построен на платформе MQB evo с моторами 1.5 eTSI (MHEV), 2.0 TDI и плагин-гибридами eHybrid, а на рынке США представлен версией с мотором 2.0 Turbo (около 201 л.с.). При покупке после ДТП важно проверять матричную оптику IQ.Light HD, радары ассистентов и дисплеи.",
-        "competitor_ids": ["skoda_kodiaq_gen2", "toyota_rav4_xa60", "audi_q5_gu"]
+        "competitor_ids": [
+          "skoda_kodiaq_gen2",
+          "toyota_rav4_xa60",
+          "audi_q5_gu"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 TDI (150 или 193 л.с.) + «мокрый» 7-ступенчатый робот DSG DQ381 (для дальних поездок и трассы) либо 1.5 eTSI (150 л.с.) + 7DSG DQ200 для города и пригорода — просторный салон, современная эргономика и высокая ликвидность.",

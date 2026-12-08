@@ -13,13 +13,20 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге конца 2020 года 5008 получил безрамочную решётку радиатора, вертикальные светодиодные «клыки» ДХО, увеличенный 10-дюймовый экран мультимедиа и обновлённую гамму моторов в связке с 8-ступенчатым японским автоматом Aisin.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/peugeot_5008_p87/1.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_5008_p87/2.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_5008_p87/3.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_5008_p87/4.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_5008_p87/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 31500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["skoda_kodiaq_ns7", "volkswagen_tiguan_mk2_rest", "renault_koleos_hzg"]
+        "competitor_ids": [
+          "skoda_kodiaq_ns7",
+          "volkswagen_tiguan_mk2_rest",
+          "renault_koleos_hzg"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 BlueHDi DW10FC (150 или 180 л.с.) с классическим японским 8-ступенчатым гидроавтоматом Aisin EAT8 (в комплектации Allure или GT) — один из самых надёжных дизелей в Европе с ресурсом за 350 тыс. км, ураганной тягой 400 Н·м и расходом 6–7.5 л.",
@@ -321,13 +328,19 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге конца 2024 года (2025 MY) Bronco Sport получил стальные силовые бамперы с модульными креплениями, большой 13.2-дюймовый экран SYNC 4 в базе, цифровую приборку 12.3 дюйма, пакет Sasquatch для внедорожных версий и доработанный мотор 1.5 EcoBoost MPC с цепным приводом маслонасоса.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_bronco_sport_cx430/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_bronco_sport_cx430/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_bronco_sport_cx430/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_bronco_sport_cx430/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_bronco_sport_cx430/5.webp",
       "market_context": {
         "price_min_usd": 18500,
         "price_max_usd": 31500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Base, Big Bend, Heritage, Outer Banks, Badlands, Free Wheeling; сборка Мексика, завод в Эрмосильо). По технике унифицирован с Ford Escape 4-го поколения, но имеет квадратный кузов со ступенчатой крышей, полный привод AWD в базе на всех версиях и продвинутую внедорожную трансмиссию Twin-Clutch на версии Badlands.",
-        "competitor_ids": ["jeep_compass_mp_rest", "subaru_crosstrek_gt_gu", "ford_escape_mk4"]
+        "competitor_ids": [
+          "jeep_compass_mp_rest",
+          "subaru_crosstrek_gt_gu",
+          "ford_escape_mk4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Badlands 2.0 EcoBoost (250 л.с.) + классический 8-ступенчатый автомат 8F35 + полный привод Twin-Clutch с имитацией блокировки заднего дифференциала и клиренсом 224 мм — харизматичный, быстрый (6.5 с до 100 км/ч) и реально проходимый компактный внедорожный кроссовер.",
@@ -547,13 +560,21 @@
       "restyling_year": 2021,
       "restyling_note": "В глубоком рестайлинге середины 2021 года (2022 MY) Compass получил полностью новый интерьер с парящим 10.1-дюймовым экраном Uconnect 5 и цифровой приборкой, а с 2023 модельного года в США убрали слабый атмосферник 2.4 и задумчивый 9-ступенчатый автомат в пользу мощного 200-сильного турбомотора 2.0 Hurricane и классического 8-ступенчатого автомата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_compass_mp_rest/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "90% машин на рынке — с аукционов США (Sport, Latitude, Latitude Lux, Limited, Trailhawk; сборка Мексика) и пригнанные из Европы плагин-гибриды 4xe / бензиновые 1.3 Turbo. На американских версиях с 2023 модельного года (2.0 Turbo + 8AT AWD) техника стала на голову надёжнее и быстрее ранних выпусков.",
-        "competitor_ids": ["jeep_cherokee_kl_rest", "subaru_crosstrek_gt_gu", "ford_bronco_sport_cx430"]
+        "competitor_ids": [
+          "jeep_cherokee_kl_rest",
+          "subaru_crosstrek_gt_gu",
+          "ford_bronco_sport_cx430"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Американский 2.0 Turbo Hurricane (200 л.с.) + классический 8-ступенчатый гидроавтомат + полный привод AWD (2023–2026 гг. в комплектации Latitude Lux, Limited или Trailhawk) — тяговитый цепной мотор, плавный 8AT вместо проблемного ZF 9HP и отличный клиренс.",

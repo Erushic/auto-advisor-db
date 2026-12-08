@@ -13,13 +13,20 @@
       "restyling_year": 2025,
       "restyling_note": "После важного технического обновления конца 2023 года (версии 85 и 85x получили новый тяговитый задний электромотор APP550 на 286 л.с. и предпрогрев батареи перед быстрой зарядкой) в начале 2025 года Enyaq прошёл рестайлинг в стиле Modern Solid с узкой диодной оптикой Tech-Deck Face и улучшенной аэродинамикой.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_enyaq_iv_5a/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_enyaq_iv_5a/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_enyaq_iv_5a/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_enyaq_iv_5a/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_enyaq_iv_5a/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 42000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_id4_crozz", "audi_q4_etron_f4", "tesla_model_y_juniper"]
+        "competitor_ids": [
+          "volkswagen_id4_crozz",
+          "audi_q4_etron_f4",
+          "tesla_model_y_juniper"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Enyaq 80 / 85 RWD (204 / 286 л.с.) или полноприводный 80x / 85x AWD с большой батареей 77 кВт·ч (82 кВт·ч полной ёмкости) и тепловым насосом (особенно в комплектации Loft, Lodge, Suite или Sportline) — образцовая европейская эргономика с физическими кнопками, огромный салон/багажник и мягкая подвеска.",
@@ -249,13 +256,21 @@
       "restyling_year": 2022,
       "restyling_note": "В рестайлинге конца 2022 года (2023 MY) кроссовер переименовали в Audi Q8 e-tron, установили новую решётку радиатора с подсветкой, доработали рулевое управление и главное — увеличили ёмкость батареи на версии 55 quattro со 95 до огромных 114 кВт·ч (реальный запас хода вырос на 100+ км!).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_etron_q8_etron_ge/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_etron_q8_etron_ge/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_etron_q8_etron_ge/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_etron_q8_etron_ge/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_etron_q8_etron_ge/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 56000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин из Европы (порт CCS2, два лючка зарядки по бокам крыльев!) и с аукционов США (Premium, Premium Plus, Prestige; порт CCS1; сборка Брюссель, Бельгия). Построен на модифицированной платформе MLB Evo (от Audi Q7/Q8) с пневмоподвеской в базе на всех версиях — по комфорту и шумоизоляции это настоящий люксовый Audi, но с критической заводской болячкой протечки антифриза в электромоторы!",
-        "competitor_ids": ["bmw_ix_i20", "mercedes_eqe_suv_x294", "tesla_model_y_juniper"]
+        "competitor_ids": [
+          "bmw_ix_i20",
+          "mercedes_eqe_suv_x294",
+          "tesla_model_y_juniper"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Q8 e-tron 55 quattro 114 кВт·ч (408 л.с., 2023–2025 гг.) или дорестайлинговый e-tron 55 quattro 95 кВт·ч (2019–2022 гг.) в комплектации Prestige / S-Line с обязательной проверкой картриджей сбора охлаждающей жидкости электромоторов — потрясающая тишина, пневмоподвеска в базе и цена на вторичке вдвое ниже новой машины.",
@@ -485,13 +500,22 @@
       "restyling_year": 2023,
       "restyling_note": "В крупном техническом обновлении конца 2023 года (2024 MY) Q4 e-tron получил новый высокоэффективный задний электромотор APP550 (версия Q4 45 выросла до 286 л.с. вместо 204 л.с., а полноприводный Q4 55 — до 340 л.с.), перенастроенную подвеску, предпрогрев батареи перед быстрой зарядкой и увеличение мощности зарядки DC до 175 кВт.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q4_etron_f4/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q4_etron_f4/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q4_etron_f4/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q4_etron_f4/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q4_etron_f4/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 45500,
-        "common_origins": ["EUROPE", "USA_AUCTION", "CHINA_IMPORT", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "CHINA_IMPORT",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большой выбор машин из Европы (CCS2), США (Premium, Premium Plus, Prestige; CCS1) и Китая (FAW-Volkswagen; порт GB/T). Построен на модульной платформе MEB (соплатформенник VW ID.4 и Skoda Enyaq), но с фирменным драйверским интерьером Audi, физическими кнопками климата, проекцией с дополненной реальностью и музыкой Sonos.",
-        "competitor_ids": ["skoda_enyaq_iv_5a", "volkswagen_id4_crozz", "tesla_model_y_juniper"]
+        "competitor_ids": [
+          "skoda_enyaq_iv_5a",
+          "volkswagen_id4_crozz",
+          "tesla_model_y_juniper"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Q4 40 / 45 e-tron RWD (204 / 286 л.с.) или полноприводный Q4 50 / 55 quattro (299 / 340 л.с.) с большой батареей 77 кВт·ч (82 кВт·ч полной) и тепловым насосом (особенно версии с конца 2023 года с новым мотором APP550 на 286 л.с.) — престижный дизайн, нормальная приборка перед водителем, физические кнопки климата и высокая ликвидность.",

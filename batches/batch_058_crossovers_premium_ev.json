@@ -13,13 +13,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_gx_550_j250/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx_550_j250/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx_550_j250/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx_550_j250/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_gx_550_j250/5.webp",
       "market_context": {
         "price_min_usd": 68000,
         "price_max_usd": 98000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "90% машин на рынке — с аукционов США (Premium, Premium+, Luxury, Luxury+, Overtrail, Overtrail+; сборка исключительно Япония, завод в Тахаре!). Построен на новейшей рамной платформе GA-F (совместной с Land Cruiser 250 / LX 600), но в отличие от 4-цилиндрового Land Cruiser 250 получил мощный 3.4 V6 Twin-Turbo (354 л.с.) и 10-ступенчатый автомат. На самых ранних экземплярах выпуска конца 2023 – начала 2024 гг. рекомендуется проверять VIN по отзывной кампании Toyota/Lexus на замену двигателя V35A-FTS (стружка в блоке).",
-        "competitor_ids": ["toyota_land_cruiser_250_prado", "land_rover_defender_l663", "lexus_lx_j200_j310"]
+        "competitor_ids": [
+          "toyota_land_cruiser_250_prado",
+          "land_rover_defender_l663",
+          "lexus_lx_j200_j310"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GX 550 Overtrail / Overtrail+ 3.4 V6 Twin-Turbo (354 л.с.) + Aisin 10AT 4WD (выпуска с весны 2024–2026 гг.) с электронной системой отключения стабилизаторов E-KDSS, блокировкой заднего дифференциала, 33-дюймовыми шинами Toyo Open Country и адаптивными амортизаторами AVS — самый харизматичный и проходимый рамный Lexus с феноменальной ликвидностью.",
@@ -243,13 +251,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/1.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/2.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/3.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/4.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/5.webp",
       "market_context": {
         "price_min_usd": 62000,
         "price_max_usd": 108000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Новейшее 2-е поколение Macan, перешедшее на 800-вольтовую электрическую платформу PPE (совместную с Audi Q6 e-tron и Cayenne Electric; сборка Лейпциг, Германия). При покупке импортных экземпляров критически важно проверять отвязку аккаунта Porsche ID, работу обоих зарядных лючков по бокам кузова, отсутствие вмятин на нижней защите батареи и целостность дорогих матричных фар (основные фары расположены в бампере!).",
-        "competitor_ids": ["audi_q6_etron", "bmw_ix3_neue_klasse_na5_2026", "tesla_model_y_juniper"]
+        "competitor_ids": [
+          "audi_q6_etron",
+          "bmw_ix3_neue_klasse_na5_2026",
+          "tesla_model_y_juniper"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Macan 4 Electric (408 л.с.) или Macan 4S Electric (516 л.с.) 100 кВт·ч 800V AWD с адаптивной пневмоподвеской PASM, подруливающей задней осью и пакетом Sport Chrono — эталонная среди всех электрических кроссоверов управляемость Porsche, сверхбыстрая зарядка за 21 минуту и реальный запас хода 480–540 км летом.",
@@ -478,13 +494,20 @@
       "restyling_year": 2021,
       "restyling_note": "В масштабном обновлении середины 2021 года (проект Palladium) Model X получила совершенно новый минималистичный салон с горизонтальным 17-дюймовым поворотным экраном, экраном для задних пассажиров, рулём-штурвалом Yoke (позже вернули круглый руль как опцию), эффективный тепловой насос Octovalve, новые моторы с карбоновой обмоткой ротора и 3-моторную версию Plaid на 1020 л.с.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/tesla_model_x_palladium/1.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_x_palladium/2.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_x_palladium/3.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_x_palladium/4.webp|https://erushic.github.io/auto-advisor-db/images/tesla_model_x_palladium/5.webp",
       "market_context": {
         "price_min_usd": 45000,
         "price_max_usd": 88000,
-        "common_origins": ["USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Long Range / All-Wheel Drive, Plaid; порт NACS; сборка Фримонт, Калифорния) и из Европы (порт CCS2). Критически важные моменты при покупке после аукциона США: целостность сертификатов быстрой зарядки Supercharger / CCS2 (после тяжёлого ДТП с пометкой Salvage Tesla блокирует скоростную зарядку DC до прохождения дорогой инспекции HV!), точная геометрия подъёмных задних дверей «Крылья сокола» (Falcon Wing) и состояние передних полуосей.",
-        "competitor_ids": ["rivian_r1s_r2", "kia_ev3_ev9", "bmw_ix_i20"]
+        "competitor_ids": [
+          "rivian_r1s_r2",
+          "kia_ev3_ev9",
+          "bmw_ix_i20"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Model X Long Range / All-Wheel Drive 100 кВт·ч (670 л.с., 2022–2026 гг. с процессором AMD Ryzen, матричными фарами и круглым рулём) в 6-местной конфигурации — огромный запас хода (480–540 км летом), разгон 3.9 с до 100 км/ч, тепловой насос Octovalve и феноменальная практичность семейного флагмана.",
@@ -714,13 +737,21 @@
       "restyling_year": 2025,
       "restyling_note": "В 2025–2026 модельном году линейку пополнила заряженная полноприводная версия Lyriq-V (615 л.с., 3.3 с до 100 км/ч!), улучшили программное обеспечение мультимедиа с 33-дюймовым изогнутым 9K-экраном и добавили переход на стандартный порт NACS в США.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/cadillac_lyriq_ultium/1.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_lyriq_ultium/2.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_lyriq_ultium/3.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_lyriq_ultium/4.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_lyriq_ultium/5.webp",
       "market_context": {
         "price_min_usd": 33500,
         "price_max_usd": 58000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Tech, Luxury, Sport, Lyriq-V; сборка США, завод в Спринг-Хилле, Теннесси). За счёт падения цен на американские EV на аукционах США 1–2-летний Lyriq с гигантской батареей 102 кВт·ч, 33-дюймовым OLED-экраном и аудиосистемой AKG Studio на 19 динамиков (с динамиками в подголовниках!) можно купить по цене обычного бензинового кроссовера!",
-        "competitor_ids": ["bmw_ix_i20", "audi_etron_q8_etron_ge", "genesis_gv70_jk1"]
+        "competitor_ids": [
+          "bmw_ix_i20",
+          "audi_etron_q8_etron_ge",
+          "genesis_gv70_jk1"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Lyriq AWD 102 кВт·ч (500 / 515 л.с.) или RWD (340 / 365 л.с.) выпуска 2024–2026 гг. в комплектации Luxury 2 / Luxury 3 или Sport 2 / Sport 3 (с вентиляцией/массажем кресел, двойными стёклами, камерами 360° и музыкой AKG) — тихий, мягкий, роскошный американский круизер с запасом хода 460–520 км летом.",

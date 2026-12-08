@@ -13,13 +13,20 @@
       "restyling_year": 2025,
       "restyling_note": "В обновлении 2025 модельного года линейка получила новый рядный 6-цилиндровый турбомотор 2.0/3.0 Hurricane (в зависимости от рынка/исполнения) и модернизированную мультимедиа Uconnect 5, сохранив проверенный атмосферный 3.6 Pentastar V6, 5.7 Hemi V8 (на ранних годах) и плагин-гибрид 4xe.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wl/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wl/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wl/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wl/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_wl/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 52000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Основной массив на рынке — с аукционов США (Laredo, Altitude, Limited, Overland, Summit, Trailhawk; стандартный 5-местный кузов или 3-рядный L; сборка США, Детройт). При покупке после ДТП важно проверять геометрию кузова/подвески, пневмоподвеску Quadra-Lift (если установлена), работу экранов Uconnect 5 и камеры/радара.",
-        "competitor_ids": ["honda_pilot_gen4", "toyota_highlander_xu70", "jeep_wagoneer_grand_wagoneer_ws"]
+        "competitor_ids": [
+          "honda_pilot_gen4",
+          "toyota_highlander_xu70",
+          "jeep_wagoneer_grand_wagoneer_ws"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.6 Pentastar V6 (293 л.с.) + 8-ступенчатый гидроавтомат ZF 8HP50 4WD в комплектации Limited или Overland — проверенная связка с надёжным автоматом ZF, комфортный салон и понятное обслуживание, либо 4xe (375 л.с.) для поездок на электротяге при наличии зарядки.",
@@ -241,13 +248,19 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_pilot_gen4/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_gen4/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_gen4/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_gen4/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_pilot_gen4/5.webp",
       "market_context": {
         "price_min_usd": 29500,
         "price_max_usd": 48500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Sport, EX-L, TrailSport, Touring, Elite; сборка США, Линкольн, Алабама). В 4-м поколении кузов стал более угловатым и внедорожным, появился 10-ступенчатый автомат (вместо прежнего 9AT/6AT), версия TrailSport с увеличенным клиренсом и защитой снизу, а также система i-VTM4 с распределением момента между задними колёсами.",
-        "competitor_ids": ["toyota_highlander_xu70", "jeep_grand_cherokee_wl", "gmc_terrain_acadia"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "jeep_grand_cherokee_wl",
+          "gmc_terrain_acadia"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Pilot EX-L, TrailSport или Touring / Elite с 3.5 V6 DOHC + 10-ступенчатый гидроавтомат i-VTM4 AWD — просторный 8-местный салон (или 7 мест с капитанскими креслами второго ряда), классический гидроавтомат без вариатора и высокая ликвидность.",
@@ -391,13 +404,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_forester_sl_crosstrek_gu/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sl_crosstrek_gu/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sl_crosstrek_gu/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sl_crosstrek_gu/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_forester_sl_crosstrek_gu/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 38500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Большинство машин на рынке — с аукционов США (Crosstrek GU: Base, Premium, Sport, Limited, Wilderness с 2.0 или 2.5 Boxer + Lineartronic CVT; Forester SL: Base, Premium, Sport, Limited, Touring с 2.5 Boxer + Lineartronic CVT, а также гибридные версии). Везде установлен симметричный полный привод Symmetrical AWD и система EyeSight. При покупке после ДТП важно проверять калибровку камер EyeSight под лобовым стеклом, оптику и вариатор.",
-        "competitor_ids": ["toyota_rav4_xa60", "mazda_cx30_dm", "honda_hrv_zrv_ru_rv_rz"]
+        "competitor_ids": [
+          "toyota_rav4_xa60",
+          "mazda_cx30_dm",
+          "honda_hrv_zrv_ru_rv_rz"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Boxer (180–182 л.с.) + Lineartronic CVT Symmetrical AWD в комплектациях Limited / Touring / Sport — уверенный полный привод зимой, хорошая обзорность, понятная эргономика и достаточная тяга для трассы при регулярной замене масла каждые 6–7 тыс. км и жидкости в вариаторе.",
@@ -541,13 +562,22 @@
       "restyling_year": 2018,
       "restyling_note": "В рестайлингах 2018–2019 гг. модели получили обновлённую переднюю оптику и решётки радиатора, современные мультимедийные системы, расширенные ассистенты безопасности и доработанные коробки передач (включая 8AT на ряде модификаций).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_kia_tl_ql_um_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kia_tl_ql_um_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kia_tl_ql_um_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kia_tl_ql_um_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kia_tl_ql_um_rest/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 25500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE", "KOREA"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": "Массовый сегмент как на аукционах США (SE, SEL, Value, Limited; EX, SX), так и на официальном/европейском рынке. При покупке машин с моторами семейства Nu / Theta / R-CRDi критически важно делать эндоскопию цилиндров, следить за заменой масла каждые 6–7 тыс. км и проверять чистоту радиаторов (чтобы избежать перегрева и задиров).",
-        "competitor_ids": ["kia_seltos_sp2", "mitsubishi_outlander_gf_gn", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "kia_seltos_sp2",
+          "mitsubishi_outlander_gf_gn",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 CRDi / 2.2 CRDi (дизель с классическим автоматом 6AT / 8AT) для дальних трасс и экономии топлива либо атмосферный 2.0 / 2.4 MPI (при чистых цилиндрах по эндоскопии и регулярной замене масла каждые 6–7 тыс. км) — понятный сервис и высокая ликвидность.",

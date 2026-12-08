@@ -13,13 +13,21 @@
       "restyling_year": 2022,
       "restyling_note": "В масштабном рестайлинге середины 2022 года (LCI) X7 получил двухэтажную переднюю оптику (сверху узкие полоски ДХО, снизу основные блоки фар), подсвечиваемую решётку радиатора Iconic Glow, изогнутый двойной экран iDrive 8 (12.3 + 14.9 дюйма) без кнопок климата и модернизированные моторы с 48-вольтовым стартер-генератором в КПП.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x7_g07/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x7_g07/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x7_g07/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x7_g07/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x7_g07/5.webp",
       "market_context": {
         "price_min_usd": 56000,
         "price_max_usd": 118000,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Большой выбор официальных/европейских дизелей (xDrive30d, xDrive40d, M50d) и бензиновых машин с аукционов США (xDrive40i, M50i, M60i; вся линейка X7 для всего мира собирается исключительно на заводе BMW в Спартанберге, США). Двухконтурная пневмоподвеска идёт в базе на всех версиях, а кузовные детали, капот и фары стоят огромных денег.",
-        "competitor_ids": ["mercedes_gls_x167", "audi_q7_4m_rest", "lexus_gx460_j150_rest2"]
+        "competitor_ids": [
+          "mercedes_gls_x167",
+          "audi_q7_4m_rest",
+          "lexus_gx460_j150_rest2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "xDrive30d / xDrive40d 3.0 Diesel B57 (249 / 265 / 286 / 340 л.с.) ZF 8AT AWD (из Европы или от официалов) — лучший баланс лимузинного комфорта, паровозной тяги 620–700 Н·м и расхода 8.5–10.5 л солярки, либо американский/официальный xDrive40i (3.0 Turbo B58, 340–381 л.с.) для любителей тишины бензиновой рядной шестёрки.",
@@ -318,13 +326,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) GLS получил новую массивную решётку радиатора с четырьмя горизонтальными ламелями, обновлённые задние фонари с тремя световыми блоками, новый руль с сенсорными спицами, свежую мультимедиа MBUX с режимом «прозрачного капота» и прибавку мощности у всех моторов.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_gls_x167/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gls_x167/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gls_x167/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gls_x167/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gls_x167/5.webp",
       "market_context": {
         "price_min_usd": 58000,
         "price_max_usd": 125000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Вся линейка GLS X167 для всего мира собирается исключительно на заводе в США (Вэнс, Алабама). Из США везут бензиновые GLS 450 (3.0 Turbo 6 цилиндров) и мощные GLS 580 (4.0 V8), а из Европы и от официалов — популярнейшие дизели GLS 400d / 450d. Пневмоподвеска Airmatic идёт в базе на всех версиях.",
-        "competitor_ids": ["bmw_x7_g07", "audi_q7_4m_rest", "lexus_gx460_j150_rest2"]
+        "competitor_ids": [
+          "bmw_x7_g07",
+          "audi_q7_4m_rest",
+          "lexus_gx460_j150_rest2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GLS 400d / 450d 4MATIC (3.0 Diesel OM656, 330–367 л.с.) 9G-Tronic + пневмоподвеска Airmatic — настоящий «S-Class среди внедорожников» с бархатной рядной дизельной шестёркой, паровозной тягой 700–750 Н·м и расходом 8.5–10.5 л, либо американский/официальный GLS 450 4MATIC (3.0 Turbo M256, 367–381 л.с.) для города.",
@@ -623,13 +639,21 @@
       "restyling_year": 2022,
       "restyling_note": "После глубокого рестайлинга 2-го поколения L494 в 2018 году (пиксельные фары Pixel-Laser LED, салон с двумя сенсорными экранами Touch Pro Duo и новые рядные шестёрки Ingenium с 2019–2020 гг.) в середине 2022 года вышло новое 3-е поколение L461 на платформе MLA-Flex: минималистичный кузов с выдвижными ручками дверей, изогнутый 13.1-дюймовый экран Pivi Pro, подруливающая задняя ось и двухклапанная пневмоподвеска Dynamic Air.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_sport_l494_l461/1.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_sport_l494_l461/2.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_sport_l494_l461/3.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_sport_l494_l461/4.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_sport_l494_l461/5.webp",
       "market_context": {
         "price_min_usd": 42000,
         "price_max_usd": 115000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большой выбор официальных/европейских дизелей (3.0 SDV6 на 2018–2020 гг. и новейшая рядная шестёрка D250 / D300 / D350 с конца 2020 г.) и бензиновых/гибридных машин с аукционов США (P360 / P400 3.0 Inline-6 MHEV, P440e / P460e Plug-in Hybrid, P525 / P530 V8). Пневмоподвеска и алюминиевый кузов в базе на всех версиях.",
-        "competitor_ids": ["bmw_x5_g05", "porsche_cayenne_e3", "mercedes_gle_v167"]
+        "competitor_ids": [
+          "bmw_x5_g05",
+          "porsche_cayenne_e3",
+          "mercedes_gle_v167"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.0 Diesel D300 / D350 рядная шестёрка Ingenium (300 / 350 л.с., с конца 2020 г. на рестайлинговом L494 и новом L461) ZF 8AT AWD — в отличие от старого проблемного V6 с ломающимся коленвалом, новая рядная шестёрка едет тихо, мощно (650–700 Н·м), расходует 8–10 л солярки и намного надёжнее, либо бензиновый P400 (3.0 Inline-6, 400 л.с.).",

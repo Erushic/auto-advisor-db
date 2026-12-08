@@ -13,13 +13,21 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении 2024 модельного года электрокроссоверы ID.4 и купеобразный ID.5 получили новый задний электромотор APP550 (286 л.с., 545 Н·м вместо 204 л.с.), увеличенный до 12.9 дюйма центральный экран мультимедиа с подсветкой сенсорных ползунков, улучшенную эргономику и более быстрый предпрогрев батареи.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_id4_id5_meb/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_id4_id5_meb/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_id4_id5_meb/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_id4_id5_meb/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_id4_id5_meb/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 38500,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На рынке представлены как европейские/официальные экземпляры (сборка Цвиккау/Эмден, Германия, часто в версиях Pro / Pro Performance / GTX с портом CCS2), так и машины с аукционов США (Standard / Pro / AWD Pro; сборка Чаттануга, США, с портом CCS1). При покупке после ДТП важно проверять целостность защиты батареи снизу, работу климата/теплового насоса (если установлен), зарядку AC/DC и состояние экранов/оптики.",
-        "competitor_ids": ["chevrolet_equinox_ev_ultium", "audi_q6_etron", "skoda_elroq"]
+        "competitor_ids": [
+          "chevrolet_equinox_ev_ultium",
+          "audi_q6_etron",
+          "skoda_elroq"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Версия с большой батареей 77 кВт·ч (Pro / Pro Performance / AWD Pro или обновлённый APP550 286 л.с. с 2024 г.) — реальный запас хода летом около 390–460 км (на ID.5 и версиях с тепловым насосом — ещё выше), просторный салон и понятная платформа MEB.",
@@ -247,13 +255,20 @@
       "restyling_year": 2024,
       "restyling_note": "Captur II получил рестайлинг в 2024 году (новый фирменный стиль Renault с экраном OpenR Link до 10.4 дюйма и версиями Esprit Alpine), а Megane E-Tech Electric построен на платформе CMF-EV с электромотором 130 или 220 л.с. и батареей 40 или 60 кВт·ч.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_captur_megane_etech/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_captur_megane_etech/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_captur_megane_etech/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_captur_megane_etech/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_captur_megane_etech/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 29500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["peugeot_3008_2008_p84_p64", "volkswagen_id4_id5_meb", "toyota_yaris_cross_xp210"]
+        "competitor_ids": [
+          "peugeot_3008_2008_p84_p64",
+          "volkswagen_id4_id5_meb",
+          "toyota_yaris_cross_xp210"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Captur II — 1.3 TCe (130 / 140 / 150 л.с.) + 7EDC (робот) или E-Tech Hybrid 145 для города и пригорода; на Megane E-Tech — версия с батареей 60 кВт·ч и мотором 220 л.с. (с мультимедиа OpenR на базе Google и тепловым насосом на поддерживаемых комплектациях).",
@@ -475,13 +490,19 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_sequoia_gen3_xk80/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_sequoia_gen3_xk80/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_sequoia_gen3_xk80/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_sequoia_gen3_xk80/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_sequoia_gen3_xk80/5.webp",
       "market_context": {
         "price_min_usd": 46500,
         "price_max_usd": 79000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (SR5, Limited, Platinum, TRD Pro, Capstone; сборка США, Сан-Антонио, Техас). В 3-м поколении Sequoia перешла на рамную платформу TNGA-F, гибридную установку 3.4 i-FORCE MAX (437 л.с., 790 Н·м) + 10AT и независимую заднюю подвеску (с опциональной пневмоподвеской и регулируемыми амортизаторами на старших версиях). При покупке после ДТП важно проверять раму, мосты, оптику и работу гибридного контура.",
-        "competitor_ids": ["jeep_wagoneer_grand_wagoneer_ws", "nissan_armada_patrol_y62_y63", "lexus_gx_550_j250"]
+        "competitor_ids": [
+          "jeep_wagoneer_grand_wagoneer_ws",
+          "nissan_armada_patrol_y62_y63",
+          "lexus_gx_550_j250"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Sequoia Limited / Platinum / TRD Pro 3.4 i-FORCE MAX (437 л.с., 790 Н·м) + 10AT 4WD — высокая тяга для прицепа и трассы, рамная конструкция, просторный 3-рядный салон и высокая ликвидность.",
@@ -629,13 +650,19 @@
       "restyling_year": 2025,
       "restyling_note": "В обновлении/смене поколения 2025–2026 MY Passport получил более брутальный внедорожный дизайн, усиленную версию TrailSport, модернизированный полный привод i-VTM4 и 10-ступенчатый гидроавтомат (на машинах 2019–2025 гг. использовался 3.5 V6 + 9AT).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_passport/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_passport/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_passport/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_passport/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_passport/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 42000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Sport, EX-L, Touring, Elite, TrailSport; сборка США, Линкольн, Алабама). Ближайший родственник Honda Pilot, но в более коротком 5-местном кузове с большим багажным отсеком за 2-м рядом и внедорожным уклоном в версии TrailSport.",
-        "competitor_ids": ["honda_pilot_gen4", "jeep_grand_cherokee_wl", "chevrolet_blazer_suv"]
+        "competitor_ids": [
+          "honda_pilot_gen4",
+          "jeep_grand_cherokee_wl",
+          "chevrolet_blazer_suv"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Passport EX-L, Touring / Elite или TrailSport с 3.5 V6 + 9AT / 10AT i-VTM4 AWD — просторный 5-местный салон, большой багажник, классический гидроавтомат без вариатора и уверенный полный привод i-VTM4.",

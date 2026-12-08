@@ -17,9 +17,16 @@
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 31000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["skoda_karoq_nu7", "volkswagen_tiguan_mk2_rest", "volkswagen_t_roc_a11_gen2"]
+        "competitor_ids": [
+          "skoda_karoq_nu7",
+          "volkswagen_tiguan_mk2_rest",
+          "volkswagen_t_roc_a11_gen2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 TSI (150 л.с.) + 7DSG DQ200 (или 2.0 TDI 150 / 190 л.с. + «мокрый» 7DSG DQ381 4Drive для дальних трасс) в комплектации Xcellence или FR — технический близнец Skoda Karoq / Kodiaq и VW Tiguan, но на европейском рынке часто стоит на $1500–2500 дешевле при более живой и азартной настройке подвески.",
@@ -242,13 +249,21 @@
       "restyling_year": 2022,
       "restyling_note": "В начале 2022 года (2023 MY) вышло 2-е поколение Niro SG2 с ярким двухцветным дизайном в стиле концепта Habaniro, панорамным сдвоенным 10.25-дюймовым экраном в салоне, улучшенной шумоизоляцией и сохранённой экономичной гибридной установкой 1.6 GDI Hybrid (139 / 141 л.с.) и плагин-гибридом PHEV (180 л.с., батарея 11.1 кВт·ч с запасом хода ~50 км на электротяге).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_niro_de_sg2/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de_sg2/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de_sg2/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de_sg2/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_niro_de_sg2/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 29500,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Массовый выбор машин из Европы (часто пригнанных с подтверждённым пробегом и сервисной историей) и с аукционов США (LX, EX, SX Touring; сборка Хвасон, Южная Корея). Главная фишка Niro — это не «игрушечный» мягкий гибрид, а полноценный параллельный гибрид с тяговитым электромотором (32 кВт) и нормальным 6-ступенчатым роботом с двумя «мокрыми» сцеплениями 6DCT (без заунывного воя вариатора на трассе!), благодаря чему в городе он реально расходует 4.2–5.2 л бензина!",
-        "competitor_ids": ["toyota_corolla_cross_xg10", "honda_hrv_zrv_ru_rv_rz", "hyundai_kona_os_sx2"]
+        "competitor_ids": [
+          "toyota_corolla_cross_xg10",
+          "honda_hrv_zrv_ru_rv_rz",
+          "hyundai_kona_os_sx2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 GDI Hybrid (139 / 141 л.с.) + 6DCT (в поколении SG2 2022–2026 гг. в комплектации EX / SX Touring или рестайлинге DE 2019–2021 гг.) — реальный расход 4.2–5.2 л бензина в городе, приятная «автоматная» логика 6-ступенчатого робота, простой салон и высочайшая ликвидность.",
@@ -476,13 +491,19 @@
       "restyling_year": 2025,
       "restyling_note": "В рестайлинге конца 2024 года (2025–2026 MY) Taos получил обновлённую переднюю часть со сплошной светодиодной полосой и светящейся эмблемой VW, новый парящий 8-дюймовый экран мультимедиа в базе, доработанный мотор 1.5 TSI с увеличенной мощностью до 174 л.с. (вместо прежних 158 л.с.) и устранение ранних проблем с прокладкой ГБЦ и 8-ступенчатым автоматом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_taos/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_taos/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 26500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (S, SE, SEL; сборка Пуэбла, Мексика). Построен на платформе MQB (близок к Skoda Karoq / VW Tharu), очень популярен на Copart/IAAI благодаря доступной цене, просторному салону и бодрому турбомотору 1.5 TSI, но на ранних экземплярах 2022–2023 гг. критически важно проверять уровень антифриза и отсутствие утечек из-под прокладки ГБЦ!",
-        "competitor_ids": ["volkswagen_tiguan_mk2_rest", "skoda_karoq_nu7", "kia_seltos_sp2"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk2_rest",
+          "skoda_karoq_nu7",
+          "kia_seltos_sp2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Taos SE / SEL 1.5 TSI (158 или 174 л.с. в рестайлинге 2025–2026 гг.) + «мокрый» 7-ступенчатый робот 7DSG DQ381 4MOTION (с независимой задней многорычажкой) или переднеприводный 1.5 TSI + классический 8-ступенчатый гидроавтомат Aisin (на свежих или проверенных экземплярах без течи антифриза из-под ГБЦ).",

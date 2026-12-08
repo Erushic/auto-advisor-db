@@ -13,13 +13,19 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_trax_gen2_2024/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_trax_gen2_2024/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_trax_gen2_2024/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_trax_gen2_2024/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_trax_gen2_2024/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 19500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (LS, 1RS, LT, 2RS, ACTIV; сборка Чханвон, Южная Корея для рынка Северной Америки). По сравнению с тесным старым 1-м поколением новый Trax II вытянулся на 28 см (до 4.54 м!), стал ниже и шире в стиле Chevrolet Blazer и стал одним из самых дешёвых свежих автомобилей на Copart/IAAI ($12.5–17 тыс. под ключ), но имеет две важные особенности: привод исключительно передний (AWD нет ни в одной комплектации) и 3-цилиндровый мотор 1.2 Turbo с «мокрым» ремнём ГРМ в масле.",
-        "competitor_ids": ["buick_envista_2024", "nissan_kicks_p15_p16", "volkswagen_taos"]
+        "competitor_ids": [
+          "buick_envista_2024",
+          "nissan_kicks_p15_p16",
+          "volkswagen_taos"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Trax LT / 2RS / ACTIV (2024–2026 гг. с 11-дюймовым центральным экраном, цифровой приборкой 8 дюймов, климат-контролем, подогревом сидений и руля) с 1.2 Turbo (137 л.с.) + классический 6-ступенчатый гидроавтомат GM 6T40 — максимально свежий, просторный и стильный городской кроссовер за минимальные деньги при условии замены масла каждые 5–6 тыс. км.",
@@ -164,13 +170,19 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/buick_envista_2024/1.webp|https://erushic.github.io/auto-advisor-db/images/buick_envista_2024/2.webp|https://erushic.github.io/auto-advisor-db/images/buick_envista_2024/3.webp|https://erushic.github.io/auto-advisor-db/images/buick_envista_2024/4.webp|https://erushic.github.io/auto-advisor-db/images/buick_envista_2024/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 22500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Preferred, Sport Touring, Avenir; сборка Пупхён, Южная Корея для рынка Северной Америки). Технический близнец Chevrolet Trax II, но в эффектной купеобразной обёртке в стиле концепта Buick Wildcat, с двойным 19-дюймовым панорамным дисплеем в базе, улучшенной шумоизоляцией QuietTuning и задней подвеской с механизмом Уатта в комплектации Avenir!",
-        "competitor_ids": ["chevrolet_trax_gen2_2024", "buick_envision_gen2", "mazda_cx30_dm"]
+        "competitor_ids": [
+          "chevrolet_trax_gen2_2024",
+          "buick_envision_gen2",
+          "mazda_cx30_dm"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Envista Avenir или Sport Touring (2024–2026 гг. с кожаным салоном, подогревом кресел и руля, электроприводом багажника, адаптивным круизом и задней подвеской с механизмом Уатта на Avenir) с 1.2 Turbo (137 л.с.) + классический 6-ступенчатый гидроавтомат GM 6T40 — самый красивый, тихий и богато оснащённый купе-кроссовер в бюджете до $20 тыс.",
@@ -315,13 +327,19 @@
       "restyling_year": 2025,
       "restyling_note": "После планового рестайлинга 1-го поколения P15 в 2021 году (светодиодные фары, задние дисковые тормоза на SV/SR и мультимедиа 8 дюймов) в конце 2024 года (2025–2026 MY) вышло совершенно новое 2-е поколение Kicks P16: кузов стал значительно крупнее (длина выросла до 4.37 м) и квадратнее, появился панорамный блок из двух 12.3-дюймовых экранов, более мощный 2.0-литровый мотор (141 л.с.) и долгожданный полный привод AWD с задней многорычажкой!",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_kicks_p15_p16/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_kicks_p15_p16/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_kicks_p15_p16/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_kicks_p15_p16/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_kicks_p15_p16/5.webp",
       "market_context": {
         "price_min_usd": 11500,
         "price_max_usd": 22500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (S, SV, SR; сборка Агуаскальентес, Мексика). В 1-м поколении P15 (2018–2024 гг.) это один из самых дешёвых и сверхэкономичных городских автомобилей с аукционов США (простой атмосферник 1.6 HR16DE под простое ГБО 4-го поколения, расход 6.5–7.8 л в городе!), но при покупке P15 критически важно проверять вариатор Jatco JF015E, а в новом 2-м поколении P16 (2025–2026 гг.) поставили более выносливый вариатор CVT-X и полный привод AWD.",
-        "competitor_ids": ["chevrolet_trax_gen2_2024", "toyota_yaris_cross_xp210", "honda_hrv_zrv_ru_rv_rz"]
+        "competitor_ids": [
+          "chevrolet_trax_gen2_2024",
+          "toyota_yaris_cross_xp210",
+          "honda_hrv_zrv_ru_rv_rz"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Новое 2-е поколение Kicks II (P16, 2025–2026 гг. в версии SV или SR AWD с 2.0-литровым атмосферником 141 л.с., цепным вариатором CVT-X, клиренсом 213 мм и полным приводом) либо рестайлинговый Kicks I (P15, 2021–2024 гг. SR с музыкой Bose в подголовнике и камерами 360°) под простое ГБО 4-го поколения при живом вариаторе.",

@@ -13,7 +13,7 @@
       "restyling_year": 2015,
       "restyling_note": "Во втором рестайлинге (с конца 2015 года) машина получила массивную хромированную решётку, светодиодную оптику, новый интерьер с 9-дюймовым экраном, комплекс безопасности Toyota Safety Sense, а в 2018 году появилась спецверсия Executive Lounge с ромбовидной кожей и гидропневматической подвеской.",
       "body_type": "SUV",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_land_cruiser_200_rest2/5.webp",
       "market_context": {
         "price_min_usd": 48000,
         "price_max_usd": 82000,
@@ -805,7 +805,7 @@
       "restyling_year": 2021,
       "restyling_note": "После первого рестайлинга 2016 года (хромированная вертикальная решётка и турбомотор 1.4 BoosterJet) в конце 2021 года вышло глубоко обновлённое 3-е поколение S-Cross (AK) на той же проверенной платформе и агрегатах, но с новым строгим кузовом, светодиодной оптикой и камерами кругового обзора.",
       "body_type": "CROSSOVER",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/1.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/2.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_sx4_scross_jy_ak/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 25500,

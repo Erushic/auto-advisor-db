@@ -13,13 +13,21 @@
       "restyling_year": 2023,
       "restyling_note": "GLA H247, EQA и EQB получили обновление в 2023–2024 гг. (обновлённая оптика, мультимедиа MBUX последнего поколения и улучшенные ассистенты), а электрические EQE SUV и EQS SUV развивают архитектуру EVA2 с высокой мощностью и комфортом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 88000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США представлены GLA 250 / AMG GLA 35 / GLA 45 (сборка Раштатт, Германия), а также EQB и EQE SUV / EQS SUV; в Европе и на официальном рынке — также EQA, EQC и дизельные/гибридные версии GLA. При покупке после ДТП важно проверять матричную оптику MULTIBEAM LED, радары ассистентов, пневмоподвеску AIRMATIC (на EQE SUV / EQS SUV) и состояние высоковольтной батареи/охлаждения на электроверсиях.",
-        "competitor_ids": ["bmw_x3_g45", "audi_q5_gu", "volvo_ex90_xc40"]
+        "competitor_ids": [
+          "bmw_x3_g45",
+          "audi_q5_gu",
+          "volvo_ex90_xc40"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На GLA — 2.0 Turbo (GLA 250 4MATIC) или дизель 200d / 220d для трассы при регулярной замене масла каждые 7 тыс. км и проверке РКПП; на электрокроссоверах (EQA / EQB / EQE SUV) — полная диагностика ячеек батареи, климата/теплового насоса, приводов и теста зарядки перед покупкой.",
@@ -241,13 +249,20 @@
       "restyling_year": 2024,
       "restyling_note": "Q2 получил обновления мультимедиа и оптики, а в 2024 году вышел новый электрокроссовер Q6 e-tron (на платформе PPE с архитектурой 800 В, батареей ~100 кВт·ч брутто / ~94.9 кВт·ч нетто, быстрой зарядкой DC до 270 кВт и панорамным дисплеем).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q2_q6_etron/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q2_q6_etron/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q2_q6_etron/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q2_q6_etron/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q2_q6_etron/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 68000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_tcross_taigo_tayron", "bmw_x3_g45", "porsche_macan_ev"]
+        "competitor_ids": [
+          "volkswagen_tcross_taigo_tayron",
+          "bmw_x3_g45",
+          "porsche_macan_ev"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Q2 — 1.5 TFSI (150 л.с.) или 2.0 TDI + 7-ст. S tronic (с регулярной заменой масла каждые 7–8 тыс. км и контролем КПП); на Q6 e-tron — версия Performance / quattro с батареей ~95 кВт·ч нетто при полной диагностике батареи, климата, экранов и зарядки.",
@@ -473,9 +488,17 @@
       "market_context": {
         "price_min_usd": 18500,
         "price_max_usd": 82000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "XC40 широко представлен на аукционах США (T4 / T5 / B4 / B5 AWD + 8AT) и в Европе/официальных поставках (включая гибридные версии), а EX90 — на аукционах США и официальном/европейском рынках. При покупке после ДТП важно проверять оптику, радары/датчики, систему охлаждения и состояние батареи/приводов (на EX90).",
-        "competitor_ids": ["bmw_x3_g45", "audi_q5_gu", "rivian_r1s"]
+        "competitor_ids": [
+          "bmw_x3_g45",
+          "audi_q5_gu",
+          "rivian_r1s"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На XC40 — 2.0 Turbo / MHEV (B4 / B5 / T5) + 8-ступенчатый гидроавтомат AWD в комплектации R-Design / Ultimate — сбалансированная динамика, классический автомат, комфортный салон и высокая ликвидность; на EX90 — полная диагностика батареи, климата, экранов и зарядки перед покупкой.",
@@ -697,13 +720,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_lbx_rz/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_lbx_rz/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_lbx_rz/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_lbx_rz/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_lbx_rz/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 48000,
-        "common_origins": ["OFFICIAL", "EUROPE", "USA_AUCTION"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "RZ представлен на аукционах США (RZ 300e FWD или RZ 450e DIRECT4 AWD, батарея 71.4 кВт·ч, порт CCS1) и в Европе/официальных поставках (CCS2), а компактный гибридный LBX (1.5 Hybrid 136 л.с. + e-CVT) — на официальном и европейском рынках. При покупке после ДТП важно проверять оптику, радары, защиту батареи и работу климата/зарядки (на RZ).",
-        "competitor_ids": ["toyota_yaris_cross_xp210", "toyota_bz4x_crown_aygox", "volvo_xc40_ex90"]
+        "competitor_ids": [
+          "toyota_yaris_cross_xp210",
+          "toyota_bz4x_crown_aygox",
+          "volvo_xc40_ex90"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На LBX — 1.5 Hybrid (136 л.с.) + e-CVT FWD / E-Four — низкий расход топлива в городе, аккуратный салон, планетарная трансмиссия без ремня вариатора и высокая ликвидность; на RZ — RZ 300e / RZ 450e при выгодной цене на вторичке и полной диагностике батареи, климата и зарядки.",

@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "T-Cross получил рестайлинг в конце 2023 / 2024 году (фары IQ.Light LED Matrix, обновлённый салон и мультимедиа), а Tayron вышёл в 2024 году как крупный 5/7-местный родственник Tiguan Mk3 на платформе MQB evo.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_tcross_taigo_tayron/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tcross_taigo_tayron/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tcross_taigo_tayron/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tcross_taigo_tayron/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_tcross_taigo_tayron/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 45000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["seat_ateca_tarraco", "volkswagen_tiguan_mk3", "skoda_kodiaq_gen2"]
+        "competitor_ids": [
+          "seat_ateca_tarraco",
+          "volkswagen_tiguan_mk3",
+          "skoda_kodiaq_gen2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На компактных T-Cross и купеобразном Taigo — 1.0 TSI (110 / 115 л.с.) или 1.5 TSI (150 л.с.) + 7DSG DQ200 для города и пригорода; на крупном Tayron — 2.0 TDI (150 / 193 л.с.) + 7DSG DQ381 4MOTION для трассы и семьи.",
@@ -240,13 +247,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_scenic_etech_rafale_symbioz/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_scenic_etech_rafale_symbioz/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_scenic_etech_rafale_symbioz/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_scenic_etech_rafale_symbioz/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_scenic_etech_rafale_symbioz/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 46500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_id4_id5_meb", "peugeot_3008_2008_p84_p64", "renault_austral_koleos_ii"]
+        "competitor_ids": [
+          "volkswagen_id4_id5_meb",
+          "peugeot_3008_2008_p84_p64",
+          "renault_austral_koleos_ii"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Scenic E-Tech Long Range 87 кВт·ч (220 л.с.) для электротяги и дальних поездок либо Symbioz / Rafale Full Hybrid E-Tech (145 или 200 л.с.) для экономии в городе без зарядки от розетки.",
@@ -472,13 +486,20 @@
       "restyling_year": 2024,
       "restyling_note": "Puma получила обновление в 2024 году (новый экран 12 дюймов, версия Puma Gen-E), а электрические Explorer EV и купе-кроссовер Capri EV созданы на платформе Volkswagen MEB (с моторами 170–340 л.с., задним или полным приводом и батареями 52 / 77 / 79 кВт·ч).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_puma_explorer_capri_ev/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_puma_explorer_capri_ev/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_puma_explorer_capri_ev/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_puma_explorer_capri_ev/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_puma_explorer_capri_ev/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 42000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_id4_id5_meb", "skoda_elroq", "toyota_yaris_cross_xp210"]
+        "competitor_ids": [
+          "volkswagen_id4_id5_meb",
+          "skoda_elroq",
+          "toyota_yaris_cross_xp210"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Puma — 1.0 EcoBoost Hybrid (125 / 155 л.с.) + 7DCT для города и пригорода; на Explorer EV / Capri EV — версия с батареей 77 / 79 кВт·ч (RWD 286 л.с. или AWD 340 л.с.) для большего запаса хода и динамики.",
@@ -704,13 +725,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_elroq_meb/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_elroq_meb/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_elroq_meb/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_elroq_meb/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_elroq_meb/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 42000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_id4_id5_meb", "ford_puma_explorer_capri_ev", "kia_ev5"]
+        "competitor_ids": [
+          "volkswagen_id4_id5_meb",
+          "ford_puma_explorer_capri_ev",
+          "kia_ev5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Elroq 85 (батарея 77 кВт·ч нетто / 82 кВт·ч брутто, мотор 286 л.с. RWD) — оптимальный запас хода, бодрая динамика, практичный салон Simply Clever и понятная платформа MEB.",

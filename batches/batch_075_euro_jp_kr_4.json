@@ -13,13 +13,21 @@
       "restyling_year": 2023,
       "restyling_note": "500X получил обновление оптики, салона и моторов Firefly Turbo, а в 2023–2024 гг. линейку пополнили компактные кроссоверы 600 / 600e (с электрической версией 156 л.с. и батареей 54 кВт·ч) и угловатый Grande Panda (с гибридными и электрическими версиями).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/fiat_500x_600_grande_panda/1.webp|https://erushic.github.io/auto-advisor-db/images/fiat_500x_600_grande_panda/2.webp|https://erushic.github.io/auto-advisor-db/images/fiat_500x_600_grande_panda/3.webp|https://erushic.github.io/auto-advisor-db/images/fiat_500x_600_grande_panda/4.webp|https://erushic.github.io/auto-advisor-db/images/fiat_500x_600_grande_panda/5.webp",
       "market_context": {
         "price_min_usd": 11500,
         "price_max_usd": 28500,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "На 500X в США встречаются модификации с мотором 1.3 Firefly Turbo + 9AT (на ранних годах — 2.4 Tigershark + 9AT), а в Европе и на официальном рынке — дизели MultiJet, бензиновые FireFly и современные гибридные/электрические 600e / Grande Panda.",
-        "competitor_ids": ["jeep_renegade_bu", "citroen_c3_aircross_c4_ec4", "peugeot_3008_2008_p84_p64"]
+        "competitor_ids": [
+          "jeep_renegade_bu",
+          "citroen_c3_aircross_c4_ec4",
+          "peugeot_3008_2008_p84_p64"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На 500X — 1.3 Firefly Turbo + 6DCT / 9AT или дизель 1.6 MultiJet для трассы и экономии; на 600 / Grande Panda — гибридные версии 1.2 Hybrid или 600e (54 кВт·ч) для города с понятным обслуживанием.",
@@ -245,13 +253,20 @@
       "restyling_year": 2022,
       "restyling_note": "DS 7 получил рестайлинг в 2022 году (обновлённая передняя часть со световыми полосами DS Light Veil, новая мультимедиа и версии E-Tense мощностью до 360 л.с. с полным приводом), а DS 3 Crossback обновился в DS 3 с электрической версией E-Tense (156 л.с. / 54 кВт·ч).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ds_3_ds_7_crossback/1.webp|https://erushic.github.io/auto-advisor-db/images/ds_3_ds_7_crossback/2.webp|https://erushic.github.io/auto-advisor-db/images/ds_3_ds_7_crossback/3.webp|https://erushic.github.io/auto-advisor-db/images/ds_3_ds_7_crossback/4.webp|https://erushic.github.io/auto-advisor-db/images/ds_3_ds_7_crossback/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 38500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["peugeot_3008_2008_p84_p64", "citroen_c3_aircross_c4_ec4", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "peugeot_3008_2008_p84_p64",
+          "citroen_c3_aircross_c4_ec4",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На DS 7 — дизель 1.5 / 2.0 BlueHDi + EAT8 для дальних трасс и экономии топлива либо плагин-гибрид E-Tense (225 или 300 л.с. AWD) при проверке состояния батареи и зарядного контура; на DS 3 — E-Tense (54 кВт·ч) для города.",
@@ -476,13 +491,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/alfa_romeo_tonale_junior/1.webp|https://erushic.github.io/auto-advisor-db/images/alfa_romeo_tonale_junior/2.webp|https://erushic.github.io/auto-advisor-db/images/alfa_romeo_tonale_junior/3.webp|https://erushic.github.io/auto-advisor-db/images/alfa_romeo_tonale_junior/4.webp|https://erushic.github.io/auto-advisor-db/images/alfa_romeo_tonale_junior/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 42000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Tonale технически близок к Dodge Hornet (с моторами 1.5 Hybrid, 1.6 Diesel, плагин-гибридом 1.3 PHEV Q4 и на рынке США — 2.0 Turbo + 9AT), а компактный Junior (2024–2026) вышел в гибридных и электрических модификациях (Elettrica / Veloce).",
-        "competitor_ids": ["peugeot_408_crossover", "volkswagen_tcross_taigo_tayron", "fiat_500x_600_grande_panda"]
+        "competitor_ids": [
+          "peugeot_408_crossover",
+          "volkswagen_tcross_taigo_tayron",
+          "fiat_500x_600_grande_panda"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Tonale — 1.5 Hybrid (130 / 160 л.с.) + 7DCT или 1.6 Diesel (130 л.с.) + 6DCT (для дальних трасс) при аккуратной диагностике электроники и трансмиссии; на Junior — версии Hybrid / Elettrica для города.",
@@ -707,13 +730,21 @@
       "restyling_year": 2024,
       "restyling_note": "Renegade получил обновления моторов и оптики, а в 2024–2026 гг. Jeep представил электрические модели Wagoneer S (мощностью до ~600 л.с., AWD) и внедорожный электрический Recon (с блокировками и внедорожной подготовкой).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_renegade_wagoneer_s_recon/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_renegade_wagoneer_s_recon/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_renegade_wagoneer_s_recon/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_renegade_wagoneer_s_recon/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_renegade_wagoneer_s_recon/5.webp",
       "market_context": {
         "price_min_usd": 11500,
         "price_max_usd": 58000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Renegade на аукционах США часто встречается с мотором 1.3 Firefly Turbo + 9AT (на ранних годах — 2.4 Tigershark + 9AT), а в Европе — также дизели MultiJet и плагин-гибрид 4xe. Новые электрические Wagoneer S и Recon требуют проверки батареи, приводов, оптики и электроники.",
-        "competitor_ids": ["fiat_500x_600_grande_panda", "rivian_r1s", "jeep_grand_cherokee_wl"]
+        "competitor_ids": [
+          "fiat_500x_600_grande_panda",
+          "rivian_r1s",
+          "jeep_grand_cherokee_wl"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Renegade — 1.3 Firefly Turbo + 9AT / 6DCT (или дизель 1.6 / 2.0 MultiJet для трассы) в версии Trailhawk / Limited; на Wagoneer S / Recon — полная диагностика батареи, электроприводов, климата и оптики перед покупкой.",

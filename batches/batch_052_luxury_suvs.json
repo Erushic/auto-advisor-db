@@ -13,13 +13,20 @@
       "restyling_year": 2021,
       "restyling_note": "В 2021 модельному году вышло революционное 5-е поколение T1XX: независимая задняя подвеска и адаптивная пневма Air Ride вместо неразрезного моста, изогнутый 38-дюймовый OLED-кокпит, аудиосистема AKG на 36 динамиков и новый дизель 3.0 Duramax, а в рестайлинге конца 2024 года (2025 MY) появился гигантский 55-дюймовый дисплей от стойки до стойки и вертикальные фары в стиле Escalade IQ.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/cadillac_escalade_k2xx_t1xx/1.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_escalade_k2xx_t1xx/2.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_escalade_k2xx_t1xx/3.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_escalade_k2xx_t1xx/4.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_escalade_k2xx_t1xx/5.webp",
       "market_context": {
         "price_min_usd": 33500,
         "price_max_usd": 115000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Luxury, Premium Luxury, Sport, Platinum, Escalade-V; сборка США, завод в Арлингтоне, Техас). В 5-м поколении (2021–2024 гг.) критически важно проверять бензиновый 6.2 V8 L87 по глобальному отзыву GM (NHTSA 25V274 — брак вкладышей коленвала и толкателей DFM), либо выбирать неубиваемый рядный дизель 3.0 Duramax.",
-        "competitor_ids": ["lincoln_navigator_u554", "lexus_lx_j200_j310", "mercedes_gls_x167"]
+        "competitor_ids": [
+          "lincoln_navigator_u554",
+          "lexus_lx_j200_j310",
+          "mercedes_gls_x167"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Escalade V (T1XX, 2021–2026 гг.) с рядным 6-цилиндровым дизелем 3.0 Duramax LM2 / LZ0 (277 / 305 л.с.) + 10AT 4WD в комплектации Premium Luxury Platinum или Sport Platinum — паровозная тяга 624–671 Н·м, расход 9–11 л солярки и полное отсутствие проблем 6.2 V8 со вкладышами и гидрокомпенсаторами.",
@@ -317,13 +324,19 @@
       "restyling_year": 2022,
       "restyling_note": "После первого рестайлинга в конце 2021 года (2022 MY — новый передок, 13.2-дюймовый экран SYNC 4, автопилот ActiveGlide и массаж 2-го ряда) в конце 2024 года (2025 MY) дебютировало 5-е поколение с гигантским 48-дюймовым панорамным дисплеем от стойки до стойки, двустворчатой пятой дверью Split Gate и аромадиффузором салона.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lincoln_navigator_u554/1.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_navigator_u554/2.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_navigator_u554/3.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_navigator_u554/4.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_navigator_u554/5.webp",
       "market_context": {
         "price_min_usd": 31500,
         "price_max_usd": 88000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Standard, Reserve, Black Label; сборка США, завод в Луисвилле, Кентукки). Главное отличие от Escalade — целиком алюминиевый кузов (не ржавеет и легче на 150 кг), независимая задняя подвеска с самого 2018 года и роскошные кресла Perfect Position на 30 регулировок с массажем.",
-        "competitor_ids": ["cadillac_escalade_k2xx_t1xx", "lexus_lx_j200_j310", "mercedes_gls_x167"]
+        "competitor_ids": [
+          "cadillac_escalade_k2xx_t1xx",
+          "lexus_lx_j200_j310",
+          "mercedes_gls_x167"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.5 V6 EcoBoost Twin-Turbo (440 / 450 л.с.) + 10AT 4WD выпуска с конца 2021 года (2022–2026 MY, в комплектации Reserve или Black Label) — уже установлены модернизированные фазовращатели распредвалов и доработанный барабан CDF в 10-ступенчатом автомате, а по тишине и богатству интерьера Navigator превосходит Escalade.",
@@ -543,13 +556,21 @@
       "restyling_year": 2021,
       "restyling_note": "В конце 2021 года (2022 MY) на смену легендарному LX 570 с атмосферным V8 пришло новое поколение J310 (LX 600) на рамной платформе GA-F (от Land Cruiser 300) с битурбо-V6 3.4 л (415 л.с.), а в конце 2024 года (2025–2026 MY) линейку возглавил мощный гибридный флагман LX 700h (457 л.с., 790 Н·м) с внедорожной версией Overtrail.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_lx_j200_j310/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_lx_j200_j310/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_lx_j200_j310/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_lx_j200_j310/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_lx_j200_j310/5.webp",
       "market_context": {
         "price_min_usd": 52000,
         "price_max_usd": 135000,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Большой выбор официальных и американских экземпляров (LX 570, LX 600 Base / Premium / F Sport / Luxury / Ultra Luxury на 4 места, LX 700h; сборка исключительно Япония, завод в Ёсиваре). На ранних LX 600 выпуска 2022–2023 гг. критически важно проверить VIN по глобальному отзыву Toyota/Lexus на замену двигателя V35A-FTS (остатки металлической стружки в блоке при производстве с риском проворачивания коренных вкладышей!).",
-        "competitor_ids": ["toyota_land_cruiser_300", "cadillac_escalade_k2xx_t1xx", "land_rover_range_rover_l405_l460"]
+        "competitor_ids": [
+          "toyota_land_cruiser_300",
+          "cadillac_escalade_k2xx_t1xx",
+          "land_rover_range_rover_l405_l460"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Рестайлинговый LX 570 (2017–2021 гг.) с вечным атмосферным 5.7 V8 3UR-FE (367 / 388 л.с.) + 8AT Aisin и гидропневматической подвеской AHC — один из последних настоящих японских «миллионников» с распределённым впрыском MPI под простое ГБО, либо новейший гибрид LX 700h (2025–2026 гг.) / проверенный по отзыву LX 600.",

@@ -13,13 +13,21 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге середины 2024 года (2025–2026 MY) GV70 получил матричные фары MLA (Micro Lens Array), обновлённую двойную решётку радиатора G-Matrix и единый 27-дюймовый изогнутый OLED-дисплей, объединяющий приборную панель и мультимедиа.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/genesis_gv70_jk1/1.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv70_jk1/2.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv70_jk1/3.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv70_jk1/4.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv70_jk1/5.webp",
       "market_context": {
         "price_min_usd": 31500,
         "price_max_usd": 58000,
-        "common_origins": ["USA_AUCTION", "KOREA", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "KOREA",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (2.5T Standard / Select / Advanced / Sport Prestige, 3.5T Sport) и из Южной Кореи (включая редкий у нас, но популярный в Корее дизель 2.2 CRDi). Оригинальные двухэтажные фары Quad Lamps, алюминиевый капот-ракушка и бамперы Sport Prestige стоят дорого — проверяй качество восстановления морды после ДТП.",
-        "competitor_ids": ["bmw_x3_g01", "audi_q5_fy", "porsche_macan_95b_rest"]
+        "competitor_ids": [
+          "bmw_x3_g01",
+          "audi_q5_fy",
+          "porsche_macan_95b_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Turbo Smartstream G4KR (304 л.с.) + собственный классический 8-ступенчатый гидроавтомат + полный привод AWD (в комплектации Advanced или Sport Prestige) — комбинированный впрыск (MPI + GDI, клапаны не зарастают нагаром!), бодрый разгон 6.1 с до 100 км/ч, роскошный интерьер уровня Bentley и выгодная цена относительно немецких конкурентов.",
@@ -317,13 +325,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге конца 2023 года (2025 MY в США) флагманский GV80 получил матричные фары MLA, обновлённую двойную решётку радиатора, гигантский единый 27-дюймовый OLED-экран вместо прежнего 14.5-дюймового дисплея и приборки, улучшенную шумоизоляцию и купеобразную версию GV80 Coupe (с мотором 3.5T 48V e-Supercharger на 415 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/genesis_gv80_jx1/1.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv80_jx1/2.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv80_jx1/3.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv80_jx1/4.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv80_jx1/5.webp",
       "market_context": {
         "price_min_usd": 38500,
         "price_max_usd": 74000,
-        "common_origins": ["USA_AUCTION", "KOREA", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "KOREA",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (2.5T Standard / Advanced / Prestige, 3.5T Standard / Advanced+ / Prestige — встречаются как 5-местные, так и 7-местные версии с электроприводом 3-го ряда) и из Южной Кореи (включая топовый 3.0 рядный 6-цилиндровый дизель D6JA). Оригинальные фары Quad Lamps, алюминиевый капот-ракушка и кузовщина стоят очень дорого.",
-        "competitor_ids": ["bmw_x5_g05", "mercedes_gle_v167", "audi_q7_4m_rest"]
+        "competitor_ids": [
+          "bmw_x5_g05",
+          "mercedes_gle_v167",
+          "audi_q7_4m_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.0 Inline-6 Diesel D6JA (278 л.с., из Южной Кореи) + 8AT AWD — выдающаяся, тихая и ресурсная рядная дизельная шестёрка с тягой 588 Н·м и расходом 8.5–10.5 л солярки, либо американский 3.5 V6 Twin-Turbo (380 л.с.) 8AT AWD в комплектации Advanced+ или Prestige.",
@@ -621,13 +637,21 @@
       "restyling_year": 2024,
       "restyling_note": "После обновления 2022 года (убрали неудобный тачпад в пользу сенсорного экрана 8 или 12.3 дюйма, усилили жёсткость кузова точечной сваркой) в 2024 году гибрид UX 250h заменили на более мощный и экономичный UX 300h (199 л.с. с гибридной системой 5-го поколения и новой цифровой приборкой 12.3 дюйма).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_ux_za10/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_ux_za10/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_ux_za10/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_ux_za10/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_ux_za10/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 36500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Большой выбор машин с аукционов США (UX 200 FWD, UX 250h / UX 300h AWD, F Sport) и официальных/европейских гибридов. Оригинальная тройная оптика Triple-Beam LED, бамперы F Sport и композитная пятая дверь стоят дорого — проверяй качество восстановления после ДТП.",
-        "competitor_ids": ["toyota_chr_ax10_ax20", "lexus_nx_az10_az20", "bmw_x1_f48_u11"]
+        "competitor_ids": [
+          "toyota_chr_ax10_ax20",
+          "lexus_nx_az10_az20",
+          "bmw_x1_f48_u11"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "UX 250h (184 л.с., 2019–2023 гг.) или обновлённый UX 300h (199 л.с., 2024–2026 гг.) 2.0 Hybrid e-CVT — феноменально надёжный и тихий городской хэтчбек-кроссовер с расходом 4.5–5.5 л бензина, задней многорычажной подвеской в базе и рекордной ликвидностью.",

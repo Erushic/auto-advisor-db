@@ -13,13 +13,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_km_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_km_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_km_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_km_2026/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_cherokee_km_2026/5.webp",
       "market_context": {
         "price_min_usd": 36500,
         "price_max_usd": 52000,
-        "common_origins": ["USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Возвращение легендарного имени Cherokee в 2026 модельном году после паузы 2023–2025 гг.: модель переехала на новую глобальную платформу Stellantis STLA Large (родственную Recon и Wagoneer S), стала крупнее и просторнее прежнего KL, получила гибридную и бензиновую линейку агрегатов и полный привод Active Drive в базе на большинстве рынков. При покупке свежих экземпляров с аукционов США важно проверять актуальность ПО мультимедиа Uconnect 5 и калибровку радаров.",
-        "competitor_ids": ["jeep_cherokee_kl_rest", "toyota_rav4_xa50", "subaru_outback_bt"]
+        "competitor_ids": [
+          "jeep_cherokee_kl_rest",
+          "toyota_rav4_xa50",
+          "subaru_outback_bt"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 Turbo Hybrid AWD (210–215 л.с.) или проверенный 2.0 Turbo Hurricane AWD в комплектации Limited или Trailhawk (2026 MY) — заметно просторнее старого Cherokee KL, экономичный гибридный расход 6–7 л в городе и фирменная внедорожная геометрия Jeep.",
@@ -241,13 +248,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_leaf_gen3_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_leaf_gen3_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_leaf_gen3_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_leaf_gen3_2026/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_leaf_gen3_2026/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 38500,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Кардинальная смена формата в 2026 году: вместо хэтчбека без охлаждения батареи новый Nissan Leaf III превратился в стильный обтекаемый компактный кросс-купе на модульной электроплатформе CMF-EV (совместной с Nissan Ariya и Renault Megane/Scenic E-Tech)! Главное улучшение — полноценное жидкостное охлаждение и подогрев тяговой батареи, тепловой насос и быстрая зарядка CCS2 / NACS.",
-        "competitor_ids": ["nissan_ariya_fe0", "volvo_ex30_1gen", "hyundai_kona_os_sx2"]
+        "competitor_ids": [
+          "nissan_ariya_fe0",
+          "volvo_ex30_1gen",
+          "hyundai_kona_os_sx2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Long Range ~75–78 кВт·ч FWD (218 л.с.) с тепловым насосом, проекцией на лобовое стекло и камерами 360° (2026 MY) — наконец-то решена многолетняя проблема перегрева и деградации батареи Leaf, а обтекаемый кузов кросс-купе обеспечивает реальные 450–510 км пробега летом.",
@@ -476,13 +491,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_trailseeker_toyota_bz_woodland_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_trailseeker_toyota_bz_woodland_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_trailseeker_toyota_bz_woodland_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_trailseeker_toyota_bz_woodland_2026/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_trailseeker_toyota_bz_woodland_2026/5.webp",
       "market_context": {
         "price_min_usd": 41000,
         "price_max_usd": 53000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Новейшие удлинённые полноприводные электрокроссоверы-близнецы 2026 модельного года (Subaru Trailseeker и Toyota bZ Woodland — построены на модернизированной платформе e-TNGA, но кузов удлинён на ~150 мм в заднем свесе по сравнению с Solterra / bZ4X, мощность двух моторов поднята до 375 л.с., добавлен предпрогрев батареи и родной порт NACS в США).",
-        "competitor_ids": ["subaru_solterra_toyota_bz4x", "rivian_r1s_r2", "tesla_model_y_juniper"]
+        "competitor_ids": [
+          "subaru_solterra_toyota_bz4x",
+          "rivian_r1s_r2",
+          "tesla_model_y_juniper"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Subaru Trailseeker AWD / Toyota bZ Woodland AWD 74.7 кВт·ч (375 л.с.) в комплектации Limited / Touring (2026 MY) с тепловым насосом, вентиляцией сидений и рейлингами на крыше (выдерживают до 318 кг в статике для автопалатки!) — решены главные претензии к ранним Solterra / bZ4X: выросла мощность, появился большой багажник и быстрая зарядка в мороз.",

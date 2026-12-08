@@ -13,13 +13,19 @@
       "restyling_year": 2024,
       "restyling_note": "В середине 2024 года (2025 MY) полноразмерный 7-местный R1S перешёл на поколение Gen 2 (новая зональная электроархитектура с сокращением жгутов проводки, тепловой насос в базе, матричные фары, перенастроенная пневмоподвеска и переход на порт NACS с 2025 г.), а в 2026 году линейку пополнил более компактный и доступный 5-местный среднеразмерный кроссовер Rivian R2 с новыми цилиндрическими ячейками 4695.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/rivian_r1s_r2/1.webp|https://erushic.github.io/auto-advisor-db/images/rivian_r1s_r2/2.webp|https://erushic.github.io/auto-advisor-db/images/rivian_r1s_r2/3.webp|https://erushic.github.io/auto-advisor-db/images/rivian_r1s_r2/4.webp|https://erushic.github.io/auto-advisor-db/images/rivian_r1s_r2/5.webp",
       "market_context": {
         "price_min_usd": 42000,
         "price_max_usd": 88000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (R1S Adventure / Ascend, R2; сборка США, завод в Нормале, Иллинойс). Критически важный нюанс: у Rivian нет официального дилерского сервиса за пределами Северной Америки, а кузовные панели (особенно задние крылья на R1S) выполнены едиными крупными штамповками, поэтому при заказе с аукциона США нужно избегать экземпляров со сложными кузовными повреждениями и заблокированным ПО.",
-        "competitor_ids": ["tesla_model_y_juniper", "land_rover_defender_l663", "bmw_ix_i20"]
+        "competitor_ids": [
+          "tesla_model_y_juniper",
+          "land_rover_defender_l663",
+          "bmw_ix_i20"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "R1S Gen 2 (2025–2026 гг.) Dual-Motor Large / Max Pack (109.4 / 141.5 кВт·ч) с тепловым насосом в базе и подтверждённой передачей аккаунта Rivian, либо свежий среднеразмерный Rivian R2 Dual-Motor AWD (2026 г.) — выдающаяся проходимость, огромный запас хода (500–620 км летом) и харизматичный экспедиционный дизайн.",
@@ -248,13 +254,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volvo_ex60_spa3/1.webp|https://erushic.github.io/auto-advisor-db/images/volvo_ex60_spa3/2.webp|https://erushic.github.io/auto-advisor-db/images/volvo_ex60_spa3/3.webp|https://erushic.github.io/auto-advisor-db/images/volvo_ex60_spa3/4.webp|https://erushic.github.io/auto-advisor-db/images/volvo_ex60_spa3/5.webp",
       "market_context": {
         "price_min_usd": 52000,
         "price_max_usd": 74000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Новейший среднеразмерный электрический преемник бестселлера Volvo XC60, дебютировавший в 2026 году на полностью новой масштабируемой 800-вольтовой платформе Volvo SPA3 (сборку наладили на головном заводе в Торсланде, Швеция). При покупке свежих импортных экземпляров критически важно проверять отвязку аккаунта Volvo ID, стабильность центрального компьютера NVIDIA Orin и сертификаты зарядки.",
-        "competitor_ids": ["bmw_ix3_neue_klasse", "audi_q6_etron", "tesla_model_y_juniper"]
+        "competitor_ids": [
+          "bmw_ix3_neue_klasse",
+          "audi_q6_etron",
+          "tesla_model_y_juniper"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Single Motor Extended Range RWD (~90 кВт·ч, 800V) или Twin Motor AWD (~100 кВт·ч, 800V) в комплектации Plus / Ultra с лидаром Luminar на крыше, пневмоподвеской (опция на AWD) и аудиосистемой Bowers & Wilkins — новейшая 800-вольтовая платформа SPA3, структурная батарея cell-to-body и фирменная скандинавская безопасность.",
@@ -482,13 +496,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_electric_ppe/1.webp|https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_electric_ppe/2.webp|https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_electric_ppe/3.webp|https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_electric_ppe/4.webp|https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_electric_ppe/5.webp",
       "market_context": {
         "price_min_usd": 85000,
         "price_max_usd": 145000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Новейший электрический флагман Porsche 2026 года (выпускается параллельно с обновлённым бензиновым Cayenne E3 на заводе в Братиславе, Словакия) на 800-вольтовой платформе PPE (совместная архитектура с Macan Electric и Audi Q6 e-tron). При покупке импортного авто критически важно проверять разблокировку сертификатов зарядки Plug & Charge, отвязку Porsche ID и отсутствие повреждений нижней защиты батареи.",
-        "competitor_ids": ["porsche_cayenne_e3", "bmw_ix_i20", "mercedes_eqe_suv_x294"]
+        "competitor_ids": [
+          "porsche_cayenne_e3",
+          "bmw_ix_i20",
+          "mercedes_eqe_suv_x294"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Cayenne Electric / Cayenne S Electric (~108 кВт·ч, 800V AWD) с двухклапанной пневмоподвеской PASM и подруливающей задней осью — эталонная управляемость Porsche, сверхбыстрая зарядка 800V (до 270–320 кВт, 10–80% за ~20 минут) и большой реальный запас хода (500–560 км летом).",

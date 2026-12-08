@@ -13,13 +13,21 @@
       "restyling_year": 2023,
       "restyling_note": "В глубоком рестайлинге середины 2023 года (2024 MY) Cayenne получил матричные фары HD-Matrix LED, полностью цифровую изогнутую приборку без аналогового тахометра, опциональный экран для переднего пассажира, новую двухклапанную пневмоподвеску, а на версии Cayenne S вместо 2.9 V6 вернули породистый 4.0 V8 (474 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_e3/1.webp|https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_e3/2.webp|https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_e3/3.webp|https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_e3/4.webp|https://erushic.github.io/auto-advisor-db/images/porsche_cayenne_e3/5.webp",
       "market_context": {
         "price_min_usd": 46000,
         "price_max_usd": 108000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (базовый Cayenne 3.0 V6, E-Hybrid, Cayenne S, GTS, Coupe) и официальных/европейских экземпляров. На машинах выпуска 2018–2022 гг. критически важно проверить состояние литий-железо-фосфатного 12-вольтового стартерного аккумулятора (LiFePO4 — при глубоком разряде на аукционе его реле блокируется, а новый аккумулятор стоит от $1500 до $2200!).",
-        "competitor_ids": ["audi_q8_4m8", "bmw_x6_g06", "bmw_x5_g05"]
+        "competitor_ids": [
+          "audi_q8_4m8",
+          "bmw_x6_g06",
+          "bmw_x5_g05"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Базовый Cayenne 3.0 V6 Turbo EA839 (340 / 353 л.с.) + классический 8-ступенчатый автомат ZF 8HP + пневмоподвеска PASM (особенно с 2020 года с доработанными рокерами ГБЦ) — в отличие от старого 2-го поколения, здесь полностью ушли от чугунных гильз/задиров атмосферного V6 и капризной раздатки, получив эталонную управляемость и ликвидность.",
@@ -316,13 +324,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге конца 2023 года (2024 MY) Q8 получил новую восьмиугольную решётку радиатора с крупными сотами, матричные фары HD Matrix с лазерным дальним светом и переключаемыми рисунками ДХО, а также задние фонари OLED.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q8_4m8/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q8_4m8/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q8_4m8/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q8_4m8/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q8_4m8/5.webp",
       "market_context": {
         "price_min_usd": 47000,
         "price_max_usd": 96000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Огромный выбор официальных/европейских дизелей (45 TDI, 50 TDI, SQ8) и бензиновых машин с аукционов США (55 TFSI 3.0 V6 Turbo, SQ8; сборка Братислава, Словакия). Безрамочные двери, фары HD Matrix Laser, задняя сплошная люстра и пневмостойки стоят огромных денег — проверяй комплектацию и качество ремонта по ODIS.",
-        "competitor_ids": ["bmw_x6_g06", "porsche_cayenne_e3", "volkswagen_touareg_cr"]
+        "competitor_ids": [
+          "bmw_x6_g06",
+          "porsche_cayenne_e3",
+          "volkswagen_touareg_cr"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "50 TDI 3.0 V6 Diesel (286 л.с.) + классический 8-ступенчатый автомат ZF 8HP + постоянный Torsen + пневмоподвеска (с проверкой ревизии 48V стартер-генератора и развала блока) — эффектный флагманский купе-кроссовер с тягой 600 Н·м, безрамочными дверьми и расходом 7.5–9.5 л дизеля, либо американский/официальный 55 TFSI (340 л.с.) для города.",
@@ -620,13 +636,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (LCI) X6 получил узкие стреловидные фары, подсвечиваемую решётку радиатора Iconic Glow в базе, изогнутый двойной экран iDrive 8 (12.3 + 14.9 дюйма) и модернизированные 48-вольтовые моторы (xDrive30d вырос до 286–298 л.с., а xDrive40i — до 381 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x6_g06/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x6_g06/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x6_g06/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x6_g06/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x6_g06/5.webp",
       "market_context": {
         "price_min_usd": 48000,
         "price_max_usd": 98000,
-        "common_origins": ["OFFICIAL", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Большой выбор официальных/европейских дизелей (xDrive30d, xDrive40d, M50d) и бензиновых машин с аукционов США (sDrive40i, xDrive40i, M50i, M60i; сборка США, завод в Спартанберге). По технике полностью идентичен BMW X5 G05, но с более жёсткими спортивными настройками шасси и меньшим запасом места над головой сзади.",
-        "competitor_ids": ["bmw_x5_g05", "audi_q8_4m8", "porsche_cayenne_e3"]
+        "competitor_ids": [
+          "bmw_x5_g05",
+          "audi_q8_4m8",
+          "porsche_cayenne_e3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "xDrive30d 3.0 Diesel B57 (249 / 265 / 286 л.с.) ZF 8AT AWD (из Европы или от официалов) — идеальный баланс драйва, статуса, тяги 620–650 Н·м и расхода 7.5–9.5 л солярки, либо американский/официальный xDrive40i (3.0 Turbo B58, 340–381 л.с.) для любителей тишины и динамики бензиновой шестёрки.",

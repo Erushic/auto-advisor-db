@@ -13,13 +13,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x3_g45/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g45/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g45/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g45/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x3_g45/5.webp",
       "market_context": {
         "price_min_usd": 39500,
         "price_max_usd": 68000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США модель представлена версиями xDrive30 (2.0 Turbo MHEV 48V, 255 л.с. + 8AT) и M50 xDrive (3.0 Turbo I6 MHEV 48V, 393 л.с. + 8AT; сборка США, завод в Спартанбурге), а в Европе и на официальном рынке — также дизелями 20d / 30d и плагин-гибридом 30e xDrive. При покупке после ДТП важно проверять матричную оптику, радары ассистентов, панорамную крышу и 48V систему.",
-        "competitor_ids": ["audi_q5_gu", "mercedes_glc_x254", "porsche_macan_ev"]
+        "competitor_ids": [
+          "audi_q5_gu",
+          "mercedes_glc_x254",
+          "porsche_macan_ev"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "xDrive30 (2.0 Turbo MHEV) или европейский/официальный дизель 20d / 30d + 8AT ZF xDrive в комплектации M Sport — сбалансированная динамика, надёжный 8-ступенчатый гидроавтомат ZF, полный привод xDrive и высокая ликвидность.",
@@ -248,13 +256,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q5_gu/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_gu/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_gu/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_gu/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q5_gu/5.webp",
       "market_context": {
         "price_min_usd": 38500,
         "price_max_usd": 65000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Новое поколение Q5 (GU) на платформе PPC вышло с 48V мягкими гибридами (MHEV plus), обновлёнными матричными LED-фарами, панорамным дисплеем MMI и версиями SQ5. При покупке после ДТП важно проверять матричную оптику, радары ассистентов, дисплеи и трансмиссию.",
-        "competitor_ids": ["bmw_x3_g45", "mercedes_glc_x254", "porsche_macan_ev"]
+        "competitor_ids": [
+          "bmw_x3_g45",
+          "mercedes_glc_x254",
+          "porsche_macan_ev"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 TDI MHEV plus (204 л.с.) + 7-ступенчатый робот S tronic quattro (для трассы и дальних поездок) либо 2.0 TFSI MHEV plus (204 л.с.) + 7-ступенчатый робот S tronic quattro — современный салон, комфорт и высокая ликвидность.",
@@ -483,13 +499,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_gen2/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_gen2/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_gen2/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_gen2/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_kodiaq_gen2/5.webp",
       "market_context": {
         "price_min_usd": 29500,
         "price_max_usd": 49000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_tiguan_mk3", "toyota_rav4_xa60", "hyundai_santa_fe_mx5"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk3",
+          "toyota_rav4_xa60",
+          "hyundai_santa_fe_mx5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 TDI (150 или 193 л.с.) + «мокрый» 7-ступенчатый робот DSG DQ381 4x4 в 5- или 7-местном исполнении — просторный салон, большой багажник, экономичный дизель для трассы и высокая ликвидность.",
@@ -714,13 +737,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/dacia_renault_duster_gen3/1.webp|https://erushic.github.io/auto-advisor-db/images/dacia_renault_duster_gen3/2.webp|https://erushic.github.io/auto-advisor-db/images/dacia_renault_duster_gen3/3.webp|https://erushic.github.io/auto-advisor-db/images/dacia_renault_duster_gen3/4.webp|https://erushic.github.io/auto-advisor-db/images/dacia_renault_duster_gen3/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 27500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["dacia_bigster_2025", "skoda_karoq_nu7", "suzuki_vitara_scross_ly"]
+        "competitor_ids": [
+          "dacia_bigster_2025",
+          "skoda_karoq_nu7",
+          "suzuki_vitara_scross_ly"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Hybrid 140 (1.6 атмосферник + электромоторы, Multimode) для города и пригорода либо TCe 130 4x4 (1.2 Turbo MHEV + 6MT 4x4) или газово-бензиновый Eco-G 100 / Hybrid-G 150 4x4 для бездорожья, зимы и экономии на топливе.",

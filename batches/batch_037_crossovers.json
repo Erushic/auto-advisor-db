@@ -13,13 +13,21 @@
       "restyling_year": 2022,
       "restyling_note": "После глубокого рестайлинга 4-го поколения L405 в 2018 году (пиксельные фары Pixel-Laser LED, салон с двумя сенсорными экранами Touch Pro Duo и креслами повышенного комфорта) в начале 2022 года вышло новейшее 5-е поколение L460 на платформе MLA-Flex: монолитный минималистичный кузов с выдвижными ручками дверей, скрытыми задними фонарями, изогнутым 13.1-дюймовым экраном Pivi Pro, подруливающей задней осью в базе и впервые — полноценной 7-местной версией в длиннобазном кузове LWB.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_l405_l460/1.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_l405_l460/2.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_l405_l460/3.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_l405_l460/4.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_l405_l460/5.webp",
       "market_context": {
         "price_min_usd": 52000,
         "price_max_usd": 148000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Большой выбор официальных/европейских дизелей (4.4 SDV8 на L405 2018–2020 гг. и новая рядная шестёрка D300 / D350 с конца 2020 г. на L405 и L460) и бензиновых/гибридных машин с аукционов США (P400 3.0 Inline-6, P525 5.0 V8 Supercharged на L405 и P530 4.4 V8 BMW на L460). Цельноалюминиевый кузов и пневмоподвеска идут в базе на всех версиях.",
-        "competitor_ids": ["mercedes_gls_x167", "bmw_x7_g07", "land_rover_range_rover_sport_l494_l461"]
+        "competitor_ids": [
+          "mercedes_gls_x167",
+          "bmw_x7_g07",
+          "land_rover_range_rover_sport_l494_l461"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.0 Diesel D300 / D350 рядная шестёрка Ingenium (300 / 350 л.с., с конца 2020 г. на L405 и новом L460) ZF 8AT AWD либо легендарный чугунный дизель 4.4 SDV8 (339 л.с.) на рестайлинговом L405 (2018–2020 гг.) — эталонный королевский комфорт, паровозная тяга 650–740 Н·м и феноменальная проходимость.",
@@ -322,13 +330,21 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении 2024 года (2025 MY) Defender получил обновлённую дизельную рядную шестёрку D350 (350 л.с. вместо 300 л.с.), пакет Signature Interior с улучшенной отделкой и раздельными капитанскими креслами 2-го ряда для 8-местного кузова 130, а также новый 11.4-дюймовый экран Pivi Pro в базе.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/land_rover_defender_l663/1.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_defender_l663/2.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_defender_l663/3.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_defender_l663/4.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_defender_l663/5.webp",
       "market_context": {
         "price_min_usd": 47000,
         "price_max_usd": 108000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор официальных/европейских дизелей (D200 / D250 / D300 / D350 — все на базе новой рядной шестёрки 3.0 Ingenium!) и бензиновых машин с аукционов США (P300 2.0 Turbo, P400 3.0 Inline-6 MHEV, V8 5.0 Supercharged; сборка Нитра, Словакия). Вместо отдельной рамы здесь сверхжёсткий алюминиевый монокок D7x с интегрированными подрамниками.",
-        "competitor_ids": ["jeep_wrangler_jl", "toyota_land_cruiser_300", "lexus_gx460_j150_rest2"]
+        "competitor_ids": [
+          "jeep_wrangler_jl",
+          "toyota_land_cruiser_300",
+          "lexus_gx460_j150_rest2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Defender 110 3.0 Diesel D250 / D300 рядная шестёрка MHEV (249 / 300 л.с.) ZF 8AT AWD на пневмоподвеске — идеальный экспедиционный и семейный внедорожник с паровозной тягой 570–650 Н·м, расходом 8.5–10.5 л солярки и отличной управляемостью на асфальте, либо американский P400 (3.0 Inline-6, 400 л.с.).",
@@ -626,13 +642,21 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге 2023 года (2024 MY) Velar получил обновлённую решётку радиатора, узкие пиксельные фары Pixel LED, минималистичный салон с одним парящим изогнутым 11.4-дюймовым экраном Pivi Pro (вместо прежних двух экранов) и улучшенную систему активного шумоподавления.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_velar_l560/1.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_velar_l560/2.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_velar_l560/3.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_velar_l560/4.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_range_rover_velar_l560/5.webp",
       "market_context": {
         "price_min_usd": 31500,
         "price_max_usd": 59000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (P250 2.0 Turbo, P340 / P400 3.0 Inline-6 MHEV, до 2020 г. — P380 3.0 V6 Supercharged) и официальных/европейских дизелей (D180 / D200 2.0 Diesel, D300 3.0 Diesel). По технике и алюминиевому кузову унифицирован с Jaguar F-Pace, но отличается роскошным интерьером и выдвижными дверными ручками.",
-        "competitor_ids": ["jaguar_fpace_x761_rest", "bmw_x5_g05", "porsche_macan_95b_rest"]
+        "competitor_ids": [
+          "jaguar_fpace_x761_rest",
+          "bmw_x5_g05",
+          "porsche_macan_95b_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "P250 2.0 Turbo (250 л.с.) ZF 8AT AWD (особенно в комплектации R-Dynamic SE / HSE) — лёгкий алюминиевый кузов, эталонный дизайн, неубиваемый 8-ступенчатый автомат ZF и отсутствие хронических проблем дизелей 2.0 Ingenium с растяжением цепей и разжижением масла, либо 6-цилиндровый D300 / P400 с конца 2020 года.",

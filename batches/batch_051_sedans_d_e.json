@@ -13,13 +13,22 @@
       "restyling_year": 2024,
       "restyling_note": "После планового рестайлинга поколения XV70 в конце 2020 года (парящий 9-дюймовый экран мультимедиа и обновлённый передний бампер) в середине 2024 года (2025 MY) вышло новое поколение XV80: на рынках США и Европы Camry полностью перевели на гибридную установку 5-го поколения (225 л.с. на FWD и 232 л.с. на полном приводе AWD), обновили интерьер с двумя 12.3-дюймовыми экранами и усилили шумоизоляцию.",
       "body_type": "SEDAN",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv70_xv80/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv70_xv80/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv70_xv80/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv70_xv80/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv70_xv80/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 39500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE", "CHINA_IMPORT"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (LE, SE, XLE, XSE, TRD; сборка Кентукки, США) и официальных/европейских экземпляров японской сборки. Оригинальная адаптивная оптика LED, передний радар Toyota Safety Sense за стеклянной эмблемой и бамперы XSE стоят дорого — проверяй качество восстановления после ДТП.",
-        "competitor_ids": ["honda_accord_cv_cy", "lexus_es_xz10", "mazda_6_gl"]
+        "competitor_ids": [
+          "honda_accord_cv_cy",
+          "lexus_es_xz10",
+          "mazda_6_gl"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Hybrid A25A-FXS (218 / 225 / 232 л.с.) e-CVT (особенно в комплектации XLE или XSE с двойными передними стёклами, проекцией и вентиляцией кресел) — феноменальный ресурс за 450 тыс. км, расход 4.8–5.8 л бензина в городе и отсутствие классической АКПП, либо 2.5 бензин (203–209 л.с.) с японским 8-ступенчатым автоматом Aisin.",
@@ -319,13 +328,21 @@
       "restyling_year": 2023,
       "restyling_note": "После планового рестайлинга 10-го поколения в конце 2020 года (2021 MY — новые LED-фары и беспроводной CarPlay) в начале 2023 года вышло элегантное 11-е поколение CY: удлинили кузов, улучшили шумоизоляцию и плавность хода, поставили 12.3-дюймовый экран с Google Built-in и сделали ставку на гибрид 2.0 e:HEV 4-го поколения (204 л.с.), убрав мощный турбомотор 2.0T.",
       "body_type": "SEDAN",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_accord_cv_cy/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_accord_cv_cy/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_accord_cv_cy/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_accord_cv_cy/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_accord_cv_cy/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 37500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (LX, Sport, EX, EX-L, Touring; сборка Мэрисвилл, Огайо, США). На машинах 11-го поколения (2023–2025 гг.) обязательно проверяй VIN по отзывной кампании рулевой рейки (закусывание червячного редуктора EPS, отзыв 24V744), а на ранних турбомоторах 1.5T (2018–2020 гг.) — состояние прокладки ГБЦ.",
-        "competitor_ids": ["toyota_camry_xv70_xv80", "mazda_6_gl", "volkswagen_passat_b8_b9"]
+        "competitor_ids": [
+          "toyota_camry_xv70_xv80",
+          "mazda_6_gl",
+          "volkswagen_passat_b8_b9"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 Hybrid e:HEV (204 / 215 л.с.) e-CVT в комплектации EX-L или Touring (в 10-м или 11-м поколении) — феноменальная плавность хода, мгновенный отклик как на электромобиле, расход 4.8–5.6 л бензина и отсутствие вариатора/робота, либо драйверский 2.0 Turbo + 10AT в 10-м поколении (2018–2022 гг.).",
@@ -624,13 +641,21 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге середины 2021 года (2022 MY) Lexus ES получил обновлённую решётку радиатора, фары BladeScan, а главное — сенсорный дисплей мультимедиа, придвинутый ближе к водителю (в 2023 MY окончательно убрали неудобный тачпад в пользу нового 12.3-дюймового экрана с беспроводным CarPlay), а в конце 2024 года освежили фары и решётку для азиатских рынков.",
       "body_type": "SEDAN",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_es_xz10/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_es_xz10/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_es_xz10/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_es_xz10/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_es_xz10/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 48000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (ES 250 AWD, ES 300h, ES 350, Luxury, Ultra Luxury, F Sport; сборка Кентукки, США) и официальных/европейских экземпляров японской сборки (завод в Мияте). Построен на той же платформе TNGA-K, что и Camry XV70, но отличается на голову лучшей шумоизоляцией (двойные стёкла, резонаторы в колёсных дисках, активное шумоподавление) и роскошным салоном.",
-        "competitor_ids": ["toyota_camry_xv70_xv80", "bmw_5_g30_g60", "audi_a6_c8"]
+        "competitor_ids": [
+          "toyota_camry_xv70_xv80",
+          "bmw_5_g30_g60",
+          "audi_a6_c8"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "ES 300h 2.5 Hybrid (218 л.с.) e-CVT в комплектации Luxury или Ultra Luxury (с 2022 года с сенсорным экраном, двойными стёклами, вентиляцией кресел и музыкой Mark Levinson) — эталонная тишина и плавность хода бизнес-седана при расходе 4.8–5.8 л бензина и ресурсе за 450 тыс. км, либо легендарный V6 ES 350 (302 л.с.) с 8AT.",

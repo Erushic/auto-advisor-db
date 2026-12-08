@@ -13,13 +13,19 @@
       "restyling_year": 2024,
       "restyling_note": "После рестайлинга 2-го поколения в 2021 году (2022 MY — узкие LED-фары и беспроводной CarPlay) в начале 2024 года вышло брутальное 3-е поколение (2024–2026 MY) в стиле Tahoe: огромный 17.7-дюймовый экран мультимедиа, внедорожная версия Z71 с увеличенным клиренсом и новый 2.5-литровый турбомотор (328 л.с.) вместо прежнего 3.6 V6.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_traverse_gen2_gen3/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_traverse_gen2_gen3/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_traverse_gen2_gen3/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_traverse_gen2_gen3/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_traverse_gen2_gen3/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 45000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (LS, LT Cloth, LT Leather, RS, Z71, Premier, High Country). Огромный плюс 2-го поколения (2018–2023 гг.) — полная унификация по моторам, коробкам и расходникам с Cadillac XT5/XT6 и GMC Acadia, поэтому все запчасти по механике недорогие и есть в наличии.",
-        "competitor_ids": ["volkswagen_atlas_ca1", "toyota_highlander_xu70", "honda_pilot_yf6_rest"]
+        "competitor_ids": [
+          "volkswagen_atlas_ca1",
+          "toyota_highlander_xu70",
+          "honda_pilot_yf6_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.6 V6 LFY (310 л.с.) + классический 9-ступенчатый гидроавтомат GM 9T65 + полный привод AWD в 2-м поколении (2018–2023 гг., комплектация LT Leather, RS или Premier) — гигантский 7/8-местный салон, надёжный атмосферный V6 нового поколения с гидрокомпенсаторами и выгодная цена относительно Toyota Highlander и VW Atlas.",
@@ -239,13 +245,20 @@
       "restyling_year": 2024,
       "restyling_note": "После рестайлинга 3-го поколения в 2021 году (2022 MY — двухэтажная оптика и спортивная версия RS) в середине 2024 года вышло новое квадратное 4-е поколение (2025–2026 MY) в стиле Traverse с 11.3-дюймовым экраном, цифровой приборкой, внедорожной версией ACTIV и 8-ступенчатым автоматом на полном приводе AWD.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_gen3_gen4/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_gen3_gen4/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_gen3_gen4/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_gen3_gen4/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_gen3_gen4/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 29500,
-        "common_origins": ["USA_AUCTION", "KOREA"],
+        "common_origins": [
+          "USA_AUCTION",
+          "KOREA"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (L, LS, LT, RS, ACTIV, Premier). Один из самых массовых и бюджетных в содержании импортных кроссоверов: кузовные детали, фары, радиаторы и расходники по ходовой стоят копейки и всегда есть в наличии на разборках и в магазинах.",
-        "competitor_ids": ["ford_escape_mk4", "hyundai_tucson_nx4", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "ford_escape_mk4",
+          "hyundai_tucson_nx4",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3-е поколение 1.5 Turbo LYX / LSD (170–175 л.с.) + классический 6-ступенчатый гидроавтомат GM 6T40 / 6T45 + полный привод AWD (в комплектации LT с пакетом Confidence & Convenience, RS или Premier, 2019–2024 гг.) — мягкая, тихая подвеска, дешёвые запчасти, простой 6-ступенчатый автомат и умеренный расход 8–10 л.",
@@ -465,13 +478,19 @@
       "restyling_year": 2021,
       "restyling_note": "В глубоком рестайлинге 2021 модельного года (конец 2020 г.) Durango получил полностью новый спортивный интерьер с развёрнутым к водителю 10.1-дюймовым экраном Uconnect 5, новую LED-оптику, бамперы и капот в стиле Charger, а линейка легендарных V8 HEMI осталась в строю вплоть до 2025–2026 годов.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/dodge_durango_wd_rest/1.webp|https://erushic.github.io/auto-advisor-db/images/dodge_durango_wd_rest/2.webp|https://erushic.github.io/auto-advisor-db/images/dodge_durango_wd_rest/3.webp|https://erushic.github.io/auto-advisor-db/images/dodge_durango_wd_rest/4.webp|https://erushic.github.io/auto-advisor-db/images/dodge_durango_wd_rest/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 64000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (SXT, GT, Citadel, R/T, SRT 392, SRT Hellcat; сборка США, завод в Детройте). Построен на совместной с Jeep Grand Cherokee WK2 платформе с продольным расположением мотора, классическим 8-ступенчатым автоматом ZF 8HP и задней многорычажной подвеской с самовыравнивающимися амортизаторами Nivomat.",
-        "competitor_ids": ["jeep_grand_cherokee_wk2_rest2", "volkswagen_atlas_ca1", "ford_explorer_u625"]
+        "competitor_ids": [
+          "jeep_grand_cherokee_wk2_rest2",
+          "volkswagen_atlas_ca1",
+          "ford_explorer_u625"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.6 V6 Pentastar (295 л.с.) + классический 8-ступенчатый автомат ZF 8HP + полный привод AWD (в рестайлинге 2021–2026 гг., комплектация GT Plus или Citadel) — простой, изученный атмосферный V6 с распределённым впрыском MPI под простое ГБО 4-го поколения и огромный 7-местный салон, либо харизматичный 5.7 V8 HEMI R/T (360 л.с.) с понижающей передачей.",

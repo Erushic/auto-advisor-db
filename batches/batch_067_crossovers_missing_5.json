@@ -13,13 +13,19 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении середины 2024 года (Gen 2) Rivian полностью переработал внутреннюю электронику и проводку, уменьшив число электронных блоков управления на 17, внедрил тепловой насос, матричные фары, новые моторы собственной разработки Enduro / Tri-Motor / Quad-Motor (до 1025 л.с. в версии Tri-Motor) и камеры высокого разрешения для системы Driver+.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/rivian_r1s/1.webp|https://erushic.github.io/auto-advisor-db/images/rivian_r1s/2.webp|https://erushic.github.io/auto-advisor-db/images/rivian_r1s/3.webp|https://erushic.github.io/auto-advisor-db/images/rivian_r1s/4.webp|https://erushic.github.io/auto-advisor-db/images/rivian_r1s/5.webp",
       "market_context": {
         "price_min_usd": 52000,
         "price_max_usd": 98000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Explore / Adventure / Ascend; Dual-Motor, Performance Dual-Motor, Tri-Motor, Quad-Motor; сборка США, завод в Нормале, Иллинойс). При покупке после аукциона США критически важно проверять целостность нижней защиты батареи, работу электропневмоподвески с гидравлическим подавлением кренов (Hydraulic Roll Control), отсутствие ошибок изоляции высоковольтной батареи и доступность сервисной диагностики Rivian.",
-        "competitor_ids": ["tesla_model_x_palladium", "lexus_gx_550_j250", "cadillac_lyriq_ultium"]
+        "competitor_ids": [
+          "tesla_model_x_palladium",
+          "lexus_gx_550_j250",
+          "cadillac_lyriq_ultium"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "R1S Dual-Motor / Performance Dual-Motor с большой батареей Large (135 кВт·ч) или Max (149 кВт·ч) (особенно в обновлённой ревизии Gen 2 с 2024 г. с тепловым насосом) — реальный запас хода 450–560 км летом, 7-местный салон, пневмоподвеска с честным внедорожным клиренсом до 380 мм и динамика 3.5–4.5 с до 100 км/ч.",
@@ -248,13 +254,19 @@
       "restyling_year": 2024,
       "restyling_note": "Acadia сменила поколение в 2024 году (выросла до 5.18 м, получила вертикальный 15-дюймовый экран, внедорожную версию AT4 и мотор 2.5 Turbo + 8AT), а Terrain получил обновление 2020–2021 гг. и новое поколение 2025–2026 гг. с мотором 1.5 Turbo.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/gmc_terrain_acadia/1.webp|https://erushic.github.io/auto-advisor-db/images/gmc_terrain_acadia/2.webp|https://erushic.github.io/auto-advisor-db/images/gmc_terrain_acadia/3.webp|https://erushic.github.io/auto-advisor-db/images/gmc_terrain_acadia/4.webp|https://erushic.github.io/auto-advisor-db/images/gmc_terrain_acadia/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 42000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (SLE, SLT, AT4, Denali; сборка Мексика для Terrain и США для Acadia). Техническая родня Chevrolet Equinox и Chevrolet Traverse с более строгим дизайном и версиями AT4 / Denali.",
-        "competitor_ids": ["chevrolet_blazer_suv", "volkswagen_atlas_cross_sport_ca1", "honda_passport_yf"]
+        "competitor_ids": [
+          "chevrolet_blazer_suv",
+          "volkswagen_atlas_cross_sport_ca1",
+          "honda_passport_yf"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Acadia с мотором 2.5 Turbo (328 л.с., 2024–2026 гг.) или 3.6 V6 (310 л.с., 2017–2023 гг.) + 9AT/8AT AWD в версиях AT4 / Denali, либо Terrain 2.0 Turbo (252 л.с.) + 9AT AWD в комплектации SLT / Denali.",
@@ -472,13 +484,19 @@
       "restyling_year": 2025,
       "restyling_note": "В обновлении 2025 модельного года линейка получила новый базовый мотор 3.0 Hurricane Twin-Turbo Standard Output (420 л.с.) взамен старого 5.7 Hemi V8, сохранив форсированный 3.0 Hurricane High Output (510–540 л.с.) и удлинённые версии L.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_wagoneer_grand_wagoneer_ws/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wagoneer_grand_wagoneer_ws/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wagoneer_grand_wagoneer_ws/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wagoneer_grand_wagoneer_ws/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_wagoneer_grand_wagoneer_ws/5.webp",
       "market_context": {
         "price_min_usd": 36500,
         "price_max_usd": 78000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Wagoneer, Series II / III, Grand Wagoneer, Obsidian, Series III; сборка США, завод в Уоррене, Мичиган). Из-за крупного падения цены на вторичке США и большого количества экранов/электроники важно тщательно проверять работу пневмоподвески Quadra-Lift, электроприводов, кондиционера и состояние нового рядного 6-цилиндрового мотора 3.0 Hurricane.",
-        "competitor_ids": ["lincoln_aviator_u611", "lexus_gx_550_j250", "rivian_r1s"]
+        "competitor_ids": [
+          "lincoln_aviator_u611",
+          "lexus_gx_550_j250",
+          "rivian_r1s"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.0 Hurricane Twin-Turbo (420 или 510–540 л.с.) + 8-ступенчатый гидроавтомат ZF 8HP75 4WD в версиях Series II / Series III с пневмоподвеской Quadra-Lift и 7/8-местным салоном — высокая тяга, простор и выгодная цена покупки на аукционах США.",
@@ -622,13 +640,20 @@
       "restyling_year": 2025,
       "restyling_note": "В конце 2024 года (2025–2026 MY) вышло новое рамное поколение Y63 с битурбо-V6 3.5 л (425 л.с., 700 Н·м), 9-ступенчатым автоматом, опциональной пневмоподвеской, версией PRO-4X и сдвоенными 14.3-дюймовыми экранами.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_armada_patrol_y62_y63/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_armada_patrol_y62_y63/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_armada_patrol_y62_y63/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_armada_patrol_y62_y63/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_armada_patrol_y62_y63/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 78000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большинство машин на рынке — с аукционов США (SV, SL, Platinum, PRO-4X; сборка Япония, завод в Кусю/Юкухаси). В поколении Y62 (2017–2024 гг.) стоит атмосферный 5.6 V8 VK56VD (417 л.с.) + 7AT (на машинах до 2020 г. проверять состояние катализаторов и цепей ГРМ), а в Y63 (с 2025 г.) — 3.5 V6 Twin-Turbo + 9AT.",
-        "competitor_ids": ["toyota_land_cruiser_200_300", "lexus_gx_550_j250", "jeep_wagoneer_grand_wagoneer_ws"]
+        "competitor_ids": [
+          "toyota_land_cruiser_200_300",
+          "lexus_gx_550_j250",
+          "jeep_wagoneer_grand_wagoneer_ws"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Y62 рестайлинг 2021–2024 гг. с атмосферным 5.6 V8 (400 л.с.) + 7AT 4WD в комплектации SL / Platinum (проверенный рамный V8 под ГБО при аккуратном сервисе) либо новый Y63 (2025–2026 гг.) PRO-4X 3.5 V6 Twin-Turbo (425 л.с.) + 9AT.",
@@ -846,13 +871,19 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_ev_ultium/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_ev_ultium/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_ev_ultium/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_ev_ultium/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_equinox_ev_ultium/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 36500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (1LT, 2LT, 2RS, 3LT, 3RS; сборка Мексика, завод в Рамос-Ариспе). Один из самых выгодных свежих электрокроссоверов с аукционов США: за $22–28 тыс. получаешь большой 4.84-метровый кузов, огромную батарею на 85 кВт·ч с тепловым насосом в базе и реальным запасом хода до 450–513 км!",
-        "competitor_ids": ["tesla_model_y_juniper", "volkswagen_id4_crozz_x", "ford_mustang_mach_e"]
+        "competitor_ids": [
+          "tesla_model_y_juniper",
+          "volkswagen_id4_crozz_x",
+          "ford_mustang_mach_e"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Equinox EV 2LT / 2RS / 3LT с батареей 85 кВт·ч на переднем приводе FWD (213 л.с., максимальный запас хода около 480–513 км) или полном приводе eAWD (288–300 л.с., разгон 5.8 с до 100 км/ч) — отличный запас хода, большой 17.7-дюймовый центральный экран и выгодная цена покупки на Copart/IAAI.",

@@ -13,13 +13,21 @@
       "restyling_year": 2023,
       "restyling_note": "Бренд сменил название на KGM (KG Mobility), вывел на рынок среднеразмерный кроссовер Torres (включая электрический Torres EVX с батареей LFP 73.4 кВт·ч), обновил Rexton (с 8-ступенчатым автоматом и дизелем 2.2) и расширил линейку гибридных/электрических решений.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kgm_ssangyong_torres_korando_tivoli_rexton/1.webp|https://erushic.github.io/auto-advisor-db/images/kgm_ssangyong_torres_korando_tivoli_rexton/2.webp|https://erushic.github.io/auto-advisor-db/images/kgm_ssangyong_torres_korando_tivoli_rexton/3.webp|https://erushic.github.io/auto-advisor-db/images/kgm_ssangyong_torres_korando_tivoli_rexton/4.webp|https://erushic.github.io/auto-advisor-db/images/kgm_ssangyong_torres_korando_tivoli_rexton/5.webp",
       "market_context": {
         "price_min_usd": 11500,
         "price_max_usd": 38500,
-        "common_origins": ["OFFICIAL", "EUROPE", "KOREA"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["hyundai_tucson_nx4", "kia_sportage_nq5", "mitsubishi_outlander_gf_gn"]
+        "competitor_ids": [
+          "hyundai_tucson_nx4",
+          "kia_sportage_nq5",
+          "mitsubishi_outlander_gf_gn"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Rexton — дизель 2.2 + 8AT 4WD с понижающей передачей для рамных задач и прицепа; на Torres / Korando — 1.5 Turbo + 6AT AWD/FWD при регулярной замене масла каждые 6–7 тыс. км и проверке трансмиссии; на Torres EVX — диагностика батареи LFP, климата и зарядки.",
@@ -240,13 +248,19 @@
       "restyling_year": 2024,
       "restyling_note": "Trailblazer получил рестайлинг в 2024 году (обновлённая решётка, оптика и увеличенные экраны), Suburban сменил поколение в 2021 году и получил рестайлинг в 2025 году (17.7-дюймовый экран и новый дизель 3.0 Duramax LZ0), а Blazer EV вышел на платформе Ultium в версиях LT / RS / SS.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_trailblazer_blazer_ev_suburban/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_trailblazer_blazer_ev_suburban/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_trailblazer_blazer_ev_suburban/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_trailblazer_blazer_ev_suburban/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_trailblazer_blazer_ev_suburban/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 75000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США. При покупке после ДТП критически важно проверять работу трансмиссии (9AT на Trailblazer AWD и 10AT на Suburban), состояние двигателя и систему охлаждения, а на Blazer EV — целостность защиты батареи, работу климата/отопителя и тест зарядки.",
-        "competitor_ids": ["chevrolet_equinox_ev_ultium", "jeep_wagoneer_grand_wagoneer_ws", "gmc_terrain_acadia"]
+        "competitor_ids": [
+          "chevrolet_equinox_ev_ultium",
+          "jeep_wagoneer_grand_wagoneer_ws",
+          "gmc_terrain_acadia"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Trailblazer — 1.3 Turbo + 9AT AWD (в комплектации ACTIV или RS); на Suburban — 5.3 EcoTec3 V8 или 3.0 Duramax Diesel + 10AT 4WD; на Blazer EV — версия RS / LT с большой батареей при полной диагностике батареи, климата и зарядки.",
@@ -463,13 +477,19 @@
       "restyling_year": 2024,
       "restyling_note": "Enclave сменил поколение в 2024–2025 гг. (получил панорамный 30-дюймовый дисплей, мотор 2.5 Turbo 328 л.с. + 8AT, систему Super Cruise и версии Avenir / Sport Touring), а компактный Encore выпускался до 2022 года.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/buick_enclave_encore/1.webp|https://erushic.github.io/auto-advisor-db/images/buick_enclave_encore/2.webp|https://erushic.github.io/auto-advisor-db/images/buick_enclave_encore/3.webp|https://erushic.github.io/auto-advisor-db/images/buick_enclave_encore/4.webp|https://erushic.github.io/auto-advisor-db/images/buick_enclave_encore/5.webp",
       "market_context": {
         "price_min_usd": 11500,
         "price_max_usd": 46000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Preferred, Essence, Avenir; сборка США, Лансинг, Мичиган для Enclave и Южная Корея для Encore). Техническая родня GMC Acadia и Chevrolet Traverse. При покупке важно проверять состояние АКПП, мотора, раздатки/редукторов AWD и кузовной оптики после ДТП.",
-        "competitor_ids": ["gmc_terrain_acadia", "buick_envision_gen2", "honda_pilot_gen4"]
+        "competitor_ids": [
+          "gmc_terrain_acadia",
+          "buick_envision_gen2",
+          "honda_pilot_gen4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Enclave Avenir / Essence с 3.6 V6 + 9AT AWD (2018–2023 гг.) или новый Enclave 2.5 Turbo + 8AT AWD (2024–2026 гг.) — тихий салон с шумоизоляцией QuietTuning, комфорт и богатые опции при выгодной цене на аукционах США.",
@@ -686,13 +706,21 @@
       "restyling_year": 2024,
       "restyling_note": "X2 сменил поколение в 2024 году (стал крупнее, получил электрический iX2), X4 выпускался до 2025 года на базе G01, XM вышел как флагманский плагин-гибрид M, а iX3 (G08) представлял электрическую версию X3 на батарее ~80 кВт·ч с задним приводом.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x2_x4_xm_ix3_g08/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x2_x4_xm_ix3_g08/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x2_x4_xm_ix3_g08/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x2_x4_xm_ix3_g08/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x2_x4_xm_ix3_g08/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 95000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США широко представлены X2 (sDrive28i / M35i) и X4 (xDrive30i / M40i), а также XM; в Европе и на официальном рынке — также дизельные версии X2 / X4 и электрический iX3 (G08). При покупке после ДТП важно проверять оптику, радары, состояние раздатки/редукторов (на xDrive) и высоковольтной батареи/охлаждения (на iX3 / iX2 / XM).",
-        "competitor_ids": ["bmw_x3_g45", "porsche_macan_ev", "audi_q5_gu"]
+        "competitor_ids": [
+          "bmw_x3_g45",
+          "porsche_macan_ev",
+          "audi_q5_gu"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На X4 — xDrive30i или дизель xDrive20d / xDrive30d + 8AT ZF xDrive в пакете M Sport; на X2 (U10) / iX2 — свежие версии с изогнутым дисплеем и понятной историей; на iX3 (G08) — диагностика батареи, теплового насоса/климата и зарядки перед покупкой.",

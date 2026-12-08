@@ -17,9 +17,17 @@
       "market_context": {
         "price_min_usd": 105000,
         "price_max_usd": 245000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Огромный выбор официальных и европейских дизелей (G350d / G400d / G450d) и бензиновых G500 / G550 / G63 AMG из Европы и США (сборка исключительно ручная на заводе Magna Steyr в Граце, Австрия). Главное отличие от старого W463 — независимая двухрычажная передняя подвеска и рулевая рейка вместо неразрезного переднего моста, что подарило нормальную управляемость при сохранении рамы, неразрезного заднего моста и трёх жёстких блокировок дифференциалов.",
-        "competitor_ids": ["land_rover_range_rover_l405_l460", "bentley_bentayga_4v", "lexus_lx_j200_j310"]
+        "competitor_ids": [
+          "land_rover_range_rover_l405_l460",
+          "bentley_bentayga_4v",
+          "lexus_lx_j200_j310"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "G400d / G450d 4MATIC (3.0 Diesel OM656, 330 / 367 л.с.) 9G-Tronic — идеальный G-Class на каждый день с бархатной рядной шестёркой, паровозной тягой 700–750 Н·м, расходом 9.5–11.5 л солярки и высочайшей ликвидностью, либо культовый AMG G63 (4.0 V8, 585 л.с.) для статуса и максимального сохранения стоимости.",
@@ -317,13 +325,21 @@
       "restyling_year": 2020,
       "restyling_note": "В масштабном рестайлинге середины 2020 года (2021 MY) Bentayga получила фирменные овальные хрустальные фары в стиле Continental GT, широкую вертикальную решётку радиатора, новый интерьер с 10.9-дюймовым экраном и цифровой приборкой, а в 2022 году линейку возглавила длиннобазная версия Bentayga EWB (+180 мм колёсной базы) с креслами Airline Seat Specification.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bentley_bentayga_4v/1.webp|https://erushic.github.io/auto-advisor-db/images/bentley_bentayga_4v/2.webp|https://erushic.github.io/auto-advisor-db/images/bentley_bentayga_4v/3.webp|https://erushic.github.io/auto-advisor-db/images/bentley_bentayga_4v/4.webp|https://erushic.github.io/auto-advisor-db/images/bentley_bentayga_4v/5.webp",
       "market_context": {
         "price_min_usd": 64000,
         "price_max_usd": 175000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большой выбор машин с аукционов США (V8, Hybrid, S, Azure, Mulliner, EWB) и из Европы (сборка Крю, Великобритания). Огромный практический плюс Bentayga — техническая унификация платформы MLB Evo с Porsche Cayenne E3 и Audi Q8/SQ8, поэтому расходники по мотору 4.0 V8, коробке ZF 8HP и ходовой подходят от VAG и стоят вменяемых денег, а вот кузовные панели и хрустальные фары Bentley стоят астрономических сумм.",
-        "competitor_ids": ["porsche_cayenne_e3", "land_rover_range_rover_l405_l460", "rolls_royce_cullinan"]
+        "competitor_ids": [
+          "porsche_cayenne_e3",
+          "land_rover_range_rover_l405_l460",
+          "rolls_royce_cullinan"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "4.0 V8 Twin-Turbo (550 л.с.) + классический 8-ступенчатый автомат ZF 8HP90 + полный привод AWD (особенно в рестайлинге с 2021 года в комплектации Azure или S) — легче, сбалансированнее и намного дешевле в ремонте, чем 12-цилиндровый W12, при ураганной динамике 4.5 с до 100 км/ч и полке момента 770 Н·м.",
@@ -621,13 +637,21 @@
       "restyling_year": 2022,
       "restyling_note": "В обновлении конца 2022 года (2023 MY) базовый Urus уступил место более мощным версиям Urus S и облегчённому трековому Urus Performante (666 л.с., пружинная подвеска и карбоновый капот на Performante), а в 2024 году (2025–2026 MY) линейку возглавил 800-сильный подзаряжаемый гибрид Urus SE с обновлённым капотом, матричными фарами и 12.3-дюймовым экраном.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lamborghini_urus/1.webp|https://erushic.github.io/auto-advisor-db/images/lamborghini_urus/2.webp|https://erushic.github.io/auto-advisor-db/images/lamborghini_urus/3.webp|https://erushic.github.io/auto-advisor-db/images/lamborghini_urus/4.webp|https://erushic.github.io/auto-advisor-db/images/lamborghini_urus/5.webp",
       "market_context": {
         "price_min_usd": 148000,
         "price_max_usd": 285000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США и из Европы (сборка Сант-Агата-Болоньезе, Италия). Построен на платформе MLB Evo (родственной Porsche Cayenne Turbo GT и Audi RS Q8), но с собственной настройкой рулевого управления, подруливающей задней осью, активным задним дифференциалом Torque Vectoring и гигантскими карбон-керамическими тормозами в базе (440 мм спереди — самые большие в мире на серийных авто!).",
-        "competitor_ids": ["porsche_cayenne_e3", "aston_martin_dbx_707", "ferrari_purosangue"]
+        "competitor_ids": [
+          "porsche_cayenne_e3",
+          "aston_martin_dbx_707",
+          "ferrari_purosangue"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Urus (650 л.с.) или Urus S (666 л.с.) с адаптивной пневмоподвеской, подруливающей задней осью и аудиосистемой Bang & Olufsen Advanced 3D на чистой заводской прошивке (без чип-тюнинга!) — оптимальный баланс повседневного комфорта пневмы, суперкаровской динамики (3.5 с до 100 км/ч) и феноменальной ликвидности.",

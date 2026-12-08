@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года Qashqai J12 получил обновлённую решётку радиатора и оптику, мультимедиа с сервисами Google и панорамным обзором 3D Around View Monitor (с функцией «прозрачного капота»), а также расширенную шумоизоляцию и отделку салона в версиях N-Design.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j12/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j12/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j12/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j12/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_qashqai_j12/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 34500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["renault_austral_koleos_ii", "volkswagen_tiguan_mk2_rest", "hyundai_tucson_nx4"]
+        "competitor_ids": [
+          "renault_austral_koleos_ii",
+          "volkswagen_tiguan_mk2_rest",
+          "hyundai_tucson_nx4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.3 DiG-T Mild Hybrid (140 или 158 л.с.) + вариатор X-Tronic (или 6MT) в комплектации Tekna / N-Design — тихий и современный салон, тяговитый 4-цилиндровый мотор и понятный сервис, либо последовательный гибрид 1.5 e-POWER (190 л.с.) для плавного хода на электротяге по городу.",
@@ -245,13 +252,21 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении 2024 года модель получила модернизированную мультимедиа с сервисами Google, расширенные ассистенты водителя и улучшенные материалы отделки в старших комплектациях.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_rogue_t33/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_rogue_t33/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_rogue_t33/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_rogue_t33/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_xtrail_rogue_t33/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 38500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "На аукционах США модель продаётся как Nissan Rogue (S, SV, SL, Platinum; с 2022 г. — 1.5 VC-Turbo 201 л.с. + CVT-X) и является близкой технической роднёй Mitsubishi Outlander IV (где вместо 1.5 VC-Turbo стоит 4-цилиндровый атмосферник 2.5 л), а в Европе и на официальном рынке продаётся как X-Trail (1.5 VC-Turbo MHEV, 1.5 e-POWER и в ряде рынков 2.5). При покупке после ДТП важно проверять переднюю оптику, радары ProPILOT и трансмиссию.",
-        "competitor_ids": ["mitsubishi_outlander_gf_gn", "toyota_rav4_xa60", "volkswagen_tiguan_mk3"]
+        "competitor_ids": [
+          "mitsubishi_outlander_gf_gn",
+          "toyota_rav4_xa60",
+          "volkswagen_tiguan_mk3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Европейский/официальный 1.5 e-POWER (204 л.с. FWD или 213 л.с. e-4ORCE AWD) для плавного хода на электротяге и экономии в городе либо ухоженный 1.5 VC-Turbo + CVT-X (в комплектациях SL / Platinum) при прозрачной истории ТО и замене масла каждые 5–6 тыс. км.",
@@ -473,13 +488,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_santa_fe_mx5/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santa_fe_mx5/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santa_fe_mx5/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santa_fe_mx5/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santa_fe_mx5/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 48500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "KOREA"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "KOREA"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (SE, SEL, XRT, Limited, Calligraphy; сборка США, завод в Монтгомери, Алабама) и официальных поставок. Кузов стал угловатым в стиле классических внедорожников, с 3-рядным салоном, панорамным сдвоенным экраном 12.3 дюйма, внедорожной версией XRT и моторами 2.5 Turbo (277 л.с. + 8DCT) или 1.6 Turbo Hybrid (232 л.с. + 6AT).",
-        "competitor_ids": ["kia_sorento_mq4", "toyota_highlander_xu70", "mitsubishi_outlander_gf_gn"]
+        "competitor_ids": [
+          "kia_sorento_mq4",
+          "toyota_highlander_xu70",
+          "mitsubishi_outlander_gf_gn"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 Turbo Hybrid (232 л.с.) + классический 6-ступенчатый гидроавтомат AWD (для города и экономии топлива) либо 2.5 Turbo (277 л.с.) + 8DCT AWD в комплектациях Limited / Calligraphy — просторный 3-рядный салон, богатое оснащение и высокая ликвидность.",
@@ -701,13 +724,22 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_kona_sx2/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_sx2/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_sx2/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_sx2/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_kona_sx2/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 31500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL", "KOREA"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL",
+          "KOREA"
+        ],
         "us_auction_risk_note": "На аукционах США представлены версии SE, SEL, N Line, Limited с атмосферным 2.0 MPI (147 л.с. + IVT) или турбомотором 1.6 Turbo (190 л.с. + 8AT) и электрическая Kona Electric, а в Европе/официальных поставках — также 1.0 T-GDi и 1.6 Hybrid. Кузов вырос в длину (~4.35 м) и получил сдвоенный 12.3-дюймовый дисплей.",
-        "competitor_ids": ["kia_seltos_sp2", "kia_niro_de_sg2", "volkswagen_taos"]
+        "competitor_ids": [
+          "kia_seltos_sp2",
+          "kia_niro_de_sg2",
+          "volkswagen_taos"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.6 Turbo (190 л.с.) + 8AT AWD/FWD или 1.6 Hybrid (138–141 л.с.) + 6DCT (для экономии в городе) либо простой 2.0 MPI + IVT / 6AT в комплектации SEL / Limited — удобный размер, современная мультимедиа и понятное обслуживание.",

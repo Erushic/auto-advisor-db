@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "Arona получила обновления мультимедиа и оптики, Cupra Ateca — рестайлинг с 300-сильным 2.0 TSI + 7DSG DQ381 4Drive, а в 2024 году вышли новые модели Cupra — электрический купе-кроссовер Tavascan (на платформе MEB) и кроссовер Terramar (с ДВС/MHEV и плагин-гибридами eHybrid).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/seat_cupra_arona_ateca_tavascan_terramar/1.webp|https://erushic.github.io/auto-advisor-db/images/seat_cupra_arona_ateca_tavascan_terramar/2.webp|https://erushic.github.io/auto-advisor-db/images/seat_cupra_arona_ateca_tavascan_terramar/3.webp|https://erushic.github.io/auto-advisor-db/images/seat_cupra_arona_ateca_tavascan_terramar/4.webp|https://erushic.github.io/auto-advisor-db/images/seat_cupra_arona_ateca_tavascan_terramar/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 48000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["seat_ateca_tarraco", "volkswagen_id4_id5_meb", "volkswagen_tiguan_mk3"]
+        "competitor_ids": [
+          "seat_ateca_tarraco",
+          "volkswagen_id4_id5_meb",
+          "volkswagen_tiguan_mk3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Arona — 1.0 TSI (110 / 115 л.с.) или 1.5 TSI (150 л.с.) + 7DSG DQ200 для города; на Cupra Ateca — 2.0 TSI (300 л.с.) + 7DSG DQ381 4Drive (с «мокрым» роботом); на Cupra Tavascan — версия Endurance / VZ с батареей 77 кВт·ч для большего запаса хода.",
@@ -236,13 +243,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/peugeot_408_crossover/1.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_408_crossover/2.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_408_crossover/3.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_408_crossover/4.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_408_crossover/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 38500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["peugeot_3008_2008_p84_p64", "renault_scenic_etech_rafale_symbioz", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "peugeot_3008_2008_p84_p64",
+          "renault_scenic_etech_rafale_symbioz",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.2 PureTech Mild Hybrid (136 л.с.) + 6-ступенчатый робот e-DCS6 (с цепным приводом ГРМ в обновлённой версии) или 1.6 Plug-in Hybrid (180 / 225 л.с.) + 8AT в комплектации GT — яркий дизайн, просторный салон и высокий комфорт.",
@@ -467,13 +481,20 @@
       "restyling_year": 2024,
       "restyling_note": "C3 Aircross сменил поколение в 2024 году (стал крупнее, получил опциональный 3-й ряд сидений и гибридные/электрические версии), а C4 / ë-C4 вышли с подвеской Progressive Hydraulic Cushions и электрической версией ë-C4 (50 или 54 кВт·ч).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/citroen_c3_aircross_c4_ec4/1.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c3_aircross_c4_ec4/2.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c3_aircross_c4_ec4/3.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c3_aircross_c4_ec4/4.webp|https://erushic.github.io/auto-advisor-db/images/citroen_c3_aircross_c4_ec4/5.webp",
       "market_context": {
         "price_min_usd": 12000,
         "price_max_usd": 28500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["peugeot_408_crossover", "opel_grandland_crossland_frontera", "renault_captur_megane_etech"]
+        "competitor_ids": [
+          "peugeot_408_crossover",
+          "opel_grandland_crossland_frontera",
+          "renault_captur_megane_etech"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На C4 / ë-C4 — версия с подвеской Progressive Hydraulic Cushions и мягкими сиденьями Advanced Comfort (1.2 PureTech MHEV или ë-C4 с батареей 54 кВт·ч для города и пригорода); на C3 Aircross — обновлённые версии 2024+ гг. с гибридным приводом.",
@@ -695,13 +716,20 @@
       "restyling_year": 2024,
       "restyling_note": "В 2024 году вышел новый крупный Grandland II (на платформе STLA Medium с экраном до 16 дюймов, матричной оптикой Intelli-Lux HD, гибридными и электрическими версиями), а Crossland сменила модель Frontera (5- или 7-местный кроссовер с гибридными и электрическими версиями).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/opel_grandland_crossland_frontera/1.webp|https://erushic.github.io/auto-advisor-db/images/opel_grandland_crossland_frontera/2.webp|https://erushic.github.io/auto-advisor-db/images/opel_grandland_crossland_frontera/3.webp|https://erushic.github.io/auto-advisor-db/images/opel_grandland_crossland_frontera/4.webp|https://erushic.github.io/auto-advisor-db/images/opel_grandland_crossland_frontera/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 38500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["peugeot_3008_2008_p84_p64", "citroen_c3_aircross_c4_ec4", "volkswagen_tiguan_mk2_rest"]
+        "competitor_ids": [
+          "peugeot_3008_2008_p84_p64",
+          "citroen_c3_aircross_c4_ec4",
+          "volkswagen_tiguan_mk2_rest"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Grandland I / II — 1.5 / 2.0 Turbo Diesel (для дальних трасс) или 1.2 Hybrid / 1.6 Plug-in Hybrid; на Frontera — гибридная или электрическая версия для города и пригорода с практичным салоном.",

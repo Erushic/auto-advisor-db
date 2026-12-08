@@ -13,13 +13,20 @@
       "restyling_year": 2026,
       "restyling_note": "В рестайлинге 2026 года Jeep Avenger получил новые матричные светодиодные фары с фирменной световой подписью, подсвечиваемую решётку радиатора, улучшенные мягкие материалы отделки передней панели (вместо жёсткого пластика на ранних авто) и круговой обзор 360°.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_avenger_j2/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_avenger_j2/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_avenger_j2/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_avenger_j2/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_avenger_j2/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 31500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["suzuki_vitara_ly", "skoda_kamiq_nw4", "volkswagen_t_roc_a11_gen2"]
+        "competitor_ids": [
+          "suzuki_vitara_ly",
+          "skoda_kamiq_nw4",
+          "volkswagen_t_roc_a11_gen2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.2 e-Hybrid 4xe AWD (145 л.с. суммарно / 136 л.с. ДВС) + 6-ступенчатый робот e-DCS6 (выпуска с конца 2024–2026 гг.) — цепной модернизированный мотор Gen 3, отдельный задний электромотор на 21 кВт для честного полного привода, независимая задняя многорычажка и клиренс 210 мм, либо городской 1.2 e-Hybrid FWD (110 л.с.).",
@@ -325,13 +332,20 @@
       "restyling_year": 2024,
       "restyling_note": "В глубоком рестайлинге середины 2024 года (2025 MY) Formentor получил агрессивный передок «акулий нос» с треугольными матричными фарами, подсвечиваемую эмблему Cupra на задней световой полосе, новый 12.9-дюймовый экран с подсвечиваемыми слайдерами климата, перенастроенную рулевую рейку и форсированный мотор 2.0 TSI на 333 л.с. с задним дифференциалом Torque Splitter.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km/1.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km/2.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km/3.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km/4.webp|https://erushic.github.io/auto-advisor-db/images/cupra_formentor_km/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 48000,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_t_roc_a11_gen2", "volkswagen_tiguan_mk2_rest", "audi_q3_f3"]
+        "competitor_ids": [
+          "volkswagen_t_roc_a11_gen2",
+          "volkswagen_tiguan_mk2_rest",
+          "audi_q3_f3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 TSI (190 / 204 / 310 / 333 л.с.) + неубиваемый «мокрый» 7-ступенчатый робот DSG DQ381 + полный привод 4Drive (особенно в версии VZ 310/333 л.с. с адаптивными амортизаторами DCC и тормозами Brembo) — эталонная управляемость заряженного хэтчбека в кузове стильного кросс-купе, либо экономичный 1.5 TSI / eTSI (150 л.с.) для спокойной езды.",
@@ -629,13 +643,21 @@
       "restyling_year": 2022,
       "restyling_note": "После первого рестайлинга начала 2022 года (убрали жёсткий пластик передней панели, поставили мягкий верх торпедо, матричные фары IQ.Light и парящий экран) в конце 2025 года (2026 MY) вышло новое 2-е поколение T-Roc на платформе MQB evo (от нового Tiguan 3): с более крупным кузовом (длина 4.37 м), шайбой выбора режимов с OLED-экраном и мягкими гибридами 1.5 / 2.0 eTSI.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_t_roc_a11_gen2/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_t_roc_a11_gen2/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_t_roc_a11_gen2/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_t_roc_a11_gen2/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_t_roc_a11_gen2/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 36500,
-        "common_origins": ["EUROPE", "OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["cupra_formentor_km", "skoda_karoq_nu7", "toyota_corolla_cross_xg10"]
+        "competitor_ids": [
+          "cupra_formentor_km",
+          "skoda_karoq_nu7",
+          "toyota_corolla_cross_xg10"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 TSI / 1.5 eTSI (150 л.с.) или 2.0 TSI / 2.0 TDI (150 / 190 / 204 л.с.) + 7DSG 4MOTION в рестайлинге с 2022 года (комплектация Style или R-Line) — золотая середина между компактным T-Cross и крупным Tiguan с качественным мягким салоном и высокой ликвидностью.",

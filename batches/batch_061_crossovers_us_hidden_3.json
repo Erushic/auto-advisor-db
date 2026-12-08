@@ -13,13 +13,19 @@
       "restyling_year": 2025,
       "restyling_note": "В рестайлинге конца 2024 года (2025–2026 MY) Maverick получил обновлённую переднюю часть с затемнёнными LED-фарами, большой 13.2-дюймовый сенсорный экран SYNC 4 (вместо прежнего 8-дюймового), спортивную версию Lobo, а главное — долгожданный полный привод AWD для сверхэкономичной гибридной версии 2.5 Hybrid!",
       "body_type": "PICKUP",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_maverick_p758/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_maverick_p758/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_maverick_p758/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_maverick_p758/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_maverick_p758/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 34000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (XL, XLT, Lariat, Tremor, Lobo; сборка Мексика, завод в Эрмосильо). В отличие от тяжелых рамных пикапов, Maverick построен на легковой кроссоверной платформе Ford C2 (от Bronco Sport и Escape / Kuga) с несущим кузовом и независимой подвеской — едет, рулится и паркуется в городе как обычный компактный кроссовер, но имеет открытый кузов длиной 1.37 м!",
-        "competitor_ids": ["hyundai_santa_cruz_nx4a", "ford_bronco_sport_cx430", "toyota_tacoma_n300_n400"]
+        "competitor_ids": [
+          "hyundai_santa_cruz_nx4a",
+          "ford_bronco_sport_cx430",
+          "toyota_tacoma_n300_n400"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Hybrid (191 л.с.) + вечная планетарная трансмиссия e-CVT в комплектации XLT или Lariat (особенно рестайлинг 2025–2026 гг. с полным приводом AWD и 13.2-дюймовым экраном) — простейший атмосферник с распределённым впрыском MPI без турбины, расход 5.5–6.2 л бензина в городе и феноменальная ликвидность.",
@@ -242,13 +248,19 @@
       "restyling_year": 2025,
       "restyling_note": "В рестайлинге середины 2024 года (2025–2026 MY) Santa Cruz получил более брутальную квадратную решётку радиатора, новый интерьер с панорамным изогнутым блоком из двух 12.3-дюймовых экранов, возвращённые физические кнопки/крутилки климата и аудио (вместо неудачной сенсорной панели на дорестайлинге!) и внедорожную версию XRT с улучшенным углом въезда.",
       "body_type": "PICKUP",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_santa_cruz_nx4a/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santa_cruz_nx4a/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santa_cruz_nx4a/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santa_cruz_nx4a/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_santa_cruz_nx4a/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 36500,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (SE, SEL, Night, XRT, Limited; сборка США, завод в Монтгомери, Алабама). Построен на кроссоверной платформе Hyundai Tucson NX4 с несущим кузовом и независимой задней многорычажкой (с автоматическим выравниванием дорожного просвета при загрузке!), но в топовых версиях оснащается мощнейшим турбомотором 2.5 Turbo (281 л.с.) и богатейшим люксовым салоном.",
-        "competitor_ids": ["ford_maverick_p758", "hyundai_tucson_nx4", "honda_ridgeline_yk2_yk3"]
+        "competitor_ids": [
+          "ford_maverick_p758",
+          "hyundai_tucson_nx4",
+          "honda_ridgeline_yk2_yk3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Turbo G4KP (281 л.с.) + 8-ступенчатый «мокрый» робот 8DCT AWD в комплектации SEL Activity, Night, XRT или Limited (особенно рестайлинг 2025–2026 гг. с физическими кнопками климата, вентиляцией кресел, камерами 360° и музыкой Bose) — ураганная динамика 6.0 с до 100 км/ч, буксировка до 2.27 тонны и штатная выдвижная шторка кузова.",
@@ -468,13 +480,20 @@
       "restyling_year": 2024,
       "restyling_note": "В глубоком рестайлинге середины 2023 года (2024–2026 MY) Atlas Cross Sport получил сплошную светодиодную полосу с подсвечиваемыми эмблемами VW спереди и сзади, совершенно новый премиальный салон с парящим 12-дюймовым экраном и вентилируемыми креслами в базе, а старые моторы 2.0T (235 л.с.) и 3.6 VR6 заменили на новый мощный 2.0 TSI EA888 evo4 на 269 л.с.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_cross_sport_ca1/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_cross_sport_ca1/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_cross_sport_ca1/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_cross_sport_ca1/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_atlas_cross_sport_ca1/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 42000,
-        "common_origins": ["USA_AUCTION", "CHINA_IMPORT"],
+        "common_origins": [
+          "USA_AUCTION",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (SE, SE w/ Technology, SEL, SEL R-Line, SEL Premium R-Line; сборка США, завод в Чаттануге, Теннесси; в Китае известен как Teramont X). Построен на увеличенной платформе MQB от большого 7-местного Atlas, но со спортивной покатой крышей, укороченным на 13 см задним свесом и гигантским простором для 5 пассажиров по более выгодной цене на аукционах США!",
-        "competitor_ids": ["volkswagen_atlas_teramont_ca1", "chevrolet_blazer_suv", "honda_passport_yf"]
+        "competitor_ids": [
+          "volkswagen_atlas_teramont_ca1",
+          "chevrolet_blazer_suv",
+          "honda_passport_yf"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Рестайлинг 2024–2026 гг. с новым 2.0 TSI EA888 evo4 (269 л.с., 370 Н·м) + японский 8-ступенчатый гидроавтомат Aisin 4MOTION в комплектации SEL R-Line или SEL Premium R-Line — огромный салон, тяга с низов как у V6 и шикарный новый интерьер, либо дорестайлинговый 3.6 VR6 (276 л.с.) + Aisin 8AT (2020–2023 гг.).",

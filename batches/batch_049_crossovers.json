@@ -13,13 +13,20 @@
       "restyling_year": 2020,
       "restyling_note": "В середине 2020 года (2021 MY) вышло 5-е поколение T1XX: вместо неразрезного заднего моста появилась независимая многорычажная подвеска и опциональная пневмоподвеска Air Ride, салон стал огромным на 3-м ряду, в гамму добавили экономичный рядный 6-цилиндровый дизель 3.0 Duramax, а в рестайлинге конца 2024 года (2025 MY) поставили гигантский 17.7-дюймовый экран мультимедиа и модернизированный дизель LZ0 на 305 л.с.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_tahoe_yukon_k2xx_t1xx/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_tahoe_yukon_k2xx_t1xx/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_tahoe_yukon_k2xx_t1xx/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_tahoe_yukon_k2xx_t1xx/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_tahoe_yukon_k2xx_t1xx/5.webp",
       "market_context": {
         "price_min_usd": 28500,
         "price_max_usd": 78000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (LS, LT, Z71, RST, Premier, High Country; у GMC — SLE, SLT, AT4, Denali; сборка США, завод в Арлингтоне, Техас). На машинах 2021–2024 гг. с бензиновыми V8 (5.3 и 6.2 EcoTec3) критически важно проверять мотор на стук гидрокомпенсаторов системы отключения цилиндров DFM (заводской брак толкателей на машинах 2021–2022 гг. выпуска).",
-        "competitor_ids": ["ford_expedition_u553", "cadillac_escalade_k2xx_t1xx", "toyota_land_cruiser_300"]
+        "competitor_ids": [
+          "ford_expedition_u553",
+          "cadillac_escalade_k2xx_t1xx",
+          "toyota_land_cruiser_300"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.0 Duramax Turbo-Diesel LM2 / LZ0 (277 / 305 л.с.) + 10AT 4WD в поколении T1XX (2021–2026 гг.) — феноменальная тяга 624–671 Н·м с низов, расход 8.5–11 л солярки и отсутствие проблем V8 с гидрокомпенсаторами DFM, либо проверенный 5.3 V8 EcoTec3 (355 л.с.) после проверки толкателей клапанов и состояния рамы.",
@@ -317,13 +324,19 @@
       "restyling_year": 2022,
       "restyling_note": "После первого рестайлинга в конце 2021 года (2022 MY — вертикальный 15.5-дюймовый экран SYNC 4A и внедорожная версия Timberline на 440 л.с.) в конце 2024 года (2025 MY) вышло обновлённое 5-е поколение с двустворчатой пятой дверью Split Gate (как у Range Rover), 24-дюймовым панорамным дисплеем и версией Tremor.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_expedition_u553/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_expedition_u553/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_expedition_u553/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_expedition_u553/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_expedition_u553/5.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 68000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (XLT, Limited, Timberline, Tremor, King Ranch, Platinum; сборка США, завод в Луисвилле, Кентукки). В отличие от старых Tahoe, здесь целиком алюминиевый кузов на высокопрочной стальной раме и независимая задняя подвеска, что дарит лёгкость, лучшую управляемость и огромный 3-й ряд сидений.",
-        "competitor_ids": ["chevrolet_tahoe_yukon_k2xx_t1xx", "lincoln_navigator_u554", "toyota_sequoia_xk60_xk80"]
+        "competitor_ids": [
+          "chevrolet_tahoe_yukon_k2xx_t1xx",
+          "lincoln_navigator_u554",
+          "toyota_sequoia_xk60_xk80"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.5 V6 EcoBoost Gen 2 (375 / 380 / 400 л.с.) + 10AT 4WD (выпуска с конца 2021 года — 2022–2026 MY, в комплектации Limited Stealth или King Ranch) с модернизированными фазовращателями распредвалов и доработанным барабаном CDF 10-ступенчатого автомата — ураганная тяга 637–651 Н·м и алюминиевый кузов, который не ржавеет.",
@@ -543,13 +556,19 @@
       "restyling_year": 2024,
       "restyling_note": "После обновления 5-го поколения N280 в 2020 году (добавили комплекс Toyota Safety Sense, CarPlay и крупный экран 8 дюймов) в конце 2024 года (2025–2026 MY) вышло долгожданное новое 6-е поколение N300 на рамной платформе TNGA-F (от Land Cruiser 250 / Tacoma): с 8-ступенчатым автоматом, новым 2.4 Turbo (278 л.с.) и гибридом i-FORCE MAX (326 л.с.).",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_n300/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_n300/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_n300/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_n300/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_4runner_n280_n300/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 64000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (SR5, TRD Sport, TRD Off-Road, Limited, TRD Pro, Trailhunter; сборка исключительно Япония, завод в Тахаре!). Абсолютный культ надёжности и остаточной стоимости в Северной Америке: даже 5-летний 4Runner 5-го поколения теряет в цене меньше всех остальных автомобилей на рынке, но при покупке из США нужно внимательно смотреть раму на ржавчину.",
-        "competitor_ids": ["toyota_land_cruiser_prado_j150_rest2", "toyota_land_cruiser_250_prado", "jeep_wrangler_jl"]
+        "competitor_ids": [
+          "toyota_land_cruiser_prado_j150_rest2",
+          "toyota_land_cruiser_250_prado",
+          "jeep_wrangler_jl"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "5-е поколение N280 (2020–2024 гг.) с легендарным вечным 4.0 V6 1GR-FE (270 л.с.) + 5-ступенчатым автоматом Aisin A750F (в комплектации TRD Off-Road Premium, Limited или TRD Pro) — один из последних в мире настоящих «миллионников» с распределённым впрыском MPI под простое ГБО 4-го поколения, либо новейший 6-й 4Runner 2.4 i-FORCE MAX Hybrid (2025–2026 гг.).",

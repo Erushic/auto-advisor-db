@@ -13,13 +13,21 @@
       "restyling_year": 2025,
       "restyling_note": "В рестайлинге начала 2025 года (2026 MY) флагманский BMW iX получил подсвечиваемую контурную решётку радиатора Iconic Glow, новые вертикальные фары, обновлённые индексы модификаций (xDrive45, xDrive60, M70 xDrive), инверторы на карбиде кремния (SiC) и увеличенный запас хода (свыше 600–700 км по циклу WLTP на старших версиях).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_ix_i20/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_ix_i20/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_ix_i20/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_ix_i20/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_ix_i20/5.webp",
       "market_context": {
         "price_min_usd": 38500,
         "price_max_usd": 78000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (xDrive50, M60, с 2025 г. — xDrive45 / xDrive60; порт CCS1, с 2025 MY — NACS) и из Европы (xDrive40 / xDrive50 / M60; порт CCS2; сборка Дингольфинг, Германия). За счёт стремительного обесценения новых люксовых электрокаров на вторичке США 2–3-летний iX xDrive50 с гигантской батареей 111.5 кВт·ч и пневмоподвеской можно купить по цене нового компактного кроссовера!",
-        "competitor_ids": ["audi_etron_q8_etron_ge", "mercedes_eqe_suv_x294", "porsche_cayenne_electric_ppe"]
+        "competitor_ids": [
+          "audi_etron_q8_etron_ge",
+          "mercedes_eqe_suv_x294",
+          "porsche_cayenne_electric_ppe"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "xDrive50 / xDrive60 111.5 кВт·ч AWD (523 / 544 л.с.) с двухконтурной пневмоподвеской, подруливающей задней осью и музыкой Bowers & Wilkins Diamond — феноменальная плавность хода, тишина лимузина и реальный запас хода 480–560 км летом.",
@@ -249,13 +257,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_ix3_neue_klasse_na5_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_ix3_neue_klasse_na5_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_ix3_neue_klasse_na5_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_ix3_neue_klasse_na5_2026/4.webp",
       "market_context": {
         "price_min_usd": 56000,
         "price_max_usd": 78000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Революционный первенец новой 800-вольтовой архитектуры BMW Neue Klasse (завод в Дебрецене, Венгрия и Мексика/Китай): в отличие от старого iX3 G08 (который был лишь переделкой бензинового X3 с задним приводом), новый iX3 NA5 2026 года построен на чистой 800V платформе с конструктивной батареей из цилиндрических ячеек Gen6 (4695 / 46120), проекционным дисплеем Panoramic Vision во всю ширину лобового стекла и суперкомпьютером Heart of Joy.",
-        "competitor_ids": ["volvo_ex60_spa3", "porsche_macan_95b_rest", "audi_q6_etron"]
+        "competitor_ids": [
+          "volvo_ex60_spa3",
+          "porsche_macan_95b_rest",
+          "audi_q6_etron"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "iX3 50 xDrive (~108 кВт·ч 800V, 469 л.с.) или дальнобойный одномоторный iX3 40 RWD (~85–108 кВт·ч 800V) в пакете M Sport (2026 MY) — феноменальная эффективность новой силовой установки BMW Gen6 (реальные 550–650+ км летом!) и сверхбыстрая зарядка 800V до 350–400 кВт (10–80% за 15–18 минут).",
@@ -484,13 +500,22 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_ev3_ev9/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_ev3_ev9/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_ev3_ev9/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_ev3_ev9/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_ev3_ev9/5.webp",
       "market_context": {
         "price_min_usd": 26500,
         "price_max_usd": 62000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "KOREA", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "KOREA",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Два главных семейных хита электролинейки Kia: компактный дальнобойный EV3 (длина 4.30 м, передний привод, 400V, с огромной для B-класса батареей 81.4 кВт·ч — проезжает свыше 500 км!) и полноразмерный 3-рядный 800-вольтовый флагман EV9 (длина 5.01 м, 6 или 7 мест, батарея 99.8 кВт·ч). На EV9 2023–2024 гг. обязательно проверять отзыв по блоку зарядки ICCU и затяжку болтов крепления сидений.",
-        "competitor_ids": ["kia_ev6_cv", "hyundai_ioniq5_ne", "volvo_ex30_1gen"]
+        "competitor_ids": [
+          "kia_ev6_cv",
+          "hyundai_ioniq5_ne",
+          "volvo_ex30_1gen"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Компактный Kia EV3 Long Range 81.4 кВт·ч FWD (204 л.с.) с тепловым насосом — чемпион по запасу хода в бюджете до $32–35 тыс. (500+ км летом!), либо 3-рядный флагман Kia EV9 Long Range / GT-Line AWD 99.8 кВт·ч 800V (384 л.с.) с подтверждённой проверкой блока ICCU.",
@@ -720,13 +745,19 @@
       "restyling_year": 2025,
       "restyling_note": "В обновлении 2025 года Fangchengbao Bao 5 (Leopard 5) получил улучшенный автопилот с лидаром BYD God's Eye / Huawei Qiankun ADS (в старших версиях), доработанную шумоизоляцию и расширенные функции мультимедиа.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/byd_leopard_5_bao5/1.webp|https://erushic.github.io/auto-advisor-db/images/byd_leopard_5_bao5/2.webp|https://erushic.github.io/auto-advisor-db/images/byd_leopard_5_bao5/3.webp|https://erushic.github.io/auto-advisor-db/images/byd_leopard_5_bao5/4.webp|https://erushic.github.io/auto-advisor-db/images/byd_leopard_5_bao5/5.webp",
       "market_context": {
         "price_min_usd": 33500,
         "price_max_usd": 48500,
-        "common_origins": ["CHINA_IMPORT"],
+        "common_origins": [
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["land_rover_defender_l663", "toyota_land_cruiser_250_prado", "li_auto_l7_l9"]
+        "competitor_ids": [
+          "land_rover_defender_l663",
+          "toyota_land_cruiser_250_prado",
+          "li_auto_l7_l9"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Leopard 5 (Bao 5) в комплектации Flagship / Yun-Nian с гидравлической регулируемой подвеской DiSus-P, тремя электронными блокировками дифференциалов, батареей BYD Blade 31.8 кВт·ч и суммарной мощностью 687 л.с. — уникальный рамный плагин-гибрид с разгоном 4.8 с до 100 км/ч, запасом хода 100+ км на электричестве и расходом 8–9 л при пустой батарее.",

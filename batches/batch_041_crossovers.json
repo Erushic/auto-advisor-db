@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге конца 2024 года (2025 MY) Monjaro получил выпуклую вогнуто-ребристую решётку радиатора с новым серебристым логотипом Geely, адаптивные амортизаторы CCD в базе на старших версиях, новый селектор КПП и обновлённую прошивку тройного дисплея.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/geely_monjaro_kx11/1.webp|https://erushic.github.io/auto-advisor-db/images/geely_monjaro_kx11/2.webp|https://erushic.github.io/auto-advisor-db/images/geely_monjaro_kx11/3.webp|https://erushic.github.io/auto-advisor-db/images/geely_monjaro_kx11/4.webp|https://erushic.github.io/auto-advisor-db/images/geely_monjaro_kx11/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 38500,
-        "common_origins": ["CHINA_IMPORT", "OFFICIAL"],
+        "common_origins": [
+          "CHINA_IMPORT",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_tiguan_mk2_rest", "skoda_kodiaq_ns7", "haval_h6_gen3"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk2_rest",
+          "skoda_kodiaq_ns7",
+          "haval_h6_gen3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 Turbo JLH-4G20TDB (238 л.с.) + классический японский 8-ступенчатый гидроавтомат Aisin TG-81SC + полный привод BorgWarner (Haldex 6) в комплектации Flagship или Exclusive — совместная платформа Volvo CMA, проверенный мотор Volvo Drive-E, классический 8AT без робота и роскошный салон с тремя экранами и музыкой Bose.",
@@ -243,13 +250,20 @@
       "restyling_year": 2023,
       "restyling_note": "В глубоком рестайлинге середины 2023 года (Binyue Cool / новый Coolray) кроссовер получил агрессивный передок с огромной X-образной решёткой, новый салон со сдвоенными экранами и главное — вместо старого 3-цилиндрового мотора поставили новый 4-цилиндровый 1.5 Turbo BHE15 (172–181 л.с.)!",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/geely_coolray_sx11_binyue/1.webp|https://erushic.github.io/auto-advisor-db/images/geely_coolray_sx11_binyue/2.webp|https://erushic.github.io/auto-advisor-db/images/geely_coolray_sx11_binyue/3.webp|https://erushic.github.io/auto-advisor-db/images/geely_coolray_sx11_binyue/4.webp|https://erushic.github.io/auto-advisor-db/images/geely_coolray_sx11_binyue/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 22500,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["chery_tiggo7_tiggo8_pro", "hyundai_kona_os_sx2", "renault_captur_mk2"]
+        "competitor_ids": [
+          "chery_tiggo7_tiggo8_pro",
+          "hyundai_kona_os_sx2",
+          "renault_captur_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Рестайлинговый Coolray (с 2023 г.) с новым 4-цилиндровым турбомотором 1.5 BHE15 (172–181 л.с.) и «мокрым» 7-ступенчатым роботом 7DCT — намного тише, ровнее и быстрее дорестайлингового 3-цилиндрового мотора (7.6 с до 100 км/ч!), либо ухоженный дорестайлинговый 1.5T (150–177 л.с.) в комплектации Flagship.",
@@ -468,13 +482,19 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении весны 2024 года (2024 MY) L7 и L9 получили увеличенную батарею CATL Qilin на 52.3 кВт·ч (на топ-версиях Ultra — запас хода на чистом электричестве вырос до 235–240 км!), новый процессор Qualcomm Snapdragon 8295, холодильник с компрессором в базе и двухкамерную пневмоподвеску Magic Carpet.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/li_auto_l7_l9/1.webp|https://erushic.github.io/auto-advisor-db/images/li_auto_l7_l9/2.webp|https://erushic.github.io/auto-advisor-db/images/li_auto_l7_l9/3.webp|https://erushic.github.io/auto-advisor-db/images/li_auto_l7_l9/4.webp|https://erushic.github.io/auto-advisor-db/images/li_auto_l7_l9/5.webp",
       "market_context": {
         "price_min_usd": 36500,
         "price_max_usd": 64000,
-        "common_origins": ["CHINA_IMPORT"],
+        "common_origins": [
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["bmw_x7_g07", "mercedes_gls_x167", "zeekr_001"]
+        "competitor_ids": [
+          "bmw_x7_g07",
+          "mercedes_gls_x167",
+          "zeekr_001"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "L7 Ultra / Max (5-местный) или флагманский L9 Ultra / Max (6-местный с капитанскими креслами 2-го ряда) с большой батареей 52.3 кВт·ч (2024–2026 гг.) и подтверждённой передачей мастер-аккаунта Li Auto — феноменальный комфорт на пневмоподвеске, разгон 5.3 с до 100 км/ч, запас хода 200+ км на электричестве и 1100+ км суммарно.",

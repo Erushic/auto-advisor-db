@@ -13,13 +13,22 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге середины 2024 года (2025 MY) EV6 получил фирменные угловатые фары в стиле EV9, увеличенную ёмкость батарей (с 58 до 63 кВт·ч и с 77.4 до 84 кВт·ч), сканер отпечатка пальца на консоли, новый руль со скошенным ободом и усиленную шумоизоляцию заднего электромотора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_ev6_cv/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_ev6_cv/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_ev6_cv/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_ev6_cv/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_ev6_cv/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 44500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "KOREA", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Массово везут из США (Light, Wind, GT-Line, GT; порт CCS1, с 2025 MY — NACS), Европы (CCS2) и Южной Кореи. Как и на соплатформенном Hyundai Ioniq 5, на всех машинах 2021–2024 гг. критически важно проверить по VIN прохождение отзыва по блоку ICCU и обязательно протестировать зарядку от обычной розетки переменного тока AC.",
-        "competitor_ids": ["hyundai_ioniq5_ne", "tesla_model_y_juniper", "ford_mustang_mache_cx727"]
+        "competitor_ids": [
+          "hyundai_ioniq5_ne",
+          "tesla_model_y_juniper",
+          "ford_mustang_mache_cx727"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Long Range 77.4 / 84 кВт·ч AWD (325 л.с.) или RWD (229 л.с.) в комплектации Wind / GT-Line с тепловым насосом, вентиляцией сидений, музыкой Meridian и подтверждённой заменой/перепрошивкой блока ICCU — азартная управляемость, сверхбыстрая 800-вольтовая зарядка и функция питания дома V2L.",
@@ -249,13 +258,20 @@
       "restyling_year": 2025,
       "restyling_note": "После перевода базовых версий Standard Range в середине 2023 года на живучие литий-железо-фосфатные батареи LFP (72 кВт·ч) в 2025 модельному году Mach-E получил долгожданный тепловой насос в базе, перенос селектора КПП на рулевую колонку и улучшенную систему полуавтопилота BlueCruise 1.5.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_mustang_mache_cx727/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_mustang_mache_cx727/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_mustang_mache_cx727/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_mustang_mache_cx727/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_mustang_mache_cx727/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 42000,
-        "common_origins": ["USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "90% машин на рынке — с аукционов США (Select, California Route 1, Premium, GT; сборка Мексика, завод в Куаутитлане; порт CCS1, с 2025 MY — NACS) и пригнанные из Европы (порт CCS2). На машинах 2021–2022 гг. выпуска критически важно проверить по VIN прохождение отзывной кампании по замене высоковольтного контактора батареи (HVBJB, отзыв 22S41 / 23S56 — при перегреве контактора машина ограничивает мощность и пишет Stop Safely Now).",
-        "competitor_ids": ["tesla_model_y_juniper", "kia_ev6_cv", "volkswagen_id4_crozz"]
+        "competitor_ids": [
+          "tesla_model_y_juniper",
+          "kia_ev6_cv",
+          "volkswagen_id4_crozz"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Premium Extended Range 91 / 98.8 кВт·ч AWD (351 л.с.) или RWD (294 л.с.) с подтверждённой заменой контактора HVBJB (или выпуска с конца 2022 г.) — огромный запас хода 430–500 км летом, роскошный салон с музыкой Bang & Olufsen и яркая драйверская внешность, либо версия Standard Range LFP 72 кВт·ч (с середины 2023 г.) для города.",
@@ -485,13 +501,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_ariya_fe0/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_ariya_fe0/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_ariya_fe0/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_ariya_fe0/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_ariya_fe0/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 36500,
-        "common_origins": ["CHINA_IMPORT", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "CHINA_IMPORT",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор свежих машин из Китая (совместное предприятие Dongfeng Nissan; порт GB/T, очень привлекательные цены!), с аукционов США (Engage, Venture+, Evolve+, Empower+, Platinum+; порт CCS1, с 2025 г. переходник NACS) и из Европы (порт CCS2). Важно: у машин из Китая разъёмы зарядки GB/T (нужны переходники на Type 2 / CCS2) и нет подогрева руля в некоторых базовых версиях, зато батарея с жидкостным охлаждением во всех модификациях!",
-        "competitor_ids": ["tesla_model_y_juniper", "volkswagen_id4_crozz", "hyundai_ioniq5_ne"]
+        "competitor_ids": [
+          "tesla_model_y_juniper",
+          "volkswagen_id4_crozz",
+          "hyundai_ioniq5_ne"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Long Range 87 / 91 кВт·ч FWD (242 л.с.) или двухмоторный полный привод e-4ORCE AWD (306 / 394 л.с.) — в отличие от старого Leaf, здесь полноценное жидкостное охлаждение и подогрев тяговой батареи CATL, просторный лаунж-салон с ровным полом, мягкая комфортная подвеска и тепловой насос в большинстве комплектаций.",

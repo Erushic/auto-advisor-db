@@ -13,13 +13,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_prologue_eny1/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_prologue_eny1/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_prologue_eny1/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_prologue_eny1/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_prologue_eny1/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 42000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Prologue представлен на аукционах США (EX, Touring, Elite; FWD 212 л.с. или Dual-Motor AWD 288 л.с., батарея 85 кВт·ч, порт CCS1 / NACS) и создан на базе платформы GM Ultium, а компактный e:Ny1 (150 кВт / 204 л.с., батарея 68.8 кВт·ч) ориентирован на европейский и официальный рынки. При покупке после ДТП важно проверять защиту батареи, работу отопителя/климата, зарядку AC/DC и оптики.",
-        "competitor_ids": ["chevrolet_equinox_ev_ultium", "volkswagen_id4_id5_meb", "honda_hrv_zrv_ru_rv_rz"]
+        "competitor_ids": [
+          "chevrolet_equinox_ev_ultium",
+          "volkswagen_id4_id5_meb",
+          "honda_hrv_zrv_ru_rv_rz"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Prologue EX / Touring / Elite с батареей 85 кВт·ч (AWD 288 л.с. для зимы и динамики или FWD 212 л.с. для большего запаса хода) либо e:Ny1 для города — просторный салон (на Prologue), понятное ТО и отсутствие ДВС/КПП.",
@@ -245,13 +253,21 @@
       "restyling_year": 2024,
       "restyling_note": "В обновлении 2024 модельного года Solterra получила доработанные настройки зарядки/рекуперации, подрулевые лепестки регулировки рекуперации и обновлённые ассистенты безопасности.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/subaru_solterra/1.webp|https://erushic.github.io/auto-advisor-db/images/subaru_solterra/2.webp|https://erushic.github.io/auto-advisor-db/images/subaru_solterra/3.webp|https://erushic.github.io/auto-advisor-db/images/subaru_solterra/4.webp|https://erushic.github.io/auto-advisor-db/images/subaru_solterra/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 31500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Широко представлена на аукционах США (Premium, Limited, Touring; Dual-Motor AWD 215 л.с., батарея 71.4 кВт·ч, порт CCS1) и в Европе/официальных поставках (CCS2). Технически близка к Toyota bZ4X, но в США предлагается преимущественно с полным приводом AWD и режимами X-Mode.",
-        "competitor_ids": ["toyota_bz4x_crown_aygox", "volkswagen_id4_id5_meb", "subaru_forester_sl_crosstrek_gu"]
+        "competitor_ids": [
+          "toyota_bz4x_crown_aygox",
+          "volkswagen_id4_id5_meb",
+          "subaru_forester_sl_crosstrek_gu"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Solterra Limited / Touring AWD (215 л.с.) при выгодной цене на вторичном рынке и полной диагностике батареи, отопителя/климата и зарядки — полный привод, дорожный просвет около 210 мм и простое регулярное ТО.",
@@ -399,13 +415,22 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 года Eclipse Cross получил обновлённый кузов без разделённого заднего стекла, удлинённый задний свес и увеличенный багажник, а также подзаряжаемую гибридную версию PHEV (Twin Motor 4WD).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_eclipse_cross/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_eclipse_cross/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_eclipse_cross/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_eclipse_cross/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_eclipse_cross/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 27500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE", "JAPAN_IMPORT"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE",
+          "JAPAN_IMPORT"
+        ],
         "us_auction_risk_note": "На аукционах США встречается с мотором 1.5 Turbo 4B40 (152 л.с.) + вариатор CVT (FWD или S-AWC AWD), а в Европе и на официальном рынке — также с 1.5 Turbo и плагин-гибридом PHEV. При покупке важно проверять состояние вариатора, регулярную замену масла в ДВС каждые 6–7 тыс. км и геометрию оптики/кузова после ДТП.",
-        "competitor_ids": ["mitsubishi_outlander_gf_gn", "nissan_qashqai_j12", "honda_hrv_zrv_ru_rv_rz"]
+        "competitor_ids": [
+          "mitsubishi_outlander_gf_gn",
+          "nissan_qashqai_j12",
+          "honda_hrv_zrv_ru_rv_rz"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 Turbo 4B40 + вариатор CVT S-AWC AWD (в рестайлинге с 2021 г. с увеличенным багажником) или PHEV Twin Motor 4WD при проверке истории обслуживания и замене масла каждые 6–7 тыс. км и жидкости в вариаторе каждые 40–45 тыс. км.",
@@ -626,13 +651,20 @@
       "restyling_year": 2025,
       "restyling_note": "Across создан на базе Toyota RAV4 Plug-in Hybrid (2.5 PHEV 306 л.с. + e-CVT AWD-i), а в 2025 году вышел первый серийный электрокроссовер e Vitara (с передним или полным приводом AllGrip-e и батареями LFP).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_across_evitara/1.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_across_evitara/2.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_across_evitara/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_across_evitara/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_across_evitara/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 46500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_rav4_xa50", "toyota_yaris_cross_xp210", "volkswagen_id4_id5_meb"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "toyota_yaris_cross_xp210",
+          "volkswagen_id4_id5_meb"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Across — 2.5 Plug-in Hybrid (306 л.с.) + e-CVT AWD-i (проверенная гибридная архитектура и высокий запас хода на электротяге); на e Vitara — полная диагностика батареи, климата/отопителя и зарядки перед покупкой.",

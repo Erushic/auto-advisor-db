@@ -13,13 +13,21 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 модельного года Discovery V получил обновлённую переднюю оптику и бампер, мультимедиа Pivi Pro с экраном 11.4 дюйма, новую цифровую приборку 12.3 дюйма и рядные 6-цилиндровые моторы Ingenium MHEV 48V (взамен V6 на ряде рынков).",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_5_l462/1.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_5_l462/2.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_5_l462/3.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_5_l462/4.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_5_l462/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 64000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США представлены бензиновые версии (2.0 Si4 296 л.с. или 3.0 V6 / I6 MHEV + 8AT AWD; сборка Словакия, Нитра), а в Европе и на официальном рынке — также дизели 2.0 SD4 / 3.0 TD6 / D250 / D300 / D350. При покупке критически важно проверять работу пневмоподвески, состояние мотора/ГРМ, историю обслуживания АКПП ZF 8HP и отсутствие ошибок по электронике.",
-        "competitor_ids": ["volvo_xc90_spa", "jeep_grand_cherokee_wl", "mercedes_gle_v167"]
+        "competitor_ids": [
+          "volvo_xc90_spa",
+          "jeep_grand_cherokee_wl",
+          "mercedes_gle_v167"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Дизель 3.0 TD6 / D250 / D300 или 2.0 SD4 + 8-ступенчатый гидроавтомат ZF 8HP AWD (для трассы и семьи) либо 3.0 I6 MHEV / 2.0 Si4 + 8AT AWD при прозрачной истории ТО, регулярной замене масла каждые 6–7 тыс. км и проверке пневмоподвески и электроники.",
@@ -244,13 +252,21 @@
       "restyling_year": 2021,
       "restyling_note": "В обновлении 2021 модельного года I-Pace получил мультимедиа Pivi Pro, улучшенную зарядку AC (11 кВт в базе) и обновлённые ассистенты водителя при сохранении двух электромоторов AWD (400 л.с., 696 Н·м) и батареи ~90 кВт·ч.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jaguar_ipace/1.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_ipace/2.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_ipace/3.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_ipace/4.webp|https://erushic.github.io/auto-advisor-db/images/jaguar_ipace/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 34500,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На вторичном рынке представлены европейские и американские экземпляры (S, SE, HSE; Dual-Motor AWD 400 л.с., батарея 90 кВт·ч). При покупке критически важно проводить полную диагностику высоковольтной батареи, систем охлаждения/отопления, зарядного контура и ходовой части.",
-        "competitor_ids": ["audi_q6_etron", "mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv", "bmw_x2_x4_xm_ix3_g08"]
+        "competitor_ids": [
+          "audi_q6_etron",
+          "mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv",
+          "bmw_x2_x4_xm_ix3_g08"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Рестайлинговые экземпляры 2021–2024 гг. с мультимедиа Pivi Pro при выгодной цене покупки и полной диагностике батареи, контура охлаждения/отопления, зарядки и пневмоподвески (если установлена).",
@@ -398,13 +414,22 @@
       "restyling_year": 2024,
       "restyling_note": "GV60 получил обновления мультимедиа и оптики при сохранении архитектуры E-GMP 800 В, батареи 77.4 кВт·ч, быстрой зарядки DC и версий Standard RWD, Standard AWD и Performance AWD.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/genesis_gv60/1.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv60/2.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv60/3.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv60/4.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv60/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 46500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "KOREA", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Широко представлен на аукционах США (Standard AWD 314 л.с. и Performance AWD 429–483 л.с. с режимом Boost; батарея 77.4 кВт·ч, порт CCS1 / NACS) и на европейском/корейском/официальном рынках (CCS2). При покупке после ДТП важно проверять защиту батареи, работу климата/теплового насоса, зарядку AC/DC и оптики.",
-        "competitor_ids": ["audi_q6_etron", "bmw_x2_x4_xm_ix3_g08", "volvo_xc40_ex90"]
+        "competitor_ids": [
+          "audi_q6_etron",
+          "bmw_x2_x4_xm_ix3_g08",
+          "volvo_xc40_ex90"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GV60 AWD (314 л.с.) или Performance AWD при полной диагностике батареи, теплового насоса/климата, приводов и теста быстрой/медленной зарядки — бодрая динамика, быстрая зарядка 800 В, качественный салон и полный привод.",
@@ -552,13 +577,19 @@
       "restyling_year": 2024,
       "restyling_note": "Модельная линейка охватывает 3-рядный кроссовер XT6 (2.0 Turbo или 3.6 V6 + 9AT) и новые электромодели на платформе GM Ultium: компактный Optiq, среднеразмерный 3-рядный Vistiq и флагманский полноразмерный Escalade IQ (с большой батареей более 200 кВт·ч и двумя электромоторами AWD).",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/cadillac_xt6_optiq_vistiq_escalade_iq/1.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt6_optiq_vistiq_escalade_iq/2.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt6_optiq_vistiq_escalade_iq/3.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt6_optiq_vistiq_escalade_iq/4.webp|https://erushic.github.io/auto-advisor-db/images/cadillac_xt6_optiq_vistiq_escalade_iq/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 115000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США. При покупке после ДТП критически важно проверять работу трансмиссии (9AT на XT6), состояние моторов и охлаждения, а на электрических Optiq / Vistiq / Escalade IQ — целостность защиты батареи, работу климата/отопителя, приводов/пневмоподвески и тест зарядки.",
-        "competitor_ids": ["buick_enclave_encore", "rivian_r1s", "jeep_wagoneer_grand_wagoneer_ws"]
+        "competitor_ids": [
+          "buick_enclave_encore",
+          "rivian_r1s",
+          "jeep_wagoneer_grand_wagoneer_ws"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На XT6 — 3.6 V6 (310 л.с.) + 9AT AWD в комплектации Sport / Platinum при регулярной замене масла каждые 6–7 тыс. км и обслуживании АКПП/редукторов; на электромоделях Optiq / Vistiq / Escalade IQ — полная диагностика батареи, климата/отопителя, приводов и теста зарядки перед покупкой.",

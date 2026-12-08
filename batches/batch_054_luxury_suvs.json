@@ -13,13 +13,21 @@
       "restyling_year": 2024,
       "restyling_note": "В масштабном обновлении весны 2024 года (2025 MY) Aston Martin полностью переработал интерьер DBX (убрали устаревшую мультимедиа Mercedes с тачпадом в пользу нового 10.25-дюймового сенсорного экрана, цифровой приборки 12.3 дюйма, нового руля и центральной консоли с физическими кнопками), добавили выдвижные дверные ручки, а в гамме оставили исключительно 707-сильную версию DBX707 (в 2025 году добавился облегчённый флагман DBX S на 727 л.с.).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/aston_martin_dbx_707/1.webp|https://erushic.github.io/auto-advisor-db/images/aston_martin_dbx_707/2.webp|https://erushic.github.io/auto-advisor-db/images/aston_martin_dbx_707/3.webp|https://erushic.github.io/auto-advisor-db/images/aston_martin_dbx_707/4.webp|https://erushic.github.io/auto-advisor-db/images/aston_martin_dbx_707/5.webp",
       "market_context": {
         "price_min_usd": 88000,
         "price_max_usd": 215000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большой выбор машин с аукционов США и из Европы (ручная сборка на заводе в Сент-Атане, Уэльс, Великобритания). Главный рыночный секрет DBX — стремительное обесценивание в первые 2–3 года в США (базовый DBX 550 л.с. на аукционах США можно выиграть вдвое дешевле Lamborghini Urus!), а техническая начинка (мотор 4.0 V8 AMG M177 и 9-ступенчатая коробка) обслуживается по каталогам Mercedes-AMG.",
-        "competitor_ids": ["lamborghini_urus", "porsche_cayenne_e3", "bentley_bentayga_4v"]
+        "competitor_ids": [
+          "lamborghini_urus",
+          "porsche_cayenne_e3",
+          "bentley_bentayga_4v"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "DBX707 (707 л.с., выпуска с 2022 г., а в идеале рестайлинг с нового салона 2024–2026 гг.) с мокрым сцеплением AMG Speedshift MCT 9G, модернизированными турбинами на шарикоподшипниках и карбон-керамическими тормозами в базе — едет быстрее Lamborghini Urus (3.3 с до 100 км/ч) и феноменально рулится на собственной клееной алюминиевой платформе.",
@@ -239,13 +247,21 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге мая 2024 года (Series II, 2025–2026 MY) Cullinan получил вертикальные светодиодные «клыки» ДХО, подсвечиваемую решётку радиатора Pantheon, стеклянную панель во всю ширину торпедо с новой операционной системой SPIRIT, цифровую приборку и фигурку «Дух экстаза» в закрытой витрине на панели.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/rolls_royce_cullinan/1.webp|https://erushic.github.io/auto-advisor-db/images/rolls_royce_cullinan/2.webp|https://erushic.github.io/auto-advisor-db/images/rolls_royce_cullinan/3.webp|https://erushic.github.io/auto-advisor-db/images/rolls_royce_cullinan/4.webp|https://erushic.github.io/auto-advisor-db/images/rolls_royce_cullinan/5.webp",
       "market_context": {
         "price_min_usd": 215000,
         "price_max_usd": 460000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большой выбор машин с аукционов США и из Европы (исключительно ручная сборка в Гудвуде, Великобритания). Построен на собственной цельноалюминиевой пространственной раме Architecture of Luxury (без общих платформ с BMW X7!), с распашными против хода движения задними дверями с электроприводом (Coach Doors) и лазерными фарами.",
-        "competitor_ids": ["bentley_bentayga_4v", "mercedes_g_class_w463a_w465", "land_rover_range_rover_l405_l460"]
+        "competitor_ids": [
+          "bentley_bentayga_4v",
+          "mercedes_g_class_w463a_w465",
+          "land_rover_range_rover_l405_l460"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Cullinan Series I / Series II 6.75 V12 Bi-Turbo (571 л.с.) или Black Badge (600 л.с.) + ZF 8HP95 AWD с 4-местным салоном Immersive Seating (раздельные задние кресла с массажем, шампань-холодильником и стеклянной перегородкой багажника) и потолком «Звёздное небо» Shooting Star — абсолютный эталон статуса, тишины «ковра-самолёта» и ликвидности в мире ультра-люкса.",
@@ -390,13 +406,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ferrari_purosangue/1.webp|https://erushic.github.io/auto-advisor-db/images/ferrari_purosangue/2.webp|https://erushic.github.io/auto-advisor-db/images/ferrari_purosangue/3.webp|https://erushic.github.io/auto-advisor-db/images/ferrari_purosangue/4.webp|https://erushic.github.io/auto-advisor-db/images/ferrari_purosangue/5.webp",
       "market_context": {
         "price_min_usd": 380000,
         "price_max_usd": 560000,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Первый в истории 4-дверный 4-местный автомобиль Ferrari (завод в Маранелло, Италия): построен по уникальной среднемоторной компоновке Front-Mid-Engine с отнесённой к задней оси коробкой передач (Transaxle, развесовка 49:51!), распашными против хода движения задними дверями с электроприводом, 48-вольтовой активной подвеской Multimatic TASV и последним в мире атмосферным 6.5 V12 без турбин и гибридов!",
-        "competitor_ids": ["lamborghini_urus", "aston_martin_dbx_707", "rolls_royce_cullinan"]
+        "competitor_ids": [
+          "lamborghini_urus",
+          "aston_martin_dbx_707",
+          "rolls_royce_cullinan"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Purosangue 6.5 V12 (725 л.с.) + 8DCT Transaxle AWD с опциональной системой подъёма передней оси (Front Suspension Lift), карбоновым рулём со светодиодным тахометром и аудиосистемой Burmester 3D — единственный в мире кроссовер с высокооборотистым атмосферным V12 (отсечка на 8250 об/мин!) и повадками настоящего среднемоторного суперкара.",

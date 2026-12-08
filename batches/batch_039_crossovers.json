@@ -13,13 +13,20 @@
       "restyling_year": 2022,
       "restyling_note": "В конце 2021 года линейку пополнил купеобразный кроссовер QX55 (2022 MY), а с 2022–2023 модельного года обе модели получили беспроводной Apple CarPlay, комплекс ProPILOT Assist в базе и улучшенную шумоизоляцию моторного щита.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/infiniti_qx50_qx55_j55/1.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx50_qx55_j55/2.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx50_qx55_j55/3.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx50_qx55_j55/4.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx50_qx55_j55/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 36500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Pure, Luxe, Essential, Sensory, Autograph; сборка Мексика, совместный завод Nissan-Mercedes в Агуаскальентесе). Оригинальная адаптивная LED-оптика, алюминиевый капот-ракушка и активные опоры двигателя стоят дорого — проверяй качество восстановления морды после ДТП.",
-        "competitor_ids": ["lexus_nx_az10_az20", "acura_rdx_tc", "cadillac_xt5_xt4"]
+        "competitor_ids": [
+          "lexus_nx_az10_az20",
+          "acura_rdx_tc",
+          "cadillac_xt5_xt4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 VC-Turbo KR20DDET (249 / 268 л.с.) + цепной вариатор Jatco CVT8 + полный привод AWD в комплектации Sensory или Autograph (выпуска с конца 2020 года с доработанными актуаторами изменения степени сжатия и ухоженным вариатором) — богатейший салон с кожей Semi-Aniline, проекцией и музыкой Bose Performance по цене обычного массового кроссовера.",
@@ -164,13 +171,20 @@
       "restyling_year": 2021,
       "restyling_note": "После рестайлинга 1-го поколения L50 в 2016–2017 гг. (обновлённый дизайн и 295-сильный мотор VQ35DD на вариаторе) в середине 2021 года вышло новое 2-е поколение L51 (2022 MY): полностью новый брутальный дизайн, роскошный интерьер с 12.3-дюймовыми экранами, а главное — капризный вариатор навсегда заменили на классический 9-ступенчатый гидроавтомат ZF 9HP!",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l50_l51/1.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l50_l51/2.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l50_l51/3.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l50_l51/4.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l50_l51/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 49000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Pure, Luxe, Sensory, Autograph; сборка США, завод в Смирне, Теннесси). В 2025 модельному году (конец 2024 г.) атмосферный 3.5 V6 в США заменили на 4-цилиндровый 2.0 VC-Turbo (268 л.с.), поэтому 6-цилиндровые версии L51 выпуска 2022–2024 гг. особенно ценятся на вторичке.",
-        "competitor_ids": ["acura_mdx_yd3_yd4", "toyota_highlander_xu70", "volkswagen_atlas_ca1"]
+        "competitor_ids": [
+          "acura_mdx_yd3_yd4",
+          "toyota_highlander_xu70",
+          "volkswagen_atlas_ca1"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Новое поколение L51 (2022–2024 гг.) с атмосферным 3.5 V6 VQ35DD (295 л.с.) и классическим 9-ступенчатым автоматом ZF 9HP AWD в комплектации Sensory или Autograph — огромный 7-местный (или 6-местный с капитанскими креслами) люксовый салон, ресурсный атмосферный V6 и отсутствие вариатора!",
@@ -390,13 +404,19 @@
       "restyling_year": 2024,
       "restyling_note": "Компактный Corsair (заменивший MKC с 2020 MY на базе Ford Escape 4) обновился в 2023 году (крупная решётка радиатора и 13.2-дюймовый экран SYNC 4), а среднеразмерный Nautilus (заменивший MKX с 2019 MY) в 2024 году сменил поколение на глобальный кузов с гигантским 48-дюймовым панорамным дисплеем во всю ширину торпедо.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_corsair/1.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_corsair/2.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_corsair/3.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_corsair/4.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_corsair/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 48000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Standard, Reserve, Black Label, Grand Touring). Огромный плюс обеих моделей — полная унификация по моторам, коробкам и ходовой с массовыми Ford Edge и Ford Escape, поэтому все расходники по технике есть в наличии и стоят разумно, а кузовные детали и LED-фары заказываются из США.",
-        "competitor_ids": ["cadillac_xt5_xt4", "lexus_rx_al20_ala10", "lexus_nx_az10_az20"]
+        "competitor_ids": [
+          "cadillac_xt5_xt4",
+          "lexus_rx_al20_ala10",
+          "lexus_nx_az10_az20"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Nautilus 2.7 V6 EcoBoost Twin-Turbo (335 л.с.) + 8AT AWD (2019–2023 гг., комплектация Reserve или Black Label) — чугунный блок с прорезями охлаждения, паровозная тяга 515 Н·м, разгон 6.0 с до 100 км/ч и лимузинная тишина, либо компактный Corsair 2.0 EcoBoost (250 л.с.) 8AT AWD (с 2020 г.) с доработанным 4-цилиндровым блоком.",

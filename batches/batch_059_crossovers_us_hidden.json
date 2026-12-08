@@ -13,13 +13,19 @@
       "restyling_year": 2024,
       "restyling_note": "После первого обновления салона в 2021 году (экран 13.2 дюйма SYNC 4 в стиле старшего Aviator) в начале 2024 года вышло совершенно новое 2-е поколение Nautilus: с гигантским 48-дюймовым панорамным дисплеем от стойки до стойки, встроенным аромадиффузором салона, автопилотом BlueCruise и гибридной установкой 2.0 Turbo Hybrid на 310 л.с.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_u540_cdx707/1.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_u540_cdx707/2.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_u540_cdx707/3.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_u540_cdx707/4.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_nautilus_u540_cdx707/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 48000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Standard / Premiere, Reserve, Black Label; 1-е поколение собиралось в Оквилле, Канада, а 2-е поколение с 2024 г. — на современном заводе Ford в Ханчжоу, Китай для рынка Северной Америки). Главный плюс Nautilus на аукционах — слабая раскрученность модели у нас, поэтому машина с двойными стёклами, массажем кресел на 22 регулировки и музыкой Revel выигрывается на $4000–6000 дешевле сопоставимого Ford Edge ST или Lexus RX!",
-        "competitor_ids": ["ford_edge_cd539_rest", "lexus_rx_al20_rest", "cadillac_xt5"]
+        "competitor_ids": [
+          "ford_edge_cd539_rest",
+          "lexus_rx_al20_rest",
+          "cadillac_xt5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1-е поколение Reserve / Black Label (2021–2023 гг. с новым салоном SYNC 4) с 2.7 V6 Twin-Turbo (335 л.с.) + 8AT AWD — чугунный блок CGI, ураганная динамика 5.9 с до 100 км/ч и тишина лимузина, либо новое 2-е поколение 2.0 Turbo Hybrid AWD (310 л.с., 2024–2026 гг.) с 48-дюймовым экраном и расходом 7–8 л.",
@@ -244,13 +250,19 @@
       "restyling_year": 2023,
       "restyling_note": "В рестайлинге начала 2023 года Corsair получил увеличенную фирменную решётку радиатора, новый большой 13.2-дюймовый сенсорный экран SYNC 4 (вместо прежнего 8-дюймового), цифровую приборную панель 12.3 дюйма и систему трассового автопилота ActiveGlide / BlueCruise.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lincoln_corsair_cx483/1.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_corsair_cx483/2.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_corsair_cx483/3.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_corsair_cx483/4.webp|https://erushic.github.io/auto-advisor-db/images/lincoln_corsair_cx483/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 36000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Standard / Premiere, Reserve, Grand Touring; сборка США, завод в Луисвилле, Кентукки). Построен на кроссоверной платформе Ford C2 (совместной с Ford Escape / Kuga и Bronco Sport), но отличается двойными акустическими стёклами, креслами Perfect Position на 24 регулировки с массажем, адаптивной подвеской и намного более дорогим салоном при очень выгодной цене на Copart/IAAI!",
-        "competitor_ids": ["ford_escape_cx482", "lexus_nx_az10_az20", "buick_envision_gen2"]
+        "competitor_ids": [
+          "ford_escape_cx482",
+          "lexus_nx_az10_az20",
+          "buick_envision_gen2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Reserve 2.3 EcoBoost Turbo (295 л.с.) + 8AT AWD (особенно в рестайлинге 2023–2026 гг. с 13.2-дюймовым экраном, адаптивными амортизаторами, вентиляцией/массажем сидений и музыкой Revel) — настоящий «волк в овечьей шкуре» с разгоном 6.0 с до 100 км/ч, либо сбалансированный 2.0 EcoBoost (250 л.с.) 8AT AWD.",
@@ -549,13 +561,19 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге середины 2024 года (2024–2026 MY) Buick Envision получил агрессивную переднюю часть с узкими светодиодными ДХО в стиле концепта Wildcat, панорамный изогнутый 30-дюймовый экран в салоне (объединяющий приборку и мультимедиа), полный привод AWD в базе для всех комплектаций и трассовый автопилот Super Cruise.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/buick_envision_gen2/1.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_gen2/2.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_gen2/3.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_gen2/4.webp|https://erushic.github.io/auto-advisor-db/images/buick_envision_gen2/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 31000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Preferred, Essence, Sport Touring, Avenir; сборка на заводе SAIC-GM в Яньтае, Китай для рынка США). Настоящий «бриллиант» аукционов США для тех, кто умеет считать деньги: у нас бренд Buick почти не знают, поэтому на Copart/IAAI свежие машины 2022–2024 гг. в топовой версии Avenir (массаж водительского кресла, вентиляция, проекция, 9AT, активное шумоподавление QuietTuning) уходят за $16 000–21 000 — дешевле пустых RAV4 и Tucson!",
-        "competitor_ids": ["cadillac_xt4", "lincoln_corsair_cx483", "chevrolet_equinox_gen3"]
+        "competitor_ids": [
+          "cadillac_xt4",
+          "lincoln_corsair_cx483",
+          "chevrolet_equinox_gen3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Envision Essence / Avenir 2.0 Turbo LSY (228 л.с.) + 9AT Twin-Clutch AWD (особенно в рестайлинге 2024–2026 гг. с 30-дюймовым изогнутым дисплеем или дорестайлинг 2022–2023 гг. Avenir с пакетом Technology Package II и адаптивными амортизаторами CDC) — феноменально тихий, мягкий и богато оснащённый кроссовер за минимальные деньги.",

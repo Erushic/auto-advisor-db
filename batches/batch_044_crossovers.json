@@ -13,13 +13,21 @@
       "restyling_year": 2025,
       "restyling_note": "В начале 2025 года линейку пополнила внедорожная версия EX30 Cross Country с увеличенным дорожным просветом, защитным пластиковым обвесом и чёрной матовой панелью спереди, а сборку для рынков Европы и США запустили на заводе Volvo в Генте (Бельгия) в дополнение к заводу в Чжанцзякоу (Китай).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volvo_ex30_1gen/1.webp|https://erushic.github.io/auto-advisor-db/images/volvo_ex30_1gen/2.webp|https://erushic.github.io/auto-advisor-db/images/volvo_ex30_1gen/3.webp|https://erushic.github.io/auto-advisor-db/images/volvo_ex30_1gen/4.webp|https://erushic.github.io/auto-advisor-db/images/volvo_ex30_1gen/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 38500,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Массово поставляется из Европы (порт CCS2), от официальных дилеров и с аукционов США (Core, Plus, Ultra). Построен на совместной с Zeekr X и Smart #1 платформе Geely SEA2, но с фирменной скандинавской настройкой шасси и системами безопасности Volvo.",
-        "competitor_ids": ["zeekr_x_7x", "volvo_xc40_ex40_recharge", "hyundai_kona_os_sx2"]
+        "competitor_ids": [
+          "zeekr_x_7x",
+          "volvo_xc40_ex40_recharge",
+          "hyundai_kona_os_sx2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Single Motor Extended Range 69 кВт·ч RWD (272 л.с.) в комплектации Plus или Ultra с тепловым насосом и аудиосистемой Harman Kardon (саундбар во всю ширину торпедо) — задний привод, ураганный для компактного авто разгон 5.3 с до 100 км/ч и реальный запас хода 380–430 км летом.",
@@ -249,13 +257,21 @@
       "restyling_year": 2023,
       "restyling_note": "В масштабном техническом обновлении середины 2023 года (2024 MY, а с 2024 года модели переименовали в EX40 и EC40) одномоторные версии перевели с переднего привода на задний (новый мотор собственной разработки Volvo на 238/252 л.с.), полноприводный Twin Motor получил отключаемый передний асинхронный мотор, а ёмкость старшей батареи увеличили до 82 кВт·ч (запас хода вырос на 70–90 км!).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volvo_xc40_ex40_recharge/1.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc40_ex40_recharge/2.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc40_ex40_recharge/3.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc40_ex40_recharge/4.webp|https://erushic.github.io/auto-advisor-db/images/volvo_xc40_ex40_recharge/5.webp",
       "market_context": {
         "price_min_usd": 23500,
         "price_max_usd": 43500,
-        "common_origins": ["EUROPE", "USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большой выбор машин из Европы (CCS2), с аукционов США (Core, Plus, Ultimate; CCS1) и от официалов. Построен на крепкой платформе CMA с традиционным скандинавским интерьером, приборным щитком перед водителем, мультимедиа на базе Android Automotive (Google Maps, голосовое управление) и отличной шумоизоляцией.",
-        "competitor_ids": ["audi_q4_etron_f4", "skoda_enyaq_iv_5a", "tesla_model_y_juniper"]
+        "competitor_ids": [
+          "audi_q4_etron_f4",
+          "skoda_enyaq_iv_5a",
+          "tesla_model_y_juniper"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Обновлённый Single Motor Extended Range 82 кВт·ч RWD (252 л.с.) или Twin Motor AWD 82 кВт·ч (408 л.с.) выпуска с конца 2023 года (2024–2026 MY) в комплектации Plus / Ultimate с тепловым насосом — огромный запас хода (430–490 км летом), быстрая зарядка 200 кВт и неубиваемая скандинавская сборка.",
@@ -485,13 +501,20 @@
       "restyling_year": 2025,
       "restyling_note": "Компактный дизайнерский Zeekr X (на платформе SEA2, соплатформенник Volvo EX30) в 2024–2025 гг. получил версию с доступной LFP-батареей, а в конце 2024 года линейку пополнил новейший среднеразмерный семейный электрокроссовер Zeekr 7X (2025–2026 MY) на 800-вольтовой платформе PMA2+ с батареей Golden Brick (зарядка 10–80% за 10.5 минут!), пневмоподвеской и клиренсом до 230 мм.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/zeekr_x_7x/1.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_x_7x/2.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_x_7x/3.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_x_7x/4.webp|https://erushic.github.io/auto-advisor-db/images/zeekr_x_7x/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 45000,
-        "common_origins": ["CHINA_IMPORT", "EUROPE"],
+        "common_origins": [
+          "CHINA_IMPORT",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volvo_ex30_1gen", "tesla_model_y_juniper", "byd_song_plus"]
+        "competitor_ids": [
+          "volvo_ex30_1gen",
+          "tesla_model_y_juniper",
+          "byd_song_plus"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Новый среднеразмерный Zeekr 7X 100 кВт·ч CATL Qilin (или 75 кВт·ч LFP Golden Brick) 800V (2025–2026 гг.) с подтверждённой передачей мастер-аккаунта Zeekr — просторный семейный салон, сверхбыстрая 800-вольтовая зарядка, пневмоподвеска (на AWD) и запас хода 480–600 км летом, либо стильный городской Zeekr X 66 кВт·ч RWD (272 л.с.) в 5-местном исполнении.",

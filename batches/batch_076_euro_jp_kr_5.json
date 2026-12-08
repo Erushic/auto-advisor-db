@@ -13,13 +13,22 @@
       "restyling_year": 2024,
       "restyling_note": "Модельная линейка охватывает компактные городские модели Venue / Bayon / Creta, электрохэтч-кроссовер Inster (2024–2026) и крупный 3-рядный электрический кроссовер Ioniq 9 (2025–2026 на платформе E-GMP с большой батареей и быстрой зарядкой).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_venue_bayon_creta_inster_ioniq9/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_venue_bayon_creta_inster_ioniq9/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_venue_bayon_creta_inster_ioniq9/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_venue_bayon_creta_inster_ioniq9/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_venue_bayon_creta_inster_ioniq9/5.webp",
       "market_context": {
         "price_min_usd": 12000,
         "price_max_usd": 58000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE", "KOREA"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE",
+          "KOREA"
+        ],
         "us_auction_risk_note": "Venue встречается на аукционах США (SE, SEL, Limited с мотором 1.6 Smartstream MPI + IVT, только передний привод), а Bayon, Creta, Inster и Ioniq 9 представлены на официальном, европейском и корейском рынках.",
-        "competitor_ids": ["kia_seltos_sp2", "kia_niro_de_sg2", "volkswagen_id4_id5_meb"]
+        "competitor_ids": [
+          "kia_seltos_sp2",
+          "kia_niro_de_sg2",
+          "volkswagen_id4_id5_meb"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Venue — 1.6 MPI + IVT в комплектации SEL / Limited (простой атмосферник и доступное ТО); на Inster — версия Long Range (батарея ~49 кВт·ч) для города; на Ioniq 9 — полная диагностика батареи, теплового насоса, зарядного контура и электроники перед покупкой.",
@@ -241,13 +250,20 @@
       "restyling_year": 2022,
       "restyling_note": "XCeed получил рестайлинг в 2022 году (обновлённая решётка, оптика и версия GT-Line), а в 2024 году вышел электрический кроссовер EV5 (в стиле старшего EV9, с передним или полным приводом).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_stonic_xceed_ev5/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_stonic_xceed_ev5/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_stonic_xceed_ev5/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_stonic_xceed_ev5/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_stonic_xceed_ev5/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 38500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["hyundai_kona_sx2", "skoda_elroq", "volkswagen_id4_id5_meb"]
+        "competitor_ids": [
+          "hyundai_kona_sx2",
+          "skoda_elroq",
+          "volkswagen_id4_id5_meb"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На XCeed — 1.5 T-GDi (160 л.с.) или 1.6 CRDi / PHEV в комплектации GT-Line (хороший баланс динамики, практичности и оснащения); на Stonic — 1.0 T-GDi (100 / 120 л.с.) для города; на EV5 — полная диагностика батареи, климата/отопителя и зарядки.",
@@ -464,13 +480,21 @@
       "restyling_year": 2024,
       "restyling_note": "Модели охватывают электрокроссовер bZ4X (FWD 204 л.с. или AWD 218 л.с., батарея 71.4 кВт·ч), приподнятый кросс-седан Crown Crossover (с гибридами Hybrid и Hybrid MAX) и компактный городской Aygo X.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_bz4x_crown_aygox/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_bz4x_crown_aygox/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_bz4x_crown_aygox/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_bz4x_crown_aygox/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_bz4x_crown_aygox/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 46500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "bZ4X и Crown Crossover широко представлены на аукционах США (XLE, Limited; с портом CCS1 на bZ4X) и на официальном/европейском рынке (CCS2). При покупке bZ4X после ДТП важно проверять нижнюю защиту батареи, работу климата/теплового насоса, зарядку AC/DC и состояние экранов/оптики.",
-        "competitor_ids": ["volkswagen_id4_id5_meb", "subaru_solterra", "toyota_yaris_cross_xp210"]
+        "competitor_ids": [
+          "volkswagen_id4_id5_meb",
+          "subaru_solterra",
+          "toyota_yaris_cross_xp210"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На bZ4X — версия AWD (218 л.с.) или FWD (204 л.с.) с полной диагностикой батареи, климата и зарядки и выгодной ценой на вторичке; на Crown Crossover — гибридная установка для комфортных трассовых поездок; на Aygo X — экономичный городской вариант.",
@@ -696,13 +720,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx60_cx70_cx80_cx90/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx60_cx70_cx80_cx90/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx60_cx70_cx80_cx90/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx60_cx70_cx80_cx90/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx60_cx70_cx80_cx90/5.webp",
       "market_context": {
         "price_min_usd": 32500,
         "price_max_usd": 58000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США представлены 3-рядный CX-90 и 2-рядный CX-70 (с рядными шестёрками 3.3 Turbo MHEV 280 / 340 л.с. + 8AT AWD и плагин-гибридами PHEV 323 л.с.), а в Европе и на официальном рынке — CX-60 и 3-рядный CX-80 (с рядными шестёрками 3.3 e-Skyactiv D дизель / бензин и 2.5 PHEV). При покупке после ДТП важно проверять оптику, радары, батарею/охлаждение (на PHEV) и плавность работы 8-ступенчатой КПП.",
-        "competitor_ids": ["bmw_x3_g45", "audi_q5_gu", "volvo_xc90_spa"]
+        "competitor_ids": [
+          "bmw_x3_g45",
+          "audi_q5_gu",
+          "volvo_xc90_spa"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.3 Turbo / e-Skyactiv D (рядная шестёрка MHEV) + 8AT AWD в комплектациях Preferred / Premium / Takumi — тяговитый рядный 6-цилиндровый мотор, заднеприводная архитектура с приоритетом задней оси, богатый салон и хорошая динамика.",

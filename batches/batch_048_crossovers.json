@@ -13,13 +13,21 @@
       "restyling_year": 2023,
       "restyling_note": "После обновления салона в 2020 году (сенсорный экран 8.8 дюйма, улучшенная шумоизоляция и доработанная геометрия передней подвески без подпрыгивания колёс на вывороте) в 2023 году Stelvio получил тройные матричные фары Trilobo в стиле Tonale и цифровую приборную панель 12.3 дюйма.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/alfa_romeo_stelvio_949/1.webp|https://erushic.github.io/auto-advisor-db/images/alfa_romeo_stelvio_949/2.webp|https://erushic.github.io/auto-advisor-db/images/alfa_romeo_stelvio_949/3.webp|https://erushic.github.io/auto-advisor-db/images/alfa_romeo_stelvio_949/4.webp|https://erushic.github.io/auto-advisor-db/images/alfa_romeo_stelvio_949/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 42000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (Sprint, Ti, Ti Sport, Veloce, Quadrifoglio; сборка Италия, завод в Кассино) с мощным мотором 2.0 Turbo (280 л.с.) и из Европы (2.2 JTDM дизель). На аукционах США выигрывается на $5000–8000 дешевле сопоставимых BMW X3 и Porsche Macan, но оригинальные кузовные детали и матричные фары заказываются из Европы/США.",
-        "competitor_ids": ["bmw_x3_g01", "porsche_macan_95b_rest", "maserati_grecale_m182"]
+        "competitor_ids": [
+          "bmw_x3_g01",
+          "porsche_macan_95b_rest",
+          "maserati_grecale_m182"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 Turbo GME (280 л.с.) + классический 8-ступенчатый гидроавтомат ZF 8HP50 + полный привод Q4 в комплектации Ti Sport или Veloce (особенно с 2020 года с обновлённым салоном, самоблоком сзади и лепестками на руле) — эталонная управляемость среди всех кроссоверов, карбоновый кардан и разгон 5.7 с до 100 км/ч.",
@@ -316,13 +324,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/maserati_grecale_m182/1.webp|https://erushic.github.io/auto-advisor-db/images/maserati_grecale_m182/2.webp|https://erushic.github.io/auto-advisor-db/images/maserati_grecale_m182/3.webp|https://erushic.github.io/auto-advisor-db/images/maserati_grecale_m182/4.webp|https://erushic.github.io/auto-advisor-db/images/maserati_grecale_m182/5.webp",
       "market_context": {
         "price_min_usd": 38500,
         "price_max_usd": 74000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Большой выбор машин с аукционов США (GT, Modena, Trofeo, Folgore EV; сборка Италия, завод в Кассино рядом со Stelvio). Построен на удлинённой и доработанной платформе Giorgio от Alfa Romeo Stelvio, но намного просторнее сзади, роскошнее по интерьеру и стремительно дешевеет в первые 2 года — на вторичке США 2-летний Grecale Modena можно выиграть по цене обычного VW Tiguan или BMW X3!",
-        "competitor_ids": ["porsche_macan_95b_rest", "alfa_romeo_stelvio_949", "genesis_gv70_jk1"]
+        "competitor_ids": [
+          "porsche_macan_95b_rest",
+          "alfa_romeo_stelvio_949",
+          "genesis_gv70_jk1"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Modena 2.0 Turbo MHEV (330 л.с.) + классический 8-ступенчатый автомат ZF 8HP + полный привод AWD с адаптивной пневмоподвеской и задним самоблоком LSD — шикарный итальянский салон с тремя экранами, аудиосистемой Sonus Faber, отличный простор сзади и разгон 5.3 с до 100 км/ч.",
@@ -540,13 +556,21 @@
       "restyling_year": 2023,
       "restyling_note": "В 2023 году линейку пополнила долгожданная удлинённая 5-дверная версия Jimny 5-Door / Nomade (колёсная база увеличена на 340 мм, появились полноценные задние двери, более просторный второй ряд и багажник на 211 л при сохранении неразрезных мостов, рамы и понижайки).",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_jimny_jb74/1.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_jimny_jb74/2.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_jimny_jb74/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_jimny_jb74/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_jimny_jb74/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 29500,
-        "common_origins": ["OFFICIAL", "EUROPE", "JAPAN_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE",
+          "JAPAN_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["jeep_wrangler_jl", "jeep_renegade_bu", "dacia_duster_mk2"]
+        "competitor_ids": [
+          "jeep_wrangler_jl",
+          "jeep_renegade_bu",
+          "dacia_duster_mk2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 K15B атмосферный (102 л.с.) + классический японский 4-ступенчатый автомат Aisin + жёстко подключаемый полный привод AllGrip Pro с понижайкой (в максимальной комплектации GLX со светодиодными фарами, климат-контролем и круиз-контролем) — культовый рамный карманный вездеход с феноменальной ликвидностью и ресурсом за 350 тыс. км.",

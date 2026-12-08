@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В середине 2024 года (2025 MY) на смену стильному кроссоверу Venza XU80 пришёл её идеологический преемник Toyota Crown Signia: он получил более длинный и приземистый кузов универсал-кроссовера, модернизированную гибридную установку 5-го поколения (243 л.с. вместо 219 л.с.), улучшенную шумоизоляцию с двойными стёклами и интерьер с двумя 12.3-дюймовыми экранами.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_venza_crown_signia/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_crown_signia/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_crown_signia/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_crown_signia/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_venza_crown_signia/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 45000,
-        "common_origins": ["USA_AUCTION", "JAPAN_IMPORT"],
+        "common_origins": [
+          "USA_AUCTION",
+          "JAPAN_IMPORT"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (LE, XLE, Nightshade, Limited; сборка исключительно Япония, завод в Такаоке!). Построены на платформе TNGA-K (как RAV4 и Camry), но отличаются на голову лучшей шумоизоляцией и богатой отделкой салона. На ранних Venza (2020–2022 гг.) из снежных штатов США критически важно проверять коррозию оранжевого высоковольтного кабеля заднего электромотора (знаменитая проблема «Cablegate»).",
-        "competitor_ids": ["toyota_rav4_xa50", "lexus_nx_az10_az20", "honda_crv_rw_rs"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "lexus_nx_az10_az20",
+          "honda_crv_rw_rs"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Venza Limited / XLE 2.5 Hybrid AWD (219 л.с., 2022–2024 гг. с доработанным разъёмом заднего кабеля) или свежий Crown Signia Limited 2.5 Hybrid AWD (243 л.с., 2025–2026 гг.) — японская сборка, тишина почти на уровне Lexus NX, расход 5.5–6.2 л бензина и ресурс за 400 тыс. км без классической АКПП и вариатора.",
@@ -251,9 +258,16 @@
       "market_context": {
         "price_min_usd": 42000,
         "price_max_usd": 76000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (Grand Highlander XLE, Limited, Platinum; Lexus TX 350, TX 500h F Sport, TX 550h+; сборка США, завод в Принстоне, Индиана). В отличие от тесноватого на галёрке обычного Highlander, здесь растянули кузов до 5.12–5.16 м и сделали полноценный 3-й ряд для троих взрослых! Важно: на экземплярах выпуска 2023–середины 2024 гг. обязательно проверить VIN по отзыву боковых шторок безопасности (NHTSA 24V442 — риск нераскрытия шторки водителя при опущенном стекле).",
-        "competitor_ids": ["chevrolet_traverse_gen2_gen3", "honda_pilot_yf6_rest", "lexus_rx_al30"]
+        "competitor_ids": [
+          "chevrolet_traverse_gen2_gen3",
+          "honda_pilot_yf6_rest",
+          "lexus_rx_al30"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Grand Highlander 2.5 Hybrid XLE / Limited AWD (245 л.с.) e-CVT — эталонный семейный 7/8-местный кроссовер с расходом 6.5–7.5 л бензина и ресурсом за 450 тыс. км, либо мощный Lexus TX 500h F Sport Performance (366 л.с.) с задней подруливающей осью и классическим 6-ступенчатым автоматом.",
@@ -555,13 +569,20 @@
       "restyling_year": 2021,
       "restyling_note": "После обновления Vitara в конце 2018 года (мягкий верх торпедо, цветной дисплей приборки и турбомотор 1.4 Boosterjet) в конце 2021 года вышло 3-е поколение S-Cross с брутальной внешностью, камерами 360° и 9-дюймовым экраном, а в 2024 году оба кроссовера получили свежую мультимедиа, расширенный пакет ассистентов и мягкий гибрид 1.4 Boosterjet 48V.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_scross_ly/1.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_scross_ly/2.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_scross_ly/3.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_scross_ly/4.webp|https://erushic.github.io/auto-advisor-db/images/suzuki_vitara_scross_ly/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 25500,
-        "common_origins": ["OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["dacia_duster_mk2", "skoda_kamiq_nw4", "toyota_corolla_cross_xg10"]
+        "competitor_ids": [
+          "dacia_duster_mk2",
+          "skoda_kamiq_nw4",
+          "toyota_corolla_cross_xg10"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.4 Boosterjet K14C / K14D MHEV (140 / 129 л.с.) + классический японский 6-ступенчатый гидроавтомат Aisin TF-73SC + полный привод AllGrip 4WD в комплектации GLX (с панорамой, светодиодными фарами, адаптивным круизом и комбинированным салоном кожа/замша) — лёгкий, бодрый, сверхэкономичный и невероятно живучий кроссовер.",

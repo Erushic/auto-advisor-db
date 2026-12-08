@@ -13,13 +13,20 @@
       "restyling_year": 2025,
       "restyling_note": "В обновлении 2025 модельного года Infiniti отказалась от легендарного атмосферного 3.5 V6 в пользу 4-цилиндрового турбомотора с изменяемой степенью сжатия 2.0 VC-Turbo (268 л.с.) и добавила тёмный пакет Black Edition, а в 2026 MY освежила решётку радиатора и бамперы.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l51/1.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l51/2.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l51/3.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l51/4.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx60_l51/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 52000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (Pure, Luxe, Sensory, Autograph; сборка США, завод в Смирне, Теннесси). Главный секрет 2-го поколения L51: Infiniti наконец-то выбросила проблемный вариатор Jatco и поставила классический 9-ступенчатый гидроавтомат ZF 9HP в паре с проверенным 3.5 V6 (на машинах 2022–2024 гг.)!",
-        "competitor_ids": ["nissan_pathfinder_r52_r53", "acura_mdx_yd5_yd8", "lexus_rx_al30"]
+        "competitor_ids": [
+          "nissan_pathfinder_r52_r53",
+          "acura_mdx_yd5_yd8",
+          "lexus_rx_al30"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.5 V6 VQ35DD (295 л.с.) + классический 9-ступенчатый гидроавтомат ZF 9HP AWD (выпуска 2022–2024 гг. в комплектации Sensory или 6-местной Autograph с капитанскими креслами 2-го ряда, массажем, полуанилиновой кожей и музыкой Bose на 17 динамиков) — ресурсный атмосферник V6 без вариатора по цене обычного Nissan Pathfinder.",
@@ -239,13 +246,21 @@
       "restyling_year": 2024,
       "restyling_note": "После планового рестайлинга 2-го поколения F60 в 2020 году (задние фонари Union Jack, цифровая приборка и LED-фары в базе) в начале 2024 года вышло значительно более крупное 3-е поколение U25 на платформе нового BMW X1 (U11): длина выросла на 13 см до 4.43 м, появился круглый центральный OLED-дисплей и форсированный JCW на 300–317 л.с.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mini_countryman_f60_u25/1.webp|https://erushic.github.io/auto-advisor-db/images/mini_countryman_f60_u25/2.webp|https://erushic.github.io/auto-advisor-db/images/mini_countryman_f60_u25/3.webp|https://erushic.github.io/auto-advisor-db/images/mini_countryman_f60_u25/4.webp|https://erushic.github.io/auto-advisor-db/images/mini_countryman_f60_u25/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 38500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (Cooper, Cooper S, John Cooper Works, ALL4; сборка Нидерланды, завод VDL Nedcar для F60, и Лейпциг, Германия для U25 с 2024 г.). Главный плюс модели — под ярким британским кузовом прячется чистая техника BMW X1 (модульные моторы B48/B38 и японские автоматы Aisin), при этом на аукционах США Countryman часто уходит дешевле BMW X1/X2 в богатой комплектации!",
-        "competitor_ids": ["bmw_x1_f48_u11", "bmw_x2_f39", "audi_q3_f3"]
+        "competitor_ids": [
+          "bmw_x1_f48_u11",
+          "bmw_x2_f39",
+          "audi_q3_f3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Cooper S 2.0 Turbo BMW B48 (178 / 192 / 204 / 241 л.с.) + японский 8-ступенчатый гидроавтомат Aisin + полный привод ALL4 (в поколении F60 2017–2023 гг.) либо свежий U25 Cooper S ALL4 (2024–2026 гг.) — ресурсный 4-цилиндровый мотор BMW B48, азартная картинговая управляемость и высокая ликвидность.",
@@ -470,13 +485,19 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/dodge_hornet_gg/1.webp|https://erushic.github.io/auto-advisor-db/images/dodge_hornet_gg/2.webp|https://erushic.github.io/auto-advisor-db/images/dodge_hornet_gg/3.webp|https://erushic.github.io/auto-advisor-db/images/dodge_hornet_gg/4.webp|https://erushic.github.io/auto-advisor-db/images/dodge_hornet_gg/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 31000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (GT, GT Plus, R/T, R/T Plus; ручная/роботизированная сборка на заводе Stellantis в Помильяно-д’Арко под Неаполем, Италия, на одном конвейере с Alfa Romeo Tonale!). Из-за слабого продвижения в США и нетипичного для фанатов Dodge формата на Copart/IAAI почти новые Hornet 2023–2025 гг. с пробегом до 15–30 тыс. миль выигрываются за смешные $17 500–23 000!",
-        "competitor_ids": ["alfa_romeo_tonale", "mazda_cx30_dm", "volkswagen_t_roc_a11_gen2"]
+        "competitor_ids": [
+          "alfa_romeo_tonale",
+          "mazda_cx30_dm",
+          "volkswagen_t_roc_a11_gen2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GT / GT Plus 2.0 Turbo Hurricane4 (268 л.с.) + 9-ступенчатый гидроавтомат ZF 9HP AWD (особенно с пакетом Track Pack на 20-дюймовых дисках, 4-поршневыми тормозами Brembo, адаптивными амортизаторами Koni FSD и сиденьями Alcantara) — самый мощный и быстрый компактный кроссовер в своём бюджете (6.5 с до 100 км/ч) с простым проверенным мотором без гибридной сложности.",

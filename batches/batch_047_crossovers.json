@@ -13,13 +13,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_epiq_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_epiq_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_epiq_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_epiq_2026/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_epiq_2026/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 32500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volvo_ex30_1gen", "hyundai_kona_os_sx2", "nissan_leaf_gen3_2026"]
+        "competitor_ids": [
+          "volvo_ex30_1gen",
+          "hyundai_kona_os_sx2",
+          "nissan_leaf_gen3_2026"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Long Range ~56 кВт·ч NMC (211 л.с.) FWD с тепловым насосом и матричными фарами Matrix LED (2026 MY) — компактный городской кроссовер длиной всего 4.10 м с рекордным для B-класса багажником на 490 л и запасом хода 380–420 км летом.",
@@ -247,13 +254,21 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/4.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/5.webp",
       "market_context": {
         "price_min_usd": 78000,
         "price_max_usd": 125000,
-        "common_origins": ["KOREA", "USA_AUCTION", "EUROPE"],
+        "common_origins": [
+          "KOREA",
+          "USA_AUCTION",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Новейший полноразмерный флагманский электрический внедорожник Genesis 2026 года (построен на новой 800-вольтовой архитектуре eM, превосходящей E-GMP, на заводе в Ульсане, Южная Корея). На топ-версии Exclusive / Neolun встречаются распашные против хода движения задние двери без центральной стойки, поворотные кресла и многокамерная пневмоподвеска. При покупке импортных авто критически важно проверять целостность кузова и работоспособность сложной электроники.",
-        "competitor_ids": ["mercedes_eqs_suv_x296", "bmw_ix_i20", "rivian_r1s_r2"]
+        "competitor_ids": [
+          "mercedes_eqs_suv_x296",
+          "bmw_ix_i20",
+          "rivian_r1s_r2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GV90 Long Range AWD ~100–113 кВт·ч 800V (450–550 л.с.) в классическом кузове со стандартными дверями (комплектация Prestige / Calligraphy) с пневмоподвеской и подруливающей задней осью — максимум лимузинного комфорта, запаса хода (500–570 км летом) и сверхбыстрой зарядки за 20 минут без экзотики распашных дверей.",
@@ -485,9 +500,15 @@
       "market_context": {
         "price_min_usd": 44000,
         "price_max_usd": 58000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "Возрождение культового имени RSX в формате спортивного купе-кроссовера 2026 модельного года: первая модель на полностью новой собственной электрической архитектуре Honda (с технологиями серии Honda 0 и новой ОС ASIMO OS, выпускается на новом заводе EV Hub в Огайо, США, с родным портом Tesla NACS). Намного легче, азартнее и технологичнее громоздкого ZDX на платформе GM.",
-        "competitor_ids": ["tesla_model_y_juniper", "ford_mustang_mache_cx727", "audi_q4_etron_f4"]
+        "competitor_ids": [
+          "tesla_model_y_juniper",
+          "ford_mustang_mache_cx727",
+          "audi_q4_etron_f4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "RSX EV Dual-Motor AWD A-Spec / Type S (~85–90 кВт·ч, 2026 MY) с двухрычажной передней подвеской, адаптивными амортизаторами и тормозами Brembo — отточенная японская управляемость, новый софт ASIMO OS, родной порт NACS и отсутствие заимствованных агрегатов GM.",
@@ -715,13 +736,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_grandis_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_grandis_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_grandis_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_grandis_2026/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_grandis_2026/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 33500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["renault_arkana_ljl", "toyota_corolla_cross_xg10", "skoda_karoq_nu7"]
+        "competitor_ids": [
+          "renault_arkana_ljl",
+          "toyota_corolla_cross_xg10",
+          "skoda_karoq_nu7"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.3 DI-T Mild Hybrid (140 / 158 л.с.) + «мокрый» 7-ступенчатый робот Getrag 7DCT300 FWD (2026 MY) — технический близнец европейского Renault Symbioz на платформе CMF-B с изученным совместным мотором Renault-Nissan-Mercedes, сдвижным задним диваном и большим багажником до 624 л.",

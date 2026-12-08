@@ -13,13 +13,20 @@
       "restyling_year": 2025,
       "restyling_note": "После планового рестайлинга 3-го поколения Z52 в 2019 году (светодиодные фары, обновлённая решётка V-Motion и пакет Safety Shield 360) в конце 2024 года (2025–2026 MY) вышло совершенно новое 4-е поколение Z53: с узкой оптикой в стиле электрокроссовера Ariya, двумя 12.3-дюймовыми экранами, сиденьями с массажем и классическим 9-ступенчатым гидроавтоматом вместо вариатора!",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_z53/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_z53/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_z53/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_z53/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_murano_z52_z53/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 38500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "95% машин на рынке — с аукционов США (S, SV, SL, Platinum; сборка США, завод в Смирне, Теннесси). В 3-м поколении Z52 (2017–2024 гг.) под капотом стоит вечный атмосферный 3.5 V6 VQ35DE с распределённым впрыском MPI (под простое ГБО!), но в паре с клиноременным вариатором Jatco JF017E (требует смены масла каждые 40 тыс. км и спокойной езды), а в новом 4-м поколении Z53 с 2025 года вариатор выбросили в пользу классического 9-ступенчатого гидроавтомата!",
-        "competitor_ids": ["ford_edge_cd539_rest", "toyota_venza_crown_signia", "hyundai_santa_fe_tm_mx5"]
+        "competitor_ids": [
+          "ford_edge_cd539_rest",
+          "toyota_venza_crown_signia",
+          "hyundai_santa_fe_tm_mx5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Murano III (Z52, рестайлинг 2019–2024 гг. в комплектации SL или Platinum с кожаным салоном, вентиляцией кресел, панорамой, камерами 360° и музыкой Bose) с вечным атмосферным 3.5 V6 VQ35DE (260 л.с.) под простое ГБО 4-го поколения при условии подтверждённого обслуживания вариатора Jatco JF017E.",
@@ -238,13 +245,21 @@
       "restyling_year": 2022,
       "restyling_note": "В 2022–2023 гг. модели разделились по рынкам: в Европе компактный HR-V III (RV) перевели на сверхэкономичный гибрид 1.5 e:HEV (131 л.с.) с трансформируемым задним рядом Magic Seats, а более крупный американский HR-V (RZ, 2023–2026 гг. с атмосферником 2.0 K20Z5) в Европе и у нас продаётся под именем Honda ZR-V с гибридной установкой 2.0 e:HEV (184 л.с.) от Civic XI!",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/honda_hrv_zrv_ru_rv_rz/1.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_zrv_ru_rv_rz/2.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_zrv_ru_rv_rz/3.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_zrv_ru_rv_rz/4.webp|https://erushic.github.io/auto-advisor-db/images/honda_hrv_zrv_ru_rv_rz/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 34500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Большой выбор машин с аукционов США (HR-V II 1.8 л 2017–2022 гг. и более крупный HR-V III RZ 2.0 л 2023–2026 гг.; сборка Селая, Мексика) и официальных/европейских гибридов HR-V 1.5 e:HEV и ZR-V 2.0 e:HEV японской сборки. Главное преимущество всех бензиновых версий из США (1.8 R18Z9 и 2.0 K20Z5) — простейшие атмосферные моторы с распределённым впрыском MPI без турбины, на которые идеально ставится простое ГБО 4-го поколения!",
-        "competitor_ids": ["toyota_corolla_cross_xg10", "mazda_cx30_dm", "suzuki_vitara_scross_ly"]
+        "competitor_ids": [
+          "toyota_corolla_cross_xg10",
+          "mazda_cx30_dm",
+          "suzuki_vitara_scross_ly"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Официальный/европейский гибрид HR-V 1.5 e:HEV (131 л.с.) или ZR-V 2.0 e:HEV (184 л.с.) e-CVT — феноменальная плавность электротяги в городе, расход 4.5–5.5 л бензина и вечный редуктор без вариатора, либо американский HR-V III (RZ, 2023–2026 гг.) с неубиваемым атмосферником 2.0 K20Z5 (158 л.с.) под простое ГБО 4-го поколения.",
@@ -468,13 +483,21 @@
       "restyling_year": 2021,
       "restyling_note": "В 2021 году (2022 MY) на смену ветерану 3-го поколения пришёл кардинально более крупный, тихий и дорогой внутри 4-й Outlander (GN) на платформе Nissan Rogue / X-Trail T33: с брутальным дизайном Dynamic Shield, 7-местным салоном в базе, прострочкой кожи Semi-Aniline, 12.3-дюймовой приборкой, атмосферником 2.5 PR25DD и новым мощным плагин-гибридом 2.4 PHEV (252 л.с.) с батареей 20 кВт·ч (в 2025 г. получил рестайлинг с аудиосистемой Yamaha и улучшенной шумкой).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_gn/1.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_gn/2.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_gn/3.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_gn/4.webp|https://erushic.github.io/auto-advisor-db/images/mitsubishi_outlander_gf_gn/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 38500,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "Огромный выбор машин с аукционов США (ES, SE, SEL, Black Edition, GT, Platinum; сборка Окадзаки, Япония!) и официальных/европейских экземпляров. В 4-м поколении GN (с 2021 г.) под японским кузовом прячется техника Nissan Rogue T33 (включая новый цепной вариатор Jatco CVT-X), но в отличие от американского Rogue с проблемным 3-цилиндровым 1.5 VC-Turbo, здесь стоит 4-цилиндровый атмосферник 2.5 л!",
-        "competitor_ids": ["nissan_xtrail_t32_t33", "toyota_rav4_xa50", "hyundai_santa_fe_tm_mx5"]
+        "competitor_ids": [
+          "nissan_xtrail_t32_t33",
+          "toyota_rav4_xa50",
+          "hyundai_santa_fe_tm_mx5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Outlander IV (GN, 2021–2026 гг.) с 2.4 Plug-in Hybrid (252 л.с., батарея 20 кВт·ч, 65–75 км на электричестве вообще без КПП!) или 2.5 PR25DD (184 л.с.) + новый цепной вариатор Jatco CVT-X S-AWC в комплектации SEL, либо проверенный Outlander III (2017–2021 гг.) с вечным атмосферником 2.4 4B12 под простое ГБО 4-го поколения.",

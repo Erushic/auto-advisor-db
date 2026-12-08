@@ -12,7 +12,6 @@ from urllib.parse import unquote
 import requests
 from PIL import Image, ImageOps
 
-# === НАСТРОЙКИ ===
 REPO_BASE_PAGES_URL = os.getenv(
     "PAGES_BASE_URL",
     "https://erushic.github.io/auto-advisor-db",
@@ -20,7 +19,7 @@ REPO_BASE_PAGES_URL = os.getenv(
 
 USER_AGENT = os.getenv(
     "WIKIMEDIA_USER_AGENT",
-    "CarWingmanImageBot/1.0 (https://github.com/erushic/auto-advisor-db; contact: support@erush.com)",
+    "CarWingmanImageBot/1.1 (https://github.com/erushic/auto-advisor-db; contact: support@erush.com)",
 )
 
 MIN_IMAGES_PER_CAR = 3
@@ -28,10 +27,10 @@ MAX_IMAGES_PER_CAR = 5
 MAX_IMAGE_WIDTH_PX = 800
 MIN_SOURCE_WIDTH_PX = 600
 WEBP_QUALITY = 80
-REQUEST_DELAY_SEC = 0.4
+REQUEST_DELAY_SEC = 0.55
 
-# 0 = обработать всю базу за один запуск, >0 = ограничить число новых авто за запуск
-MAX_CARS_PER_RUN = int(os.getenv("MAX_CARS_PER_RUN", "100"))
+MAX_CARS_PER_RUN = int(os.getenv("MAX_CARS_PER_RUN", "0"))
+CURRENT_YEAR = datetime.now(timezone.utc).year
 
 WIKIMEDIA_API = "https://commons.wikimedia.org/w/api.php"
 IMAGES_DIR = Path("images")
@@ -82,13 +81,51 @@ GENERIC_MODEL_WORDS = {
     "allspace", "phev", "awd", "4wd", "fwd", "rwd",
 }
 
+NON_CHASSIS_UPPER_TOKENS = {
+    "STLA", "CMF", "TNGA", "MEB", "PPE", "MQB", "MLB", "UKL", "CLAR", "EMP2",
+    "SUV", "AWD", "4WD", "FWD", "RWD", "PHEV", "EV", "XL", "LWB", "MY", "II", "III", "IV", "VI",
+}
+
 EXTERIOR_BOOST_KEYWORDS = (
     "front", "rear", "quarter", "side", "facelift",
     "sedan", "suv", "crossover", "wagon", "hatchback",
 )
 
+DATE_ISO_RE = re.compile(r"(?<!\d)(19\d\d|20[0-2]\d)-\d{2}-\d{2}(?!\d)")
+DATE_DMY_RE = re.compile(r"(?<!\d)\d{1,2}[.\-]\d{1,2}[.\-](19\d\d|20[0-2]\d)(?!\d)")
+DATE_MONTH_RE = re.compile(
+    r"(?i)(?<!\d)\d{1,2}\.?[\s_]+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|sept|oct|nov|dec|"
+    r"january|february|march|april|june|july|august|september|october|november|december|"
+    r"januar|februar|märz|maerz|oktober|dezember)[a-z.]*[,\s_]+(19\d\d|20[0-2]\d)(?!\d)"
+)
+METRIC_FOUR_DIGIT_RE = re.compile(
+    r"(?i)(?<!\d)(19\d\d|20[0-2]\d)(?:cc|kg|mm|cm|hp|ps|kw|nm|mph|km)(?![a-zA-Z0-9])"
+)
+FOUR_DIGIT_YEAR_RE = re.compile(r"(?<!\d)(19\d\d|20[0-2]\d)(?!\d)")
+
 SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": USER_AGENT})
+
+
+def request_with_retry(url: str, params: dict | None = None, timeout: int = 25, max_attempts: int = 3):
+    for attempt in range(max_attempts):
+        try:
+            resp = SESSION.get(url, params=params, timeout=timeout)
+            time.sleep(REQUEST_DELAY_SEC)
+            if resp.status_code == 200:
+                return resp
+            if resp.status_code in (429, 500, 502, 503, 504) and attempt < max_attempts - 1:
+                retry_after = resp.headers.get("Retry-After")
+                wait_sec = float(retry_after) if retry_after and retry_after.isdigit() else (2.5 * (attempt + 1))
+                time.sleep(min(wait_sec, 15.0))
+                continue
+            return resp
+        except Exception:
+            if attempt < max_attempts - 1:
+                time.sleep(2.0 * (attempt + 1))
+                continue
+            raise
+    return None
 
 
 def load_json(path: Path, default):
@@ -116,10 +153,6 @@ def strip_html(raw: str) -> str:
 
 
 def evaluate_license(extmetadata: dict) -> dict | None:
-    """
-    Строгая проверка лицензии для коммерческого приложения в Google Play.
-    Возвращает словарь с данными лицензии или None, если лицензия запрещена.
-    """
     raw_short = strip_html(extmetadata.get("LicenseShortName", {}).get("value", ""))
     raw_url = strip_html(extmetadata.get("LicenseUrl", {}).get("value", ""))
     norm = raw_short.lower().strip()
@@ -170,6 +203,21 @@ def is_junk_title(title: str) -> bool:
     return bool(EXCLUDED_REGEX.search(normalized))
 
 
+def clean_brand_variants(brand: str) -> list[str]:
+    primary = re.sub(r"\s*\([^)]*\)", "", brand).strip()
+    aliases = [m.strip() for m in re.findall(r"\(([^)]+)\)", brand) if m.strip()]
+    variants = [v for v in [primary, *aliases] if v]
+    return list(dict.fromkeys(variants))
+
+
+def extract_chassis_codes(generation: str) -> list[str]:
+    codes = []
+    for tok in re.findall(r"\b[A-Z]{1,3}\d{1,3}[A-Z]?\b|\b[A-Z]{2}\b", generation):
+        if tok not in NON_CHASSIS_UPPER_TOKENS and tok not in codes:
+            codes.append(tok)
+    return codes
+
+
 def extract_generation_tokens(generation: str) -> list[str]:
     head = generation.split("(")[0]
     result = []
@@ -180,15 +228,21 @@ def extract_generation_tokens(generation: str) -> list[str]:
         if cleaned and re.search(r"[a-zA-Z0-9]{2,}", cleaned) and cleaned.lower() not in GENERIC_MODEL_WORDS:
             if cleaned not in result:
                 result.append(cleaned)
+    for code in extract_chassis_codes(generation):
+        if code not in result:
+            result.append(code)
     return result
 
 
 def extract_identity_tokens(brand: str, model: str, generation: str) -> list[str]:
-    brand_alnum = re.sub(r"[^a-z0-9]", "", brand.lower())
+    brand_words = {
+        re.sub(r"[^a-z0-9]", "", b.lower())
+        for b in clean_brand_variants(brand)
+    }
     tokens = []
 
     for part in re.split(r"[^a-z0-9]+", model.lower()):
-        if len(part) >= 2 and part not in GENERIC_MODEL_WORDS and not re.match(r"^(mk|gen)\d+$", part) and part != brand_alnum:
+        if len(part) >= 2 and part not in GENERIC_MODEL_WORDS and not re.match(r"^(mk|gen)\d+$", part) and part not in brand_words:
             tokens.append(part)
 
     model_alnum = re.sub(r"[^a-z0-9]", "", model.lower())
@@ -197,7 +251,7 @@ def extract_identity_tokens(brand: str, model: str, generation: str) -> list[str
 
     clean_gen = generation.split("(")[0].strip().lower()
     for part in re.split(r"[^a-z0-9]+", clean_gen):
-        if len(part) >= 2 and part not in GENERIC_MODEL_WORDS and not re.match(r"^(mk|gen)\d+$", part) and part != brand_alnum:
+        if len(part) >= 2 and part not in GENERIC_MODEL_WORDS and not re.match(r"^(mk|gen)\d+$", part) and part not in brand_words:
             tokens.append(part)
 
     return list(dict.fromkeys(tokens))
@@ -211,22 +265,102 @@ def matches_identity(title: str, brand: str, model: str, generation: str) -> boo
     return any(tok in norm_title for tok in tokens)
 
 
-def build_queries(brand: str, model: str, generation: str, year_from: int | None) -> list[str]:
+def extract_capture_years(filename: str) -> list[int]:
+    years = []
+    for regex in (DATE_ISO_RE, DATE_DMY_RE, DATE_MONTH_RE):
+        for m in regex.finditer(filename):
+            years.append(int(m.group(1)))
+    return years
+
+
+def extract_model_years(filename: str, model: str) -> list[int]:
+    model_numbers = set(FOUR_DIGIT_YEAR_RE.findall(model))
+    stripped = DATE_ISO_RE.sub(" ", filename)
+    stripped = DATE_DMY_RE.sub(" ", stripped)
+    stripped = DATE_MONTH_RE.sub(" ", stripped)
+    stripped = METRIC_FOUR_DIGIT_RE.sub(" ", stripped)
+    return [int(y) for y in FOUR_DIGIT_YEAR_RE.findall(stripped) if y not in model_numbers]
+
+
+def extract_exif_year(extmetadata: dict | None) -> int | None:
+    if not extmetadata:
+        return None
+    raw_dt = strip_html(extmetadata.get("DateTimeOriginal", {}).get("value", ""))
+    m = FOUR_DIGIT_YEAR_RE.search(raw_dt)
+    return int(m.group(1)) if m else None
+
+
+def matches_year_range(
+    title: str,
+    model: str,
+    generation: str,
+    year_from: int | None,
+    year_to: int | None,
+    extmetadata: dict | None = None,
+) -> bool:
+    if year_from is None:
+        return True
+
+    min_allowed = year_from - 1
+    if year_to is None or year_to >= CURRENT_YEAR:
+        max_allowed = CURRENT_YEAR + 1
+    else:
+        max_allowed = year_to + 1
+
+    capture_years = extract_capture_years(title)
+    if any(y < min_allowed for y in capture_years):
+        return False
+
+    exif_year = extract_exif_year(extmetadata)
+    if exif_year is not None and exif_year < min_allowed:
+        return False
+
+    model_years = extract_model_years(title, model)
+    if any(y < min_allowed or y > max_allowed for y in model_years):
+        return False
+
+    if year_from >= 2024:
+        has_valid_year = (
+            any(min_allowed <= y <= max_allowed for y in model_years + capture_years)
+            or (exif_year is not None and min_allowed <= exif_year <= max_allowed)
+        )
+        chassis_codes = extract_chassis_codes(generation)
+        norm_title = re.sub(r"[^a-z0-9]", "", title.lower())
+        has_chassis = any(c.lower() in norm_title for c in chassis_codes)
+        if not has_valid_year and not has_chassis:
+            return False
+
+    return True
+
+
+def build_queries(brand: str, model: str, generation: str, year_from: int | None, year_to: int | None) -> list[str]:
+    brand_variants = clean_brand_variants(brand)
+    primary_brand = brand_variants[0] if brand_variants else brand
     parts = [p.strip() for p in model.split("/") if p.strip()]
-    primary = parts[0] if parts else model
-    clean_model = primary.replace("-", " ")
+    primary_model = (parts[0] if parts else model).replace("-", " ")
     gen_tokens = extract_generation_tokens(generation)
 
-    queries = []
+    target_years = []
     if year_from:
-        for gen in gen_tokens:
-            queries.append(f"{year_from} {brand} {clean_model} {gen}")
-        queries.append(f"{year_from} {brand} {clean_model}")
-    for gen in gen_tokens:
-        queries.append(f"{brand} {clean_model} {gen}")
-    queries.append(f"{brand} {clean_model}")
+        target_years.append(year_from)
+        if year_to:
+            recent = min(year_to, CURRENT_YEAR)
+            if recent not in target_years:
+                target_years.append(recent)
+        if year_from + 1 <= CURRENT_YEAR and (year_from + 1) not in target_years:
+            target_years.append(year_from + 1)
+
+    queries = []
+    for b in brand_variants[:2]:
+        for yr in target_years:
+            for gen in gen_tokens[:3]:
+                queries.append(f"{yr} {b} {primary_model} {gen}")
+            queries.append(f"{yr} {b} {primary_model}")
+    for gen in gen_tokens[:4]:
+        queries.append(f"{primary_brand} {primary_model} {gen}")
+    queries.append(f"{primary_brand} {primary_model}")
     if len(parts) > 1:
-        queries.append(f"{brand} {parts[1].replace('-', ' ')}")
+        queries.append(f"{primary_brand} {parts[1].replace('-', ' ')}")
     return list(dict.fromkeys(queries))
 
 
@@ -235,10 +369,11 @@ def search_wikimedia_candidates(
     model: str,
     generation: str,
     year_from: int | None,
+    year_to: int | None,
     blacklist_filenames: set[str],
     blacklist_urls: set[str],
 ) -> list[dict]:
-    queries = build_queries(brand, model, generation, year_from)
+    queries = build_queries(brand, model, generation, year_from, year_to)
     candidates_by_title: dict[str, dict] = {}
 
     for query in queries:
@@ -250,16 +385,15 @@ def search_wikimedia_candidates(
             "generator": "search",
             "gsrsearch": query.replace("-", " "),
             "gsrnamespace": "6",
-            "gsrlimit": "20",
+            "gsrlimit": "25",
             "prop": "imageinfo",
             "iiprop": "url|size|extmetadata",
             "iiurlwidth": "1280",
             "format": "json",
         }
         try:
-            resp = SESSION.get(WIKIMEDIA_API, params=params, timeout=25)
-            time.sleep(REQUEST_DELAY_SEC)
-            if resp.status_code != 200:
+            resp = request_with_retry(WIKIMEDIA_API, params=params, timeout=25)
+            if resp is None or resp.status_code != 200:
                 continue
             pages = resp.json().get("query", {}).get("pages", {}).values()
         except Exception as exc:
@@ -299,12 +433,19 @@ def search_wikimedia_candidates(
             if lic is None:
                 continue
 
-            author = strip_html(extmetadata.get("Artist", {}).get("value", "")) or "Wikimedia Commons contributor"
             if not matches_identity(title, brand, model, generation):
                 continue
+            if not matches_year_range(title, model, generation, year_from, year_to, extmetadata):
+                continue
 
+            author = strip_html(extmetadata.get("Artist", {}).get("value", "")) or "Wikimedia Commons contributor"
             exterior_bonus = 25_000 if any(w in lower_title for w in EXTERIOR_BOOST_KEYWORDS) else 0
-            year_bonus = 50_000 if year_from and str(year_from) in lower_title else 0
+            model_years = extract_model_years(title, model)
+            in_range_year = any(
+                (year_from - 1) <= y <= ((year_to or CURRENT_YEAR) + 1)
+                for y in model_years
+            ) if year_from else False
+            year_bonus = 50_000 if in_range_year else 0
             score = width + exterior_bonus + year_bonus
             if title not in candidates_by_title or score > candidates_by_title[title]["score"]:
                 candidates_by_title[title] = {
@@ -325,9 +466,10 @@ def search_wikimedia_candidates(
 
 def download_and_convert_webp(url: str, dest_path: Path) -> str | None:
     try:
-        resp = SESSION.get(url, timeout=30)
-        time.sleep(REQUEST_DELAY_SEC)
-        if resp.status_code != 200 or len(resp.content) < 5_000:
+        resp = request_with_retry(url, timeout=30)
+        if resp is None or resp.status_code != 200 or len(resp.content) < 5_000:
+            code = resp.status_code if resp is not None else "no-response"
+            print(f"  [WARN] Skip {url}: HTTP {code}")
             return None
 
         with Image.open(io.BytesIO(resp.content)) as img:
@@ -404,18 +546,30 @@ def main() -> None:
     processed_new = 0
     manifest_changed = False
 
-    # 1. Удаляем заблокированные, битые или отфильтрованные (фары/детали) фото из манифеста
+    # 1. Удаляем заблокированные, битые, отфильтрованные или неверные по годам фото из манифеста
     for cid, entries in list(manifest_cars.items()):
+        car = unique_cars.get(cid)
         valid_entries = []
         for entry in entries:
             rel_file = entry.get("file", "")
             src_url = entry.get("source_url", "")
             orig_name = unquote(src_url.rsplit("/", 1)[-1]).removeprefix("File:")
             file_path = IMAGES_DIR / rel_file
+            wrong_year = (
+                car is not None
+                and not matches_year_range(
+                    orig_name,
+                    car.get("model", ""),
+                    car.get("generation", ""),
+                    car.get("year_from"),
+                    car.get("year_to"),
+                )
+            )
             is_blocked = (
                 src_url in blocked_urls
                 or orig_name.lower() in blocked_filenames
                 or is_junk_title(orig_name)
+                or wrong_year
             )
             if is_blocked:
                 if file_path.exists():
@@ -428,7 +582,7 @@ def main() -> None:
                 manifest_changed = True
         manifest_cars[cid] = valid_entries
 
-    # 2. Докачка только для тех машин, у которых ещё нет нужного числа картинок
+    # 2. Докачка для машин, у которых ещё меньше MIN_IMAGES_PER_CAR
     for cid, car in unique_cars.items():
         existing_entries = manifest_cars.get(cid, [])
         if len(existing_entries) >= MIN_IMAGES_PER_CAR:
@@ -442,13 +596,15 @@ def main() -> None:
         model = car.get("model", "")
         generation = car.get("generation", "")
         year_from = car.get("year_from")
-        print(f"Поиск фото для [{cid}] {brand} {model} ({generation})...")
+        year_to = car.get("year_to")
+        print(f"Поиск фото для [{cid}] {brand} {model} ({generation}, {year_from}-{year_to})...")
 
         candidates = search_wikimedia_candidates(
             brand=brand,
             model=model,
             generation=generation,
             year_from=year_from,
+            year_to=year_to,
             blacklist_filenames=blocked_filenames,
             blacklist_urls=blocked_urls,
         )
@@ -496,18 +652,17 @@ def main() -> None:
         processed_new += 1
         print(f"  -> Итого фото для {cid}: {len(existing_entries)}")
 
-    # 3. Проставляем готовые URL с вашего GitHub Pages обратно в cars_db.json / batches/*.json
+    # 3. Проставляем готовые URL (или очищаем удалённые) обратно в cars_db.json / batches/*.json
     db_files_changed = False
     for path, db_data in parsed_dbs:
         file_modified = False
         for car in db_data.get("cars", []):
             cid = car.get("id")
             entries = manifest_cars.get(cid, [])
-            if entries:
-                urls = "|".join(f"{REPO_BASE_PAGES_URL}/images/{e['file']}" for e in entries)
-                if car.get("image_url") != urls:
-                    car["image_url"] = urls
-                    file_modified = True
+            new_urls = "|".join(f"{REPO_BASE_PAGES_URL}/images/{e['file']}" for e in entries)
+            if (car.get("image_url") or "") != new_urls:
+                car["image_url"] = new_urls
+                file_modified = True
 
         if file_modified:
             save_json(path, db_data)
@@ -518,7 +673,7 @@ def main() -> None:
         manifest["generated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         save_json(MANIFEST_PATH, manifest)
 
-    # 4. Поднимаем версию в version.json, если обновились БД или манифест
+    # 4. Поднимаем версию в version.json
     if manifest_changed or db_files_changed:
         version_data = load_json(
             VERSION_PATH,

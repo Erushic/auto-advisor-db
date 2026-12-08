@@ -1,7 +1,7 @@
 {
-  "manifest_version": 4,
+  "manifest_version": 5,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-08T10:17:46Z",
+  "generated_at": "2026-12-08T10:47:47Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -1195,7 +1195,68 @@
         "modified": true
       }
     ],
-    "seat_ateca_kh7": [],
+    "seat_ateca_kh7": [
+      {
+        "file": "seat_ateca_kh7/1.webp",
+        "sha256": "62e3fdc32f79241b9d9e169cef51ad7ecfb73bdb4651a0dc720f337d04301b21",
+        "size_bytes": 75782,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_SEAT_Ateca_Xcellence_1.4_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "seat_ateca_kh7/2.webp",
+        "sha256": "1358c9f7ba3efdcbb85947520cc6cc78e331f15a5b074e925bbac88028b01154",
+        "size_bytes": 71258,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_SEAT_Ateca_Xcellence_1.4_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "seat_ateca_kh7/3.webp",
+        "sha256": "edda81f0244fc4599689dc8eb494d9d987f1b9af5e0a3fbe8a39297e349a2233",
+        "size_bytes": 46552,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_SEAT_Ateca_SE_Tech_Ecomotive_Turbo_1.6.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "seat_ateca_kh7/4.webp",
+        "sha256": "ae4b4f35a84349e187bb086479b4f488ef200b54f20e1519e6316cc19f887f50",
+        "size_bytes": 54726,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Seat_Ateca_TSi_Style_4Drive.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "seat_ateca_kh7/5.webp",
+        "sha256": "63f01bbe23e0fd75cbc45fe0f56649eb94a73c288bc296590d92cc5a0eb11d27",
+        "size_bytes": 64350,
+        "author": "Thesupermat",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Seat_Ateca_-_Mondial_de_l%27Automobile_de_Paris_2016_-_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "buick_envision_mk1_mk2": [
       {
         "file": "buick_envision_mk1_mk2/1.webp",
@@ -8411,18 +8472,6 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
         "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
         "size_bytes": 65334,
         "author": "Damian B Oh",
@@ -8434,7 +8483,7 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/4.webp",
+        "file": "genesis_gv90_2026/3.webp",
         "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
         "size_bytes": 60654,
         "author": "Damian B Oh",
@@ -8446,7 +8495,7 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/5.webp",
+        "file": "genesis_gv90_2026/4.webp",
         "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
         "size_bytes": 63358,
         "author": "Damian B Oh",
@@ -8456,9 +8505,58 @@
         "attribution_required": true,
         "share_alike": true,
         "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
+        "size_bytes": 59578,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
       }
     ],
-    "acura_rsx_ev_2026": [],
+    "acura_rsx_ev_2026": [
+      {
+        "file": "acura_rsx_ev_2026/1.webp",
+        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
+        "size_bytes": 61888,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/2.webp",
+        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
+        "size_bytes": 44668,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/3.webp",
+        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
+        "size_bytes": 44344,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "mitsubishi_grandis_2026": [
       {
         "file": "mitsubishi_grandis_2026/1.webp",
@@ -9501,7 +9599,68 @@
         "modified": true
       }
     ],
-    "mercedes_g_class_w463a_w465": [],
+    "mercedes_g_class_w463a_w465": [
+      {
+        "file": "mercedes_g_class_w463a_w465/1.webp",
+        "sha256": "5a38e9188e3bc16a6e84e31bf6914e0b48ee74485c62db7e18fdb0fae60415f4",
+        "size_bytes": 67290,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Mercedes-Benz_G-class_AMG_V8_darkgreen,_Mar_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_g_class_w463a_w465/2.webp",
+        "sha256": "d9bd698f3574fb0ae32cb26c7befa7a03d99aed682a7c95cfad9b35316427fd2",
+        "size_bytes": 98292,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Mercedes-Benz_G-class_white,_Apr_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_g_class_w463a_w465/3.webp",
+        "sha256": "88b57bfc806412e560cca25a662ffd0d594ec4547023185a75f35acdcbded43d",
+        "size_bytes": 99348,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Serpukhovskaya_Square,_G-class_blue,_May_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_g_class_w463a_w465/4.webp",
+        "sha256": "e7bb847f9b236810d88d27e4ba1c7a7b359d373dce25f8896a0067b49d97d61b",
+        "size_bytes": 75862,
+        "author": "Юрий Д.К.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow_-_2026_-_Mercedes-Benz_G-Class_AMG.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_g_class_w463a_w465/5.webp",
+        "sha256": "fcae3742c3555698e36faceb26a2262fa5620d4ba4c32479ecd28e573d6b1ef8",
+        "size_bytes": 63762,
+        "author": "Юрий Д.К.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow_-_7-2026_-_Mercedes-Benz_G-Class_AMG.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "bentley_bentayga_4v": [
       {
         "file": "bentley_bentayga_4v/1.webp",
@@ -9874,7 +10033,68 @@
         "modified": true
       }
     ],
-    "toyota_grand_highlander_lexus_tx": [],
+    "toyota_grand_highlander_lexus_tx": [
+      {
+        "file": "toyota_grand_highlander_lexus_tx/1.webp",
+        "sha256": "524dab8f51d401d41ea3988a0235b6df615d9878fc791084d4940de86b577be8",
+        "size_bytes": 26658,
+        "author": "Gold Pony",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024.ToyotaGrandHighlanderRearView.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "toyota_grand_highlander_lexus_tx/2.webp",
+        "sha256": "c5be53afd54e06cd5dd574ab83622d8f417d9c52a220e7908369b9f8773f11cb",
+        "size_bytes": 39806,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Grand_Highlander_Limited,_front_11.22.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_grand_highlander_lexus_tx/3.webp",
+        "sha256": "066771ff69518bdbbe280e06d191098e97d8c30fecb02ddaa2e7650102950a03",
+        "size_bytes": 36430,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Grand_Highlander_Limited,_rear_11.22.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_grand_highlander_lexus_tx/4.webp",
+        "sha256": "7662479dc9c60ed64b82f96437342f6584d575841c5909317c09cc1d2c9f8f9d",
+        "size_bytes": 73894,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Grand_Highlander_Platinum_Hybrid_Max,_front_NYIAS_2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_grand_highlander_lexus_tx/5.webp",
+        "sha256": "1eac3da7371bcda276e7e7abfd840b40c9161a0f5d4229d2c205860c13e49a17",
+        "size_bytes": 56276,
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Grand_Highlander_Platinum_Hybrid_Max_(United_States)_front_view.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "suzuki_vitara_scross_ly": [
       {
         "file": "suzuki_vitara_scross_ly/1.webp",
@@ -11487,7 +11707,68 @@
         "modified": true
       }
     ],
-    "seat_ateca_tarraco": [],
+    "seat_ateca_tarraco": [
+      {
+        "file": "seat_ateca_tarraco/1.webp",
+        "sha256": "62e3fdc32f79241b9d9e169cef51ad7ecfb73bdb4651a0dc720f337d04301b21",
+        "size_bytes": 75782,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_SEAT_Ateca_Xcellence_1.4_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "seat_ateca_tarraco/2.webp",
+        "sha256": "1358c9f7ba3efdcbb85947520cc6cc78e331f15a5b074e925bbac88028b01154",
+        "size_bytes": 71258,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_SEAT_Ateca_Xcellence_1.4_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "seat_ateca_tarraco/3.webp",
+        "sha256": "edda81f0244fc4599689dc8eb494d9d987f1b9af5e0a3fbe8a39297e349a2233",
+        "size_bytes": 46552,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_SEAT_Ateca_SE_Tech_Ecomotive_Turbo_1.6.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "seat_ateca_tarraco/4.webp",
+        "sha256": "c67c73989ee0c7c9a4861e096f5ac5600e9150dd36e6aa2cc5193e01798b464e",
+        "size_bytes": 39436,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_SEAT_Ateca_S_Ecomotive_TSi_1.0.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "seat_ateca_tarraco/5.webp",
+        "sha256": "3e899d768d1287aea479f82f0b6654abe3d5eeded797eec341fde5fda9c3d351",
+        "size_bytes": 57302,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_SEAT_Ateca_Xcellence_Ecotsi_1.4.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "kia_niro_de_sg2": [
       {
         "file": "kia_niro_de_sg2/1.webp",
@@ -14948,7 +15229,68 @@
         "modified": true
       }
     ],
-    "volvo_xc40_ex90": [],
+    "volvo_xc40_ex90": [
+      {
+        "file": "volvo_xc40_ex90/1.webp",
+        "sha256": "bebf8a0cd1a6d7f4ca05e3d475f3b94d67052f14336f343b2d794f8838382f2a",
+        "size_bytes": 51082,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC40_First_Edition_T5_AWD_Automatic_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_xc40_ex90/2.webp",
+        "sha256": "9192c8376913b4ccd53258b206135acc262749f76a1b3958685c37e261dffa90",
+        "size_bytes": 76866,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volvo_XC40_Recharge_Facelift_Leonberg_2022_1X7A0435.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_xc40_ex90/3.webp",
+        "sha256": "7da009067867ede92e1e0943fd5d871b77e205bfd03de7e5904662644fa4622b",
+        "size_bytes": 42414,
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC40_1.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_xc40_ex90/4.webp",
+        "sha256": "9cab42a684e6e93a6dbf2be4d4e2bf837551db94fb4ac70b425dd1c13548f500",
+        "size_bytes": 52170,
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC40_10.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_xc40_ex90/5.webp",
+        "sha256": "9244c88b848aa79dde247ed92f456a46b5ad3dd581e05a22550fc8a4e4722d57",
+        "size_bytes": 41212,
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Volvo_XC40_2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "lexus_lbx_rz": [
       {
         "file": "lexus_lbx_rz/1.webp",

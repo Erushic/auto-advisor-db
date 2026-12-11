@@ -1,7 +1,7 @@
 {
-  "manifest_version": 6,
+  "manifest_version": 7,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-11T13:46:33Z",
+  "generated_at": "2026-12-11T13:52:43Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
+        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
+        "size_bytes": 73216,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
-        "size_bytes": 52534,
+        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
+        "size_bytes": 56382,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
-        "size_bytes": 63688,
+        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
+        "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -15782,6 +15782,254 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2017_Maserati_Levante_Diesel_V6_Automatic_3.0_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mg_zs_hs_hybrid_ev": [
+      {
+        "file": "mg_zs_hs_hybrid_ev/1.webp",
+        "sha256": "bc2c42e42c5fb138231eaee9dd0d7277fadac33a749fb3bb2698c39d6756a82a",
+        "size_bytes": 106142,
+        "author": "La Revue Automobile",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_MG_ZS_Hybrid%2B_(France)_front_view.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mg_zs_hs_hybrid_ev/2.webp",
+        "sha256": "23929c6df971c2b93fee9130bfa9b0f648b60c8fcd490cddbc681f1c32097182",
+        "size_bytes": 137964,
+        "author": "La Revue Automobile",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_MG_ZS_Hybrid%2B_(France)_rear_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mg_zs_hs_hybrid_ev/3.webp",
+        "sha256": "f7487916249e8589fa0371f288a55f64000ce5e4bf1775535931b1ae563a0395",
+        "size_bytes": 46486,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_MG_ZS_Comfort.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mg_zs_hs_hybrid_ev/4.webp",
+        "sha256": "8d96d1907bc395969d20012b8cfd2fce8ab0f256a2cff91d2a03ce39cda95e2e",
+        "size_bytes": 99420,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_MG_ZS_1.5_COM_in_Moon_White,_06-22-2024.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mg_zs_hs_hybrid_ev/5.webp",
+        "sha256": "76d756720b62140225aae19b7e30b69561a2b96c02c2feab2a541c5b4793dfa3",
+        "size_bytes": 117868,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MG_ZS_1.5_Alpha_2024_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "byd_atto3_sealion7_tang": [
+      {
+        "file": "byd_atto3_sealion7_tang/1.webp",
+        "sha256": "93cd5248e215cc06b207eda6b20e78bd897ed5404ee80935e7d20440059975bb",
+        "size_bytes": 61822,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_BYD_Atto_3_Premium_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "byd_atto3_sealion7_tang/2.webp",
+        "sha256": "5d23af30c6e0a3811f93a392d967d7982ed125e59e30dd0430b9ca2a2433a2c6",
+        "size_bytes": 63828,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_BYD_Atto_3_Premium_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "byd_atto3_sealion7_tang/3.webp",
+        "sha256": "eb8cc29a76d47534e03ca67a39808e48bd5f3a4b40bb89106040c731af75707c",
+        "size_bytes": 86294,
+        "author": "Captainmorlypogi1959",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BYD_Atto_2_EV_Premium_2026_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "byd_atto3_sealion7_tang/4.webp",
+        "sha256": "c9d58f8d422f96acf79769d268385832cf877558785db969207588e84df22a86",
+        "size_bytes": 89236,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BYD_Atto_3_(2024)_(54832850264).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "byd_atto3_sealion7_tang/5.webp",
+        "sha256": "11e4ad2e8cf86334114dfba3be381e9b145e19237b3f228812b893abef7271ca",
+        "size_bytes": 71106,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BYD_Atto_3_(2024)_(54832863808).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "geely_atlas_starray_tugella_ex5": [
+      {
+        "file": "geely_atlas_starray_tugella_ex5/1.webp",
+        "sha256": "3cebb0995e28a31b370698cab8ef5c25d743c71b9a7fee330505e4902a211faa",
+        "size_bytes": 79464,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Belgee_X70_(Geely_Atlas_Pro)_taxi_July_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "geely_atlas_starray_tugella_ex5/2.webp",
+        "sha256": "d86e1911fec63060a9d6ea67ea8480072bc0c260e6d1b51f83d551ce72ea3244",
+        "size_bytes": 92294,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Belgee_X70_(Geely_Atlas_Pro)_taxi_Mar_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "geely_atlas_starray_tugella_ex5/3.webp",
+        "sha256": "9a7d9ec4aa1d524c090005512fe941c1ac293e5dc0c9403137f63669cc8b24f9",
+        "size_bytes": 77706,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Geely_Atlas,_Mar_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "geely_atlas_starray_tugella_ex5/4.webp",
+        "sha256": "38674d16f61144a135592e5d4abc8c2132b2dbc75fb6b29d7baed31d7ac17753",
+        "size_bytes": 124158,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Geely_Atlas_Pro_Citydrive,_May_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "geely_atlas_starray_tugella_ex5/5.webp",
+        "sha256": "f5bb3dcb02286c2125a2eb2f98877893765f4241d4108ffc26b5c219d1aaec43",
+        "size_bytes": 98724,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Geely_Atlas_Pro_Citydrive,_May_2026_03.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "chery_tiggo4_tiggo9_omoda5_jaecoo7_8": [
+      {
+        "file": "chery_tiggo4_tiggo9_omoda5_jaecoo7_8/1.webp",
+        "sha256": "6bbdadd541b570486b16c12540c242f0f65fed4791e0ce3b7abbac79a1f82587",
+        "size_bytes": 58050,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Chery_Tiggo_3,_rear_8.4.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chery_tiggo4_tiggo9_omoda5_jaecoo7_8/2.webp",
+        "sha256": "1177bc3d07fbd3857ed4f6380d093c70e279e65fa94bf253519db0521ef94fca",
+        "size_bytes": 32242,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Chery_Tiggo_3x,_front_8.7.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chery_tiggo4_tiggo9_omoda5_jaecoo7_8/3.webp",
+        "sha256": "50bebc28861210f36c07a752d06d247a5128f6f94df8d33ef23ac8fe3b726e00",
+        "size_bytes": 38944,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Chery_Tiggo_3x,_rear_8.7.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chery_tiggo4_tiggo9_omoda5_jaecoo7_8/4.webp",
+        "sha256": "d774129eb3bfef2ba9c9a47b55ae31dc64d381970e6ad42e19b67ab1597614a1",
+        "size_bytes": 55424,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Chery_Tiggo_3x_1.5L,_front_8.7.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chery_tiggo4_tiggo9_omoda5_jaecoo7_8/5.webp",
+        "sha256": "a624574eb2968cdfb366e06ebdd631c08a7746720e018fe096cbc352ce7a0a39",
+        "size_bytes": 57528,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Chery_Tiggo_3x_1.5L,_rear_8.7.18.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

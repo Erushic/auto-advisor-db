@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "В 2024 году вышли обновлённые модели с гибридной установкой Hybrid+ (на ZS Hybrid+ — 197 л.с., на HS Hybrid+ — 224 л.с., с батареей ~1.83 кВт·ч и трёхступенчатой гибридной трансмиссией без зарядки от розетки), а также бензиновые и электрические/PHEV версии.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mg_zs_hs_hybrid_ev/1.webp|https://erushic.github.io/auto-advisor-db/images/mg_zs_hs_hybrid_ev/2.webp|https://erushic.github.io/auto-advisor-db/images/mg_zs_hs_hybrid_ev/3.webp|https://erushic.github.io/auto-advisor-db/images/mg_zs_hs_hybrid_ev/4.webp|https://erushic.github.io/auto-advisor-db/images/mg_zs_hs_hybrid_ev/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 31500,
-        "common_origins": ["EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["dacia_renault_duster_gen3", "nissan_qashqai_j12", "hyundai_kona_sx2"]
+        "competitor_ids": [
+          "dacia_renault_duster_gen3",
+          "nissan_qashqai_j12",
+          "hyundai_kona_sx2"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "ZS Hybrid+ (197 л.с.) или HS Hybrid+ (224 л.с.) для города и пригорода с низким расходом топлива без розетки — простор, богатое оснащение за свои деньги и понятная эксплуатация при регулярной замене масла и диагностике гибридного контура.",
@@ -245,13 +252,21 @@
       "restyling_year": 2024,
       "restyling_note": "Линейка BYD включает компактный электрокроссовер Atto 3 (батарея Blade ~60.5 кВт·ч, 204 л.с.), спортивный купе-кроссовер Sealion 7 (батареи ~82.5–91.3 кВт·ч, RWD или Dual-Motor AWD до ~530 л.с.) и крупный 7-местный Tang (в электрических и гибридных DM-i / DM-p версиях).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/byd_atto3_sealion7_tang/1.webp|https://erushic.github.io/auto-advisor-db/images/byd_atto3_sealion7_tang/2.webp|https://erushic.github.io/auto-advisor-db/images/byd_atto3_sealion7_tang/3.webp|https://erushic.github.io/auto-advisor-db/images/byd_atto3_sealion7_tang/4.webp|https://erushic.github.io/auto-advisor-db/images/byd_atto3_sealion7_tang/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 56000,
-        "common_origins": ["EUROPE", "OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_id4_id5_meb", "chevrolet_equinox_ev_ultium", "hyundai_santa_fe_mx5"]
+        "competitor_ids": [
+          "volkswagen_id4_id5_meb",
+          "chevrolet_equinox_ev_ultium",
+          "hyundai_santa_fe_mx5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Sealion 7 с большой батареей при полной диагностике батареи Blade, теплового насоса/климата, приводов и теста зарядки либо Atto 3 для города — современная электроника, богатое оснащение и понятное регулярное ТО без ДВС/КПП.",
@@ -478,13 +493,21 @@
       "restyling_year": 2024,
       "restyling_note": "Модельная линейка охватывает кроссоверы Atlas / Atlas Pro, современный Starray, купе-кроссовер Tugella (на платформе CMA с мотором 2.0 Turbo + 8AT AWD) и электрокроссовер EX5 (2024–2026 с батареями ~50–70 кВт·ч и передним приводом).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/geely_atlas_starray_tugella_ex5/1.webp|https://erushic.github.io/auto-advisor-db/images/geely_atlas_starray_tugella_ex5/2.webp|https://erushic.github.io/auto-advisor-db/images/geely_atlas_starray_tugella_ex5/3.webp|https://erushic.github.io/auto-advisor-db/images/geely_atlas_starray_tugella_ex5/4.webp|https://erushic.github.io/auto-advisor-db/images/geely_atlas_starray_tugella_ex5/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 42000,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volkswagen_tiguan_mk2_rest", "volkswagen_id4_id5_meb", "mazda_cx50"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk2_rest",
+          "volkswagen_id4_id5_meb",
+          "mazda_cx50"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Tugella — 2.0 Turbo + 8AT AWD (бодрая динамика и полный привод); на EX5 — полная диагностика батареи, отопителя/климата, экранов и теста зарядки перед покупкой.",
@@ -706,13 +729,21 @@
       "restyling_year": 2024,
       "restyling_note": "Семейство охватывает компактные Tiggo 4 и купе-кроссовер Omoda C5 (включая электрический Omoda E5), внедорожно-стилизованные Jaecoo J7 и флагманские крупноразмерные Tiggo 9 / Jaecoo J8 (с 2.0 Turbo + 8AT AWD и гибридными версиями).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chery_tiggo4_tiggo9_omoda5_jaecoo7_8/1.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo4_tiggo9_omoda5_jaecoo7_8/2.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo4_tiggo9_omoda5_jaecoo7_8/3.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo4_tiggo9_omoda5_jaecoo7_8/4.webp|https://erushic.github.io/auto-advisor-db/images/chery_tiggo4_tiggo9_omoda5_jaecoo7_8/5.webp",
       "market_context": {
         "price_min_usd": 12500,
         "price_max_usd": 46000,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT", "EUROPE"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT",
+          "EUROPE"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["hyundai_tucson_nx4", "kia_sportage_nq5", "geely_atlas_starray_tugella_ex5"]
+        "competitor_ids": [
+          "hyundai_tucson_nx4",
+          "kia_sportage_nq5",
+          "geely_atlas_starray_tugella_ex5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Jaecoo J8 / Tiggo 9 — 2.0 Turbo + 8AT AWD (просторный салон, полный привод и богатое оснащение); на Jaecoo J7 / Omoda C5 — 1.6 Turbo + 7DCT при регулярной замене масла каждые 6–7 тыс. км и проверке работы трансмиссии и электроники.",

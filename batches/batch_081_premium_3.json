@@ -13,13 +13,19 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/acura_zdx_adx/1.webp|https://erushic.github.io/auto-advisor-db/images/acura_zdx_adx/2.webp|https://erushic.github.io/auto-advisor-db/images/acura_zdx_adx/3.webp|https://erushic.github.io/auto-advisor-db/images/acura_zdx_adx/4.webp|https://erushic.github.io/auto-advisor-db/images/acura_zdx_adx/5.webp",
       "market_context": {
         "price_min_usd": 24500,
         "price_max_usd": 52000,
-        "common_origins": ["USA_AUCTION"],
+        "common_origins": [
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США. Электрический ZDX (A-Spec / Type S; RWD 358 л.с., AWD 490 л.с. или Type S 500 л.с., батарея 102 кВт·ч, порт CCS1 / NACS) построен на платформе GM Ultium, а компактный ADX (2025–2026) вышел на базе платформы HR-V/Civic с турбомотором 1.5 Turbo + вариатор CVT. При покупке после ДТП важно проверять защиту батареи/климат/зарядку (на ZDX) или состояние вариатора/турбины/оптики (на ADX).",
-        "competitor_ids": ["honda_prologue_eny1", "cadillac_xt6_optiq_vistiq_escalade_iq", "lexus_lbx_rz"]
+        "competitor_ids": [
+          "honda_prologue_eny1",
+          "cadillac_xt6_optiq_vistiq_escalade_iq",
+          "lexus_lbx_rz"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На ZDX — версия AWD / A-Spec с батареей 102 кВт·ч при полной диагностике батареи, отопителя/климата, приводов и теста быстрой/медленной зарядки; на ADX — проверка состояния вариатора, турбины и регулярной замены масла каждые 6–7 тыс. км.",
@@ -241,13 +247,21 @@
       "restyling_year": 2024,
       "restyling_note": "В 2024–2025 гг. вышел новый рамный QX80 (Z63) с битурбо-V6 3.5 л (450 л.с., 700 Н·м), 9-ступенчатым автоматом, опциональной пневмоподвеской и сдвоенными экранами 14.3 дюйма, а QX30 выпускался в 2017–2019 гг. на базе компактной платформы Mercedes GLA.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/infiniti_qx80_qx30/1.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx80_qx30/2.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx80_qx30/3.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx80_qx30/4.webp|https://erushic.github.io/auto-advisor-db/images/infiniti_qx80_qx30/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 92000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL", "EUROPE"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL",
+          "EUROPE"
+        ],
         "us_auction_risk_note": "QX80 широко представлен на аукционах США (Luxe, Sensory, Autograph; сборка Япония). При покупке после ДТП важно проверять геометрию рамы, состояние мостов/раздатки, пневмоподвески (на Z63), LED-оптики и регулярную замену масла каждые 6–7 тыс. км.",
-        "competitor_ids": ["nissan_armada_patrol_y62_y63", "jeep_wagoneer_grand_wagoneer_ws", "toyota_sequoia_gen3_xk80"]
+        "competitor_ids": [
+          "nissan_armada_patrol_y62_y63",
+          "jeep_wagoneer_grand_wagoneer_ws",
+          "toyota_sequoia_gen3_xk80"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На QX80 Z62 (2018–2024 гг.) — ухоженный атмосферный 5.6 V8 + 7AT 4WD в версии Sensory / ProACTIVE; на QX80 Z63 (2024–2026 гг.) — 3.5 V6 Twin-Turbo + 9AT 4WD при полной проверке рамы, пневмоподвески, оптики и электроники.",
@@ -464,13 +478,21 @@
       "restyling_year": 2024,
       "restyling_note": "Модели объединяют спортивный кроссовер Maserati Levante (2017–2024 гг. с моторами V6/V8 и 8AT ZF Q4) и современные высокомощные электрокроссоверы Lotus Eletre (603–905 л.с., AWD, 800 В), Polestar 3 и купе-кроссовер Polestar 4 (RWD 272 л.с. или Dual-Motor AWD 544 л.с., батарея ~100 кВт·ч).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/maserati_levante_lotus_eletre_polestar3_4/1.webp|https://erushic.github.io/auto-advisor-db/images/maserati_levante_lotus_eletre_polestar3_4/2.webp|https://erushic.github.io/auto-advisor-db/images/maserati_levante_lotus_eletre_polestar3_4/3.webp|https://erushic.github.io/auto-advisor-db/images/maserati_levante_lotus_eletre_polestar3_4/4.webp|https://erushic.github.io/auto-advisor-db/images/maserati_levante_lotus_eletre_polestar3_4/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 125000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "Модели широко встречаются на аукционах США и европейском рынке. При покупке критически важно проверять работу пневмоподвески (если установлена), состояние батареи/охлаждения/отопителя и зарядного контура (на Eletre / Polestar 3 / Polestar 4), отсутствие ошибок по электронике и стоимость кузовной оптики/деталей.",
-        "competitor_ids": ["porsche_macan_ev", "audi_q6_etron", "volvo_xc40_ex90"]
+        "competitor_ids": [
+          "porsche_macan_ev",
+          "audi_q6_etron",
+          "volvo_xc40_ex90"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На электромоделях (Polestar 3 / Polestar 4 / Eletre) — версия Long Range / Dual-Motor с большой батареей при полной диагностике батареи, отопителя/климата, электроники, камер/радаров и теста зарядки; на Levante — ухоженный экземпляр с прозрачной историей ТО и заменой масла каждые 6–7 тыс. км.",

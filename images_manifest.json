@@ -1,7 +1,7 @@
 {
-  "manifest_version": 5,
+  "manifest_version": 6,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-08T10:47:47Z",
+  "generated_at": "2026-12-11T13:46:33Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,6 +8472,18 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
         "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
         "size_bytes": 65334,
         "author": "Damian B Oh",
@@ -8483,7 +8495,7 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/3.webp",
+        "file": "genesis_gv90_2026/4.webp",
         "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
         "size_bytes": 60654,
         "author": "Damian B Oh",
@@ -8495,25 +8507,13 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/4.webp",
+        "file": "genesis_gv90_2026/5.webp",
         "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
         "size_bytes": 63358,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
-        "size_bytes": 59578,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
-        "size_bytes": 56382,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
         "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
         "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
+        "size_bytes": 63688,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -15596,6 +15596,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:%E2%80%9820_Cadillac_XT6_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "acura_zdx_adx": [
+      {
+        "file": "acura_zdx_adx/1.webp",
+        "sha256": "c3c81d02f703eb39a3992717145bb832d228b20c3417e010efde3f983a6f4ff6",
+        "size_bytes": 61674,
+        "author": "Charles",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Acura_ZDX_A-Spec_AWD_(United_States)_front_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_zdx_adx/2.webp",
+        "sha256": "d7426a621699983ceda864b768022016da299a62ea3f20183703b364c93cca3f",
+        "size_bytes": 78966,
+        "author": "Charles",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Acura_ZDX_A-Spec_AWD_(United_States)_rear_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_zdx_adx/3.webp",
+        "sha256": "56db03259a9a4a89c3191d0802714764e4ae0163296575d1d2110dd9972d1fef",
+        "size_bytes": 75058,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Acura_ZDX_A-Spec_AWD_in_Mercury_Silver,_front_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "acura_zdx_adx/4.webp",
+        "sha256": "f821017da897da5eb74744b486a09f0309b38888d5366d7ba6947c834946adc5",
+        "size_bytes": 64282,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Acura_ZDX_A-Spec_AWD_in_Mercury_Silver,_rear_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "acura_zdx_adx/5.webp",
+        "sha256": "e5c97f740d44d09b88087551da0a01a2b09677d947527e2d8d7d02bb9941e277",
+        "size_bytes": 93224,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Acura_ZDX_Type_S,_front_2.6.25.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "infiniti_qx80_qx30": [
+      {
+        "file": "infiniti_qx80_qx30/1.webp",
+        "sha256": "f9e80035aab96e95bf105e112f9ca40909615dc9572f1b6f78255bef2e8fd095",
+        "size_bytes": 58904,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Infiniti_QX80_5.6L_front_6.24.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_qx80_qx30/2.webp",
+        "sha256": "153401ebcd51bf1f3d7bb349367a52b18b74c620eaf3a4169e363f13da8c185e",
+        "size_bytes": 55408,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Infiniti_QX80_5.6L_rear_6.24.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_qx80_qx30/3.webp",
+        "sha256": "5446db8448e7052364f225e3e7b811228b934ae7e22d882db8b2fb11f27397c3",
+        "size_bytes": 70174,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Infiniti_QX80_Fairview_Pointe-Claire.jpeg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "infiniti_qx80_qx30/4.webp",
+        "sha256": "060e0fe094e53c2e46e19695fbcfdfaf761923b0df0839ab066d3dbba643206f",
+        "size_bytes": 102476,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Infiniti_QX80_au_SIAM_2026.JPG",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "infiniti_qx80_qx30/5.webp",
+        "sha256": "c692f1f5a9ef4fcfbade0814fbc83a0a51f907b409defa8a4f3461aa34c5ae8a",
+        "size_bytes": 101352,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Infiniti_QX80_black,_Mar_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "maserati_levante_lotus_eletre_polestar3_4": [
+      {
+        "file": "maserati_levante_lotus_eletre_polestar3_4/1.webp",
+        "sha256": "a0f9caad7b385202631511eefd6e760975bb380798ceddd486a6cfc0104c7c27",
+        "size_bytes": 67164,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Maserati_Levante_(M157)_Luxury_wagon_(2017-01-31).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "maserati_levante_lotus_eletre_polestar3_4/2.webp",
+        "sha256": "5cc3a089ffaaaa962d5970be97a70214db0580e348e84afd1f5fee92b2308ea9",
+        "size_bytes": 77524,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Maserati_Levante_Diesel_V6_Automatic_3.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "maserati_levante_lotus_eletre_polestar3_4/3.webp",
+        "sha256": "093e684d610368d863576f1b021599e14fd196aac80f52c4c943b6f35a7a5186",
+        "size_bytes": 93526,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Maserati_Levante_Diesel_V6_Automatic_3.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "maserati_levante_lotus_eletre_polestar3_4/4.webp",
+        "sha256": "d925e333f6a9cd06c57f2eeb808a8620d89d91ffa407cc0c69b8978c7dc6dc77",
+        "size_bytes": 47568,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Maserati_Levante_Diesel_V6_Automatic_3.0.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "maserati_levante_lotus_eletre_polestar3_4/5.webp",
+        "sha256": "53450b07128cbad3d290c96470c8a2a33fc730f5b3202345e3dbef851efff41e",
+        "size_bytes": 49114,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Maserati_Levante_Diesel_V6_Automatic_3.0_(1).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

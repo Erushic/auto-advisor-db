@@ -167,8 +167,8 @@
     },
     "honda_crv_rs": {
       "ua_usd": {
-        "median": 33600,
-        "p25": 27600,
+        "median": 34500,
+        "p25": 29900,
         "p75": 38900,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -230,7 +230,7 @@
     },
     "toyota_chr_ax10": {
       "ua_usd": {
-        "median": 19600,
+        "median": 18600,
         "p25": 16500,
         "p75": 24100,
         "sample_count": 20,
@@ -303,7 +303,7 @@
     "peugeot_2008_p24": {
       "ua_usd": {
         "median": 18900,
-        "p25": 18800,
+        "p25": 18700,
         "p75": 22400,
         "sample_count": 17,
         "source": "AUTO.RIA"
@@ -617,9 +617,9 @@
     },
     "lexus_rx_al20_ala10": {
       "ua_usd": {
-        "median": 51000,
+        "median": 55700,
         "p25": 40500,
-        "p75": 63000,
+        "p75": 65000,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }
@@ -689,9 +689,9 @@
     },
     "mercedes_gle_v167": {
       "ua_usd": {
-        "median": 55000,
+        "median": 54900,
         "p25": 41900,
-        "p75": 64000,
+        "p75": 62500,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }

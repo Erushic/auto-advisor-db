@@ -662,10 +662,10 @@
     },
     "audi_q5_fy": {
       "ua_usd": {
-        "median": 25500,
-        "p25": 23900,
-        "p75": 31700,
-        "sample_count": 19,
+        "median": 24600,
+        "p25": 22400,
+        "p75": 28200,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -718,7 +718,7 @@
       "ua_usd": {
         "median": 34800,
         "p25": 28600,
-        "p75": 44900,
+        "p75": 41900,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -815,7 +815,7 @@
     },
     "zeekr_001": {
       "ua_usd": {
-        "median": 45000,
+        "median": 44800,
         "p25": 40600,
         "p75": 45600,
         "sample_count": 18,
@@ -826,7 +826,7 @@
       "ua_usd": {
         "median": 28000,
         "p25": 25500,
-        "p75": 30900,
+        "p75": 31500,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }
@@ -941,10 +941,10 @@
     },
     "audi_q8_4m8": {
       "ua_usd": {
-        "median": 56000,
-        "p25": 45000,
-        "p75": 68300,
-        "sample_count": 19,
+        "median": 55000,
+        "p25": 42700,
+        "p75": 73600,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
@@ -970,7 +970,7 @@
       "ua_usd": {
         "median": 66000,
         "p25": 58400,
-        "p75": 87900,
+        "p75": 87800,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -995,7 +995,7 @@
     },
     "land_rover_defender_l663": {
       "ua_usd": {
-        "median": 69600,
+        "median": 67100,
         "p25": 57200,
         "p75": 87200,
         "sample_count": 18,
@@ -1004,7 +1004,7 @@
     },
     "land_rover_range_rover_velar_l560": {
       "ua_usd": {
-        "median": 31400,
+        "median": 32200,
         "p25": 27600,
         "p75": 41100,
         "sample_count": 20,
@@ -1112,10 +1112,10 @@
     },
     "ford_mustang_mache_cx727": {
       "ua_usd": {
-        "median": 26400,
+        "median": 26000,
         "p25": 24400,
-        "p75": 28600,
-        "sample_count": 20,
+        "p75": 28500,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },

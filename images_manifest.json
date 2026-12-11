@@ -1,7 +1,7 @@
 {
-  "manifest_version": 10,
+  "manifest_version": 11,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-11T14:27:41Z",
+  "generated_at": "2026-12-11T14:30:24Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -16899,6 +16899,254 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X4_(G02)_China_(11).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mercedes_benz_glb_x247": [
+      {
+        "file": "mercedes_benz_glb_x247/1.webp",
+        "sha256": "15665b6e3669aa308af320157d5864f114e53569f4ed4eda38d8c9fc904e5690",
+        "size_bytes": 89004,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_GLB_Erlkoenig_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_benz_glb_x247/2.webp",
+        "sha256": "28611bcbfa1f0da1f264924f5f358ad539e4a56a8e0750f63251eac4abfd2760",
+        "size_bytes": 58048,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_GLB_Erlkoenig_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_benz_glb_x247/3.webp",
+        "sha256": "3817f8ef5188bde5bf5513b6faa19a433fdccb22b453ff36caedcd53da55023f",
+        "size_bytes": 55894,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLB_35_4MATIC_(X247)_at_IAA_2019_IMG_0668.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_benz_glb_x247/4.webp",
+        "sha256": "19236c461dff5052da0b0c9cd347b7d04bb8b7c2c051c2fef69c3bf99c49b3aa",
+        "size_bytes": 58098,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLB_35_4MATIC_(X247)_at_IAA_2019_IMG_0672.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_benz_glb_x247/5.webp",
+        "sha256": "50c897d5b99b23f7df2129244d0dbdaabb34bddfb87a1a0cd583677ea30d6074",
+        "size_bytes": 71154,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLB-Klasse_(X247)_GLB_200_(2019_-_2022)_(52059314642).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "audi_q7_4m": [
+      {
+        "file": "audi_q7_4m/1.webp",
+        "sha256": "5cf9bd7c6d6e12935044500ae9e5ddc08f4d5dc673c3ad9e71672ff411e16f40",
+        "size_bytes": 58054,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Audi_Q7_45_TDI_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_q7_4m/2.webp",
+        "sha256": "25fa67d747d132f99389777b5dbe665d0558d5c19e97b751ac5b9d39d473019f",
+        "size_bytes": 60994,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Audi_Q7_45_TDI_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_q7_4m/3.webp",
+        "sha256": "bd94a4e85b75da5ecfee98052e757ac6cd4ceeb758a1188ca54e743dba8ad5f1",
+        "size_bytes": 70490,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Audi_Q7_S-Line_Quattro_3.0_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_q7_4m/4.webp",
+        "sha256": "dfe719f9f3738dffd643da063764df0301d90c4a35bd4df0e681b229fafa599d",
+        "size_bytes": 61324,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Audi_Q7_S-Line_Quattro_3.0_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_q7_4m/5.webp",
+        "sha256": "b49c02697d521a5a1209baa7bfff14da4dc2d37370a79db5d7981fde67d2fe71",
+        "size_bytes": 124868,
+        "author": "Yu Chu Chin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q7_at_the_2026_Australian_Grand_Prix_(028A8421).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "range_rover_evoque_l551": [
+      {
+        "file": "range_rover_evoque_l551/1.webp",
+        "sha256": "c28e2d6e69b3b4ad02dbb41862dc67dbf41a0e9f897bb5fe8972ef5ec00bbc2a",
+        "size_bytes": 63010,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_D180_SE_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "range_rover_evoque_l551/2.webp",
+        "sha256": "968caf327e29d286649106dae307438d3d2cd41d8a4be9a0d36b10d0e81c71db",
+        "size_bytes": 53532,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_D180_SE_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "range_rover_evoque_l551/3.webp",
+        "sha256": "13dfd205b51fc9bedf5401dc61caece09dba3139165937df20a3b91a9bc20829",
+        "size_bytes": 58734,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_First_Edition_D180_Automatic_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "range_rover_evoque_l551/4.webp",
+        "sha256": "0c21bc1379228fcd86aa7dda62d5776216e35bb668fe8b56fa5a09bfcc1c3257",
+        "size_bytes": 58076,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_First_Edition_D180_Automatic_2.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "range_rover_evoque_l551/5.webp",
+        "sha256": "cd9f33e353fc8447c9e69cd1741830afa9f0cb452693672f96c9915d8595f0cc",
+        "size_bytes": 50082,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Range_Rover_Evoque_R-Dynamic_S_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "land_rover_discovery_sport_l550": [
+      {
+        "file": "land_rover_discovery_sport_l550/1.webp",
+        "sha256": "93729bb33b6bb21ad89e35b2e7903631fc61a471af4dfb32e4d29ceca235f999",
+        "size_bytes": 66030,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_discovery_sport_l550/2.webp",
+        "sha256": "5ecec56485f183bbbcadfad1b51c595a7319ddf931fd87c6ab8101c14f09ea46",
+        "size_bytes": 68970,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Land_Rover_Discovery_Sport_R-Dynamic_SE_2.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_discovery_sport_l550/3.webp",
+        "sha256": "848acd8e08d317fbb77cfa1f2bc73051d0dc1830b05b11242dc910c87534d372",
+        "size_bytes": 100242,
+        "author": "Aos.1905",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Discovery_Sport_Dynamic_SE_P250_(2024)_(front)_in_Osaka.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_discovery_sport_l550/4.webp",
+        "sha256": "5eb4298d4ee9c20781088e34cc972596cae154ed4cd54a4bfabd3142db648c8f",
+        "size_bytes": 91926,
+        "author": "Aos.1905",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Discovery_Sport_Dynamic_SE_P250_(2024)_(rear)_in_Osaka.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_discovery_sport_l550/5.webp",
+        "sha256": "a9ac353666654d5b4f51a999ec942273b5586c6042c27da6186839f7842d9e02",
+        "size_bytes": 82914,
+        "author": "Aos.1905",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Discovery_Sport_Dynamic_SE_P250_(2024)_(side)_in_Osaka.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

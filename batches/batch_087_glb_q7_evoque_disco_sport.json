@@ -13,13 +13,21 @@
       "restyling_year": 2023,
       "restyling_note": "В обновлении 2023 модельного года GLB получил ретушированную решётку радиатора и оптику, обновлённую мультимедиа MBUX последнего поколения, опциональную аудиосистему Burmester с Dolby Atmos и 48V мягкий гибрид на ряде модификаций при сохранении практичного «квадратного» кузова (длина около 4.63 м, колёсная база 2829 мм) с опциональным третьим рядом сидений.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_benz_glb_x247/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_benz_glb_x247/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_benz_glb_x247/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_benz_glb_x247/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_benz_glb_x247/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 39500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США представлен как GLB 250 / GLB 250 4MATIC / AMG GLB 35 (2.0 Turbo M260 + 8DCT; сборка Мексика, Агуаскальентес), а в Европе и на официальном рынке — также с экономичными дизелями OM654 (200d / 220d + 8DCT). При покупке после ДТП важно проверять LED-оптику, радары ассистентов, панорамную крышу, работу 8DCT и узлы полного привода 4MATIC.",
-        "competitor_ids": ["volkswagen_tiguan_mk2_rest", "skoda_kodiaq_gen2", "bmw_x3_g45"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk2_rest",
+          "skoda_kodiaq_gen2",
+          "bmw_x3_g45"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "GLB 250 4MATIC (2.0 Turbo M260 + 8DCT) или европейский/официальный дизель 200d / 220d (OM654 + 8DCT 4MATIC) — практичный 5/7-местный салон, хорошая обзорность, классическая для семейства посадка и высокая ликвидность при регулярной замене масла каждые 7 тыс. км и обслуживании 8DCT и 4MATIC.",
@@ -240,13 +248,21 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге 2020 модельного года Q7 (4M) получила обновлённую переднюю оптику и решётку радиатора, двухуровневую мультимедиа MMI Touch Response с двумя экранами, 48V систему мягкого гибрида на моторах 3.0 TDI (EA897 evo3) и 3.0 TFSI (EA839) и обновлённые ассистенты, тогда как дорестайлинговые машины 2015–2019 гг. оснащались моторами 3.0 TDI (CRTC) / 3.0 TFSI (CREC) и предыдущей версией MMI.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_q7_4m/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_q7_4m/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 64000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США широко представлена с 3.0 TFSI + 8AT ZF quattro (сборка Братислава, Словакия), а в Европе и на официальном рынке — также с дизелями 3.0 TDI + 8AT ZF quattro. При покупке критически важно проверять работу пневмоподвески (если установлена), подруливающей задней оси (если есть), историю обслуживания АКПП ZF 8HP, регулярную замену масла каждые 6–7 тыс. км и состояние экранов/оптики/радаров.",
-        "competitor_ids": ["bmw_x5_g05", "mercedes_gle_v167", "volvo_xc90_spa"]
+        "competitor_ids": [
+          "bmw_x5_g05",
+          "mercedes_gle_v167",
+          "volvo_xc90_spa"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "3.0 TDI + 8AT ZF quattro (для дальних трасс и семьи) или 3.0 TFSI + 8AT ZF quattro (на рестайлинге 2020+ с 48V MHEV или ухоженном дорестайлинге после проверки цилиндров/охлаждения) — просторный 5/7-местный салон, высокий комфорт, надёжный 8-ступенчатый гидроавтомат ZF и высокая ликвидность.",
@@ -475,13 +491,21 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 модельного года Evoque получила обновлённую переднюю решётку и оптику Pixel LED, минималистичный салон с единым изогнутым экраном 11.4 дюйма и мультимедиа Pivi Pro без физических кнопок климата.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/range_rover_evoque_l551/1.webp|https://erushic.github.io/auto-advisor-db/images/range_rover_evoque_l551/2.webp|https://erushic.github.io/auto-advisor-db/images/range_rover_evoque_l551/3.webp|https://erushic.github.io/auto-advisor-db/images/range_rover_evoque_l551/4.webp|https://erushic.github.io/auto-advisor-db/images/range_rover_evoque_l551/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 44000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "На аукционах США встречается с мотором 2.0 Ingenium Si4 (246 л.с. MHEV 48V + 9AT AWD), а в Европе и на официальном рынке — также с дизелями D165 / D200 и плагин-гибридом P300e. При покупке после ДТП важно проверять LED-оптику, камеры/радары, экраны Pivi Pro, работу АКПП и состояние мотора/системы охлаждения.",
-        "competitor_ids": ["bmw_x2_f39_u10", "audi_q2_q6_etron", "volvo_xc40_ex90"]
+        "competitor_ids": [
+          "bmw_x2_f39_u10",
+          "audi_q2_q6_etron",
+          "volvo_xc40_ex90"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Дизель D165 / D200 AWD (для трассы и экономии) или 2.0 Si4 AWD при регулярной замене масла каждые 6–7 тыс. км, контроле системы охлаждения/ГРМ и диагностике электроники перед покупкой — стильный компактный кузов, комфортный салон и понятная городская динамика.",
@@ -710,13 +734,21 @@
       "restyling_year": 2024,
       "restyling_note": "На платформе PTA и в обновлении 2024 года Discovery Sport получил мультимедиа Pivi Pro с экраном 11.4 дюйма, улучшенную эргономику центральной консоли, 48V мягкий гибрид на ряде модификаций и сохранил более практичный и семейный 5/7-местный кузов по сравнению с Evoque.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_sport_l550/1.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_sport_l550/2.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_sport_l550/3.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_sport_l550/4.webp|https://erushic.github.io/auto-advisor-db/images/land_rover_discovery_sport_l550/5.webp",
       "market_context": {
         "price_min_usd": 19500,
         "price_max_usd": 41000,
-        "common_origins": ["EUROPE", "OFFICIAL", "USA_AUCTION"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "USA_AUCTION"
+        ],
         "us_auction_risk_note": "На аукционах США встречается как Discovery Sport (2.0 Turbo + 9AT AWD), а в Европе и на официальном рынке — также с дизелями D165 / D200 и плагин-гибридом P300e. При покупке после ДТП важно проверять LED-оптику, камеры/радары, экраны Pivi Pro, работу АКПП и состояние мотора/системы охлаждения.",
-        "competitor_ids": ["volkswagen_tiguan_mk2_rest", "land_rover_discovery_5_l462", "range_rover_evoque_l551"]
+        "competitor_ids": [
+          "volkswagen_tiguan_mk2_rest",
+          "land_rover_discovery_5_l462",
+          "range_rover_evoque_l551"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Дизель D165 / D200 AWD (для трассы и семьи) или 2.0 Turbo AWD при регулярной замене масла каждые 6–7 тыс. км, контроле системы охлаждения/ГРМ и диагностике электроники перед покупкой — более практичный салон и багажник, чем у Evoque, при том же клиренсе ~212 мм.",

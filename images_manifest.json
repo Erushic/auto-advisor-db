@@ -1,7 +1,7 @@
 {
-  "manifest_version": 11,
+  "manifest_version": 12,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-11T14:30:24Z",
+  "generated_at": "2026-12-11T14:34:33Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -17147,6 +17147,254 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Discovery_Sport_Dynamic_SE_P250_(2024)_(side)_in_Osaka.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "haval_jolion": [
+      {
+        "file": "haval_jolion/1.webp",
+        "sha256": "e4c2e02734535e2e2b72a373f4954ec027a80b680987afc17ada12371923aaf7",
+        "size_bytes": 71156,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Haval_Jolion_HEV_Tech.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_jolion/2.webp",
+        "sha256": "b973384178bf815c62412afb1a57f277fd68ddac0a756d3b95b31a8fa32a57b4",
+        "size_bytes": 57294,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Haval_Jolion_HEV_Ultra.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_jolion/3.webp",
+        "sha256": "20260982cfa4a91d078d40705efe0b8c450597d2ab79b62ed58a027541514c78",
+        "size_bytes": 60106,
+        "author": "Elcondelvp",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Haval_Jolion_Pro_HEV_Supreme_in_Argentina.png",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_jolion/4.webp",
+        "sha256": "91854f76b73faf631769d24c426579aba33c0e099f05862eb9b732807ce87362",
+        "size_bytes": 95486,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GWM_Haval_Jolion_Pro_Ditzingen_Mobil_2026_IMG_5509.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_jolion/5.webp",
+        "sha256": "cbb5f93573a0e70dc46ebc0d26f12ed83256539b8a84f1c62e215aec2c3c6bf5",
+        "size_bytes": 69372,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GWM_Haval_Jolion_Pro_Ditzingen_Mobil_2026_IMG_5513.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "haval_f7_f7x": [
+      {
+        "file": "haval_f7_f7x/1.webp",
+        "sha256": "2f3cb83b34b7bec6ec83a296b2f148de6cc982bb24f33e30aa0def262c4d29b4",
+        "size_bytes": 74132,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Great_Wall_Haval_F7,_front_8.3.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_f7_f7x/2.webp",
+        "sha256": "df17f0fa5192df5449e654220ba0887631e190242d8ecc89eb5645b346e0b18f",
+        "size_bytes": 88978,
+        "author": "User3204",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Haval_F7_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_f7_f7x/3.webp",
+        "sha256": "8bdc3fcd254ed94fdeb5f0722fb10521018dff74da5bb0f185f615ee856aaa17",
+        "size_bytes": 79422,
+        "author": "User3204",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Haval_F7_(rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_f7_f7x/4.webp",
+        "sha256": "3eeda8fc196f1a4e57e6068824240e25506848c0d1a8868b72ba368f8116782a",
+        "size_bytes": 71456,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_F7_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_f7_f7x/5.webp",
+        "sha256": "db908f2e31f1f9744c3b2e17dc286daf9fcf3b233dc6f3ac4cd684f2e8cc2298",
+        "size_bytes": 76514,
+        "author": "Navigator84",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_F7_001_China_2019-03-14.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "haval_dargo": [
+      {
+        "file": "haval_dargo/1.webp",
+        "sha256": "abf697f006bf66d3dc1032dfda870e98257d382a540a1ccca39e6f8df54e8a4a",
+        "size_bytes": 82888,
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Haval_Dargo_Premium_4WD_black_front.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_dargo/2.webp",
+        "sha256": "37d29c27efb8104de5943bd2ac658b038bdbc014b38c538ecd4ba2b031663274",
+        "size_bytes": 68988,
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Haval_Dargo_X_2.0_GDIT_DCT_AWD_grey_front.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_dargo/3.webp",
+        "sha256": "9956abe6218cb4370b22cc12140d0133f5ea668f837b1a15af02f5ad570b5859",
+        "size_bytes": 84600,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_Dargo_Turbo_Deluxe_2025.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_dargo/4.webp",
+        "sha256": "435e4d5bd9f116aba7827de4672fa64292aae5f8a1bb70d171f973860283d80c",
+        "size_bytes": 76378,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Haval_Dargo_white,_Apr_2026_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_dargo/5.webp",
+        "sha256": "6461b09d5afd1d00d6ee8d4e33163c672d2c3b42212b112551c2704fad3fe86a",
+        "size_bytes": 70204,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Haval_Dargo_white,_Apr_2026_03.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "haval_h9": [
+      {
+        "file": "haval_h9/1.webp",
+        "sha256": "8eb56e3e1a34349c790bbe9b468f3effab8fcb8ed08ba50c84f00efd46f0c294",
+        "size_bytes": 104324,
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Haval_H9_black_front.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_h9/2.webp",
+        "sha256": "9cf41978309f12f22669178283e5043a4c431eb2d05696c1694de6c9cc16d6c0",
+        "size_bytes": 84374,
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Haval_H9_black_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_h9/3.webp",
+        "sha256": "31bff14d6d79fae4e63cec4f37b5020593bcefdb915af246f035ccb8f7881efc",
+        "size_bytes": 52398,
+        "author": "Throwawayacc222",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Haval_H9_black_side.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_h9/4.webp",
+        "sha256": "e58460c5c6030cda3e2cfe2d2b18015a761dde1bbbf2dc28680ac4a6ae0399ce",
+        "size_bytes": 41792,
+        "author": "Shadman Samee from Dhaka, Bangladesh",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_H9,_Bangladesh._(37537715460).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_h9/5.webp",
+        "sha256": "a72cb2327ed78c204e34bb0247b5dee445f7e79201017ca2ec092b8f0d9fecdf",
+        "size_bytes": 42712,
+        "author": "Shadman Samee from Dhaka, Bangladesh",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_H9,_Bangladesh._(37937501734).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

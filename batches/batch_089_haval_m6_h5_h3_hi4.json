@@ -13,13 +13,20 @@
       "restyling_year": 2023,
       "restyling_note": "Обновлённый семейный кроссовер на проверенной платформе предыдущего H6 с просторным салоном, большим багажником, турбомотором 1.5T GW4B15 (143 л.с., 202 Н·м) и выбором между 6-ступенчатой механикой и 7-ступенчатым роботом 7DCT при переднем приводе.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/haval_m6/1.webp|https://erushic.github.io/auto-advisor-db/images/haval_m6/2.webp|https://erushic.github.io/auto-advisor-db/images/haval_m6/3.webp|https://erushic.github.io/auto-advisor-db/images/haval_m6/4.webp|https://erushic.github.io/auto-advisor-db/images/haval_m6/5.webp",
       "market_context": {
         "price_min_usd": 11500,
         "price_max_usd": 19500,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["haval_jolion", "chery_tiggo4_tiggo9_omoda5_jaecoo7_8", "dacia_renault_duster_gen3"]
+        "competitor_ids": [
+          "haval_jolion",
+          "chery_tiggo4_tiggo9_omoda5_jaecoo7_8",
+          "dacia_renault_duster_gen3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 Turbo + 7DCT (или 6MT при минимальном бюджете и спокойной езде) — простой и понятный семейный кроссовер с большим багажником и доступным обслуживанием при регулярной замене масла каждые 6–7 тыс. км, качественном АИ-95 и аккуратной работе с роботом в пробках.",
@@ -162,13 +169,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/haval_h5_new_gen/1.webp|https://erushic.github.io/auto-advisor-db/images/haval_h5_new_gen/2.webp|https://erushic.github.io/auto-advisor-db/images/haval_h5_new_gen/3.webp|https://erushic.github.io/auto-advisor-db/images/haval_h5_new_gen/4.webp|https://erushic.github.io/auto-advisor-db/images/haval_h5_new_gen/5.webp",
       "market_context": {
         "price_min_usd": 20500,
         "price_max_usd": 31500,
-        "common_origins": ["CHINA_IMPORT", "OFFICIAL"],
+        "common_origins": [
+          "CHINA_IMPORT",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["haval_h9", "gwm_tank_300_500_700", "kgm_ssangyong_torres_korando_tivoli_rexton"]
+        "competitor_ids": [
+          "haval_h9",
+          "gwm_tank_300_500_700",
+          "kgm_ssangyong_torres_korando_tivoli_rexton"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.0 Turbo бензин (200–218 л.с., 360–380 Н·м) + 8AT 4WD (или дизель 2.0 Turbo 166 л.с. + 8AT/6MT 4WD для тяжёлых хозяйственных/трассовых задач) — крупный рамный внедорожник с подключаемым полным приводом Part-Time и понижающей передачей за разумные деньги при обязательном антикоре рамы и регулярном ТО.",
@@ -389,13 +403,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/haval_h3/1.webp|https://erushic.github.io/auto-advisor-db/images/haval_h3/2.webp|https://erushic.github.io/auto-advisor-db/images/haval_h3/3.webp|https://erushic.github.io/auto-advisor-db/images/haval_h3/4.webp|https://erushic.github.io/auto-advisor-db/images/haval_h3/5.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 23500,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["haval_jolion", "chery_tiggo4_tiggo9_omoda5_jaecoo7_8", "dacia_renault_duster_gen3"]
+        "competitor_ids": [
+          "haval_jolion",
+          "chery_tiggo4_tiggo9_omoda5_jaecoo7_8",
+          "dacia_renault_duster_gen3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "1.5 Turbo (143 / 177 л.с.) + 7DCT в комплектации Premium / Tech+ при регулярной замене масла каждые 6–7 тыс. км, качественном АИ-95 и аккуратной работе с роботом в пробках — выразительный компактный дизайн, клиренс около 196 мм и современная мультимедиа.",
@@ -538,13 +559,19 @@
       "restyling_year": 2025,
       "restyling_note": "Семейство гибридных кроссоверов на интеллектуальной платформе Hi4 (1.5T с двумя электромоторами на передней и задней осях): угловатый внедорожно-стилизованный Raptor / Menglong и более городской кроссовер Xiaolong Max (включая обновлённые версии 2025 года с улучшенной батареей и электроникой).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/haval_raptor_menglong_xiaolong_max_hi4/1.webp|https://erushic.github.io/auto-advisor-db/images/haval_raptor_menglong_xiaolong_max_hi4/2.webp|https://erushic.github.io/auto-advisor-db/images/haval_raptor_menglong_xiaolong_max_hi4/3.webp|https://erushic.github.io/auto-advisor-db/images/haval_raptor_menglong_xiaolong_max_hi4/4.webp|https://erushic.github.io/auto-advisor-db/images/haval_raptor_menglong_xiaolong_max_hi4/5.webp",
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 36500,
-        "common_origins": ["CHINA_IMPORT"],
+        "common_origins": [
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["haval_dargo", "byd_atto3_sealion7_tang", "li_auto_l6_l8"]
+        "competitor_ids": [
+          "haval_dargo",
+          "byd_atto3_sealion7_tang",
+          "li_auto_l6_l8"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Raptor / Menglong или Xiaolong Max Hi4 с батареей ~27.5 кВт·ч при обязательной проверке ячеек батареи, переднего и заднего электроприводов, работы 1.5T гибридной установки, климата/отопителя и теста зарядки AC и быстрой DC.",

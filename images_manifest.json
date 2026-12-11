@@ -1,7 +1,7 @@
 {
-  "manifest_version": 12,
+  "manifest_version": 13,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-11T14:34:33Z",
+  "generated_at": "2026-12-11T14:42:32Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -17397,6 +17397,254 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Haval_H9,_Bangladesh._(37937501734).jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "haval_m6": [
+      {
+        "file": "haval_m6/1.webp",
+        "sha256": "8478a239a757c703dc35b970e8fca2bc394a0d1615640a1ee6a065f42b8b34b8",
+        "size_bytes": 89896,
+        "author": "M Raisfath",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Front-right_look_of_BYD_M6_EV_during_GIIAS_2026_in_Bandung_20260913_145225.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_m6/2.webp",
+        "sha256": "b53e017e7db62de0ea45cbcea56a36aee636bfd543c5311da99ff6ad1a7c0984",
+        "size_bytes": 74278,
+        "author": "Italian Army",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Italian_Army_-_11th_Bersaglieri_Regiment_soldier_firing_a_Hirtenberger_M6_60mm_mortar_during_an_exercise_2026.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_m6/3.webp",
+        "sha256": "98ba74deaba6a4ba2e5a36dd146017c645844ec0b8ed24eb9c8324b9fb1caaf9",
+        "size_bytes": 85272,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Haval_M6_black,_May_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_m6/4.webp",
+        "sha256": "6b4c4495207732f4bcbdc95f756674ef3429e0e1dba56d8a79ac048c57c58e7a",
+        "size_bytes": 68872,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Haval_M6_black,_May_2026_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_m6/5.webp",
+        "sha256": "3f1ad4e266f8517eb6ca07d4cc8fe2cad802496dc55836b7c89b391aa97b846a",
+        "size_bytes": 89388,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Haval_M6_black,_May_2026_03.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "haval_h5_new_gen": [
+      {
+        "file": "haval_h5_new_gen/1.webp",
+        "sha256": "145cd5972c9272426470c36fb3a99d0211511bab785004c847cdbcb7d8131d17",
+        "size_bytes": 67474,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Great-Wall_Haval_H5,_front_8.18.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_h5_new_gen/2.webp",
+        "sha256": "982ccabddcd0b3454b811eadc8dfcebf0a92a96fcf12f4f4774f65eeb61ed58f",
+        "size_bytes": 74196,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_H5_II_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_h5_new_gen/3.webp",
+        "sha256": "869cf6f6ee494d8e66737d7f48a7258400a1c2214f53ff450b2b048e43d66cde",
+        "size_bytes": 65108,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_H5_II_002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_h5_new_gen/4.webp",
+        "sha256": "5ebb3b3e1c14fe2049d358719edad5eda9c6873785aa4e5878eef0b230232e3d",
+        "size_bytes": 108984,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_H5_II_003.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_h5_new_gen/5.webp",
+        "sha256": "905d776c1aef9eb83a9b231ae028d49c62f6258de65fb965009d4e0b7e9823fa",
+        "size_bytes": 102808,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Haval_H5_II_003_(cropped).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "haval_h3": [
+      {
+        "file": "haval_h3/1.webp",
+        "sha256": "a0ea0bbcbd5a66151938bf8155d0ec71b073de1ab2587bc8949494af37763000",
+        "size_bytes": 37162,
+        "author": "iMoD Official",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Haval_H3_PHEV_front_view.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_h3/2.webp",
+        "sha256": "5bac134e6409cc39f82b810480ba67a8bc40169ab74d7880829f00758799bcb6",
+        "size_bytes": 31790,
+        "author": "iMoD Official",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Haval_H3_PHEV_rear_view.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_h3/3.webp",
+        "sha256": "0fea387b2f01970c6fc4359d310dfe2a4428ca473e424f241855d1855d47fb40",
+        "size_bytes": 133796,
+        "author": "François GOGLINS",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sergines-FR-89-carnaval_2024-h3.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_h3/4.webp",
+        "sha256": "959824ebfa071864cf3ccfcb59815a39d33a230d17fb0cd8ae8bd8fdf72e5c63",
+        "size_bytes": 171308,
+        "author": "Dittwjfsdgkvkdjg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DDY-H3.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_h3/5.webp",
+        "sha256": "cab59afd542feb96fa19b92c928efc5ca15617a211ed5133f7c8d97e3b1968fd",
+        "size_bytes": 183288,
+        "author": "Dittwjfsdgkvkdjg",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DJ-H3.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "haval_raptor_menglong_xiaolong_max_hi4": [
+      {
+        "file": "haval_raptor_menglong_xiaolong_max_hi4/1.webp",
+        "sha256": "d8c2422dcc8f267b25f580612e2568f5b4d3735bc483d1f7cfd3db496887c8e7",
+        "size_bytes": 6006,
+        "author": "U.S. Air Force photo by Tech. Sgt. Hailey Staker",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_departs_Tinian.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_raptor_menglong_xiaolong_max_hi4/2.webp",
+        "sha256": "6b3de73f71b6812b6cf405e05151e63f48488773551a4593266a927aac35360a",
+        "size_bytes": 5764,
+        "author": "U.S. Air Force photo by Tech. Sgt. Hailey Staker",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_in_condensation_as_it_departs_Tinian.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_raptor_menglong_xiaolong_max_hi4/3.webp",
+        "sha256": "a8b5efe1734bdc2ad165b0eb4f66ed41c183869126ec408f9dd789f032abf3c4",
+        "size_bytes": 15676,
+        "author": "U.S. Air Force photo by Tech. Sgt. Hailey Staker",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:F-22_Raptor_takes_off_from_Tinian.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_raptor_menglong_xiaolong_max_hi4/4.webp",
+        "sha256": "3b197f3076627e3f51ee48478bdf40cd28c40d2dc446bae5307d78a068e42371",
+        "size_bytes": 10346,
+        "author": "Derek Keats",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Red-faced_cisticola_(Cisticola_erythrops)_in_the_reeds_of_the_dry_river_bed_at_Raptors_View_Wildlife_Estate,_Limpopo_Province,_South_Africa_-_52614960686.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "haval_raptor_menglong_xiaolong_max_hi4/5.webp",
+        "sha256": "a2ba216ed71b85cbaf9b6dcafd02c4f69202ed8242fb57bb1868a89b4fff1774",
+        "size_bytes": 20650,
+        "author": "Derek Keats",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Red-faced_cisticola_(Cisticola_erythrops)_in_the_reeds_of_the_dry_river_bed_at_Raptors_View_Wildlife_Estate,_Limpopo_Province,_South_Africa_-_52615219579.jpg",
+        "attribution_required": true,
+        "share_alike": false,
         "modified": true
       }
     ]

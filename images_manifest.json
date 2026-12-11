@@ -1,7 +1,7 @@
 {
-  "manifest_version": 8,
+  "manifest_version": 9,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-11T13:55:53Z",
+  "generated_at": "2026-12-11T14:17:04Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,6 +8472,18 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
         "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
         "size_bytes": 65334,
         "author": "Damian B Oh",
@@ -8483,7 +8495,7 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/3.webp",
+        "file": "genesis_gv90_2026/4.webp",
         "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
         "size_bytes": 60654,
         "author": "Damian B Oh",
@@ -8495,25 +8507,13 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/4.webp",
+        "file": "genesis_gv90_2026/5.webp",
         "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
         "size_bytes": 63358,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
-        "size_bytes": 59578,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -16217,6 +16217,254 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_01_2020_facelift_003.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "gwm_tank_300_500_700": [
+      {
+        "file": "gwm_tank_300_500_700/1.webp",
+        "sha256": "11bd6a1f9f0fe66dd9591079d51d4fc2be2c4abbf3863b68935ea579eddbca3b",
+        "size_bytes": 66602,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_TANK_300_HEV_Ultra_(Rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gwm_tank_300_500_700/2.webp",
+        "sha256": "db871972e591ca1e20e1c14b65419f1681c4197398301cf23456c0fd0b8f1aeb",
+        "size_bytes": 38908,
+        "author": "Just a Man",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Expo_Auto_Chino_2026._GWM_TANK_300.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "gwm_tank_300_500_700/3.webp",
+        "sha256": "3b167673ba25fa1ce99ce4b3445685390b5943fa2f419cd95d2f756ba6fd3f78",
+        "size_bytes": 73560,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GWM_Tank_700_Hi4-Z_MIAS_2026_preview.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gwm_tank_300_500_700/4.webp",
+        "sha256": "c1dfbd357fe54ee6033416a5330cd6641340ea4eb074b6bd268e3d765979cee0",
+        "size_bytes": 62420,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_TANK_300_HEV_Ultra.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gwm_tank_300_500_700/5.webp",
+        "sha256": "6a745e1070ce002f24ce9e388289af15ef11e47873d8d7ac481bbfee53975475",
+        "size_bytes": 151432,
+        "author": "MRWikiTankenTai",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GWM_Tank_300_Car_Rear_view_at_Universitas_Widyatama.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "aito_seres_m5_m7_m9": [
+      {
+        "file": "aito_seres_m5_m7_m9/1.webp",
+        "sha256": "ebf4609f3578641caeb8bd5ec8171f480066e6005272f3cb640bb5e82546d47f",
+        "size_bytes": 71006,
+        "author": "Joraking9824",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AITO_M5_2022-02-06-02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "aito_seres_m5_m7_m9/2.webp",
+        "sha256": "b2d2d0245d8bcfeb93a32bce0500588eb0c14ef873d427164743d37a2a1fcfa5",
+        "size_bytes": 70178,
+        "author": "Joraking9824",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AITO_M5_2022-02-06-03.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "aito_seres_m5_m7_m9/3.webp",
+        "sha256": "b19a1850eac87ac41d703b55aec33bcad517e973c76d4cfdeb2c07c661448e1e",
+        "size_bytes": 62886,
+        "author": "Joraking9824",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AITO_M5_2022-02-06-04.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "aito_seres_m5_m7_m9/4.webp",
+        "sha256": "134d3c8ea3da8ffa96757f6b51611427bcf783bce30184b520ac448d393c25a7",
+        "size_bytes": 63280,
+        "author": "Joraking9824",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AITO_M5_2022-02-06-05.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "aito_seres_m5_m7_m9/5.webp",
+        "sha256": "07b8f6af3ecd6f2907ece86d9bbaf8f51f04352c1e1a86014e741c82d537dc7c",
+        "size_bytes": 41460,
+        "author": "Zoerides",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aito_M5_003.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "exeed_txl_vx_rx_lx": [
+      {
+        "file": "exeed_txl_vx_rx_lx/1.webp",
+        "sha256": "ba34d99842d14a44d523c64c7dcf93b1d4d6de5734296a67041b76ffacbc57cd",
+        "size_bytes": 65940,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Exeed_TXL_facelift_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "exeed_txl_vx_rx_lx/2.webp",
+        "sha256": "d83df91dac7d3899caf4b2a7b525fc2e673a41807a5555a547d74f9641320eb1",
+        "size_bytes": 61702,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Exeed_TXL_facelift_002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "exeed_txl_vx_rx_lx/3.webp",
+        "sha256": "03671abad437b33d8770e968159a73c1e2fcac77bab77d238bc17f4b29337672",
+        "size_bytes": 84226,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Exeed_TXL_facelift_003.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "exeed_txl_vx_rx_lx/4.webp",
+        "sha256": "6a913b0beaf907aeef45a273fb25f4312dd3eea2fe4fac0ec0acd7d1799f2caf",
+        "size_bytes": 82894,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Exeed_TXL_facelift_004.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "exeed_txl_vx_rx_lx/5.webp",
+        "sha256": "066ad0686876fcbc92a8da59a6407741d27660e96bdcc3d07664910be2e6aac3",
+        "size_bytes": 64676,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Exeed_TXL_facelift_005.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "avatr_11_avatr_07": [
+      {
+        "file": "avatr_11_avatr_07/1.webp",
+        "sha256": "db52a177935f51bce833f5fb3276aeac9932529b22c305c685aed5c2486a3969",
+        "size_bytes": 59864,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Avatr_11_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "avatr_11_avatr_07/2.webp",
+        "sha256": "843d7842d956a762f906d5928c72b52424ade22399e92ae820a6e33fd6ef48c4",
+        "size_bytes": 71384,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Avatr_11_(rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "avatr_11_avatr_07/3.webp",
+        "sha256": "98342f49abca8af6c6dba8d25d0dda2dfd7c757388e6a1b5621bb4629c1a4406",
+        "size_bytes": 76734,
+        "author": "Elizbeth smith",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AVATR_11_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "avatr_11_avatr_07/4.webp",
+        "sha256": "06a435eb379bfc76fc63efe6b99db15966a002811946483dc22f144baeaf85a6",
+        "size_bytes": 74032,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AVATR_11_002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "avatr_11_avatr_07/5.webp",
+        "sha256": "cedb56e4002913af02a7290badf5e72fc612d90cdb64e7438b6b28e69c023dcd",
+        "size_bytes": 69458,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AVATR_11_003.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

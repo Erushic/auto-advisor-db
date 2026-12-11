@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "Линейка рамных внедорожников Tank расширилась за счёт гибридных версий Hi4-T (на Tank 300 и Tank 500), обновлённой мультимедиа и флагманского Tank 700 (с бензиновым битурбо-V6 3.0 л и гибридной установкой Hi4-T суммарной мощностью до 523 л.с. и пневмоподвеской).",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/gwm_tank_300_500_700/1.webp|https://erushic.github.io/auto-advisor-db/images/gwm_tank_300_500_700/2.webp|https://erushic.github.io/auto-advisor-db/images/gwm_tank_300_500_700/3.webp|https://erushic.github.io/auto-advisor-db/images/gwm_tank_300_500_700/4.webp|https://erushic.github.io/auto-advisor-db/images/gwm_tank_300_500_700/5.webp",
       "market_context": {
         "price_min_usd": 29500,
         "price_max_usd": 95000,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_land_cruiser_prado_j250", "jeep_wrangler_jl", "nissan_armada_patrol_y62_y63"]
+        "competitor_ids": [
+          "toyota_land_cruiser_prado_j250",
+          "jeep_wrangler_jl",
+          "nissan_armada_patrol_y62_y63"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Tank 300 (2.0 Turbo + 8AT или Hi4-T) для бездорожья, зимы и активного отдыха либо Tank 500 (3.0 V6 Twin-Turbo MHEV 48V + 9AT или Hi4-T) для дальних поездок и комфорта — честная рама, понижающая передача, блокировки и богатый салон при обязательном антикоре рамы и регулярной замене масла.",
@@ -244,13 +251,19 @@
       "restyling_year": 2024,
       "restyling_note": "Семейство последовательных гибридов (EREV), созданное в сотрудничестве с Huawei: колёса вращают электромоторы (RWD или Dual-Motor AWD), а 1.5-литровый турбомотор работает как генератор; в 2024 году вышли обновлённый M7 и флагманский 3-рядный M9 с пневмоподвеской и мультимедиа HarmonyOS.",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/aito_seres_m5_m7_m9/1.webp|https://erushic.github.io/auto-advisor-db/images/aito_seres_m5_m7_m9/2.webp|https://erushic.github.io/auto-advisor-db/images/aito_seres_m5_m7_m9/3.webp|https://erushic.github.io/auto-advisor-db/images/aito_seres_m5_m7_m9/4.webp|https://erushic.github.io/auto-advisor-db/images/aito_seres_m5_m7_m9/5.webp",
       "market_context": {
         "price_min_usd": 27500,
         "price_max_usd": 76000,
-        "common_origins": ["CHINA_IMPORT"],
+        "common_origins": [
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["li_auto_l6_l8", "byd_atto3_sealion7_tang", "volvo_xc90_spa"]
+        "competitor_ids": [
+          "li_auto_l6_l8",
+          "byd_atto3_sealion7_tang",
+          "volvo_xc90_spa"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "M7 или M5 (версии AWD с батареей ~40–42 кВт·ч и подвеской CDC) при обязательной передаче мастер-аккаунта Huawei/Aito, диагностике ячеек батареи, генератора, климата и теста зарядки AC и быстрой DC.",
@@ -475,13 +488,20 @@
       "restyling_year": 2023,
       "restyling_note": "Модельная линейка охватывает компактный LX, среднеразмерный TXL (с моторами 1.6 Turbo + 7DCT или 2.0 Turbo + 7DCT/8AT AWD), купе-кроссовер RX (с адаптивной подвеской CDC, 2.0 Turbo + 8AT или гибридными версиями) и крупный 3-рядный VX (с 2.0 Turbo + 8AT AWD).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/exeed_txl_vx_rx_lx/1.webp|https://erushic.github.io/auto-advisor-db/images/exeed_txl_vx_rx_lx/2.webp|https://erushic.github.io/auto-advisor-db/images/exeed_txl_vx_rx_lx/3.webp|https://erushic.github.io/auto-advisor-db/images/exeed_txl_vx_rx_lx/4.webp|https://erushic.github.io/auto-advisor-db/images/exeed_txl_vx_rx_lx/5.webp",
       "market_context": {
         "price_min_usd": 15500,
         "price_max_usd": 42000,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["chery_tiggo4_tiggo9_omoda5_jaecoo7_8", "geely_atlas_starray_tugella_ex5", "hyundai_santa_fe_mx5"]
+        "competitor_ids": [
+          "chery_tiggo4_tiggo9_omoda5_jaecoo7_8",
+          "geely_atlas_starray_tugella_ex5",
+          "hyundai_santa_fe_mx5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "TXL, RX или 3-рядный VX с 2.0 Turbo (197–261 л.с.) + 8AT AWD — классический 8-ступенчатый автомат, полный привод, просторный салон и богатое оснащение при регулярной замене масла каждые 6–7 тыс. км и качественном АИ-95.",
@@ -698,13 +718,19 @@
       "restyling_year": 2024,
       "restyling_note": "Модели созданы на платформе CHN (Changan + CATL + Huawei): Avatr 11 — крупный купе-кроссовер с батареями ~90–116 кВт·ч и быстрой зарядкой, а в 2024 году вышел кроссовер Avatr 07 в полностью электрической версии (EV, батарея ~82.2 кВт·ч) и последовательном гибриде (EREV с генератором 1.5T и батареей ~39 кВт·ч).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/avatr_11_avatr_07/1.webp|https://erushic.github.io/auto-advisor-db/images/avatr_11_avatr_07/2.webp|https://erushic.github.io/auto-advisor-db/images/avatr_11_avatr_07/3.webp|https://erushic.github.io/auto-advisor-db/images/avatr_11_avatr_07/4.webp|https://erushic.github.io/auto-advisor-db/images/avatr_11_avatr_07/5.webp",
       "market_context": {
         "price_min_usd": 29500,
         "price_max_usd": 58000,
-        "common_origins": ["CHINA_IMPORT"],
+        "common_origins": [
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["byd_atto3_sealion7_tang", "li_auto_l6_l8", "aito_seres_m5_m7_m9"]
+        "competitor_ids": [
+          "byd_atto3_sealion7_tang",
+          "li_auto_l6_l8",
+          "aito_seres_m5_m7_m9"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Avatr 07 EREV или EV / Avatr 11 (с батареей CATL и мультимедиа Huawei) при обязательной передаче мастер-аккаунта, диагностике ячеек батареи, приводов, пневмо/CDC подвески и теста быстрой/медленной зарядки.",

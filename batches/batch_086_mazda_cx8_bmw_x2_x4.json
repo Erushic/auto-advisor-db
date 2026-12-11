@@ -13,13 +13,20 @@
       "restyling_year": 2020,
       "restyling_note": "В обновлениях 2020 и 2022 годов CX-8 получила улучшенную шумоизоляцию, расширенные ассистенты i-Activsense, обновлённую решётку/оптику и современную мультимедиа Mazda Connect при сохранении 3-рядного салона на 6 или 7 мест (длина около 4.90 м, колёсная база 2930 мм).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_cx8_kg/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx8_kg/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx8_kg/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx8_kg/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_cx8_kg/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 31500,
-        "common_origins": ["JAPAN_IMPORT", "OFFICIAL"],
+        "common_origins": [
+          "JAPAN_IMPORT",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["mazda_cx60_cx70_cx80_cx90", "toyota_highlander_xu70", "honda_pilot_gen4"]
+        "competitor_ids": [
+          "mazda_cx60_cx70_cx80_cx90",
+          "toyota_highlander_xu70",
+          "honda_pilot_gen4"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.2 Skyactiv-D Twin-Turbo (190 л.с.) + 6AT AWD для дальних трасс и семьи при регулярной замене масла каждые 6–7 тыс. км, контроле сажевого фильтра/EGR и чистоты впускного тракта либо 2.5T Skyactiv-G (227–230 л.с.) + 6AT AWD при регулярной смене масла каждые 6 тыс. км.",
@@ -240,13 +247,21 @@
       "restyling_year": 2024,
       "restyling_note": "Во втором поколении U10 (2024–2026) X2 заметно вырос в длину (~4.55 м), получил купеобразный силуэт, изогнутый панорамный дисплей BMW Curved Display и электрическую версию iX2, тогда как F39 (2018–2023) был компактным передне-/полноприводным хэтч-кроссовером с поперечным расположением мотора.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x2_f39_u10/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x2_f39_u10/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x2_f39_u10/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x2_f39_u10/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x2_f39_u10/5.webp",
       "market_context": {
         "price_min_usd": 16500,
         "price_max_usd": 46000,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США представлены версии sDrive28i и M35i (с поперечным расположением турбомотора 2.0 B48), а в Европе и на официальном рынке — также дизельные версии и электрический iX2 (на U10). При покупке после ДТП важно проверять оптику, радары, состояние раздатки/редукторов (на xDrive) и батареи/охлаждения (на iX2).",
-        "competitor_ids": ["audi_q2_q6_etron", "mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv", "bmw_x4_g02"]
+        "competitor_ids": [
+          "audi_q2_q6_etron",
+          "mercedes_gla_eqa_eqb_eqc_eqe_eqs_suv",
+          "bmw_x4_g02"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "sDrive28i / xDrive28i (2.0 Turbo B48, поперечное расположение) или дизельные версии в Европе в пакете M Sport при регулярной замене масла каждые 6–7 тыс. км, качественном АИ-95/98 и проверке работы коробки и узлов xDrive.",
@@ -468,13 +483,21 @@
       "restyling_year": 2021,
       "restyling_note": "В рестайлинге 2021 модельного года X4 получила обновлённую переднюю оптику и решётку радиатора, центральный экран 12.3 дюйма, спортивные сиденья от X3 M/X4 M в пакете M Sport и 48V мягкий гибрид на ряде модификаций при сохранении продольной платформы CLAR и 8-ступенчатого гидроавтомата ZF 8HP.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_x4_g02/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x4_g02/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x4_g02/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x4_g02/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_x4_g02/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 49500,
-        "common_origins": ["USA_AUCTION", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "На аукционах США широко представлены xDrive30i (2.0 Turbo B48, 248 л.с. + 8AT ZF xDrive) и M40i (3.0 Turbo I6 B58, 382 л.с. + 8AT ZF xDrive; сборка США, завод в Спартанбурге), а в Европе и на официальном рынке — также дизели xDrive20d / xDrive30d. При покупке после ДТП важно проверять геометрию кузова/подвески, состояние раздатки/редукторов xDrive, АКПП ZF 8HP и работу ассистентов/оптики.",
-        "competitor_ids": ["bmw_x3_g45", "audi_q5_gu", "bmw_x2_f39_u10"]
+        "competitor_ids": [
+          "bmw_x3_g45",
+          "audi_q5_gu",
+          "bmw_x2_f39_u10"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "xDrive30i (2.0 Turbo B48 + 8AT ZF xDrive) или европейский/официальный дизель xDrive20d / xDrive30d + 8AT ZF xDrive в комплектации M Sport — продольный мотор, надёжный 8-ступенчатый гидроавтомат ZF, управляемость и высокая ликвидность.",

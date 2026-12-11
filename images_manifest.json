@@ -1,7 +1,7 @@
 {
-  "manifest_version": 9,
+  "manifest_version": 10,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-11T14:17:04Z",
+  "generated_at": "2026-12-11T14:27:41Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
+        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
+        "size_bytes": 73216,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
-        "size_bytes": 52534,
+        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
+        "size_bytes": 56382,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
-        "size_bytes": 63688,
+        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
+        "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -16465,6 +16465,440 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:AVATR_11_003.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "changan_cs75plus_cs55plus_unit": [
+      {
+        "file": "changan_cs75plus_cs55plus_unit/1.webp",
+        "sha256": "5135911b58463cd26173d7a779c7c526da1eb2f0d80d7cb59a186dc8a0cc5c09",
+        "size_bytes": 100314,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chang%27an_CS75_Plus_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "changan_cs75plus_cs55plus_unit/2.webp",
+        "sha256": "0f003ba2816dc6fe9dbc9806c31bfdc70126d903c9f61e36ef78f012a4b685f6",
+        "size_bytes": 100542,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chang%27an_CS75_Plus_(rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "changan_cs75plus_cs55plus_unit/3.webp",
+        "sha256": "9d7256686b5885ae5d48f3c6790b101fb29ad177ae72ffe831263e21e7f10e37",
+        "size_bytes": 77360,
+        "author": "Peżot",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Changan_CS75_Plus_front_Pozna%C5%84_Motor_Show_2026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "changan_cs75plus_cs55plus_unit/4.webp",
+        "sha256": "65d1377141e13ee1fb17b04ab48b2127dbf0572718b563bd0b4c6fb1acccf55e",
+        "size_bytes": 75336,
+        "author": "Peżot",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Changan_CS75_Plus_rear_Pozna%C5%84_Motor_Show_2026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "changan_cs75plus_cs55plus_unit/5.webp",
+        "sha256": "6bbaba3d445f4dbe1eb72391743588328a92ae8c8701c95a6dd7ed105514dbfc",
+        "size_bytes": 154498,
+        "author": "Poprace",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Changan_CS75_Plus_IV_MY2026_IMG01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "yangwang_u8_byd": [
+      {
+        "file": "yangwang_u8_byd/1.webp",
+        "sha256": "caf946274b62c2d4789db818ad9c911cee5bf34a633105da2b8c6903be556b4d",
+        "size_bytes": 43636,
+        "author": "iMoD Official",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Yangwang_U8_front_view_01.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "yangwang_u8_byd/2.webp",
+        "sha256": "5c47530d48f76ea9b4b5e8811b1017130a31727926b0cbef64084b8ca95e6f5c",
+        "size_bytes": 46174,
+        "author": "iMoD Official",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Yangwang_U8_front_view_02.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "yangwang_u8_byd/3.webp",
+        "sha256": "101676e2f19397ceb34cca2c8548f54c2d6f8be9751c9894942b5171266f5410",
+        "size_bytes": 38492,
+        "author": "iMoD Official",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Yangwang_U8_front_view_03.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "yangwang_u8_byd/4.webp",
+        "sha256": "cf68a8c299514489487a8d9db6be7567ff65861988908911df5a30d53bd2e243",
+        "size_bytes": 39686,
+        "author": "iMoD Official",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Yangwang_U8_rear_view_01.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "yangwang_u8_byd/5.webp",
+        "sha256": "3ae28d9d27de768a1fa36fa6b3eb422199cd0ffea3162bbbb1e18306c8d2b9de",
+        "size_bytes": 33680,
+        "author": "iMoD Official",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Yangwang_U8_rear_view_02.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "toyota_harrier_xu80": [
+      {
+        "file": "toyota_harrier_xu80/1.webp",
+        "sha256": "505f4eb56e1cb578d643838ab0806ea634f1f64e4662dcb6731d5dc08e594ca6",
+        "size_bytes": 88554,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_G_2WD_(6BA-MXUA80-ANXGB)_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_harrier_xu80/2.webp",
+        "sha256": "68c92b84c3bdedea80d46fbded2b4667ee34fe8326a4b35e6ec96d99dd1ceb6e",
+        "size_bytes": 83496,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_G_2WD_(6BA-MXUA80-ANXGB)_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_harrier_xu80/3.webp",
+        "sha256": "35acc6305fbf751cfec523a5cb15bb6b34c283b04ce9c413c7bb896a9af52a92",
+        "size_bytes": 53428,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_HYBRID_Z%22Leather_Package%222WD_(6AA-AXUH80-ANXSB(S))_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_harrier_xu80/4.webp",
+        "sha256": "33da66ddd00a36229f9d73743aa4bd536210e58cf2ff127e0e8f516579f9be8e",
+        "size_bytes": 70400,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_HYBRID_Z%22Leather_Package%222WD_(6AA-AXUH80-ANXSB(S))_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_harrier_xu80/5.webp",
+        "sha256": "d16926aae5afe1740ae1bab443a3a368540581bd97705b466333032c9320317b",
+        "size_bytes": 86144,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_HARRIER_HYBRID_Z%22Leather_Package%22_(6AA-AXUH80-ANXSB(S))_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "lexus_tx": [
+      {
+        "file": "lexus_tx/1.webp",
+        "sha256": "4d6d52efb56f4708ea03773ef9dd60029c9c470e10abdc833842e920eddc2ebd",
+        "size_bytes": 48646,
+        "author": "Wlb5V",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Lexus_TX350_AWD_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_tx/2.webp",
+        "sha256": "0cad7e48fffb3427729ab881697510ac516de11f1cc02811d38d4bc34492f821",
+        "size_bytes": 72066,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Lexus_TX350_in_Wind_Chill_Pearl,_front_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_tx/3.webp",
+        "sha256": "e072030d2e51ccccafe867572311f65165cd09ea035f1cbb4653b4e7a7c6a678",
+        "size_bytes": 68832,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Lexus_TX350_in_Wind_Chill_Pearl,_rear_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_tx/4.webp",
+        "sha256": "344c6ee309878342044a4bf3a8efd97c7633f2bbd8a197e0fed33e6691e17ca9",
+        "size_bytes": 80538,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Lexus_TX_350_AWD,_rear_12.23.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_tx/5.webp",
+        "sha256": "60443fb30d3d5c0cc2d7266400c371b6a0dce27f305c2db22e3b3a39dd59df4e",
+        "size_bytes": 54716,
+        "author": "Autosdeprimera",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Lexus_TX_500h_F_Sport_(United_States)_front_view.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "mazda_cx8_kg": [
+      {
+        "file": "mazda_cx8_kg/1.webp",
+        "sha256": "d886773c93d763abb5e53cf1f40b92c3fc79ead72463cd505df0969fc2b9fc50",
+        "size_bytes": 57404,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_FAW-Mazda_CX-4,_front_8.14.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_cx8_kg/2.webp",
+        "sha256": "f3f5912ab06859d465b3420afcfbb2012496e9f6e67b27d05b33972f1f808561",
+        "size_bytes": 48950,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_FAW-Mazda_CX-4,_rear_8.14.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_cx8_kg/3.webp",
+        "sha256": "37f8163b3d69cbd0a375e1d30b45960e2499410ef2bc82f12ba1ef90cf0fc819",
+        "size_bytes": 58694,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Mazda_CX-8_25S_in_Rhodium_White,_front_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_cx8_kg/4.webp",
+        "sha256": "1b0ee6041fb3b78d17983d8977aaf51cc6caf9503c55df8d56f85dd220384b6a",
+        "size_bytes": 43324,
+        "author": "Captainmorlypogi1959",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda_CX8_AWD_Exclusive_2023_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_cx8_kg/5.webp",
+        "sha256": "c23629de864a72bb400fc98495f5761192e52c0371abc9173c41fbcd63bb0405",
+        "size_bytes": 38462,
+        "author": "Captainmorlypogi1959",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda_CX8_AWD_Exclusive_2023_(4).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "bmw_x2_f39_u10": [
+      {
+        "file": "bmw_x2_f39_u10/1.webp",
+        "sha256": "e32c7596a95bcd18b87e7dd880d574313f36e25b6b4fd961646558dd1b01fefb",
+        "size_bytes": 56554,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_BMW_X2_xDrive20d_M_Sport_X_Automatic_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x2_f39_u10/2.webp",
+        "sha256": "817107086f3cc9dfcd9ed89b56a813879bab9c016c203c7be65c6554e0ddc3ae",
+        "size_bytes": 55690,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_BMW_X2_xDrive20d_M_Sport_X_Automatic_2.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x2_f39_u10/3.webp",
+        "sha256": "db2f89aa92b04e7af7c490b828cf996a4ad7e60f0adcd10a285559de5bf4a3c6",
+        "size_bytes": 62548,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_BMW_X2_xDrive28i_front_10.6.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x2_f39_u10/4.webp",
+        "sha256": "7568116911e4b037ddb40203815fff7d079bc0b6f5f264916ca3e29231a7595d",
+        "size_bytes": 54304,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_BMW_X2_xDrive28i_rear_10.6.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x2_f39_u10/5.webp",
+        "sha256": "715ed14241b70f2f8b925d3da38626754bd8bcfa372bbe109dd49201051eeca3",
+        "size_bytes": 58340,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_BMW_X2_xDrive_20d_M_Sport_X_Automatic_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "bmw_x4_g02": [
+      {
+        "file": "bmw_x4_g02/1.webp",
+        "sha256": "fe0999a2320d7b8b6ca3c2abef9cbd430ff6a2e0ea13eef53c2808f5b75ca8d9",
+        "size_bytes": 45908,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X4,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1886).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x4_g02/2.webp",
+        "sha256": "6df72ea86d17fb702ea012bb8ff2ec259bb3ed5d8da4a4f7dbd2426f2998768c",
+        "size_bytes": 111170,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BENTLEY_CONTINENTAL_GT_CONVERTIBLE_%26_BMW_X4_G02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x4_g02/3.webp",
+        "sha256": "d95ecf359e3ddbfdf1b483d1f352b36fcc4c8aaf6619f66c0924f7a2da1efb40",
+        "size_bytes": 46998,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X4_(G02)_China.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x4_g02/4.webp",
+        "sha256": "0301895287a2dc291cef639a0100844c490d8eef1ab7d71708621a34bde4421e",
+        "size_bytes": 56964,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X4_(G02)_China_(10).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x4_g02/5.webp",
+        "sha256": "925eae53d0cc337bcfa844de7899238d877fca4eecd4ffb95ed95b7ac7959253",
+        "size_bytes": 54810,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X4_(G02)_China_(11).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

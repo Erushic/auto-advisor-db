@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "Модели получили обновления оптики, передней части и салона с крупными экранами, сохранив связки 1.5T / 2.0T Blue Core с классическим 8-ступенчатым автоматом Aisin или 7-ступенчатым роботом DCT.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/changan_cs75plus_cs55plus_unit/1.webp|https://erushic.github.io/auto-advisor-db/images/changan_cs75plus_cs55plus_unit/2.webp|https://erushic.github.io/auto-advisor-db/images/changan_cs75plus_cs55plus_unit/3.webp|https://erushic.github.io/auto-advisor-db/images/changan_cs75plus_cs55plus_unit/4.webp|https://erushic.github.io/auto-advisor-db/images/changan_cs75plus_cs55plus_unit/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 29500,
-        "common_origins": ["CHINA_IMPORT", "OFFICIAL"],
+        "common_origins": [
+          "CHINA_IMPORT",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["geely_atlas_starray_tugella_ex5", "chery_tiggo4_tiggo9_omoda5_jaecoo7_8", "haval_jolion_dargo_f7_h9"]
+        "competitor_ids": [
+          "geely_atlas_starray_tugella_ex5",
+          "chery_tiggo4_tiggo9_omoda5_jaecoo7_8",
+          "haval_jolion_dargo_f7_h9"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "CS75 Plus 2.0 Turbo Blue Core + 8AT Aisin (классический гидроавтомат, бодрая тяга и просторный салон) или CS55 Plus / UNI-T 1.5 Turbo + 7DCT при регулярной замене масла каждые 6–7 тыс. км, качественном АИ-95 и проверке работы коробки и электроники.",
@@ -236,13 +243,19 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/yangwang_u8_byd/1.webp|https://erushic.github.io/auto-advisor-db/images/yangwang_u8_byd/2.webp|https://erushic.github.io/auto-advisor-db/images/yangwang_u8_byd/3.webp|https://erushic.github.io/auto-advisor-db/images/yangwang_u8_byd/4.webp|https://erushic.github.io/auto-advisor-db/images/yangwang_u8_byd/5.webp",
       "market_context": {
         "price_min_usd": 115000,
         "price_max_usd": 185000,
-        "common_origins": ["CHINA_IMPORT"],
+        "common_origins": [
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["gwm_tank_300_500_700", "mercedes_gle_v167", "jeep_wagoneer_grand_wagoneer_ws"]
+        "competitor_ids": [
+          "gwm_tank_300_500_700",
+          "mercedes_gle_v167",
+          "jeep_wagoneer_grand_wagoneer_ws"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Экземпляр в отличном состоянии с полной диагностикой четырёх мотор-колёс e4, гидравлической подвески DiSus-P, батареи Blade, 2.0T генератора, всех экранов/лидаров и обязательной передачей мастер-аккаунта.",
@@ -389,13 +402,20 @@
       "restyling_year": 2022,
       "restyling_note": "В обновлении 2022 года Harrier получил увеличенный центральный дисплей 12.3 дюйма с современной мультимедиа, цифровую приборную панель и подзаряжаемую гибридную версию PHEV (на базе 2.5 Hybrid) в дополнение к 2.5 Hybrid и 2.0 Dynamic Force.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_harrier_xu80/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_harrier_xu80/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_harrier_xu80/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_harrier_xu80/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_harrier_xu80/5.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 39500,
-        "common_origins": ["JAPAN_IMPORT", "OFFICIAL"],
+        "common_origins": [
+          "JAPAN_IMPORT",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_rav4_xa50", "lexus_nx_az20", "honda_crv"]
+        "competitor_ids": [
+          "toyota_rav4_xa50",
+          "lexus_nx_az20",
+          "honda_crv"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "2.5 Hybrid (218 л.с., FWD или E-Four AWD) + планетарная трансмиссия e-CVT (или PHEV при наличии зарядки) — низкий расход топлива в городе, плавный и тихий ход, аккуратный салон и высокая ликвидность.",
@@ -616,13 +636,20 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lexus_tx/1.webp|https://erushic.github.io/auto-advisor-db/images/lexus_tx/2.webp|https://erushic.github.io/auto-advisor-db/images/lexus_tx/3.webp|https://erushic.github.io/auto-advisor-db/images/lexus_tx/4.webp|https://erushic.github.io/auto-advisor-db/images/lexus_tx/5.webp",
       "market_context": {
         "price_min_usd": 42000,
         "price_max_usd": 72000,
-        "common_origins": ["USA_AUCTION", "OFFICIAL"],
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": "100% машин на рынке — с аукционов США (TX 350, TX 500h F SPORT Performance; сборка США, Индиана). Создан на платформе TNGA-K как крупный 3-рядный премиум-кроссовер (длина около 5.16 м, колёсная база 2950 мм) с просторным третьим рядом сидений и богатой шумоизоляцией/отделкой Lexus.",
-        "competitor_ids": ["toyota_sequoia_gen3_xk80", "honda_pilot_gen4", "jeep_grand_cherokee_wl"]
+        "competitor_ids": [
+          "toyota_sequoia_gen3_xk80",
+          "honda_pilot_gen4",
+          "jeep_grand_cherokee_wl"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "TX 500h F SPORT Performance (2.4 Turbo Hybrid MAX 366 л.с. + 6AT DIRECT4 AWD) для высокой тяги, динамики и полного привода DIRECT4 либо TX 350 (2.4 Turbo 275 л.с. + 8AT AWD) при регулярной замене масла каждые 6 тыс. км и проверке геометрии и оптики после ДТП.",

@@ -61,7 +61,7 @@
       "ua_usd": {
         "median": 23200,
         "p25": 19600,
-        "p75": 28400,
+        "p75": 28000,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -1085,10 +1085,10 @@
     },
     "dodge_durango_wd_rest": {
       "ua_usd": {
-        "median": 22000,
+        "median": 22400,
         "p25": 18000,
         "p75": 29900,
-        "sample_count": 18,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -1265,8 +1265,8 @@
     },
     "toyota_camry_xv70_xv80": {
       "ua_usd": {
-        "median": 26600,
-        "p25": 17800,
+        "median": 26800,
+        "p25": 17900,
         "p75": 36100,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -1274,7 +1274,7 @@
     },
     "honda_accord_cv_cy": {
       "ua_usd": {
-        "median": 18000,
+        "median": 19000,
         "p25": 14800,
         "p75": 24200,
         "sample_count": 20,
@@ -1356,7 +1356,7 @@
     "toyota_venza_crown_signia": {
       "ua_usd": {
         "median": 30900,
-        "p25": 29800,
+        "p25": 29700,
         "p75": 34800,
         "sample_count": 20,
         "source": "AUTO.RIA"

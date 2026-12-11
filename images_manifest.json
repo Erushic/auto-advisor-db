@@ -1,7 +1,7 @@
 {
-  "manifest_version": 7,
+  "manifest_version": 8,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-11T13:52:43Z",
+  "generated_at": "2026-12-11T13:55:53Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,18 +8472,6 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
-        "size_bytes": 73216,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
         "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
         "size_bytes": 65334,
         "author": "Damian B Oh",
@@ -8495,7 +8483,7 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/4.webp",
+        "file": "genesis_gv90_2026/3.webp",
         "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
         "size_bytes": 60654,
         "author": "Damian B Oh",
@@ -8507,13 +8495,25 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/5.webp",
+        "file": "genesis_gv90_2026/4.webp",
         "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
         "size_bytes": 63358,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
+        "size_bytes": 59578,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
-        "size_bytes": 56382,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
         "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
         "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
+        "size_bytes": 63688,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -16030,6 +16030,193 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2018_Chery_Tiggo_3x_1.5L,_rear_8.7.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "haval_jolion_dargo_f7_h9": [
+      {
+        "file": "haval_jolion_dargo_f7_h9/1.webp",
+        "sha256": "20260982cfa4a91d078d40705efe0b8c450597d2ab79b62ed58a027541514c78",
+        "size_bytes": 60106,
+        "author": "Elcondelvp",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Haval_Jolion_Pro_HEV_Supreme_in_Argentina.png",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_jolion_dargo_f7_h9/2.webp",
+        "sha256": "91854f76b73faf631769d24c426579aba33c0e099f05862eb9b732807ce87362",
+        "size_bytes": 95486,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GWM_Haval_Jolion_Pro_Ditzingen_Mobil_2026_IMG_5509.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_jolion_dargo_f7_h9/3.webp",
+        "sha256": "cbb5f93573a0e70dc46ebc0d26f12ed83256539b8a84f1c62e215aec2c3c6bf5",
+        "size_bytes": 69372,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GWM_Haval_Jolion_Pro_Ditzingen_Mobil_2026_IMG_5513.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_jolion_dargo_f7_h9/4.webp",
+        "sha256": "f42e75c35b3dc69b60ac246880b494f48f2da923c2a014236e3f6851abd3d9eb",
+        "size_bytes": 69820,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GWM_Haval_Jolion_Pro_Ditzingen_Mobil_2026_IMG_5514.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "haval_jolion_dargo_f7_h9/5.webp",
+        "sha256": "97de53f16a8637c135d739840296946ca82e2e87bdd9aed01f6606e5a097f4bb",
+        "size_bytes": 82756,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GWM_Haval_Jolion_Pro_Ditzingen_Mobil_2026_IMG_5523.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "li_auto_l6_l8": [
+      {
+        "file": "li_auto_l6_l8/1.webp",
+        "sha256": "de6cc489583050751435f1fba326f66b4bb54a203362e60e8aa53067e8361b05",
+        "size_bytes": 52512,
+        "author": "mr.bentley777",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Li_Auto_L6_black_front.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "li_auto_l6_l8/2.webp",
+        "sha256": "6a1f0068aa9595a44b06bb6c74de84d730bd0b7c928eeabe52add1a95b1164eb",
+        "size_bytes": 58774,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Li_Auto_L6_II_001.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "li_auto_l6_l8/3.webp",
+        "sha256": "a208cd76fd7294d7642c00035d29059a0cf0ec84cc0f081bb8f258eb17166749",
+        "size_bytes": 54322,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Li_Auto_L6_II_002.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "li_auto_l6_l8/4.webp",
+        "sha256": "579ae990826c8f4f677e8b689c6398717559f64c9f8c1acf0d2e95c040fba74f",
+        "size_bytes": 55646,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Li_Auto_L6_II_003.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "li_auto_l6_l8/5.webp",
+        "sha256": "eddf4d5ebf30cade596f91846df314ec747fa5bd4b08d9cc9a0123c9ad4372a0",
+        "size_bytes": 86792,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Li_Auto_L6_II_004.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "smart_1_3_5_electric": [],
+    "lynk_xpeng_nio_changan_jetour_voyah_xiaomi": [
+      {
+        "file": "lynk_xpeng_nio_changan_jetour_voyah_xiaomi/1.webp",
+        "sha256": "0c511ec4417cbe89b655a9b3f110d1141da9b2cd037c4a8e463216890b444a06",
+        "size_bytes": 91100,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Lynk_%26_Co_01_1.5T_PHEV_front.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "lynk_xpeng_nio_changan_jetour_voyah_xiaomi/2.webp",
+        "sha256": "0ce608d9925ac748aff36834b46aa0e8fe1353e60ebdf909548d7870b763e4a6",
+        "size_bytes": 105644,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Lynk_%26_Co_01_1.5T_PHEV_rear.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "lynk_xpeng_nio_changan_jetour_voyah_xiaomi/3.webp",
+        "sha256": "5f0696ca8d793dd87acbf25b4746400a12d00f63e104cc2936bf9d12ca412f12",
+        "size_bytes": 81346,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_01_2020_facelift_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lynk_xpeng_nio_changan_jetour_voyah_xiaomi/4.webp",
+        "sha256": "b4715beff38d5f72ad7d287683ce59f349e3a83515e59b9384d011d318e7f51c",
+        "size_bytes": 79658,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_01_2020_facelift_002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lynk_xpeng_nio_changan_jetour_voyah_xiaomi/5.webp",
+        "sha256": "bfbd037370f006270537f6110928b641c7e62d5124c20cfe51c4f3a8c1b05c26",
+        "size_bytes": 70504,
+        "author": "Jengtingchen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lynk_%26_Co_01_2020_facelift_003.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

@@ -13,13 +13,20 @@
       "restyling_year": 2024,
       "restyling_note": "Модельная линейка охватывает городской Jolion, внедорожно-стилизованный Dargo (с полным приводом и блокировкой заднего дифференциала на версии X), обновлённый F7 и новое поколение рамного H9 (2024–2026 гг. с угловатым кузовом, бензиновым 2.0 Turbo + 8AT или дизелем 2.4 Turbo + 9AT и 4WD).",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/haval_jolion_dargo_f7_h9/1.webp|https://erushic.github.io/auto-advisor-db/images/haval_jolion_dargo_f7_h9/2.webp|https://erushic.github.io/auto-advisor-db/images/haval_jolion_dargo_f7_h9/3.webp|https://erushic.github.io/auto-advisor-db/images/haval_jolion_dargo_f7_h9/4.webp|https://erushic.github.io/auto-advisor-db/images/haval_jolion_dargo_f7_h9/5.webp",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 44000,
-        "common_origins": ["OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["chery_tiggo4_tiggo9_omoda5_jaecoo7_8", "geely_atlas_starray_tugella_ex5", "dacia_renault_duster_gen3"]
+        "competitor_ids": [
+          "chery_tiggo4_tiggo9_omoda5_jaecoo7_8",
+          "geely_atlas_starray_tugella_ex5",
+          "dacia_renault_duster_gen3"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "На Dargo — 2.0 Turbo + 7DCT 4WD (просторный салон, клиренс около 200 мм и полный привод); на H9 (новое поколение 2024+) — 2.0 Turbo + 8AT или дизель 2.4 Turbo + 9AT 4WD для рамных задач; на Jolion — 1.5 Turbo для города при регулярной замене масла каждые 6–7 тыс. км и обслуживании РКПП.",
@@ -236,13 +243,19 @@
       "restyling_year": 2024,
       "restyling_note": "Семейство Li Auto работает по схеме последовательного гибрида (EREV): колёса всегда вращают два электромотора (полный привод AWD), а 1.5-литровый турбомотор работает исключительно как генератор для зарядки батареи (около 36.8 кВт·ч на L6 и около 42.8–52.3 кВт·ч на L8).",
       "body_type": "SUV",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/li_auto_l6_l8/1.webp|https://erushic.github.io/auto-advisor-db/images/li_auto_l6_l8/2.webp|https://erushic.github.io/auto-advisor-db/images/li_auto_l6_l8/3.webp|https://erushic.github.io/auto-advisor-db/images/li_auto_l6_l8/4.webp|https://erushic.github.io/auto-advisor-db/images/li_auto_l6_l8/5.webp",
       "market_context": {
         "price_min_usd": 31500,
         "price_max_usd": 56000,
-        "common_origins": ["CHINA_IMPORT"],
+        "common_origins": [
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["toyota_highlander_xu70", "volvo_xc90_spa", "byd_atto3_sealion7_tang"]
+        "competitor_ids": [
+          "toyota_highlander_xu70",
+          "volvo_xc90_spa",
+          "byd_atto3_sealion7_tang"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "L6 Max / Pro (5-местный, с батареей LFP ~36.8 кВт·ч и пружинной подвеской CDC) для города и семьи без пневмоподвески либо L8 Max / Ultra (6-местный с пневмоподвеской и 2-м рядом капитанских кресел) при обязательной проверке аккаунта/мастер-аккаунта, пневмоподвески и батареи.",
@@ -471,9 +484,17 @@
       "market_context": {
         "price_min_usd": 21500,
         "price_max_usd": 48000,
-        "common_origins": ["EUROPE", "OFFICIAL", "CHINA_IMPORT"],
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL",
+          "CHINA_IMPORT"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["volvo_xc40_ex90", "geely_atlas_starray_tugella_ex5", "volkswagen_id4_id5_meb"]
+        "competitor_ids": [
+          "volvo_xc40_ex90",
+          "geely_atlas_starray_tugella_ex5",
+          "volkswagen_id4_id5_meb"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Smart #1 / #3 Pro+ или Premium (батарея ~66 кВт·ч, задний привод 272 л.с. с тепловым насосом) для города и пригорода — быстрый разгон, компактные габариты и простое регулярное ТО, либо крупный Smart #5 с большой батареей.",
@@ -700,13 +721,21 @@
       "restyling_year": 2024,
       "restyling_note": "Сводная группа популярных китайских и евро-китайских кроссоверов нового поколения: евро-китайский гибрид Lynk & Co 01 (на базе Volvo CMA), технологичные электрокроссоверы XPeng G6/G9 и Xiaomi YU7 (2025–2026), премиальные NIO EL6/EL8 и последовательный/электрический Voyah Free, а также массовые ДВС-модели Changan UNI-K и внедорожно-стилизованный Jetour T2.",
       "body_type": "CROSSOVER",
-      "image_url": "",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lynk_xpeng_nio_changan_jetour_voyah_xiaomi/1.webp|https://erushic.github.io/auto-advisor-db/images/lynk_xpeng_nio_changan_jetour_voyah_xiaomi/2.webp|https://erushic.github.io/auto-advisor-db/images/lynk_xpeng_nio_changan_jetour_voyah_xiaomi/3.webp|https://erushic.github.io/auto-advisor-db/images/lynk_xpeng_nio_changan_jetour_voyah_xiaomi/4.webp|https://erushic.github.io/auto-advisor-db/images/lynk_xpeng_nio_changan_jetour_voyah_xiaomi/5.webp",
       "market_context": {
         "price_min_usd": 17500,
         "price_max_usd": 58000,
-        "common_origins": ["CHINA_IMPORT", "EUROPE", "OFFICIAL"],
+        "common_origins": [
+          "CHINA_IMPORT",
+          "EUROPE",
+          "OFFICIAL"
+        ],
         "us_auction_risk_note": null,
-        "competitor_ids": ["li_auto_l6_l8", "byd_atto3_sealion7_tang", "geely_atlas_starray_tugella_ex5"]
+        "competitor_ids": [
+          "li_auto_l6_l8",
+          "byd_atto3_sealion7_tang",
+          "geely_atlas_starray_tugella_ex5"
+        ]
       },
       "buying_cheat_sheet": {
         "sweet_spot": "Lynk & Co 01 PHEV (европейская версия с портом Type 2 и базой Volvo CMA), XPeng G6 / G9 (европейские версии CCS2 с 800 В зарядкой) или Jetour T2 / Changan UNI-K (2.0 Turbo + 8AT AWD) при обязательной проверке доступности сервиса/запчастей и диагностике батареи/КПП.",

@@ -14,9 +14,9 @@
     },
     "mazda_cx5_kf": {
       "ua_usd": {
-        "median": 21200,
+        "median": 21500,
         "p25": 18500,
-        "p75": 24400,
+        "p75": 24600,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -635,10 +635,10 @@
     },
     "bmw_x3_g01": {
       "ua_usd": {
-        "median": 27400,
-        "p25": 24200,
-        "p75": 31800,
-        "sample_count": 20,
+        "median": 27500,
+        "p25": 24600,
+        "p75": 32500,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -950,9 +950,9 @@
     },
     "bmw_x6_g06": {
       "ua_usd": {
-        "median": 84800,
+        "median": 83800,
         "p25": 63100,
-        "p75": 103700,
+        "p75": 97400,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }

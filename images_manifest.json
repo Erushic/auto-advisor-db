@@ -1,7 +1,7 @@
 {
-  "manifest_version": 14,
+  "manifest_version": 15,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-12T19:23:11Z",
+  "generated_at": "2026-12-12T19:39:16Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -17672,18 +17672,6 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "toyota_camry_xv80/5.webp",
-        "sha256": "46f798d914e8efcec61240d80d5fefb8bb20de2d4175b01b400e0d4b04fd86dd",
-        "size_bytes": 110304,
-        "author": "HJUdall",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:25_Toyota_Camry_LE.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
       }
     ],
     "honda_accord_gen11": [
@@ -18363,6 +18351,156 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2021_Lexus_ES_300h_Ultra_Luxury_2.5_AXZH10R_(20211117)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "toyota_corolla_e210": [
+      {
+        "file": "toyota_corolla_e210/1.webp",
+        "sha256": "a6d8b7d09a96f6b1d6dfb6a7f27ff4a7483ba5860a9702dc872d2f9498d5a100",
+        "size_bytes": 42610,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Corolla_(MZEA12R)_Ascent_Sport_hatchback_(2018-11-02)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_corolla_e210/2.webp",
+        "sha256": "31ae46e23bc9d9c916e333b26345dba5238f1d2f63bf27e251fa6aa1397d2346",
+        "size_bytes": 66386,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Hatchback_SE,_Midnight_Black,_front_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_corolla_e210/3.webp",
+        "sha256": "b085dc4bdb88f4b9ec9fa906982227ca33df1ffa351961c0bd9a795d08f90ffe",
+        "size_bytes": 41448,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Hatchback_SE_front_4.2.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_corolla_e210/4.webp",
+        "sha256": "41c672f1096179f626bbaa4abb280ff6d7f7b3b667eff9098598eb36d9116cdc",
+        "size_bytes": 34346,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Toyota_Corolla_Hatchback_SE_rear_4.2.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_corolla_e210/5.webp",
+        "sha256": "4846fc44dbbbb6f53683f5c9f32a40d8ce9718bd5057cb75ab9faf04b94c7f93",
+        "size_bytes": 78576,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Toyota_Corolla_Ascent_Sport_GoGet.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "honda_civic_fc_fe": [
+      {
+        "file": "honda_civic_fc_fe/1.webp",
+        "sha256": "8d9372ddc48a909553bb51325d48218963b0248eb97ddc5420e9f35aad57548a",
+        "size_bytes": 45038,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HONDA_CIVIC_SEDAN_(FC)_China.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_civic_fc_fe/2.webp",
+        "sha256": "7c4a8f521c0b75cc16af9ea902dd913bd139a45dd438e28feea3414ec24c626c",
+        "size_bytes": 46590,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HONDA_CIVIC_SEDAN_(FC,FK)_China.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_civic_fc_fe/3.webp",
+        "sha256": "66fa9c0916d3729b3453e237ddd4154e2d5a98b00b2597e62bea1d9b48415636",
+        "size_bytes": 99818,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HONDA_CIVIC_SEDAN_(FC,FK)_China_(10).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_civic_fc_fe/4.webp",
+        "sha256": "76964248da0a9e3a35246f9ce6d1e9a96a4ad951827ecdddab9ccdcbb88366bf",
+        "size_bytes": 64562,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HONDA_CIVIC_SEDAN_(FC,FK)_China_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_civic_fc_fe/5.webp",
+        "sha256": "7259b56b1a551b7a519c33bb300bb045468ad6b1f66b90e9145f28a699af12a5",
+        "size_bytes": 46340,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HONDA_CIVIC_SEDAN_(FC,FK)_China_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mazda_6_gj_gl": [
+      {
+        "file": "mazda_6_gj_gl/1.webp",
+        "sha256": "d22b0f46fd0d3f587999ab738c0cf503b1ede5ab70e18822bcd53c837f7ffcb3",
+        "size_bytes": 51532,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda_3_Sports-Line_(III)_%E2%80%93_f_27022020.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_6_gj_gl/2.webp",
+        "sha256": "2aad60a01b8b4fa875ced1ac479d068a9881ed9aef97b019be93820e4c5a7cab",
+        "size_bytes": 48408,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda_3_Sports-Line_(III)_%E2%80%93_h_27022020.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

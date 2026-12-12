@@ -7937,7 +7937,7 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SEDAN",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_camry_xv80/4.webp",
       "market_context": {
         "price_min_usd": 29500,
         "price_max_usd": 49500,
@@ -44080,7 +44080,7 @@
       "restyling_year": 2018,
       "restyling_note": "В глубоком рестайлинге 2018 года (GL) полностью переделали переднюю панель салона, улучшили шумоизоляцию (добавили двойные стёкла в топ-версиях), перенастроили подвеску, добавили вентиляцию сидений и мощный турбомотор 2.5 Turbo.",
       "body_type": "SEDAN",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_6_gj_gl/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_6_gj_gl/2.webp|https://erushic.github.io/auto-advisor-db/images/mazda_6_gj_gl/3.webp|https://erushic.github.io/auto-advisor-db/images/mazda_6_gj_gl/4.webp|https://erushic.github.io/auto-advisor-db/images/mazda_6_gj_gl/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mazda_6_gj_gl/1.webp|https://erushic.github.io/auto-advisor-db/images/mazda_6_gj_gl/2.webp",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 27000,

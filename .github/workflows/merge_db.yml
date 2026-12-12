@@ -36,8 +36,23 @@ jobs:
           for path in sorted(glob.glob("batches/*.json")):
               with open(path, "r", encoding="utf-8") as f:
                   data = json.load(f)
-              for car in data.get("cars", []):
+
+              if isinstance(data, list):
+                  cars = data
+              elif isinstance(data, dict):
+                  cars = data.get("cars", [])
+              else:
+                  raise TypeError(f"Неожиданный корневой тип {type(data).__name__} в файле {path}")
+
+              if not isinstance(cars, list):
+                  raise TypeError(f"Поле 'cars' в файле {path} должно быть списком, получено {type(cars).__name__}")
+
+              for car in cars:
+                  if not isinstance(car, dict):
+                      raise TypeError(f"Элемент в файле {path} должен быть объектом, получено {type(car).__name__}")
                   car_id = car.get("id")
+                  if not car_id:
+                      raise ValueError(f"Отсутствует или пустой 'id' в файле {path}")
                   if car_id in seen_ids:
                       raise ValueError(f"Найден дубликат id: {car_id} в файле {path}")
                   seen_ids.add(car_id)

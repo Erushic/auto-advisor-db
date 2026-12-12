@@ -1,7 +1,7 @@
 {
-  "manifest_version": 13,
+  "manifest_version": 14,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-11T14:42:32Z",
+  "generated_at": "2026-12-12T19:23:11Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
-        "size_bytes": 73216,
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
-        "size_bytes": 56382,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
         "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
         "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
+        "size_bytes": 63688,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -17560,30 +17560,6 @@
         "attribution_required": true,
         "share_alike": true,
         "modified": true
-      },
-      {
-        "file": "haval_h3/4.webp",
-        "sha256": "959824ebfa071864cf3ccfcb59815a39d33a230d17fb0cd8ae8bd8fdf72e5c63",
-        "size_bytes": 171308,
-        "author": "Dittwjfsdgkvkdjg",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:DDY-H3.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "haval_h3/5.webp",
-        "sha256": "cab59afd542feb96fa19b92c928efc5ca15617a211ed5133f7c8d97e3b1968fd",
-        "size_bytes": 183288,
-        "author": "Dittwjfsdgkvkdjg",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:DJ-H3.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
     "haval_raptor_menglong_xiaolong_max_hi4": [
@@ -17645,6 +17621,750 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Red-faced_cisticola_(Cisticola_erythrops)_in_the_reeds_of_the_dry_river_bed_at_Raptors_View_Wildlife_Estate,_Limpopo_Province,_South_Africa_-_52615219579.jpg",
         "attribution_required": true,
         "share_alike": false,
+        "modified": true
+      }
+    ],
+    "toyota_camry_xv80": [
+      {
+        "file": "toyota_camry_xv80/1.webp",
+        "sha256": "446f853a1450ba7b0f1e71e1923bec2bd9cf1ad37758a166599159a12c1fd11b",
+        "size_bytes": 55800,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Camry_HEV_Premium_Luxury.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_camry_xv80/2.webp",
+        "sha256": "a5d138333c71c2f10149631bb8ce12a80eeca2d6f6b29a8f046adda3192108dd",
+        "size_bytes": 44950,
+        "author": "TaurusEmerald",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Toyota_Save_Mart_350_Toyota_Camry_Pace_Car.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_camry_xv80/3.webp",
+        "sha256": "ba88ba6d781824890eaa5d8282bfa54f731c9dc0ce03853f7b1b7849dcb2833e",
+        "size_bytes": 78390,
+        "author": "Wlb5V",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Camry_HEV.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_camry_xv80/4.webp",
+        "sha256": "490ab9b2c8a7b00f9c0e82745d8edc789645a28f25ccd4542ba55198d21e4826",
+        "size_bytes": 61730,
+        "author": "S5A-0043",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(USA-Massachusetts)_Private_Toyota_Camry_NJ-Z22UKZ_rear_2024-06-06.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "toyota_camry_xv80/5.webp",
+        "sha256": "46f798d914e8efcec61240d80d5fefb8bb20de2d4175b01b400e0d4b04fd86dd",
+        "size_bytes": 110304,
+        "author": "HJUdall",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:25_Toyota_Camry_LE.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "honda_accord_gen11": [
+      {
+        "file": "honda_accord_gen11/1.webp",
+        "sha256": "77baea55b37e6d0a15a3433e44cc9d20f77faefd0647e9849fffcbea0405f9ac",
+        "size_bytes": 105894,
+        "author": "deathpallie325",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_(rear_view).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_accord_gen11/2.webp",
+        "sha256": "12583372d0e27087178514ce530451c758ef9b639a1917c43a7ee46d40bf2bc9",
+        "size_bytes": 50848,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_2.0_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_accord_gen11/3.webp",
+        "sha256": "7b8dc0aa7a0659e21872df69611e010c133cb02b7f3f5a25d1ebb6386c56ab9c",
+        "size_bytes": 47156,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_2.0_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_accord_gen11/4.webp",
+        "sha256": "1b18bb921fcfdee6e5758e2ac972e95301d5aadadfd07417c1749283c738b856",
+        "size_bytes": 59238,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_LX,_front_left,_07-13-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_accord_gen11/5.webp",
+        "sha256": "2108b5f5b134df8b6fefff7bd0174488a4e9df374f23db89090931a5b7da95da",
+        "size_bytes": 43936,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Honda_Accord_LX,_front_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "bmw_3_series_g20_lci": [
+      {
+        "file": "bmw_3_series_g20_lci/1.webp",
+        "sha256": "1f91314eb4f2719afcf4cacaf5e5b7d10e46db3ed4a188200cf012b803b51e38",
+        "size_bytes": 63568,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_3-Series_(G20)_330_e_(2022)_(52568339927).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_3_series_g20_lci/2.webp",
+        "sha256": "0476ed21fe40f385af5d6a25137925e52caa3dee06642c03b4609ef43491e751",
+        "size_bytes": 69446,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_3-Series_(G20)_330_e_(2022)_(52569079269).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_3_series_g20_lci/3.webp",
+        "sha256": "c02f11562bf4c0b8893f1db44f10a2bfd219cdc52ef89e53818201954fbd04f8",
+        "size_bytes": 66332,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_3_SERIES_LWB_SEDAN_(G20)_China_(16).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_3_series_g20_lci/4.webp",
+        "sha256": "40a6376de90ce2456a08d52e77325590704d1a021f0101f688055a77a34215fb",
+        "size_bytes": 32568,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_3_SERIES_LWB_SEDAN_(G20)_China_(17).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_3_series_g20_lci/5.webp",
+        "sha256": "5703323f51defd43128e68c137ea8323cdec347c3f4609e1f6a1f4eb295e2be7",
+        "size_bytes": 37834,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_3_SERIES_LWB_SEDAN_(G20)_China_(23).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "skoda_octavia_a7_a8": [
+      {
+        "file": "skoda_octavia_a7_a8/1.webp",
+        "sha256": "89f1fe45c0431bebe6d86560461372fa1c1c3bcd40e1a312469ad5d7c9735367",
+        "size_bytes": 66104,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Skoda_Octavia_SE_L_TDI_Estate_facelift_1.6.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_octavia_a7_a8/2.webp",
+        "sha256": "c524d80e68baf9966c26563bbae2f2b7f5245ca9637025f30807e084774bfa2f",
+        "size_bytes": 89446,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Skoda_Octavia_SE_L_TDi_S-A_Estate_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_octavia_a7_a8/3.webp",
+        "sha256": "6c4f7de8fd200cab2162b170b43deb84b2061778d768a5d82de2c10bdd357546",
+        "size_bytes": 71476,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Skoda_Octavia_SE_L_TDi_S-A_Estate_2.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_octavia_a7_a8/4.webp",
+        "sha256": "d7105ae91e34be5eda448781774a94e2ee2ef27c61c13867873c68c827971aaf",
+        "size_bytes": 78366,
+        "author": "Rab-k",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Octavia_Scout.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_octavia_a7_a8/5.webp",
+        "sha256": "c89be280564e7f4005c3528f6a2f54d1b0ec59784a0d6b71f7ce40d89e06c49e",
+        "size_bytes": 35424,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Skoda_Octavia_230_VRS_TSi_2.0.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "skoda_superb_b8": [
+      {
+        "file": "skoda_superb_b8/1.webp",
+        "sha256": "e6f699aacd8f7917de7869d175a10f1e84230e52a92d193a634599dbb2df5ad1",
+        "size_bytes": 63594,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Skoda_Superb_SE_L_Executive_TSi_1.4.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_superb_b8/2.webp",
+        "sha256": "cae72bb473798b9f62dab9f9b14fd26e00070e23ca9c5664961b6cafb76c7342",
+        "size_bytes": 70896,
+        "author": "Cimmerian praetor",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_4_(2015).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_superb_b8/3.webp",
+        "sha256": "f75499708e93918b69d055297ddca0d65fdfa9d79042d0f31f35721d67d67170",
+        "size_bytes": 90088,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_Combi_III_1.6_TDI_(2020)_(52094812941).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "skoda_superb_b8/4.webp",
+        "sha256": "a5278b57c9ff6e314576298ae668141957be61eb1f6e5a5208ccccee57211956",
+        "size_bytes": 70456,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_Combi_III_1.6_TDI_(2020)_(52203254875).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "skoda_superb_b8/5.webp",
+        "sha256": "c80156ee10d5a376dd42f2a9b063a08734814548d19a494bcfb0737a7a82f0d5",
+        "size_bytes": 77558,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_Combi_III_1.6_TDI_(2022)_(53366709644).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "volkswagen_jetta_a6_a7": [
+      {
+        "file": "volkswagen_jetta_a6_a7/1.webp",
+        "sha256": "4d489bad8cd4881348987887f5bdbbed2aeb2f38497e039837f0486bad424e94",
+        "size_bytes": 41588,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2014_Volkswagen_Jetta_(1B_MY14)_118TSI_sedan_(2015-02-21).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_jetta_a6_a7/2.webp",
+        "sha256": "c0c6b0c7a758e970cad3ae8b923173cfc933d42fa2e4caa8ae7f9b761639d751",
+        "size_bytes": 72794,
+        "author": "User3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_FAW-Volkswagen_Jetta_(pre-facelifted,_rear)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_jetta_a6_a7/3.webp",
+        "sha256": "39a97ac142db7a2c327f0139ac0bf4235f6fc3408c319bfe0268658b84a7c66c",
+        "size_bytes": 69198,
+        "author": "OSX",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Jetta_(1B_MY15)_118TSI_Comfortline_sedan_(2015-08-07)_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_jetta_a6_a7/4.webp",
+        "sha256": "c2d5e4f53811679efd4dcc452ba893a4bb54d206a30c97f1d991ad278bc7ca20",
+        "size_bytes": 76256,
+        "author": "OSX",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Jetta_(1B_MY15)_118TSI_Comfortline_sedan_(2015-08-07)_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_jetta_a6_a7/5.webp",
+        "sha256": "9f166840fcd7950e054acc27759c1daa3b074668ce6438bf16d4a3b34f516ed7",
+        "size_bytes": 46770,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Jetta_(1B_MY15)_sedan_(2016-01-03).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mazda_3_bm_bp": [
+      {
+        "file": "mazda_3_bm_bp/1.webp",
+        "sha256": "6cffa552f850745a742c07582d6f5b03475c01f9ad637805f7b0f568b048829a",
+        "size_bytes": 96546,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda2_(III,_2._Facelift)_%E2%80%93_f_02012026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_3_bm_bp/2.webp",
+        "sha256": "7977e47e647d38fe127fb4554097cd7991a2808d9864eb78dc42263a6df508ab",
+        "size_bytes": 93350,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda2_(III,_2._Facelift)_%E2%80%93_h_02012026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_3_bm_bp/3.webp",
+        "sha256": "5a0bc8f4a959e806f3dc5fa66cac2aa0110640f281005af8247fbec483b0c861",
+        "size_bytes": 65368,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda2_Skyactiv-G_90_Homura_(III,_2._Facelift)_%E2%80%93_f_19052026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_3_bm_bp/4.webp",
+        "sha256": "f02ed489a6307e9f8e2b820aff919f2ab0d7e0d7641d2510f64d665a1d439d1b",
+        "size_bytes": 68018,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda2_Skyactiv-G_90_Homura_(III,_2._Facelift)_%E2%80%93_h_19052026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_3_bm_bp/5.webp",
+        "sha256": "1a6ea6d72df84e0b0514cc28f11db486f223f9b5fcc9968445e32cd94622a53d",
+        "size_bytes": 70168,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mazda6_Skyactiv-G_(III,_Facelift)_%E2%80%93_f_25012026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "hyundai_elantra_ad_cn7": [
+      {
+        "file": "hyundai_elantra_ad_cn7/1.webp",
+        "sha256": "1b11ef26ec47d10d4e63304eafc1260cc165fb1d61a5f7f1b88877be0e4a3ab2",
+        "size_bytes": 52190,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Hyundai_Elantra_(AD)_Active_sedan_(2016-11-20).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_elantra_ad_cn7/2.webp",
+        "sha256": "91b7b59b167bfb1844c799d51a7b8399adda646a397509f60cb65d565c0d6cfc",
+        "size_bytes": 81652,
+        "author": "Whydoesitfeelsogood",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Elantra_US_front1.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_elantra_ad_cn7/3.webp",
+        "sha256": "a3bb2b8bebad595cdec6f3445bc83b81e905ca5d0dd280e75e2ed4fe32534669",
+        "size_bytes": 83880,
+        "author": "Whydoesitfeelsogood",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Elantra_US_front2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_elantra_ad_cn7/4.webp",
+        "sha256": "4fe6930a3f36286a8cf9c16a4b395486cb9b9ed9a71ebced15f85316f5baf1e4",
+        "size_bytes": 85150,
+        "author": "Whydoesitfeelsogood",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Elantra_US_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_elantra_ad_cn7/5.webp",
+        "sha256": "dedc34ebcb033e57a203bb3b810cee5016a3dd705b4eafe1a349319cd81cba0f",
+        "size_bytes": 57336,
+        "author": "Avante2025",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Hyundai_Avante_AD_(Elantra)_1.6_GDi_(1).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "ford_fusion_mondeo_mk5": [
+      {
+        "file": "ford_fusion_mondeo_mk5/1.webp",
+        "sha256": "c8ebdd717c6b351a2259012855675be661e7a17294ed7d6fe1b45e0c5d325304",
+        "size_bytes": 62754,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Ford_Fusion_SE,_Front_Right,_09-26-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_fusion_mondeo_mk5/2.webp",
+        "sha256": "819205d67eb7962944f2b50919b44219ff2e9debcee7f957fd561a5b38b0a551",
+        "size_bytes": 62696,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Ford_Fusion_SE,_Rear_Left,_09-26-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_fusion_mondeo_mk5/3.webp",
+        "sha256": "489c4def77fe93f637ba8ab42633a499ff9c444484ac066ae904ccf0c0c3e036",
+        "size_bytes": 37830,
+        "author": "Massachusetts Dept. of Environmental Protection",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Ford_Fusion_Energi_(18525231549).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "ford_fusion_mondeo_mk5/4.webp",
+        "sha256": "c94d8f5636fef4a8224e57a94100c7e05e9b26110b0fe8afcbc4554b88dab2e4",
+        "size_bytes": 51212,
+        "author": "Massachusetts Dept. of Environmental Protection",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Ford_Fusion_Energi_(18525231869).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "ford_fusion_mondeo_mk5/5.webp",
+        "sha256": "d64dc2e2d6ed99321dd895fdc9761fdc48836e3b3b8bc1bd582b9e1fe8513902",
+        "size_bytes": 73978,
+        "author": "Michel Curi",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Ford_Fusion_Titanium_(18680352370).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "audi_a4_b9_fl": [
+      {
+        "file": "audi_a4_b9_fl/1.webp",
+        "sha256": "78dfeaf97b2cd23794cf2918fc15690931087c9f7403a21c8fa2f9c050a30a36",
+        "size_bytes": 35220,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Audi_A4_Allroad_quattro_front_NYIAS_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a4_b9_fl/2.webp",
+        "sha256": "430cf15519beb92abfbcc6121f5494d083ce673aff1d1c9bd0f6ef16c370ffeb",
+        "size_bytes": 41060,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Audi_A4_Allroad_quattro_rear_NYIAS_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a4_b9_fl/3.webp",
+        "sha256": "5330295a2243049d9e7f0e736ae4a3f1e5b6b9dee2a227c0eb1681e6c9ad1468",
+        "size_bytes": 78990,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Audi_A4_S_Line_40_TFSi_S-A_Estate_2.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a4_b9_fl/4.webp",
+        "sha256": "9829949ce5c518ef451072ce4f4ddc7e6cf5926569466b685a0fa3ccced6291b",
+        "size_bytes": 45692,
+        "author": "Bindydad123",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Audi_A4_Sedan_Sport_2.0_TFSI_Quattro_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a4_b9_fl/5.webp",
+        "sha256": "c6331648a8cdd016fc6998289118709c47d1e7bda86c115966e55c9abe945d73",
+        "size_bytes": 20008,
+        "author": "Bindydad123",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Audi_A4_Sedan_Sport_2.0_TFSI_Quattro_(14).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mercedes_c_class_w206": [
+      {
+        "file": "mercedes_c_class_w206/1.webp",
+        "sha256": "aae26a4e2e406af18836784be83ebf160023d122ca42178974feda95ef2c1dde",
+        "size_bytes": 68424,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C-Class_All-Terrain_IAA_2021_1X7A0276.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_c_class_w206/2.webp",
+        "sha256": "6827d65f26e14e32a54491039ae28ca90e73fcc0bcbaf5c64fe581bbbc4ce2e5",
+        "size_bytes": 72200,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C-Class_All-Terrain_IAA_2021_1X7A0279.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_c_class_w206/3.webp",
+        "sha256": "85de7cd714041a5d7dfd082c69d39926fc445ed9218f17760db7d2cb09fd66d8",
+        "size_bytes": 97798,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Mercedes-Benz_C-Class_C220d_AMG_Line_Night_Edition.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_c_class_w206/4.webp",
+        "sha256": "4814ea1d16d02555b31c4d960f2d3bf8f2881d4535b52f6cee84ab5958eaa3f5",
+        "size_bytes": 68086,
+        "author": "Jason Lawrence",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C-Class_(W206,_rear).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_c_class_w206/5.webp",
+        "sha256": "aa4628bd7657a7cdd44934a34dad0f190eb42a807c365d9b6871fcd08128db1a",
+        "size_bytes": 87910,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_C-CLASS_LWB_SEDAN_(W205)_China_(32).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "lexus_es_xv70_fl": [
+      {
+        "file": "lexus_es_xv70_fl/1.webp",
+        "sha256": "a6c0fa6095b31c7f10a82e37ffb599fc3f26bbf33d74478f272952c5fe8c0397",
+        "size_bytes": 71996,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Lexus_ES_300h_CVT.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_es_xv70_fl/2.webp",
+        "sha256": "b41286a209e60fb749a8ae1fdfb4e8743ef293f07f6a1a9cc52608dba4784367",
+        "size_bytes": 81258,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Lexus_ES_300h_CVT_1.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_es_xv70_fl/3.webp",
+        "sha256": "c910a0e17fc08c4f4dcb277a67147da5fff5e3f48f4e139e982337208670cf76",
+        "size_bytes": 89950,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Lexus_ES_300h_F_Sport_CVT.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_es_xv70_fl/4.webp",
+        "sha256": "4e9c1e03b10101411ca3ecdfe4a0aca845456a10cee0da80a5dcd15cb9ca054c",
+        "size_bytes": 97622,
+        "author": "Calreyn88",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Lexus_ES_300h_F_Sport_CVT_1.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "lexus_es_xv70_fl/5.webp",
+        "sha256": "cb9f38ea1d3816df692bd82df3ceb86e5333808c90faa50e6b48b05ba094046e",
+        "size_bytes": 47650,
+        "author": "オーバードライブ83",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Lexus_ES_300h_Ultra_Luxury_2.5_AXZH10R_(20211117)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ]

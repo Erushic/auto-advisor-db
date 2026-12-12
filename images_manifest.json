@@ -1,7 +1,7 @@
 {
-  "manifest_version": 17,
+  "manifest_version": 18,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-12T19:48:38Z",
+  "generated_at": "2026-12-12T19:53:34Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
+        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
+        "size_bytes": 73216,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -18873,6 +18873,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W213_E200_2020.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "lexus_is_xe30": [
+      {
+        "file": "lexus_is_xe30/1.webp",
+        "sha256": "e26e466287a9f84d03573c1de85e817e856904ad98967d8183cb738865a081ca",
+        "size_bytes": 54538,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Lexus_IS300_F-Sport_AWD_in_Ultra_White,_Rear_Right,_04-22-2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_is_xe30/2.webp",
+        "sha256": "124e4c98382633ae465ccd424e064a2706506cb156b11ea0e694e4968cd2ab30",
+        "size_bytes": 23080,
+        "author": "Kickaffe (Mario von Berg)",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Lexus_GS-F_Fujiweiss_Frontalansicht.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_is_xe30/3.webp",
+        "sha256": "07eb163619bd3c56e2c524f3a5fe321cab171e66b47178e3b71d5ca58da0330e",
+        "size_bytes": 86238,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lexus_IS_350_F_Sport_GSE31_2016_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_is_xe30/4.webp",
+        "sha256": "012e8751bfbc05d70649dc3bde4b32d17822c637ed303341dc72809de1e6e2d6",
+        "size_bytes": 101764,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lexus_IS_350_F_Sport_GSE31_2016_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lexus_is_xe30/5.webp",
+        "sha256": "347a5aca6fb5ed5e611da5f1ccff551854410fac8d6857082c4573c82947437c",
+        "size_bytes": 48118,
+        "author": "Thesupermat",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lexus_LC_500h_-_Mondial_de_l%27Automobile_de_Paris_2016_-_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "kia_cerato_forte_bd": [
+      {
+        "file": "kia_cerato_forte_bd/1.webp",
+        "sha256": "43723d83021246a592767bfc48feadd74ae743899da90c904679419cf4a39017",
+        "size_bytes": 52750,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kia_Cerato_1.6_EX_sedan_2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_cerato_forte_bd/2.webp",
+        "sha256": "bb15f8c4a3a5a710f91253f129820cfe15e93804a278ceacbb9452469741f75d",
+        "size_bytes": 48020,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kia_Cerato_1.6_EX_sedan_2021_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_cerato_forte_bd/3.webp",
+        "sha256": "5767622bb07bef50064e01658b0f94741356072fcf85e4352fb9163f3af687cf",
+        "size_bytes": 48318,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Kia_Cerato_(YD)_S_hatchback_(2018-02-20)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_cerato_forte_bd/4.webp",
+        "sha256": "68d8fe8aec38247c0d27ca058bd04e7ab5604d09f9d3e498461fb47726fc1f2e",
+        "size_bytes": 49366,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Kia_Cerato_(YD)_S_hatchback_(2018-02-20)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_cerato_forte_bd/5.webp",
+        "sha256": "ddaa1aef7f50da6438358391d2e0239170a0ff7ca42b02483cb3b6c8f70fd80e",
+        "size_bytes": 38708,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Kia_Cerato_(YD)_S_sedan_(2018-02-28).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "renault_megane_iv_sedan": [
+      {
+        "file": "renault_megane_iv_sedan/1.webp",
+        "sha256": "34a3c8e9cf078aea0a928a5653627eeb772805cb198b69294a69417660ac47ce",
+        "size_bytes": 38950,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Renault_Megane_Dynamique_S_NAV_DC_1.5_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_megane_iv_sedan/2.webp",
+        "sha256": "4f20e45125f2135aba83581f51c8c6b893af03d1d190e52d5294335c2eb3a4f0",
+        "size_bytes": 37400,
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Renault_Megane_IV_dash.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_megane_iv_sedan/3.webp",
+        "sha256": "c1db89a4757cd6119a1d6659e588c76eaf8e4923fbac8cf4ef598c7161130db3",
+        "size_bytes": 77868,
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Renault_Megane_IV_fl.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_megane_iv_sedan/4.webp",
+        "sha256": "ccdacc09fbfadb2038bc0c3d45694e7fe91ba4ed28f6ad3e5b3744fec9eccf29",
+        "size_bytes": 53798,
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Renault_Megane_IV_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_megane_iv_sedan/5.webp",
+        "sha256": "4998a37e87bda386250860078d9e095d8c802275dee77d72c299f56527d0634a",
+        "size_bytes": 43680,
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Renault_Megane_IV_rl.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

@@ -1,7 +1,7 @@
 {
-  "manifest_version": 18,
+  "manifest_version": 19,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-12T19:53:34Z",
+  "generated_at": "2026-12-12T20:01:49Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -19059,6 +19059,192 @@
         "license": "CC BY-SA 3.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2016_Renault_Megane_IV_rl.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "peugeot_508_r8": [
+      {
+        "file": "peugeot_508_r8/1.webp",
+        "sha256": "415272237839dfd611e98c57acaddf9888ddaf14e749153c45a90602fb6fd1ca",
+        "size_bytes": 97190,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peugeot,_508_Paris_Motor_Show_2018,_Paris.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "peugeot_508_r8/2.webp",
+        "sha256": "c9a5bdba02b8a82529890687fa050ef2a5677a325ae8b613ee955bac6b25a082",
+        "size_bytes": 71514,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peugeot_508_B_Peugeot_Sport_Engineered_SW_(2023)_Auto_Zuerich_2023_1X7A1459.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "peugeot_508_r8/3.webp",
+        "sha256": "720665f837502b813864dd3804152bf3d9cfa305fa75ddf3f8d3c9b42b7b851d",
+        "size_bytes": 81890,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peugeot_508_B_Peugeot_Sport_Engineered_SW_(2023)_Automesse_Ludwigsburg_2024_IMG_1525.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "peugeot_508_r8/4.webp",
+        "sha256": "e93399b616892c602f722af656c4240b78ee794a16e271444dfcc39e33110f79",
+        "size_bytes": 103276,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peugeot_508_B_Peugeot_Sport_Engineered_SW_(2023)_Automesse_Ludwigsburg_2024_IMG_1544.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "peugeot_508_r8/5.webp",
+        "sha256": "9557c3978d66f801c4662f5648976c2aaf6fec5465bbd28ae5f7c4f35c61044a",
+        "size_bytes": 85138,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peugeot_508_B_SW_(2023)_1X7A2504.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "nissan_altima_l34": [
+      {
+        "file": "nissan_altima_l34/1.webp",
+        "sha256": "96e63ed19831290f98108ae1a7d306f46d538040f5f50d8e752056d988bd6730",
+        "size_bytes": 64508,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Altima_Platinum_(6th_Gen)_(2)_front_4.2.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_altima_l34/2.webp",
+        "sha256": "0e72c3dcfca1ed5af7791d57271e6f16533dd147f2ae5c66d46d3cd1574493c1",
+        "size_bytes": 60068,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Altima_Platinum_(6th_Gen)_front_4.2.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_altima_l34/3.webp",
+        "sha256": "6277413d235459ecb9089de741c584a927f1f73bf30a4e7dc7fec2c131987672",
+        "size_bytes": 52776,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Altima_Platinum_(6th_Gen)_rear_4.2.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_altima_l34/4.webp",
+        "sha256": "aefc2c99dc39a500c18206f1e629fd370261e8f24225285eb4d41b80e47e5198",
+        "size_bytes": 46544,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Altima_front_12.24.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_altima_l34/5.webp",
+        "sha256": "7a14ed4ba621bae6a2cfbc7603fc8014474489b4572466c75fa7a6e0fcaa7b4f",
+        "size_bytes": 49944,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Nissan_Altima_rear_12.24.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "subaru_legacy_bn_bw": [
+      {
+        "file": "subaru_legacy_bn_bw/1.webp",
+        "sha256": "66d29d83dabfe6ea5f9f72d3be409bc7a867192f0d16a671957c933af6c98d8c",
+        "size_bytes": 55866,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_3.6RS_2017_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_legacy_bn_bw/2.webp",
+        "sha256": "8d54508cf8eea714bb3424737041d2c94ac290c73fac82b5d20079896fd4fd4a",
+        "size_bytes": 67478,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_3.6RS_2017_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_legacy_bn_bw/3.webp",
+        "sha256": "105835c5b4d30c0d5875b7c37153cfb1ea60b59df2525048ed7be93003f4eb14",
+        "size_bytes": 88706,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_3.6RS_2017_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_legacy_bn_bw/4.webp",
+        "sha256": "f7ac717479895094c3d5cdbf1f3c48b01b71837da171b8a0f628104f3897cc73",
+        "size_bytes": 54418,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_3.6R_Limited_2018_(28253501059).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_legacy_bn_bw/5.webp",
+        "sha256": "a1bb1c61f8c1ca181d569edf977e2e68bc78be14a2c99d3334fcc6a8aae4f16f",
+        "size_bytes": 46672,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_3.6R_Limited_2018_(38460760974).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

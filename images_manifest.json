@@ -1,7 +1,7 @@
 {
-  "manifest_version": 16,
+  "manifest_version": 17,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-12T19:44:06Z",
+  "generated_at": "2026-12-12T19:48:38Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
-        "size_bytes": 73216,
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -18687,6 +18687,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:20191227_K5_Front_Side_(cropped).png",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "bmw_5_g30": [
+      {
+        "file": "bmw_5_g30/1.webp",
+        "sha256": "10d7dc4801a5cfe1694c7a7ede2852a5adee82e32c0e34020e1e3a791f439bd2",
+        "size_bytes": 51916,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_5-Series_(G30)_520d_(2017)_(53327037455).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_5_g30/2.webp",
+        "sha256": "0f596e13e1555fc6ede86b368bff3685bdb3e96e237323aa152a5e0d0ce32c96",
+        "size_bytes": 79452,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_5-Series_(G30)_520d_(2019)_(53509473318).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_5_g30/3.webp",
+        "sha256": "f9ad06c383d687f652c718a5b8babd060ce3285eb89bed5ebda5b81e57208bc3",
+        "size_bytes": 95778,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_5-Series_(G30)_520d_(2020)_(53326804778).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_5_g30/4.webp",
+        "sha256": "605ccd4e01178cb3af2550085d931ae1612334940a85e947c685088ed79c0f2b",
+        "size_bytes": 82978,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_5-Series_(G30)_520d_(2020)_(53327095400).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_5_g30/5.webp",
+        "sha256": "160f71e86bada12b97a8db075d876c37e7ca1672c8c60d32d39398960b58fe06",
+        "size_bytes": 69090,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_5-Series_(G30)_520d_(2022)_(53507258304).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "audi_a6_c8": [
+      {
+        "file": "audi_a6_c8/1.webp",
+        "sha256": "a41fce787580295f34aca30e99f2acd1ee023958f58c4d6f2f6b860a1e8833c9",
+        "size_bytes": 83450,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Audi_A6_Avant_50_TDI_Leonberg_IMG_0175.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a6_c8/2.webp",
+        "sha256": "9c6836cf8cc6e227f961e32a9d47e1eda93e63affeb27416d41ef9c6901bf309",
+        "size_bytes": 64010,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Audi_A6_Avant_50_TDI_Leonberg_IMG_0176.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a6_c8/3.webp",
+        "sha256": "a05d9fbc29cb963012a77bd134f57e37d3a26579d29ea80fdbf264bd4b731ee6",
+        "size_bytes": 87714,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Audi_A6_Avant_50_TDI_Leonberg_IMG_0177.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a6_c8/4.webp",
+        "sha256": "51488084eda669f5fd63ab44ea55fdb22878f026f383b4e821b61bb1caa67bec",
+        "size_bytes": 83486,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Audi_A6_Avant_50_TDI_Leonberg_IMG_0179.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a6_c8/5.webp",
+        "sha256": "4c50f82f147d2dbfcd69788d825c0a6e5d93ea2357cd997692b8fed9f4eb4b42",
+        "size_bytes": 67172,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Audi_A6_S_Line_40_TDi_S-A_2.0.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mercedes_e_w213": [
+      {
+        "file": "mercedes_e_w213/1.webp",
+        "sha256": "56f0a1f6036b41d0b2e67fe90812e06b75cdac7db0d660c7b7e6a12a332baa45",
+        "size_bytes": 58760,
+        "author": "Travelarz",
+        "license": "CC BY-SA 3.0 pl",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blacklane_Mercedes-Benz_E-Class_(W213)_(1)_ITB_2017.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_e_w213/2.webp",
+        "sha256": "a11b4273c83444002cee39c8634b1b7af42ea26280f14b167f640653a4ecf73b",
+        "size_bytes": 62878,
+        "author": "GillyBerlin",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_E-Klasse_(2016)_W213.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_e_w213/3.webp",
+        "sha256": "5700b6b118b7988b7c6ea08600fe7f754fdf038f0930b96957d3b3bbf706bdc3",
+        "size_bytes": 23834,
+        "author": "Kārlis Dambrāns",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W213_(E-class)_doors_with_ambient_lighting,_2016.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_e_w213/4.webp",
+        "sha256": "2356d7f9346bb9e57c85a8fc0522aff7be91cbeeab92343761e1ad6d15854751",
+        "size_bytes": 70840,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W213_E-Class_2016.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_e_w213/5.webp",
+        "sha256": "670f64c81076140cc38b92172e7197d74e9ecc93d9e34e97deacf064644acb6e",
+        "size_bytes": 145944,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W213_E200_2020.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

@@ -8,7 +8,6 @@ on:
   push:
     branches:
       - main
-      - master
     paths:
       - "images_blacklist.json"
   workflow_dispatch:
@@ -33,7 +32,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.ref_name }}
 
       - name: Set up Python
         uses: actions/setup-python@v5

@@ -147,6 +147,17 @@ def save_json(path: Path, data) -> None:
     )
 
 
+def extract_cars_list(db_data, path: Path) -> list[dict]:
+    if isinstance(db_data, dict):
+        raw = db_data.get("cars", [])
+    elif isinstance(db_data, list):
+        raw = db_data
+    else:
+        print(f"[WARN] Неожиданный тип корня JSON ({type(db_data).__name__}) в {path}")
+        return []
+    return [c for c in raw if isinstance(c, dict)]
+
+
 def strip_html(raw: str) -> str:
     if not raw:
         return ""
@@ -560,8 +571,8 @@ def main() -> None:
     parsed_dbs = [(path, load_json(path, {})) for path in db_files]
 
     unique_cars: dict[str, dict] = {}
-    for _, db_data in parsed_dbs:
-        for car in db_data.get("cars", []):
+    for path, db_data in parsed_dbs:
+        for car in extract_cars_list(db_data, path):
             cid = car.get("id")
             if cid and cid not in unique_cars:
                 unique_cars[cid] = car
@@ -676,7 +687,7 @@ def main() -> None:
     db_files_changed = False
     for path, db_data in parsed_dbs:
         file_modified = False
-        for car in db_data.get("cars", []):
+        for car in extract_cars_list(db_data, path):
             cid = car.get("id")
             entries = manifest_cars.get(cid, [])
             new_urls = "|".join(f"{REPO_BASE_PAGES_URL}/images/{e['file']}" for e in entries)

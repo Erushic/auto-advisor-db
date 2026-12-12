@@ -220,7 +220,18 @@ def load_all_cars_from_repo(repo_root: Path) -> list[dict[str, Any]]:
         except Exception as exc:
             print(f"[WARN] Could not parse {path}: {exc}")
             continue
-        for car in payload.get("cars", []):
+
+        if isinstance(payload, dict):
+            cars_list = payload.get("cars", [])
+        elif isinstance(payload, list):
+            cars_list = payload
+        else:
+            print(f"[WARN] Unexpected root type {type(payload).__name__} in {path}")
+            continue
+
+        for car in cars_list:
+            if not isinstance(car, dict):
+                continue
             cid = str(car.get("id") or "").split("__")[0].strip()
             if cid and cid not in cars_by_id:
                 cars_by_id[cid] = car
@@ -276,11 +287,15 @@ def main() -> None:
 
     result_prices: dict[str, Any] = {}
     for car in cars:
-        car_id = str(car["id"]).split("__")[0]
-        brand = car["brand"]
-        model = car["model"]
-        year_from = int(car.get("year_from", 2010))
-        year_to = int(car.get("year_to", 2026))
+        car_id = str(car.get("id") or "").split("__")[0].strip()
+        brand = str(car.get("brand") or car.get("make") or "").strip()
+        model = str(car.get("model") or "").strip()
+        if not car_id or not brand or not model:
+            print(f"[WARN] Skipping malformed car entry: id={car_id!r}, brand={brand!r}, model={model!r}")
+            continue
+
+        year_from = int(car.get("year_from") or car.get("year_start") or 2010)
+        year_to = int(car.get("year_to") or car.get("year_end") or 2026)
 
         entry = dict(previous_prices.get(car_id, {}))
 

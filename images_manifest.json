@@ -1,7 +1,7 @@
 {
-  "manifest_version": 15,
+  "manifest_version": 16,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-12T19:39:16Z",
+  "generated_at": "2026-12-12T19:44:06Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
+        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
+        "size_bytes": 73216,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
-        "size_bytes": 52534,
+        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
+        "size_bytes": 56382,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
-        "size_bytes": 63688,
+        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
+        "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -18501,6 +18501,192 @@
         "license": "CC BY-SA 3.0 de",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
         "source_url": "https://commons.wikimedia.org/wiki/File:Mazda_3_Sports-Line_(III)_%E2%80%93_h_27022020.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "volkswagen_passat_b8_nms": [
+      {
+        "file": "volkswagen_passat_b8_nms/1.webp",
+        "sha256": "ff2d5fcee0dc68611ab1539da92b8eac65f89a7725742779871807c65410e83b",
+        "size_bytes": 67112,
+        "author": "OSX",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Passat_(3G_MY16)_132TSI_station_wagon_(2015-11-11)_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_passat_b8_nms/2.webp",
+        "sha256": "664a75b698839c73d9a516f68cf74eed0a9c3f3865d75ac681a815d2be7d4776",
+        "size_bytes": 63082,
+        "author": "OSX",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Volkswagen_Passat_(3G_MY16)_132TSI_station_wagon_(2015-11-11)_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_passat_b8_nms/3.webp",
+        "sha256": "62b43f85d697bf5f5b5e0986792e3202c72f780bca988a9a63d0eda2aab69a6d",
+        "size_bytes": 61928,
+        "author": "Godmenfat002",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:HK_Kln_Bay_Volkswagen_car_showroom_shop_Passat_ACT_Nov-2015_DSC.JPG",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_passat_b8_nms/4.webp",
+        "sha256": "db2c033047cf95a2d765c4e69fb7d99e2edd696dfb25a59cbca65704717c73c8",
+        "size_bytes": 40548,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Osaka_Motor_Show_2015_(340)_-_Volkswagen_Passat_GTE.JPG",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_passat_b8_nms/5.webp",
+        "sha256": "10faadaee0051dac65344404f96fad6b7826ffc3315a6cb333f5dddce7070211",
+        "size_bytes": 44230,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Osaka_Motor_Show_2015_(341)_-_Volkswagen_Passat_GTE.JPG",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "hyundai_sonata_dn8": [
+      {
+        "file": "hyundai_sonata_dn8/1.webp",
+        "sha256": "6d4646cc78c61c3ec61f86a0bb2fd9cb07f5d5d8651284092d1bcef3ab9c7088",
+        "size_bytes": 61020,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Sonata_(DN8)_front_in_bright_red,_NYIAS_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_sonata_dn8/2.webp",
+        "sha256": "7da5fae7af1487b1a39e26a6516c6ae8650a14651f616d618028236f0a822015",
+        "size_bytes": 65764,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Sonata_(DN8)_rear_NYIAS_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_sonata_dn8/3.webp",
+        "sha256": "7cce194023560a8ffe4557ec9e0aed13833da93ad491b7e4924344297426e07b",
+        "size_bytes": 52360,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Sonata_(DN8)_rear_in_bright_red,_NYIAS_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_sonata_dn8/4.webp",
+        "sha256": "84a62a7bbed4c8750dc36ef055c6847fbc9fa0caa42eddc15b207bb683513ba5",
+        "size_bytes": 95512,
+        "author": "Gold Pony",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Sonata_Limited_(United_States).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_sonata_dn8/5.webp",
+        "sha256": "bb3862ef6603f4f959abe8b0aa6c18841a9457ca14b8e786516ecc2c56562b14",
+        "size_bytes": 78380,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Sonata_Limited_Hybrid_(2024)_(53625588851).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "kia_k5_dl3": [
+      {
+        "file": "kia_k5_dl3/1.webp",
+        "sha256": "422ba4bc3a7067bc81a11b28c27b6670cb438c4842653ff5261c0736f9856a84",
+        "size_bytes": 41648,
+        "author": "Ee2mba",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Kia_K5_side_view.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_k5_dl3/2.webp",
+        "sha256": "f7313e45e917eb98b5ed8499883ad3faae5f10453529740f2078da62774f3a78",
+        "size_bytes": 140432,
+        "author": "SGHFan",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Kia_K5_GT-Line,_matte_gray.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "kia_k5_dl3/3.webp",
+        "sha256": "e8f1c6012478e35edfbcc630fc017bdd71b9de82bfa63c675b4740355a7b3220",
+        "size_bytes": 67426,
+        "author": "Ki hoon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20191227_K5_DL3_Front_Side.png",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_k5_dl3/4.webp",
+        "sha256": "3003042eb208250176ae7f149d72f32db4151dbff97b6c97984f81ec1add557e",
+        "size_bytes": 100050,
+        "author": "Ki hoon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20191227_K5_Front_Side.png",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_k5_dl3/5.webp",
+        "sha256": "9b6c84f858116dd3e0d0e42671621bd5f0ab3c98b93d5061eb6a42734ba2f60e",
+        "size_bytes": 78916,
+        "author": "Ki hoon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:20191227_K5_Front_Side_(cropped).png",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

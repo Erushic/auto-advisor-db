@@ -10,6 +10,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: merge-car-database
+  cancel-in-progress: false
+
 jobs:
   merge:
     runs-on: ubuntu-latest
@@ -23,18 +27,22 @@ jobs:
           import glob, json, os
           from datetime import date
 
-          # 1. Читаем текущую версию и увеличиваем на 1
+          # 1. Читаем текущий version.json (сохраняя остальные поля!) и увеличиваем версию
           version_file = "version.json"
-          version = 1
+          version_data = {}
           if os.path.exists(version_file):
-              with open(version_file, "r", encoding="utf-8") as f:
-                  version = json.load(f).get("version", 0) + 1
+              with open(version_file, "r", encoding="utf-8-sig") as f:
+                  loaded = json.load(f)
+                  if isinstance(loaded, dict):
+                      version_data = loaded
+
+          version = max(int(version_data.get("version", 0)), int(version_data.get("db_version", 0))) + 1
 
           # 2. Собираем и проверяем все батчи
           all_cars = []
           seen_ids = set()
           for path in sorted(glob.glob("batches/*.json")):
-              with open(path, "r", encoding="utf-8") as f:
+              with open(path, "r", encoding="utf-8-sig") as f:
                   data = json.load(f)
 
               if isinstance(data, list):
@@ -59,18 +67,23 @@ jobs:
                   all_cars.append(car)
 
           # 3. Сохраняем единую базу cars_db.json
+          today = date.today().isoformat()
           merged = {
               "schema_version": 3,
               "db_version": version,
-              "generated_at": date.today().isoformat(),
+              "generated_at": today,
               "cars": all_cars
           }
           with open("cars_db.json", "w", encoding="utf-8") as f:
               json.dump(merged, f, ensure_ascii=False, indent=2)
 
-          # 4. Обновляем version.json
+          # 4. Обновляем version.json без потери метаданных манифеста картинок
+          version_data["version"] = version
+          version_data["db_version"] = version
+          version_data.setdefault("schema_version", 3)
+          version_data["updated_at"] = today
           with open(version_file, "w", encoding="utf-8") as f:
-              json.dump({"version": version}, f, indent=2)
+              json.dump(version_data, f, ensure_ascii=False, indent=2)
 
           print(f"Готово! Собрано авто: {len(all_cars)}, новая версия: {version}")
           EOF
@@ -78,7 +91,12 @@ jobs:
       - name: Commit merged database
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add cars_db.json version.json
-          git diff --staged --quiet || git commit -m "Auto-merge DB v$(python3 -c 'import json; print(json.load(open(\"version.json\"))[\"version\"])')"
+          if git diff --staged --quiet; then
+            echo "Нет изменений для коммита."
+            exit 0
+          fi
+          git commit -m "Auto-merge DB v$(python3 -c 'import json; print(json.load(open("version.json", encoding="utf-8-sig"))["version"])')"
+          git pull --rebase origin main
           git push

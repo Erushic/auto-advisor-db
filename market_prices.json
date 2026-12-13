@@ -69,7 +69,7 @@
     "skoda_kodiaq_ns7": {
       "ua_usd": {
         "median": 27400,
-        "p25": 24500,
+        "p25": 24400,
         "p75": 33700,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -176,7 +176,7 @@
     },
     "subaru_outback_bt": {
       "ua_usd": {
-        "median": 24000,
+        "median": 23700,
         "p25": 19400,
         "p75": 27200,
         "sample_count": 20,
@@ -321,7 +321,7 @@
     "volkswagen_troc_a11": {
       "ua_usd": {
         "median": 21800,
-        "p25": 19400,
+        "p25": 19300,
         "p75": 23000,
         "sample_count": 18,
         "source": "AUTO.RIA"
@@ -1139,8 +1139,8 @@
     },
     "lexus_ux_za10": {
       "ua_usd": {
-        "median": 30000,
-        "p25": 26000,
+        "median": 28900,
+        "p25": 25600,
         "p75": 31500,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -1157,7 +1157,7 @@
     },
     "infiniti_qx60_l50_l51": {
       "ua_usd": {
-        "median": 18200,
+        "median": 17400,
         "p25": 14500,
         "p75": 25200,
         "sample_count": 20,
@@ -1247,8 +1247,8 @@
     },
     "audi_etron_q8_etron_ge": {
       "ua_usd": {
-        "median": 28200,
-        "p25": 25100,
+        "median": 27800,
+        "p25": 24700,
         "p75": 32400,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -1265,10 +1265,10 @@
     },
     "volvo_ex30_1gen": {
       "ua_usd": {
-        "median": 28200,
-        "p25": 26900,
-        "p75": 32500,
-        "sample_count": 19,
+        "median": 28400,
+        "p25": 26800,
+        "p75": 32600,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -1364,7 +1364,7 @@
     },
     "honda_civic_fc_fe": {
       "ua_usd": {
-        "median": 15400,
+        "median": 14700,
         "p25": 12600,
         "p75": 18800,
         "sample_count": 20,

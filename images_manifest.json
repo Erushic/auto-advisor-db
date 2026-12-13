@@ -1,7 +1,7 @@
 {
-  "manifest_version": 24,
+  "manifest_version": 25,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-13T10:24:32Z",
+  "generated_at": "2026-12-13T10:55:39Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
-        "size_bytes": 73216,
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
-        "size_bytes": 56382,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
         "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
         "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
+        "size_bytes": 63688,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -20200,6 +20200,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_250_4MATIC_Coup%C3%A9_Sports_Art_Car_(C253)_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "toyota_highlander_xu50_rest": [
+      {
+        "file": "toyota_highlander_xu50_rest/1.webp",
+        "sha256": "7d36f203bada686946da13c2ce155824b1bbf72c85c9cfc84d0ef6bd41bc6e59",
+        "size_bytes": 80760,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017-2019_Toyota_Highlander_New_Jersey_Taxi.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "toyota_highlander_xu50_rest/2.webp",
+        "sha256": "7c64ff43e422eb148816547671f2abd7c68b6f467dcbffe672b26232306fece8",
+        "size_bytes": 39614,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:17-19_Toyota_Highlander_XLE_AWD_03-26-2020_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_highlander_xu50_rest/3.webp",
+        "sha256": "0a5f50fdfa6f320d98b9835b4eaa2297957b6017aa5345a6ece37f81d7f94ef7",
+        "size_bytes": 105370,
+        "author": "Jason Lawrence",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_Highlander_XLE_AWD_(rear).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "toyota_highlander_xu50_rest/4.webp",
+        "sha256": "105e82f01597e20824c5927858a8337d8c9ca5a4f08040082c5c13cc2d4f7341",
+        "size_bytes": 53778,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%2717_Toyota_Highlander.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "toyota_highlander_xu50_rest/5.webp",
+        "sha256": "f42e032f3462fe263ad76457dca5c47505ee06739dcc28db38b3386e44addcf0",
+        "size_bytes": 80532,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%2717_Toyota_Highlander_(MIAS_%2717).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "subaru_outback_bs_rest": [
+      {
+        "file": "subaru_outback_bs_rest/1.webp",
+        "sha256": "9a55e03ba9cc1d9286593545de1f9135db80334aa81bf4869935038de37c9471",
+        "size_bytes": 74626,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Outback_2.5i_Limited_2016_(33464702725).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_outback_bs_rest/2.webp",
+        "sha256": "0a2a31bf304607a15fcf366105e4c0a67ef32f8b714cf86258088f5357abfcfa",
+        "size_bytes": 32530,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Outback_3.6R_Limited_(2017)_(53652203084).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "subaru_outback_bs_rest/3.webp",
+        "sha256": "595e44e08cbd4cd3689cfe987e510f8b9a7db9317a88ce96c2f3f4b44419faae",
+        "size_bytes": 83512,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Outback_3.6R_Limited_2016_(38636840581).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_outback_bs_rest/4.webp",
+        "sha256": "f0e84859865366992a34bc965545dea0f9b4fe9167cb2ab56d763f852dea08e3",
+        "size_bytes": 47912,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Outback_3.6R_Premium_2017_(25960903457).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_outback_bs_rest/5.webp",
+        "sha256": "176ceb39677d4a9be74f6ddfcb96e1bdd5a2eb2729825142be74e15e26be3c7e",
+        "size_bytes": 36776,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%2718_Subaru_Outback.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "kia_sportage_ql_rest": [
+      {
+        "file": "kia_sportage_ql_rest/1.webp",
+        "sha256": "39eeb6fec7a52ba2100f06e8c97260b98fca2978fb645b074c6c43c877129f78",
+        "size_bytes": 83616,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Kia_Sportage_(QL_MY18)_Si_wagon_(2018-03-26)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_sportage_ql_rest/2.webp",
+        "sha256": "8c146fb160a05e590c3c8df58e06924c51f3e37e793aa57895189609a1f4b88c",
+        "size_bytes": 86906,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Kia_Sportage_(QL_MY18)_Si_wagon_(2018-03-26)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_sportage_ql_rest/3.webp",
+        "sha256": "b18b7491a24981ef9ab0638d83884145cc92415ab9de4e97c4e6e3384d611da6",
+        "size_bytes": 59100,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Sportage_(QL_II_MY19)_Si_2WD_wagon_(2018-11-26)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_sportage_ql_rest/4.webp",
+        "sha256": "b6fd5b2cf1d47c26f76d07285b4a0e307ea64fde1890ddf42a1867efab0c5329",
+        "size_bytes": 52816,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Sportage_(QL_II_MY19)_Si_2WD_wagon_(2018-11-26)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_sportage_ql_rest/5.webp",
+        "sha256": "c6139309532f8c90ed522f9d11cff06cd9b75dda522f5a478c96723ff9d1d810",
+        "size_bytes": 39624,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Sportage_(QL_MY18)_Si_wagon_(2018-11-02)_01.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

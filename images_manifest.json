@@ -1,7 +1,7 @@
 {
-  "manifest_version": 23,
+  "manifest_version": 24,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-13T10:17:24Z",
+  "generated_at": "2026-12-13T10:24:32Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -20014,6 +20014,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_XC90_T6_Momentum_in_Magic_Blue_Metallic,_Front_Left,_05-06-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "nissan_murano_z52_pre_rest": [
+      {
+        "file": "nissan_murano_z52_pre_rest/1.webp",
+        "sha256": "468374532493a5feaa43d0acc94ca4848484b4a9ea6fe6a4b5d00784034e0265",
+        "size_bytes": 47780,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Dongfeng-Nissan_Murano_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_murano_z52_pre_rest/2.webp",
+        "sha256": "350d6c4b4fd0bf577650c565e8ae3a3c5db4c40e0210e44a943abdec5ec8fc81",
+        "size_bytes": 46440,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Dongfeng-Nissan_Murano_(rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_murano_z52_pre_rest/3.webp",
+        "sha256": "afc1a0676109717b914f507e28096a899d54f26ac7278760a0784c0677fa7c20",
+        "size_bytes": 49790,
+        "author": "Minseong Kim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Nissan_Murano(side).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_murano_z52_pre_rest/4.webp",
+        "sha256": "646fe2af317a2f0e0c9fb9afadaada4558544a1165c3e8eaa46dabaa5f8cc436",
+        "size_bytes": 81676,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Nissan_Murano,_Front_Right,_07-28-2020.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_murano_z52_pre_rest/5.webp",
+        "sha256": "b9a9a1b4ed1537c7d24a46a3ab3ab6925ce6ba0cf3252ef3232d2f8ccf232935",
+        "size_bytes": 67648,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Nissan_Murano_Platinum_in_Brilliant_Silver,_Front_Left,_04-29-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "tesla_model_y_pre_juniper": [
+      {
+        "file": "tesla_model_y_pre_juniper/1.webp",
+        "sha256": "81f7da6342d19504f6c031831f3085abd12f578388933aef1897073584eb3979",
+        "size_bytes": 52862,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Tesla_Model_Y,_front_5.16.21.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_y_pre_juniper/2.webp",
+        "sha256": "95a2b7ee2150063c5a3694c18425862733652667ad3d7d8d15624dee0b362a35",
+        "size_bytes": 114286,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Tesla_Model_Y,_front_8.1.20.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_y_pre_juniper/3.webp",
+        "sha256": "0af6e6f08ef8fffeafb46a47d799824e2c140dd44998bc210519895e73909140",
+        "size_bytes": 101200,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Tesla_Model_Y,_rear_8.1.20.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_y_pre_juniper/4.webp",
+        "sha256": "2874f15460d39c42bdca3b6dfacf87d8dcd877f3945a3ea93cd701aa81a27b74",
+        "size_bytes": 46244,
+        "author": "U.S. National Highway Traffic Safety Administration",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Tesla_Model_Y._(United_States)_rear_view_NHTSA.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_y_pre_juniper/5.webp",
+        "sha256": "05183197c211d24fc239fef6507a7f624017e331eb4a0adff7197d2a436f075a",
+        "size_bytes": 46992,
+        "author": "U.S. National Highway Traffic Safety Administration",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Tesla_Model_Y_(United_States)_front_view_NHTSA.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "mercedes_glc_coupe_c253_c254": [
+      {
+        "file": "mercedes_glc_coupe_c253_c254/1.webp",
+        "sha256": "b25f039f30150c58cb73d543e5b0a0bcf4b80c9bd5d3bc4274f3d22b0c1b905e",
+        "size_bytes": 46912,
+        "author": "Makizox",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-Benz_GLC_250d_4Matic_AMG_Line_Coupe_Automatic_2.1_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_glc_coupe_c253_c254/2.webp",
+        "sha256": "c20f73c058d08c66df7dc2d77a7e17c21422604080194634a347bfac220636d2",
+        "size_bytes": 41062,
+        "author": "Makizox",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-Benz_GLC_250d_4Matic_AMG_Line_Coupe_Automatic_2.1_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_glc_coupe_c253_c254/3.webp",
+        "sha256": "395a8416d4404e01a90b2e0c10807f1ab5d35b577480220491f41301ad313d20",
+        "size_bytes": 41866,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLC43_4MATIC_Coup%C3%A9_(C253)_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_glc_coupe_c253_c254/4.webp",
+        "sha256": "d5173bcd611238cdcf672eed7787c7e12d14bdc873978314e01a4e747901a23e",
+        "size_bytes": 38604,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLC43_4MATIC_Coup%C3%A9_(C253)_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_glc_coupe_c253_c254/5.webp",
+        "sha256": "9dd701432cdc996e515add6e3ce9b6a2734f7a0a0108522693f3f4f691ae0624",
+        "size_bytes": 54018,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLC_250_4MATIC_Coup%C3%A9_Sports_Art_Car_(C253)_front.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

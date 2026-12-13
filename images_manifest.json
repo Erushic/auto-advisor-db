@@ -1,7 +1,7 @@
 {
-  "manifest_version": 22,
+  "manifest_version": 23,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-13T10:08:03Z",
+  "generated_at": "2026-12-13T10:17:24Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
+        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
+        "size_bytes": 73216,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
-        "size_bytes": 52534,
+        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
+        "size_bytes": 56382,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
-        "size_bytes": 63688,
+        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
+        "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -19642,6 +19642,378 @@
         "license": "CC BY-SA 2.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2016_Mazda_CX-3_GT_front_(20417088803).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "kia_sorento_um_rest": [
+      {
+        "file": "kia_sorento_um_rest/1.webp",
+        "sha256": "707aabadeecceed55bfa82a3c745fe0d3acd90c64a98554de7438fc9d1933421",
+        "size_bytes": 67476,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Kia_Sorento_(UM_MY17)_Si_V6_AWD_wagon_(2018-10-01)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_sorento_um_rest/2.webp",
+        "sha256": "0d6ffcc150d2f3d5ce3d3df7f800ab535d86fa0a52281b00d0b57cb66130c879",
+        "size_bytes": 54256,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Kia_Sorento_(UM_MY17)_Si_V6_AWD_wagon_(2018-10-01)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_sorento_um_rest/3.webp",
+        "sha256": "96d57342e848256117cede9541bde053fdb41a67a1b75c9d18d25dededa2266b",
+        "size_bytes": 63746,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Sorento_KX-2_CRDI_ISG_4X4_2.2_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_sorento_um_rest/4.webp",
+        "sha256": "06789460afd43f5ac86160a162071257651b166b21c95a175a9396ff9539f8de",
+        "size_bytes": 65108,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Sorento_KX-2_CRDI_ISG_4X4_2.2_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_sorento_um_rest/5.webp",
+        "sha256": "291fcffed0abd6d0f6b132c4b92d59f3a7bce093ae2ccd81a9fe8fb893627378",
+        "size_bytes": 57912,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Sorento_KX-2_CRDi_ISG_4X4_2.2_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "lincoln_mkc_mkx": [
+      {
+        "file": "lincoln_mkc_mkx/1.webp",
+        "sha256": "75d2e1467ecd3806292ccbdd8e0f473e050084ba7b0c6b1ba7bc05a7859be19c",
+        "size_bytes": 67812,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Lincoln_MKC_%27Select%27_2.0L_front_6.9.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lincoln_mkc_mkx/2.webp",
+        "sha256": "5af7fe4adebbd6cc92b263e67663baa5c06dfecae9a956420cfcd09e99d7d2d8",
+        "size_bytes": 90436,
+        "author": "Syntaxlord",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Lincoln_MKC,_North_American_model.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lincoln_mkc_mkx/3.webp",
+        "sha256": "b104b59056ddf60a6b03d27b3c6070873d3bae9899f6eda01452c862c581c439",
+        "size_bytes": 63520,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Lincoln_MKC_(SIAM_2018).JPG",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "lincoln_mkc_mkx/4.webp",
+        "sha256": "9663b99422bb7a1fb4f87b0d96520c2d8d74ff74579c0cdf0ccfc74fcf7fee6c",
+        "size_bytes": 111640,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Lincoln_MKX.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lincoln_mkc_mkx/5.webp",
+        "sha256": "1196882a218d88403dff4a380642c5b262c32686733e99a1bb70519bed0f648d",
+        "size_bytes": 73296,
+        "author": "Jason Lawrence",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lincoln_MKX_2016.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "infiniti_qx70_qx50_v6": [
+      {
+        "file": "infiniti_qx70_qx50_v6/1.webp",
+        "sha256": "8fc2c38579f8e26b7ebe9db977516cc1d97196511ef1d3dd5cbe258af6967fe8",
+        "size_bytes": 86436,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Infiniti_QX70_S_Diesel_Automatic_3.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_qx70_qx50_v6/2.webp",
+        "sha256": "d3ea4371d449e6b5cb2f382fe16ae3523415701afb69647c35edf5d12a80b633",
+        "size_bytes": 92850,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Infiniti_QX70_S_Diesel_Automatic_3.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_qx70_qx50_v6/3.webp",
+        "sha256": "007a1676430d6957e26af54a772e937292c49cf4d7b069e83d09892a544ae19c",
+        "size_bytes": 31654,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Infiniti_QX70.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "infiniti_qx70_qx50_v6/4.webp",
+        "sha256": "026a99f0b9ea0a09ad539372ace19a6092518ebd02994475834ea999d31744f4",
+        "size_bytes": 64634,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Infiniti_QX_70_2017_(30083132067).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_qx70_qx50_v6/5.webp",
+        "sha256": "cdae946e00d82c7afe7d194d238807e616e4fe1956ca63ff881629022520c2bc",
+        "size_bytes": 93952,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Infiniti_QX70.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "gmc_yukon_xl_k2xx_t1xx": [
+      {
+        "file": "gmc_yukon_xl_k2xx_t1xx/1.webp",
+        "sha256": "40527b4cddcddb4ef6ce7ba971a6b7ec07259702ef98096f9c3f37097dc6ccf0",
+        "size_bytes": 56802,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_GMC_Yukon_Denali.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gmc_yukon_xl_k2xx_t1xx/2.webp",
+        "sha256": "43c19b5f5fece68d61eddc0a55d5acac1df35640da17d77b165263b69c1c9d36",
+        "size_bytes": 102436,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_GMC_Yukon_Denali_black,_Aug_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "gmc_yukon_xl_k2xx_t1xx/3.webp",
+        "sha256": "4c3f5106b0ba2da0154afbc49666fa7e45d429dfd3a242fe93851eaf5c3a1768",
+        "size_bytes": 83198,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_GMC_Yukon_Denali_black,_Aug_2026_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "gmc_yukon_xl_k2xx_t1xx/4.webp",
+        "sha256": "ac158c4eb86f3ed1365f7c15a9e2292d29e114d348b9391821592da51fdedf9d",
+        "size_bytes": 117418,
+        "author": "Ominae",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GMC_Yukon_XL_Denali_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gmc_yukon_xl_k2xx_t1xx/5.webp",
+        "sha256": "fd77232eeac234996806ebf181e91846629b45dd6bd1c18e876cdc3d56d72952",
+        "size_bytes": 108214,
+        "author": "Ominae",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GMC_Yukon_XL_Denali_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "land_rover_range_rover_sport_l494_pre": [
+      {
+        "file": "land_rover_range_rover_sport_l494_pre/1.webp",
+        "sha256": "4a775ddca6742b24acca0627301ee5480b27c15b251ab426bfb7d69eec8a0948",
+        "size_bytes": 56624,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Land_Rover_Range_Rover_Sport_(L494_MY16.5)_HSE_SDV6_wagon_(2017-01-22)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_range_rover_sport_l494_pre/2.webp",
+        "sha256": "afc8f1ac7ca381a32db243d4de7885e21b42328a1e340c2133ebe26028ded4e5",
+        "size_bytes": 66948,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Land_Rover_Range_Rover_Sport_(L494_MY16.5)_HSE_SDV6_wagon_(2017-01-22)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_range_rover_sport_l494_pre/3.webp",
+        "sha256": "6b312aad1a1aa6110c64720029d2f5f29a7c686c9ba7d0a0c4ca3319232fcadf",
+        "size_bytes": 64050,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Land_Rover_Range_Rover_(L494_MY16.5)_HSE_SDV6_wagon_(2018-08-31)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_range_rover_sport_l494_pre/4.webp",
+        "sha256": "167e24e4223e1526fe97717b2efb5ed33590bd5a13a07bce1e693954e8eab278",
+        "size_bytes": 52720,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Land_Rover_Range_Rover_(L494_MY16.5)_HSE_SDV6_wagon_(2018-08-31)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_range_rover_sport_l494_pre/5.webp",
+        "sha256": "ff7be3e07954413a84a9e1f9ceee69eef13a81fcea9c46ad5e7ceb9d8d60fc6a",
+        "size_bytes": 76664,
+        "author": "Makizox",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Range_Rover_Sport_HSE_Automatic_3.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "volvo_xc90_spa_pre_rest": [
+      {
+        "file": "volvo_xc90_spa_pre_rest/1.webp",
+        "sha256": "c9a81096716270c9ab90daeab629c56051cbfae08c065279bd22ee07e1d58a6c",
+        "size_bytes": 71282,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_XC90_D5_Inscription_wagon_(2017-08-26)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_xc90_spa_pre_rest/2.webp",
+        "sha256": "3096eb8ddb6036bea2ef1f743c29d0cce9a2ec3d5c51ec5871ca39866a82730f",
+        "size_bytes": 66118,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_XC90_D5_Inscription_wagon_(2017-08-26)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_xc90_spa_pre_rest/3.webp",
+        "sha256": "09d84a7a64dfe2827a72dec680821524217872a089bded7bc2d079aa3428a6e6",
+        "size_bytes": 47038,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_XC90_Momentum,_front_left_in_Silver_(Astoria).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_xc90_spa_pre_rest/4.webp",
+        "sha256": "8c8745471e19f7cb8aee43c0ccbdcfe36d5447b971d144e63f4bd729cf713d81",
+        "size_bytes": 38368,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_XC90_Momentum,_rear_left_in_Silver_(Astoria).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_xc90_spa_pre_rest/5.webp",
+        "sha256": "baeeb39e7d5204f4fe2ad922beceb5b1b184cc6bcf8b6aa36338765f74641a18",
+        "size_bytes": 72194,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_XC90_T6_Momentum_in_Magic_Blue_Metallic,_Front_Left,_05-06-2023.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

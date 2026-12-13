@@ -1,7 +1,7 @@
 {
-  "manifest_version": 25,
+  "manifest_version": 26,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-13T10:55:39Z",
+  "generated_at": "2026-12-13T11:00:38Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
+        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
+        "size_bytes": 73216,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,24 +10630,24 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
-        "size_bytes": 52534,
+        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
+        "size_bytes": 56382,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
-        "size_bytes": 63688,
+        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
+        "size_bytes": 52534,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -20386,6 +20386,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Sportage_(QL_MY18)_Si_wagon_(2018-11-02)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "hyundai_tucson_tl_rest": [
+      {
+        "file": "hyundai_tucson_tl_rest/1.webp",
+        "sha256": "4a0fd826e04a8fab21ea98b3b89ad994a05c953b9095df4e2d5158e8e10bf491",
+        "size_bytes": 47150,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Tucson_(TL)_Active_X_wagon_(2018-08-27)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_tucson_tl_rest/2.webp",
+        "sha256": "8360b945d27577802584b8e7840a526ff79eaf9cd7c3aff82e461087d396bb58",
+        "size_bytes": 55616,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Hyundai_Tucson_(TL)_Active_X_wagon_(2018-08-27)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_tucson_tl_rest/3.webp",
+        "sha256": "68a68308d4c3e9bebc8a025b462cf2597520017ac810d0ff782a40740a4b8da1",
+        "size_bytes": 57924,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_Tucson_(TL)_Active_X_wagon_(2018-08-20)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_tucson_tl_rest/4.webp",
+        "sha256": "be344bd792da0e988fc2480dc1c49a12a9d230affcdf15b1b61ce811f832f23f",
+        "size_bytes": 56236,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_Tucson_(TL)_Active_X_wagon_(2018-08-20)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_tucson_tl_rest/5.webp",
+        "sha256": "6686cb5c4bcf20c49d4a51476fe5dc56a24dcd2ce999178fab846ed478ff8ba5",
+        "size_bytes": 54382,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_Tucson_(TL2_MY18)_Active_2WD_wagon_(2018-10-01)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mercedes_gle_coupe_c292_c167": [
+      {
+        "file": "mercedes_gle_coupe_c292_c167/1.webp",
+        "sha256": "694e870c7995181290ae056429bd310fefd12a258002986f6ae9819791f315ca",
+        "size_bytes": 64308,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Grey_2017_Mercedes-AMG_GLE_Coupe_63S_(50885018008).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_gle_coupe_c292_c167/2.webp",
+        "sha256": "27cdd98d1ba507c195b02cf774b9995ecfaf6aab20d7844afc2772b9c01b0d1c",
+        "size_bytes": 27878,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLE_Coupe_OrangeArt_Edition,_IAA_2017,_Frankfurt_(1Y7A3478).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_gle_coupe_c292_c167/3.webp",
+        "sha256": "9c40ef3d57da30d9f1fa6941dc2e82d18f26872c0dfe2cb95fda74bfbf873d01",
+        "size_bytes": 79816,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes_AMG_GLE_63S_Coupe_2017_(33598010810).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_gle_coupe_c292_c167/4.webp",
+        "sha256": "fd836881133a116a0a05f32bc6c8c02ce745419bd6229f3f6490bf812ebc023b",
+        "size_bytes": 54786,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_GLE_350d_Coupe_4Matic_2016_(38435906004).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_gle_coupe_c292_c167/5.webp",
+        "sha256": "fb1230b62cdcb4435496b7a0a870f1009c80e5dc47417e954be3b1078725b7b6",
+        "size_bytes": 41734,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_GLE_350d_Coupe_4Matic_2016_(38435906004)_(cropped).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "land_rover_evoque_l538_rest": [
+      {
+        "file": "land_rover_evoque_l538_rest/1.webp",
+        "sha256": "1230b0e97302a1d84443fb5935ef16a2d51948d40da37f34e0c6f9275df7b07f",
+        "size_bytes": 49010,
+        "author": "Jeremy from Sydney, Australia",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Range_Rover_Evoque_(L538_MY15)_SD4_Pure_Tech_4WD_5-door_wagon_(28640085501).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "land_rover_evoque_l538_rest/2.webp",
+        "sha256": "2660b1d8d4975d159e6440f8b756b959fd562cd5a36d1fa94b844364e54b7a9c",
+        "size_bytes": 54306,
+        "author": "Jeremy from Sydney, Australia",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Land_Rover_Range_Rover_Evoque_(L538_MY15)_SD4_Pure_Tech_4WD_5-door_wagon_(28718068265).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "land_rover_evoque_l538_rest/3.webp",
+        "sha256": "09e06b820d2effd3a0b0dd086889cb1c20eff8c7ff283bd934d14a06aabce68a",
+        "size_bytes": 81142,
+        "author": "DeFacto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Evoque_Convertible_2016_-_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_evoque_l538_rest/4.webp",
+        "sha256": "e71ea5452d6933936a40c06562321e23697da70d552d89b3c80796d0040f8ecc",
+        "size_bytes": 103670,
+        "author": "DeFacto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Evoque_Convertible_2016_-_front_2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "land_rover_evoque_l538_rest/5.webp",
+        "sha256": "0f61f7963c887815c0186aa342c26f3f01d01f1a4d9296f145faa545687f6581",
+        "size_bytes": 101092,
+        "author": "DeFacto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Evoque_Convertible_2016_-_front_three-quarter.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

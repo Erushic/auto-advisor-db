@@ -72,11 +72,17 @@ EXCLUDED_KEYWORDS = [
     "electric motor", "traction motor", "drive unit", "power unit", "control unit",
     "hybrid system", "hybrid synergy", "power split", "tnga", "dynamic force", "a25a",
     "diecast", "tomica", "hot wheels", "matchbox", "lego", "scale model", "toy", "miniature",
-    "crash", "wreck", "damaged", "salvage", "accident", "rust", "corrosion",
+    "crash", "crashed", "crashing", "wreck", "wrecked", "wreckage",
+    "damage", "damaged", "damages", "salvage", "salvaged", "accident", "accidents", "accidental",
+    "collision", "collided", "smash", "smashed", "destroyed", "totaled", "totalled",
+    "writeoff", "write-off", "burnt", "burned", "fire", "rust", "corrosion", "rusted",
+    "unfall", "unfallwagen", "schaden", "beschädigt", "beschadigt", "totalschaden", "wrack",
+    "accidenté", "accidente", "endommagé", "endommage", "épave", "epave",
+    "битый", "авария", "дтп", "разбитый", "разбит", "сгорел", "пожар",
 ]
 
 EXCLUDED_REGEX = re.compile(
-    r"(?:^|[^a-z0-9])(?:" + "|".join(re.escape(k) for k in EXCLUDED_KEYWORDS) + r")(?:e?s)?\d*(?:[^a-z0-9]|$)"
+    r"(?:^|[^a-z0-9])(?:" + "|".join(re.escape(k) for k in EXCLUDED_KEYWORDS) + r")(?:e?s|ed|ing)?\d*(?:[^a-z0-9]|$)"
 )
 
 GENERIC_MODEL_WORDS = {
@@ -231,8 +237,21 @@ def clean_brand_variants(brand: str) -> list[str]:
 
 def clean_model_variants(model: str) -> list[str]:
     primary_parts = split_clean_variants(model)
+    expanded = []
+    first_prefix = primary_parts[0].split()[0] if primary_parts else ""
+
+    for part in primary_parts:
+        expanded.append(part)
+        clean_part = part.replace("#", "").strip()
+        if clean_part:
+            expanded.append(clean_part)
+        if first_prefix and not part.lower().startswith(first_prefix.lower()):
+            expanded.append(f"{first_prefix} {part}")
+            if clean_part:
+                expanded.append(f"{first_prefix} {clean_part}")
+
     aliases = [m.strip() for m in re.findall(r"\(([^)]+)\)", model) if m.strip() and not re.search(r"[а-яА-ЯёЁ]", m)]
-    return list(dict.fromkeys([*primary_parts, *aliases]))
+    return list(dict.fromkeys([*expanded, *aliases]))
 
 
 def extract_chassis_codes(generation: str) -> list[str]:
@@ -271,7 +290,7 @@ def extract_identity_tokens(brand: str, model: str, generation: str) -> list[str
             if len(part) >= 2 and part not in GENERIC_MODEL_WORDS and not re.match(r"^(mk|gen)\d+$", part) and part not in brand_words:
                 tokens.append(part)
         mv_alnum = re.sub(r"[^a-z0-9]", "", mv.lower())
-        if len(mv_alnum) >= 3 and mv_alnum not in GENERIC_MODEL_WORDS:
+        if len(mv_alnum) >= 2 and mv_alnum not in GENERIC_MODEL_WORDS:
             tokens.append(mv_alnum)
 
     clean_gen = generation.split("(")[0].strip().lower()
@@ -377,7 +396,7 @@ def build_queries(brand: str, model: str, generation: str, year_from: int | None
     if len(brand_variants) > 1 and len(model_variants) >= len(brand_variants):
         pairs = list(zip(brand_variants, model_variants))
     else:
-        pairs = [(b, m) for b in brand_variants[:2] for m in model_variants[:3]]
+        pairs = [(b, m) for b in brand_variants[:2] for m in model_variants[:4]]
 
     for b, m in pairs:
         for yr in target_years:

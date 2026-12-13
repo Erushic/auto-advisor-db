@@ -1,7 +1,7 @@
 {
-  "manifest_version": 20,
+  "manifest_version": 21,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-13T09:58:33Z",
+  "generated_at": "2026-12-13T10:04:55Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,6 +8472,18 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
         "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
         "size_bytes": 65334,
         "author": "Damian B Oh",
@@ -8483,7 +8495,7 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/3.webp",
+        "file": "genesis_gv90_2026/4.webp",
         "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
         "size_bytes": 60654,
         "author": "Damian B Oh",
@@ -8495,25 +8507,13 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/4.webp",
+        "file": "genesis_gv90_2026/5.webp",
         "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
         "size_bytes": 63358,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
-        "size_bytes": 59578,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -19272,6 +19272,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Legacy_3.6R_Limited_2018_(38460760974).jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "ford_ecosport_bk": [
+      {
+        "file": "ford_ecosport_bk/1.webp",
+        "sha256": "2dd19e799c5e45dd10c04bd9d9f320c6727d897f7fe3a9151082483f6f35c1f5",
+        "size_bytes": 70572,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_(BK)_Ambiente_wagon_(2018-11-02).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_ecosport_bk/2.webp",
+        "sha256": "1ea5874d142e31640b0464fa2ef8acee9b1e707cb03f60156c33573cc6707f87",
+        "size_bytes": 81748,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_SE_4WD,_Front_Right,_09-25-2020.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_ecosport_bk/3.webp",
+        "sha256": "ec2240b39a9cff4d09e6a219eb1ed983075092d7df253dbd16849e81d5a1ce94",
+        "size_bytes": 68906,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_SE_in_White_Platinum,_Front_Left,_07-17-2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_ecosport_bk/4.webp",
+        "sha256": "31bf59928792a168db1ee9b401cc18b55cf6efc93e2965289bb4e23dc617c9d7",
+        "size_bytes": 77754,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_front_2.24.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_ecosport_bk/5.webp",
+        "sha256": "4628883b4e858371e10af96f11d51711ebdcf8b1cdc61d05488b6baf23e03eb8",
+        "size_bytes": 67198,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_rear_2.24.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "dodge_journey_jc_rest": [
+      {
+        "file": "dodge_journey_jc_rest/1.webp",
+        "sha256": "629e02bb349ca88efb2a0919c4d1ff93c36c5099b6a4bd10b3b4acf32d189398",
+        "size_bytes": 71450,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Dodge_Journey_Canada_Value_Package_in_Redline_Pearl,_rear_right,_2024-06-17.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dodge_journey_jc_rest/2.webp",
+        "sha256": "69407212ac55443994fd58d035e7c330de05ffebe5438af990b06c1850b2a798",
+        "size_bytes": 64434,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Dodge_Journey_Crossroad_(Joshua_Tree).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dodge_journey_jc_rest/3.webp",
+        "sha256": "1a19d3e576e8989de93aa15b16723a6664332153048d65d5297a0ab1cdc8718e",
+        "size_bytes": 52410,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dodge_Journey_2.0d_SE_2018_(25675926828).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dodge_journey_jc_rest/4.webp",
+        "sha256": "959ad00edd4947de2739c5c82cc617e4cab77ae0d2f0565538bdc77849ccfc14",
+        "size_bytes": 66130,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dodge_Journey_3.6_R_T_(2017)_(52716171835).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "dodge_journey_jc_rest/5.webp",
+        "sha256": "d5a0132e2ec63fec6079794b3ea69cb4b419399ffde8d7dca0a35bb1cf313d2c",
+        "size_bytes": 59668,
+        "author": "RL GNZLZ from Chile",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dodge_Journey_RT_2016_(34194700624).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "chevrolet_trax_mk1_rest": [
+      {
+        "file": "chevrolet_trax_mk1_rest/1.webp",
+        "sha256": "f49452c07558a53bb4c8fd2823bbec30fdf35421d5d33b57e566f8719c6e2408",
+        "size_bytes": 54146,
+        "author": "Navigator84",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Trax_facelift_China_2017-03-30.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_trax_mk1_rest/2.webp",
+        "sha256": "561fd43e8e473044fc1b1830096c35cf6362801f2a041785881e0d3cb5ec117b",
+        "size_bytes": 59154,
+        "author": "Navigator84",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chevrolet_Trax_facelift_China_2017-04-05.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_trax_mk1_rest/3.webp",
+        "sha256": "7f87bd78918510e2dc7f27ffc0be7e3caf842bef754fcd8ddb6d08c5721a780d",
+        "size_bytes": 51714,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chevy_Trax_--_Front.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_trax_mk1_rest/4.webp",
+        "sha256": "d2a1bbaa95593d9783f3bcb97a2fe8d959b731b0053055dec5c2ebfb5fd51e0e",
+        "size_bytes": 43824,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Chevy_Trax_--_Rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_trax_mk1_rest/5.webp",
+        "sha256": "87472d677f7c20f704291571307ee52c9cd7c53b70eb571acc79de82c2596ca6",
+        "size_bytes": 41958,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%2717_Chevrolet_Trax_(MIAS_%2717).jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       }
     ]

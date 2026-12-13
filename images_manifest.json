@@ -1,7 +1,7 @@
 {
-  "manifest_version": 19,
+  "manifest_version": 20,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-12T20:01:49Z",
+  "generated_at": "2026-12-13T09:58:33Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,18 +8472,6 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
-        "size_bytes": 73216,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
         "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
         "size_bytes": 65334,
         "author": "Damian B Oh",
@@ -8495,7 +8483,7 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/4.webp",
+        "file": "genesis_gv90_2026/3.webp",
         "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
         "size_bytes": 60654,
         "author": "Damian B Oh",
@@ -8507,13 +8495,25 @@
         "modified": true
       },
       {
-        "file": "genesis_gv90_2026/5.webp",
+        "file": "genesis_gv90_2026/4.webp",
         "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
         "size_bytes": 63358,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
+        "size_bytes": 59578,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -10630,18 +10630,6 @@
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
-        "size_bytes": 56382,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
         "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
         "size_bytes": 52534,
         "author": "Damian B Oh",
@@ -10651,65 +10639,77 @@
         "attribution_required": true,
         "share_alike": true,
         "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "a442635248b54e795d051591133983687f54706662598e8974131f0030a1568e",
+        "size_bytes": 63688,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(12).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
       }
     ],
     "tesla_model_x_palladium": [
       {
         "file": "tesla_model_x_palladium/1.webp",
-        "sha256": "904492cda59d28f6c6003828cfece2e962193ef0865de1c760082a385a3be0e7",
-        "size_bytes": 143274,
-        "author": "No Swan So Fine",
+        "sha256": "fd406ff51da1098536401849aa842ef35108db29fc00b2c8c84c024ec77b3e24",
+        "size_bytes": 66134,
+        "author": "Fallaner",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Crashed_Tesla_Model_X,_Nether_Street,_Finchley,_July_2021_01.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jordan_2021_P367_Amman_Wedding_Car_Tesla_Model_X.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "tesla_model_x_palladium/2.webp",
-        "sha256": "2cfbc4340d968a487083a992e1f4eb5bd1218b5a8fc33d2b4913d65cbc39e2e8",
-        "size_bytes": 136558,
-        "author": "No Swan So Fine",
+        "sha256": "bd83e5caefdcf7efe7c3b6018965bea5aea0ce5e14f9e3966518ffddf56819bb",
+        "size_bytes": 128964,
+        "author": "WC-QHS",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Crashed_Tesla_Model_X,_Nether_Street,_Finchley,_July_2021_02.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Tesla_Model_X_in_Taichung.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "tesla_model_x_palladium/3.webp",
-        "sha256": "9d3d0accbfa676134b2fe9b8dfa4221297b4c63a86e3eda4ece18d2a19394701",
-        "size_bytes": 83976,
-        "author": "No Swan So Fine",
+        "sha256": "9b942fc35bd3b44332d2237ee4c5bcfcf5631075b2f80f2a86ce885575ef07df",
+        "size_bytes": 86658,
+        "author": "Lokseng01",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Crashed_Tesla_Model_X,_Nether_Street,_Finchley,_July_2021_03.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Tesla_Model_X_in_Taichung_01.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "tesla_model_x_palladium/4.webp",
-        "sha256": "70d0bdaea4de1aebf9f868b84c06881697a7fe8374c7cbe94915134c4ae5977c",
-        "size_bytes": 99796,
-        "author": "No Swan So Fine",
+        "sha256": "d346cdf457a6cdc794a7f25ee8f4c0d4c96515dfa21681459b1956c1b84885ec",
+        "size_bytes": 77424,
+        "author": "Lokseng01",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Crashed_Tesla_Model_X,_Nether_Street,_Finchley,_July_2021_04.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Tesla_Model_X_in_Taichung_02.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "tesla_model_x_palladium/5.webp",
-        "sha256": "5e3cb5d6626eefec5676fa057d524ee915e835bc81ab4ab5e9732d6d889af05f",
-        "size_bytes": 114892,
-        "author": "No Swan So Fine",
+        "sha256": "492a594223c5e071c1be7253926f02a455a4d7bfb6f5ded42e2ccce943346569",
+        "size_bytes": 69350,
+        "author": "Lokseng01",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Crashed_Tesla_Model_X,_Nether_Street,_Finchley,_July_2021_06.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_Tesla_Model_X_in_Taichung_03.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -16159,7 +16159,32 @@
         "modified": true
       }
     ],
-    "smart_1_3_5_electric": [],
+    "smart_1_3_5_electric": [
+      {
+        "file": "smart_1_3_5_electric/1.webp",
+        "sha256": "b58255cd0bdc91e033c06b12ac16f14f9094f8a34bce0cd37c19307050163f62",
+        "size_bytes": 68034,
+        "author": "Alexandre Prevot from Nancy, France",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Smart_-1_(55094100378).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "smart_1_3_5_electric/2.webp",
+        "sha256": "085283fe52bdfb10e2c36a4fa36e52feb6cb326344ad923ca3f73b8c8b8b51c2",
+        "size_bytes": 62930,
+        "author": "Raimond Spekking",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Speedport_Smart_3_-_board_-_UT21372S-0236.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "lynk_xpeng_nio_changan_jetour_voyah_xiaomi": [
       {
         "file": "lynk_xpeng_nio_changan_jetour_voyah_xiaomi/1.webp",

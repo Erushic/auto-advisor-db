@@ -1,7 +1,7 @@
 {
-  "manifest_version": 21,
+  "manifest_version": 22,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-13T10:04:55Z",
+  "generated_at": "2026-12-13T10:08:03Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -19458,6 +19458,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:%2717_Chevrolet_Trax_(MIAS_%2717).jpg",
         "attribution_required": false,
         "share_alike": false,
+        "modified": true
+      }
+    ],
+    "hyundai_santafe_tm_pre_rest": [
+      {
+        "file": "hyundai_santafe_tm_pre_rest/1.webp",
+        "sha256": "7c588d85c22aedc8aa599292ec530e8fc1cb9c6eae4f7f7fbab5b8a68ae651fb",
+        "size_bytes": 63490,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_Santa_Fe_facelift_HTRAC.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_santafe_tm_pre_rest/2.webp",
+        "sha256": "3d7eee87d60643bd81d63302ebb3a54750cc9f7571b910a43878ad926254cf7e",
+        "size_bytes": 57920,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Santa_Fe_front_4.2.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_santafe_tm_pre_rest/3.webp",
+        "sha256": "1a3947d1c6763ed4727d902cfd751fd0159b655247a54b0ecb7ea79f557f163a",
+        "size_bytes": 77066,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Santa_Fe_rear_4.2.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_santafe_tm_pre_rest/4.webp",
+        "sha256": "8534348ccc80ce6b1c01b99308e5faee7aea5cc3302d7d7beba6c30827fa9afb",
+        "size_bytes": 85554,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Santa_Fe_Front_Genf_2018.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_santafe_tm_pre_rest/5.webp",
+        "sha256": "9ee46121b15f3b9f0227c44b90ffaa0473faf71f34bf3c38260e11a54439600e",
+        "size_bytes": 63674,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Santa_Fe,_GIMS_2018,_Le_Grand-Saconnex_(1X7A1735).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "toyota_rav4_xa40_rest": [
+      {
+        "file": "toyota_rav4_xa40_rest/1.webp",
+        "sha256": "8015eab92828f5efe51a49cca52a2265d076bad55be19c260b44cf39322b85c5",
+        "size_bytes": 106110,
+        "author": "Tony Hisgett from Birmingham, UK",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_RAV4_(ASA44R)_GX_wagon_(2016-11-09).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "toyota_rav4_xa40_rest/2.webp",
+        "sha256": "000f0e07519a9b26c24f6553153e6137d037cf0d60da2bf5b2ec3abe1b50e8ec",
+        "size_bytes": 52394,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_RAV4_(ASA44R_MY16)_GX_wagon_(2017-01-15)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_rav4_xa40_rest/3.webp",
+        "sha256": "8c3d225e022a08e9bac9e6d40a46c770cd5ca73caa9fc72f6e9a1321ee25ae55",
+        "size_bytes": 49742,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_RAV4_(ASA44R_MY16)_GX_wagon_(2017-01-15)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_rav4_xa40_rest/4.webp",
+        "sha256": "ce76d28c2344494629e533a84e7b00cb829db5d0a87af3f85a1faae8e418a822",
+        "size_bytes": 65704,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_RAV4_(ZSA42R)_GX_2WD_wagon_(2018-08-27)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_rav4_xa40_rest/5.webp",
+        "sha256": "26b374ebf5e8530fcc343a3c2b78e81b50d0cc9c6508fe443dd7b68821c571cd",
+        "size_bytes": 58070,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Toyota_RAV4_(ZSA42R)_GX_2WD_wagon_(2018-08-27)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mazda_cx3_dk": [
+      {
+        "file": "mazda_cx3_dk/1.webp",
+        "sha256": "c797945a21ffa95eb023e48aa5e264be63cf7c43a63852b4343227efbbe99139",
+        "size_bytes": 40280,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Mazda_CX-3_(DK)_Akari_wagon_(2017-12-09)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_cx3_dk/2.webp",
+        "sha256": "6a2d06b9ec1a233c7d8e4343a99ece3249f2e14ac27a397cfe9a59fb27bbf758",
+        "size_bytes": 36844,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Mazda_CX-3_(DK)_Akari_wagon_(2017-12-09)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_cx3_dk/3.webp",
+        "sha256": "616d4895132fe74928f624c9174b6f411dfd356cf8e13e2b28e68054521b77ba",
+        "size_bytes": 60816,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Mazda_CX-3_(DK)_Neo_2WD_wagon_(2017-01-22)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_cx3_dk/4.webp",
+        "sha256": "ddc0f6d1a698db9bcd7d5ba850b132928f1742d6368efa1513088f90935b023d",
+        "size_bytes": 72344,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Mazda_CX-3_(DK)_Neo_2WD_wagon_(2017-01-22)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mazda_cx3_dk/5.webp",
+        "sha256": "029713cee009623571e2092dc640b6c225f31ae42f4b31d967fc10311a6d2825",
+        "size_bytes": 26412,
+        "author": "Zytonits",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Mazda_CX-3_GT_front_(20417088803).jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ]

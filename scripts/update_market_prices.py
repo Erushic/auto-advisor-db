@@ -29,6 +29,12 @@ USER_AGENT = (
 FRANKFURTER_URL = "https://api.frankfurter.app/latest?from=EUR&to=USD"
 AUTO_RIA_MARKS_URL = "https://auto.ria.com/api/categories/1/marks"
 
+# Safety thresholds to prevent corrupted/blocked scrapes from overwriting valid data
+MIN_VALID_PRICE_USD = 1500
+MAX_VALID_PRICE_USD = 250_000
+MAX_MEDIAN_SHIFT_RATIO = 0.40  # Reject >40% jump vs previous median as likely wrong model/currency
+MIN_UA_SUCCESS_RATIO = 0.20    # Abort write if <20% of cars updated during active UA scrape
+
 
 def http_get_text(url: str, headers: dict[str, str] | None = None, timeout: int = 20) -> str:
     req_headers = {"User-Agent": USER_AGENT, "Accept-Language": "uk,ru;q=0.9,en;q=0.8"}
@@ -69,7 +75,7 @@ def clean_model_candidates(brand: str, model: str) -> list[str]:
     return list(dict.fromkeys(c for c in candidates if c))
 
 
-def fetch_fx_eur_usd() -> float:
+def fetch_fx_eur_usd(previous_fx: float | None = None) -> float:
     try:
         data = json.loads(http_get_text(FRANKFURTER_URL))
         rate = float(data["rates"]["USD"])
@@ -77,11 +83,13 @@ def fetch_fx_eur_usd() -> float:
             return round(rate, 4)
     except Exception as exc:
         print(f"[FX] Fallback rate used due to: {exc}")
+    if previous_fx and 0.80 <= previous_fx <= 1.50:
+        return previous_fx
     return 1.09
 
 
 def trim_outliers_and_summarize(prices: list[int], source: str) -> dict[str, Any] | None:
-    clean = sorted(p for p in prices if 1500 <= p <= 250000)
+    clean = sorted(p for p in prices if MIN_VALID_PRICE_USD <= p <= MAX_VALID_PRICE_USD)
     if len(clean) < 3:
         return None
     if len(clean) >= 5:
@@ -108,6 +116,35 @@ def trim_outliers_and_summarize(prices: list[int], source: str) -> dict[str, Any
     }
 
 
+def is_quote_sane(
+    new_quote: dict[str, Any] | None,
+    old_quote: dict[str, Any] | None,
+) -> tuple[bool, str]:
+    if not new_quote or not isinstance(new_quote, dict):
+        return False, "empty quote"
+
+    median = new_quote.get("median")
+    p25 = new_quote.get("p25")
+    p75 = new_quote.get("p75")
+    count = new_quote.get("sample_count", 0)
+
+    if not isinstance(median, int) or not (MIN_VALID_PRICE_USD <= median <= MAX_VALID_PRICE_USD):
+        return False, f"median out of bounds: {median}"
+    if not isinstance(p25, int) or not isinstance(p75, int) or not (p25 <= median <= p75):
+        return False, f"invalid quartile order: {p25}/{median}/{p75}"
+    if not isinstance(count, int) or count < 3:
+        return False, f"insufficient sample_count: {count}"
+
+    if isinstance(old_quote, dict):
+        old_median = old_quote.get("median")
+        if isinstance(old_median, (int, float)) and old_median > 0:
+            shift = abs(median - old_median) / old_median
+            if shift > MAX_MEDIAN_SHIFT_RATIO:
+                return False, f"anomalous median jump ${old_median} -> ${median} ({shift:.0%})"
+
+    return True, "ok"
+
+
 def extract_usd_prices_from_search_html(html: str) -> list[int]:
     m = re.search(r"window\.__PINIA__\s*=\s*(\{.*?\});\s*</script>", html, re.S)
     if m:
@@ -123,7 +160,7 @@ def extract_usd_prices_from_search_html(html: str) -> list[int]:
                     continue
                 seen_links.add(link)
                 usd = (data.get("price") or {}).get("USD")
-                if isinstance(usd, (int, float)) and 1500 <= usd <= 250000:
+                if isinstance(usd, (int, float)) and MIN_VALID_PRICE_USD <= usd <= MAX_VALID_PRICE_USD:
                     prices.append(int(usd))
             if prices:
                 return prices
@@ -134,7 +171,7 @@ def extract_usd_prices_from_search_html(html: str) -> list[int]:
     seen: dict[str, int] = {}
     for usd_s, link in pairs:
         usd = int(usd_s)
-        if 1500 <= usd <= 250000 and link not in seen:
+        if MIN_VALID_PRICE_USD <= usd <= MAX_VALID_PRICE_USD and link not in seen:
             seen[link] = usd
     return list(seen.values())
 
@@ -253,9 +290,21 @@ def load_us_cargurus_index(csv_path: str | None) -> dict[tuple[str, str], list[t
                 price = int(float(row.get("price") or 0))
             except ValueError:
                 continue
-            if make and model and year >= 1995 and price >= 1500:
+            if make and model and year >= 1995 and price >= MIN_VALID_PRICE_USD:
                 index.setdefault((make, model), []).append((year, price))
     return index
+
+
+def write_json_atomically(target_path: Path, payload: dict[str, Any]) -> None:
+    serialized = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
+    # Validate syntax before touching target file
+    parsed = json.loads(serialized)
+    if not isinstance(parsed.get("prices"), dict) or not parsed["prices"]:
+        raise SystemExit("[ABORT] Refusing to write empty prices map to market_prices.json")
+
+    tmp_path = target_path.with_suffix(".json.tmp")
+    tmp_path.write_text(serialized, encoding="utf-8")
+    os.replace(tmp_path, target_path)
 
 
 def main() -> None:
@@ -265,14 +314,20 @@ def main() -> None:
     if not cars:
         raise SystemExit(f"No cars found in cars_db.json or batches/*.json under {repo_root}")
 
+    previous_payload: dict[str, Any] = {}
     previous_prices: dict[str, Any] = {}
     if out_path.exists():
         try:
-            previous_prices = json.loads(out_path.read_text(encoding="utf-8")).get("prices", {})
-        except Exception:
+            previous_payload = json.loads(out_path.read_text(encoding="utf-8"))
+            if isinstance(previous_payload, dict):
+                previous_prices = previous_payload.get("prices", {})
+                if not isinstance(previous_prices, dict):
+                    previous_prices = {}
+        except Exception as exc:
+            print(f"[WARN] Could not load existing {out_path.name}: {exc}")
             previous_prices = {}
 
-    fx_eur_usd = fetch_fx_eur_usd()
+    fx_eur_usd = fetch_fx_eur_usd(previous_payload.get("fx_eur_usd"))
     us_index = load_us_cargurus_index(os.getenv("CARGURUS_CSV_PATH"))
     enable_ua_scrape = os.getenv("ENABLE_UA_SCRAPE", "true").lower() == "true"
 
@@ -284,8 +339,15 @@ def main() -> None:
             mark_by_compact = {compact(m["name"]): m for m in marks}
         except Exception as exc:
             print(f"[UA] Failed loading marks catalog: {exc}")
+            if previous_prices:
+                raise SystemExit("[ABORT] AUTO.RIA marks catalog unavailable; keeping existing market_prices.json")
 
-    result_prices: dict[str, Any] = {}
+    # Preserve existing entries even if a batch file temporarily fails to parse
+    result_prices: dict[str, Any] = {
+        k: dict(v) for k, v in previous_prices.items() if isinstance(v, dict)
+    }
+
+    ua_updated_count = 0
     for car in cars:
         car_id = str(car.get("id") or "").split("__")[0].strip()
         brand = str(car.get("brand") or car.get("make") or "").strip()
@@ -297,7 +359,8 @@ def main() -> None:
         year_from = int(car.get("year_from") or car.get("year_start") or 2010)
         year_to = int(car.get("year_to") or car.get("year_end") or 2026)
 
-        entry = dict(previous_prices.get(car_id, {}))
+        prev_entry = previous_prices.get(car_id) if isinstance(previous_prices.get(car_id), dict) else {}
+        entry = dict(prev_entry)
 
         if enable_ua_scrape and mark_by_compact:
             ua_quote = fetch_ua_prices_keyless(
@@ -309,8 +372,13 @@ def main() -> None:
                 models_cache=models_cache,
             )
             if ua_quote:
-                entry["ua_usd"] = ua_quote
-                print(f"[UA] {car_id}: median=${ua_quote['median']} (n={ua_quote['sample_count']})")
+                sane, reason = is_quote_sane(ua_quote, prev_entry.get("ua_usd"))
+                if sane:
+                    entry["ua_usd"] = ua_quote
+                    ua_updated_count += 1
+                    print(f"[UA] {car_id}: median=${ua_quote['median']} (n={ua_quote['sample_count']})")
+                else:
+                    print(f"[WARN] Rejected UA quote for {car_id}: {reason} (keeping previous)")
             time.sleep(0.25)
 
         us_candidates = [
@@ -319,10 +387,29 @@ def main() -> None:
         ]
         us_quote = trim_outliers_and_summarize(us_candidates, source="CarGurus US")
         if us_quote:
-            entry["us_usd"] = us_quote
+            sane, reason = is_quote_sane(us_quote, prev_entry.get("us_usd"))
+            if sane:
+                entry["us_usd"] = us_quote
+            else:
+                print(f"[WARN] Rejected US quote for {car_id}: {reason} (keeping previous)")
 
         if entry:
             result_prices[car_id] = entry
+
+    # Global sanity checks before overwriting market_prices.json
+    if enable_ua_scrape and previous_prices:
+        ua_success_ratio = ua_updated_count / max(1, len(cars))
+        if ua_success_ratio < MIN_UA_SUCCESS_RATIO:
+            raise SystemExit(
+                f"[ABORT] Only {ua_updated_count}/{len(cars)} ({ua_success_ratio:.1%}) UA quotes updated. "
+                "Possible AUTO.RIA block or markup change; preserving existing market_prices.json."
+            )
+
+    if previous_prices and len(result_prices) < len(previous_prices):
+        raise SystemExit(
+            f"[ABORT] Entry count dropped from {len(previous_prices)} to {len(result_prices)}. "
+            "Preserving existing market_prices.json."
+        )
 
     payload = {
         "schema_version": 1,
@@ -330,8 +417,11 @@ def main() -> None:
         "fx_eur_usd": fx_eur_usd,
         "prices": result_prices,
     }
-    out_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {out_path} with {len(result_prices)}/{len(cars)} car entries (EUR/USD={fx_eur_usd})")
+    write_json_atomically(out_path, payload)
+    print(
+        f"Wrote {out_path} with {len(result_prices)}/{len(cars)} car entries "
+        f"(UA updated: {ua_updated_count}, EUR/USD={fx_eur_usd})"
+    )
 
 
 if __name__ == "__main__":

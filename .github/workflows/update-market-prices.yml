@@ -2,12 +2,14 @@ name: Update Live Market Prices
 
 on:
   push:
+    branches:
+      - main
     paths:
       - 'cars_db.json'
       - 'batches/**'
   schedule:
-    # Runs every 2 days at 04:00 UTC
-    - cron: '0 4 */2 * *'
+    # Runs every 2 days at 04:17 UTC (offset from :00 to avoid GitHub cron peak delays)
+    - cron: '17 4 */2 * *'
   workflow_dispatch:
 
 concurrency:
@@ -20,6 +22,7 @@ permissions:
 jobs:
   update-prices:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout auto-advisor-db
         uses: actions/checkout@v4
@@ -28,6 +31,10 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+
+      # Раскомментировать, если появятся внешние библиотеки в requirements.txt:
+      # - name: Install dependencies
+      #   run: pip install -r requirements.txt
 
       - name: Generate market_prices.json
         env:
@@ -45,6 +52,6 @@ jobs:
             echo "No changes to market_prices.json"
           else
             git commit -m "chore: update live market_prices.json"
-            git pull --rebase origin main
-            git push origin main
+            git pull --rebase -X ours origin "${{ github.ref_name }}"
+            git push origin "${{ github.ref_name }}"
           fi

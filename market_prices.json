@@ -68,7 +68,7 @@
     },
     "skoda_kodiaq_ns7": {
       "ua_usd": {
-        "median": 28200,
+        "median": 27400,
         "p25": 24500,
         "p75": 33700,
         "sample_count": 20,
@@ -284,8 +284,8 @@
     },
     "suzuki_vitara_ly": {
       "ua_usd": {
-        "median": 15200,
-        "p25": 14000,
+        "median": 15500,
+        "p25": 14100,
         "p75": 18600,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -311,10 +311,10 @@
     },
     "toyota_corolla_cross_xg10": {
       "ua_usd": {
-        "median": 32000,
-        "p25": 28900,
-        "p75": 35000,
-        "sample_count": 19,
+        "median": 30100,
+        "p25": 27600,
+        "p75": 34800,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
@@ -455,10 +455,10 @@
     },
     "jeep_grand_cherokee_wk2_rest": {
       "ua_usd": {
-        "median": 22700,
-        "p25": 18500,
-        "p75": 26500,
-        "sample_count": 19,
+        "median": 23200,
+        "p25": 18700,
+        "p75": 31100,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },

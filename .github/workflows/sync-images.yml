@@ -10,6 +10,7 @@ on:
       - main
     paths:
       - "images_blacklist.json"
+      - ".github/scripts/sync_images.py"
   workflow_dispatch:
     inputs:
       max_cars_per_run:

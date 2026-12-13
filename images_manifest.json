@@ -1,7 +1,7 @@
 {
-  "manifest_version": 26,
+  "manifest_version": 27,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-13T11:00:38Z",
+  "generated_at": "2026-12-13T11:09:15Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -20572,6 +20572,378 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Range_Rover_Evoque_Convertible_2016_-_front_three-quarter.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "jeep_renegade_bu": [
+      {
+        "file": "jeep_renegade_bu/1.webp",
+        "sha256": "fc0d4173d26362189d0143ed70d97a46682d0ca5c53e4ff400a63945763536e8",
+        "size_bytes": 77370,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Jeep_Renegade_Latitude_4x4_in_Glacier_Metallic,_rear_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_renegade_bu/2.webp",
+        "sha256": "d6e622838ee91f331bc18423ee614051c547bb9f5d23e9153ad5acd5b830e281",
+        "size_bytes": 83544,
+        "author": "Cutlass",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Jeep_Renegade_Latitude_in_Black,_front_left,_06-23-2026.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "jeep_renegade_bu/3.webp",
+        "sha256": "962636481958ff04d48b5ebc96010f56542bc49ca2ad3acd08f757106156203d",
+        "size_bytes": 77260,
+        "author": "Cutlass",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Jeep_Renegade_Latitude_in_Black,_rear_left,_06-23-2026.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "jeep_renegade_bu/4.webp",
+        "sha256": "f155ed801cc9cad3197efa2913013f4b99583ce99294582b199b3f110c6aa8b2",
+        "size_bytes": 68824,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Jeep_Renegade_Limited_M-Jet_1.6.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_renegade_bu/5.webp",
+        "sha256": "1b72f8feb4a614921011d1e572b85b3904882e0208afff5f2017e4901ed6f946",
+        "size_bytes": 49676,
+        "author": "Ben P L from Provo, USA",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Jeep_Renegade_(30016489758).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "gmc_terrain_mk2": [
+      {
+        "file": "gmc_terrain_mk2/1.webp",
+        "sha256": "f6e2866d65d6e157f94b243655b68d556b998fc4af696185b246d3eeff8fed9b",
+        "size_bytes": 52136,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_GMC_Terrain_SLE_front_3.25.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gmc_terrain_mk2/2.webp",
+        "sha256": "ebfd0f5119b8d7e14c5507037da0427263d15807f42aa25a7c68342d0581797e",
+        "size_bytes": 53760,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_GMC_Terrain_SLE_rear_3.25.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gmc_terrain_mk2/3.webp",
+        "sha256": "bb58e0c2373bfc737467acdc58b910f6a827d4a4a2fe30a7b7ba0edfd5048677",
+        "size_bytes": 53898,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_GMC_Terrain_Denali,_front_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gmc_terrain_mk2/4.webp",
+        "sha256": "d92af58350e9057815ab7d452d172995299f75ef9bdbfe46f5d57e1800f22006",
+        "size_bytes": 50066,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_GMC_Terrain_SLE_AWD,_Rear_Left,_10-11-2020.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gmc_terrain_mk2/5.webp",
+        "sha256": "d4697d89d253a4afd1ee21e1d9bfc6db202a3f9f6ec9c24d57110eb17b645352",
+        "size_bytes": 77364,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_GMC_Terrain_SLE_AWD,_Rear_Right,_07-16-2020.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "chevrolet_trailblazer_mk1": [
+      {
+        "file": "chevrolet_trailblazer_mk1/1.webp",
+        "sha256": "e2976bc3d23a16f5a7cd50358ca3e540e11b7f728d1c902483ea48e664f0a7aa",
+        "size_bytes": 80550,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_SAIC-GM_Chevrolet_Trailblazer_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_trailblazer_mk1/2.webp",
+        "sha256": "2ee2864c9516703de5fae68de7c965b06f03a385614673439f000c4752e24c89",
+        "size_bytes": 69208,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_SAIC-GM_Chevrolet_Trailblazer_(rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_trailblazer_mk1/3.webp",
+        "sha256": "5a25575db6215d054bc2f25589755fd57b50890276e92958799f2a42f2a7609b",
+        "size_bytes": 80928,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_TrailBlazer_RS_AWD,_front_7.11.20.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_trailblazer_mk1/4.webp",
+        "sha256": "c8d997dad15019ee210397c2dfcc86c098550f945206847184b5524a199c6275",
+        "size_bytes": 69376,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_TrailBlazer_RS_AWD,_rear_7.11.20.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_trailblazer_mk1/5.webp",
+        "sha256": "e10107cc5afc43cba8e852f7a9212eab0696eaf7aa52cc074ed26052e4660f63",
+        "size_bytes": 51802,
+        "author": "CChanSonichu",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Trailblazer_Activ_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "audi_q5_sportback_fy": [
+      {
+        "file": "audi_q5_sportback_fy/1.webp",
+        "sha256": "8217bb4f53b73e48de65ecdc1c39eb3e5c3e622a07ba2df35b41a0af253ad22b",
+        "size_bytes": 102480,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_45_TFSI_quattro_(2021)_(52913419552).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_q5_sportback_fy/2.webp",
+        "sha256": "a68c4e5a9de8799ad74ce8fdc4021243517119422517832300615eaad1ba93e6",
+        "size_bytes": 86254,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_45_TFSI_quattro_(2021)_(52914455563).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_q5_sportback_fy/3.webp",
+        "sha256": "12c44ea4d226a4b2d68c13f21213fc08ea7ab35bff30d38852738dc769d488c2",
+        "size_bytes": 81146,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_45_TFSI_quattro_(2021)_(52914455583).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_q5_sportback_fy/4.webp",
+        "sha256": "c040bb8ade7291309642ce1bd4ea29cab478dd5822eafa65e9515e768e707714",
+        "size_bytes": 56606,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_Auto_Zuerich_2021_IMG_0570.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_q5_sportback_fy/5.webp",
+        "sha256": "02661a724333f006db2383c7a2bba9667428dbc339619becaf21e96f4af390d6",
+        "size_bytes": 152740,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_S_line_dynamic_edition_(3CA-FYDTPS)_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mercedes_glc_x253_pre_rest": [
+      {
+        "file": "mercedes_glc_x253_pre_rest/1.webp",
+        "sha256": "2dffedba47fa50c1a2e60ce02c80a7856021e1a5819036ea6cf2fac4903b4b95",
+        "size_bytes": 76358,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_GLC_220_d_(X_253)_4MATIC_wagon_(2016-05-18).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_glc_x253_pre_rest/2.webp",
+        "sha256": "42180ada7032a491cb4760d634f23b62a79b02be8551156e68d1f39e7220fcd7",
+        "size_bytes": 72054,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_GLC_250_d_(X_253)_4MATIC_wagon_(2016-03-05)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_glc_x253_pre_rest/3.webp",
+        "sha256": "e9a8db5e78bd2a05a5c01f5815da1c4ac0e20bd614b607e030ae14b116b5cbb2",
+        "size_bytes": 72306,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_GLC_250_d_(X_253)_4MATIC_wagon_(2016-03-05)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_glc_x253_pre_rest/4.webp",
+        "sha256": "ae7bc60f4b949bc46fcea02c1063adb28a446e5c2f9da799b51e6782bdb31029",
+        "size_bytes": 58676,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016-2018_Mercedes-Benz_GLC_250_(X_253)_4MATIC_wagon_(2018-10-01)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_glc_x253_pre_rest/5.webp",
+        "sha256": "d9ab1285a752556ea3d1b62a4731a59bafb152120f43b888f0aecb562610ff79",
+        "size_bytes": 56214,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016-2018_Mercedes-Benz_GLC_250_(X_253)_4MATIC_wagon_(2018-10-01)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "volkswagen_atlas_ca1_pre_rest": [
+      {
+        "file": "volkswagen_atlas_ca1_pre_rest/1.webp",
+        "sha256": "e4faff8387c00ca1994972572964607e10f9dfb5d39c35aa977a69a69b9c5ae1",
+        "size_bytes": 70000,
+        "author": "Anonymousfox36",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Teramont_2021MY_facelift_IMG001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_atlas_ca1_pre_rest/2.webp",
+        "sha256": "82607694615393718c34b4b2e6b691ce8612dc8d601fe20e5326420786d4ecd8",
+        "size_bytes": 71940,
+        "author": "Anonymousfox36",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Teramont_2021MY_facelift_IMG002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_atlas_ca1_pre_rest/3.webp",
+        "sha256": "14621a79203e42b08b939977099a14073d2ec481d8a2274b1908b17df743cffd",
+        "size_bytes": 108754,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Teramont_2021_facelift_002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_atlas_ca1_pre_rest/4.webp",
+        "sha256": "6a8ac8ed9e2f22d767fe7234dedfdc268f8eb0364601d73180e5ba55c5ae4fa2",
+        "size_bytes": 101078,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Volkswagen_Atlas_1X7A0392.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_atlas_ca1_pre_rest/5.webp",
+        "sha256": "931622541cdd172d8ca372ed83c5cd2ecd829984115d2f86345591a579f205be",
+        "size_bytes": 93452,
+        "author": "SAIC GM sucks",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Teramont_facelift_001.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

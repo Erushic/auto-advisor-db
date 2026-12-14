@@ -1,7 +1,7 @@
 {
-  "manifest_version": 27,
+  "manifest_version": 28,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-13T11:09:15Z",
+  "generated_at": "2026-12-14T23:54:44Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8457,68 +8457,7 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [
-      {
-        "file": "genesis_gv90_2026/1.webp",
-        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
-        "size_bytes": 53110,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/2.webp",
-        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
-        "size_bytes": 73216,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
-        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
-        "size_bytes": 65334,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/4.webp",
-        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
-        "size_bytes": 60654,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
-        "size_bytes": 63358,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      }
-    ],
+    "genesis_gv90_2026": [],
     "acura_rsx_ev_2026": [
       {
         "file": "acura_rsx_ev_2026/1.webp",
@@ -10591,68 +10530,7 @@
         "modified": true
       }
     ],
-    "porsche_macan_electric_ppe": [
-      {
-        "file": "porsche_macan_electric_ppe/1.webp",
-        "sha256": "6b5b9f8348339e4c5fe58bef7e8aa477a6f105c956b1bb01ea605ca89484361d",
-        "size_bytes": 88186,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/2.webp",
-        "sha256": "2cda9eaede80cb5c89de7344cfe8b0a58d3b51f46c1119ddc88f15ed11f13777",
-        "size_bytes": 101180,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_002.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/3.webp",
-        "sha256": "f5d16437691b6f74eff60dab49b6bc3171bb1806601f147992abea2fe9c57adc",
-        "size_bytes": 61258,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
-        "size_bytes": 56382,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
-        "size_bytes": 52534,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      }
-    ],
+    "porsche_macan_electric_ppe": [],
     "tesla_model_x_palladium": [
       {
         "file": "tesla_model_x_palladium/1.webp",
@@ -12590,50 +12468,50 @@
       },
       {
         "file": "volkswagen_tiguan_mk3/2.webp",
-        "sha256": "5d48d2fe16a72f0974c1517a1f8201ef3c550a77285b4fc1e7728e0d0c61204b",
-        "size_bytes": 90472,
-        "author": "Alexander-93",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_1X7A2497.jpg",
+        "sha256": "e19402f0e1b332c5d1283012947b9cf52000afc41bd88a3e42ecdc761de378c8",
+        "size_bytes": 36520,
+        "author": "Raszbeary",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Volkswagen_Tiguan_(Front)_at_the_2025_NYC_Auto_Show.png",
         "attribution_required": true,
-        "share_alike": true,
+        "share_alike": false,
         "modified": true
       },
       {
         "file": "volkswagen_tiguan_mk3/3.webp",
-        "sha256": "7db2b92fb8459990b7b46dcf44801feab55b9a8c9bd17abc1692c15e1b1d0633",
-        "size_bytes": 76526,
-        "author": "Alexander-93",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_1X7A2498.jpg",
+        "sha256": "c10bf0239a337587cbfc4833bc60b8d02ebdb3d9a37a9592496a777bdc4873dd",
+        "size_bytes": 46564,
+        "author": "Raszbeary",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Volkswagen_Tiguan_(Rear)_at_the_2025_NYC_Auto_Show.png",
         "attribution_required": true,
-        "share_alike": true,
+        "share_alike": false,
         "modified": true
       },
       {
         "file": "volkswagen_tiguan_mk3/4.webp",
-        "sha256": "fb90e544e1a62291801bcbbe70eab8b3aadc07db949a4bd94169bc566409ce87",
-        "size_bytes": 101874,
-        "author": "Alexander Migl",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_DSC_7138.jpg",
+        "sha256": "a0bf0209c66b1a2c73371bb1bc00f306d1c693bcd17b02f48f27c3df04c254e8",
+        "size_bytes": 51034,
+        "author": "Raszbeary",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Volkswagen_Tiguan_(NADM_Spec)_Display_at_the_2025_NYC_Auto_Show.png",
         "attribution_required": true,
-        "share_alike": true,
+        "share_alike": false,
         "modified": true
       },
       {
         "file": "volkswagen_tiguan_mk3/5.webp",
-        "sha256": "c291b81ebccc4c3a67d04c1255e804f3166a81779ee5b2cf506c85cda5350956",
-        "size_bytes": 83948,
-        "author": "Alexander Migl",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_III_DSC_7139.jpg",
-        "attribution_required": true,
-        "share_alike": true,
+        "sha256": "9b8226dd2deb9e0ccc63de72edefa9c941635c416a4cefec821bdfc524b8b741",
+        "size_bytes": 121038,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_1.5_eHybrid_(2025)_(54730211482).jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       }
     ],
@@ -20944,6 +20822,131 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Teramont_facelift_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "volkswagen_id6_crozz_x": [],
+    "hongqi_hs5_ehs9": [
+      {
+        "file": "hongqi_hs5_ehs9/1.webp",
+        "sha256": "d1597409714ca0e8ab92aa4811bd90d1c4e886f90039a129e7360c0fb4cfd097",
+        "size_bytes": 66580,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Hongqi_E-HS9_(Rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hongqi_hs5_ehs9/2.webp",
+        "sha256": "043ee0c99a76eb3ac06a6b07ed242329b5aa95a9664c1a7bf3392512b1bb02ab",
+        "size_bytes": 111606,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Hongqi_HS5_blue,_June_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "hongqi_hs5_ehs9/3.webp",
+        "sha256": "88bd418e12c2b1120dcbe1e14f6eb70f5a1d8d278c68e13b4b46bd1f55f580cf",
+        "size_bytes": 81092,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Hongqi_HS5_white,_June_2026_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "hongqi_hs5_ehs9/4.webp",
+        "sha256": "8b4601a3cb3e3339ed9cdb900c88ea23be6756af98c69c235fc1d446067a0840",
+        "size_bytes": 127336,
+        "author": "Юрий Д.К.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow_-_2026_-_Hongqi_HS5_on_Bolotnaya_Embankment.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "hongqi_hs5_ehs9/5.webp",
+        "sha256": "0d30a43aec0ad021aadfa0196e599f961f55d96d38623862db41ed5c0acf1823",
+        "size_bytes": 117878,
+        "author": "Юрий Д.К.",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow_-_2026_-_Hongqi_HS5_on_Bolotnaya_Embankment1.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "fisker_ocean_ev": [
+      {
+        "file": "fisker_ocean_ev/1.webp",
+        "sha256": "ecd084474e022fb7541e65ff7d3c034d05a806587861fb5f9c3c232c867ccd07",
+        "size_bytes": 69580,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Fisker_Ocean_One_in_Marine_Layer_(rideshare),_front_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "fisker_ocean_ev/2.webp",
+        "sha256": "41db65643ac58a0c15aef85164db114d28de694397fa5b13e7a41802e4765e5b",
+        "size_bytes": 77776,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Fisker_Ocean_One_in_Marine_Layer_(rideshare),_rear_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "fisker_ocean_ev/3.webp",
+        "sha256": "76d2c3de769a0b466c9efa6c4f69fbf8a1cf2d8f55d7b1d3bba95930f9b7bc05",
+        "size_bytes": 92382,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Fisker_Ocean.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "fisker_ocean_ev/4.webp",
+        "sha256": "28c5ac557d342361896991a633302e75553af6f49a4b4ca11d0d5c20fd1f782d",
+        "size_bytes": 98204,
+        "author": "Calreyn88",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Fisker_Ocean_1.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "fisker_ocean_ev/5.webp",
+        "sha256": "1d4e387ee54f302e12ed410adf2dc8ac4395e0b2dc3dc2d9802a8cf8e6c49228",
+        "size_bytes": 62652,
+        "author": "MB-one",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fisker_Ocean,_IAA_Mobility_2023,_Munich_(P1110286-RR).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

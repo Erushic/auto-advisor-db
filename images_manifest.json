@@ -1,7 +1,7 @@
 {
-  "manifest_version": 28,
+  "manifest_version": 29,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-14T23:54:44Z",
+  "generated_at": "2026-12-14T23:58:17Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8457,7 +8457,68 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [],
+    "genesis_gv90_2026": [
+      {
+        "file": "genesis_gv90_2026/1.webp",
+        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
+        "size_bytes": 53110,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/2.webp",
+        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
+        "size_bytes": 73216,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
+        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
+        "size_bytes": 65334,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/4.webp",
+        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
+        "size_bytes": 63358,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
+        "size_bytes": 59578,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "acura_rsx_ev_2026": [
       {
         "file": "acura_rsx_ev_2026/1.webp",
@@ -10530,7 +10591,68 @@
         "modified": true
       }
     ],
-    "porsche_macan_electric_ppe": [],
+    "porsche_macan_electric_ppe": [
+      {
+        "file": "porsche_macan_electric_ppe/1.webp",
+        "sha256": "6b5b9f8348339e4c5fe58bef7e8aa477a6f105c956b1bb01ea605ca89484361d",
+        "size_bytes": 88186,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/2.webp",
+        "sha256": "2cda9eaede80cb5c89de7344cfe8b0a58d3b51f46c1119ddc88f15ed11f13777",
+        "size_bytes": 101180,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_002.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/3.webp",
+        "sha256": "f5d16437691b6f74eff60dab49b6bc3171bb1806601f147992abea2fe9c57adc",
+        "size_bytes": 61258,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/4.webp",
+        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
+        "size_bytes": 56382,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
+        "size_bytes": 52534,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "tesla_model_x_palladium": [
       {
         "file": "tesla_model_x_palladium/1.webp",
@@ -20827,7 +20949,68 @@
         "modified": true
       }
     ],
-    "volkswagen_id6_crozz_x": [],
+    "volkswagen_id6_crozz_x": [
+      {
+        "file": "volkswagen_id6_crozz_x/1.webp",
+        "sha256": "61c898cab38a15d55b1e2e105b27974a3247a60cb02688da9875270681de301a",
+        "size_bytes": 58950,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_SAIC-Volkswagen_ID.4_Crozz_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_id6_crozz_x/2.webp",
+        "sha256": "b95d85cade31ad124b15a26ba67e1b0dcbb8f0684d7f9666d7a35953e36dcc4d",
+        "size_bytes": 79192,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_SAIC-Volkswagen_ID.4_Crozz_(rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_id6_crozz_x/3.webp",
+        "sha256": "d438a2b901ca7eef0d23a23ec552962273e3f89ee5ba17cfa21de96114174784",
+        "size_bytes": 62238,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_SAIC-Volkswagen_ID.6_X_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_id6_crozz_x/4.webp",
+        "sha256": "8f1f634c826bd76f7be5bd146d981a24a7f919d039cb83659f91fa3123d5226e",
+        "size_bytes": 124422,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_%26_ID.6_CROZZ_CATALOG_IN_CHINA.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_id6_crozz_x/5.webp",
+        "sha256": "3fbe38b59c2ea4e0334d9c07f66e904fb07152e8a1302673be56f203ea11efc4",
+        "size_bytes": 66274,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_ID.4_CROZZ_%26_ID.6_CROZZ_CATALOG_IN_CHINA_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "hongqi_hs5_ehs9": [
       {
         "file": "hongqi_hs5_ehs9/1.webp",
@@ -20949,6 +21132,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Fisker_Ocean,_IAA_Mobility_2023,_Munich_(P1110286-RR).jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "lucid_gravity_ev": [
+      {
+        "file": "lucid_gravity_ev/1.webp",
+        "sha256": "0c0c62f3c4a21b20ba3f11a3a748b5eef859ea5aa092d1adba8804c2481c31ef",
+        "size_bytes": 54282,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074648).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/2.webp",
+        "sha256": "38e2e500489efbd08b1793bb9c1a528fb54b8515d397923ad3dbbef08ad54a4e",
+        "size_bytes": 41432,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074649).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/3.webp",
+        "sha256": "f1ce6db07d2c22ee470e574ab1d8ed9ba330d88d09a6c61e3b2c98f6810efd51",
+        "size_bytes": 49388,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050476).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/4.webp",
+        "sha256": "a5268c81738d1102954647350cd7689cfa49606d808dad94836cf7ef0025a6b6",
+        "size_bytes": 62360,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050480).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/5.webp",
+        "sha256": "23d915594a83f3fb0e8e137e8cb90e7bdd2db607ed54bfaa163da1f2b8896d4f",
+        "size_bytes": 58906,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050482).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "luxeed_r7_huawei": [
+      {
+        "file": "luxeed_r7_huawei/1.webp",
+        "sha256": "b6b2ce50fab6944f01f2f831479b00c17503055b43dedb22c1c5e9fb0fe12e07",
+        "size_bytes": 164258,
+        "author": "Poprace",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Luxeed_R7_MY2026_IMG01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "luxeed_r7_huawei/2.webp",
+        "sha256": "78cc7d3f2c016134590a633195e6a9e1c822e6b3da90dadc7d7fed454fb89647",
+        "size_bytes": 156396,
+        "author": "Poprace",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Luxeed_R7_MY2026_IMG02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "luxeed_r7_huawei/3.webp",
+        "sha256": "78206824f7545e6726fe89ae825120b6f828301d856174f9062a2fb0678d3bc8",
+        "size_bytes": 60066,
+        "author": "茅野ふたば",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%99%BA%E7%95%8CR7%E5%89%8D%E9%9D%A2%EF%BC%882025%E5%B9%B49%E6%9C%8830%E6%97%A5%EF%BC%89.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "luxeed_r7_huawei/4.webp",
+        "sha256": "e9f84519c7f38e4b2e93479f98f55fcc35dbd454226c37aa943a11e2c2571b21",
+        "size_bytes": 63356,
+        "author": "茅野ふたば",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%E6%99%BA%E7%95%8CR7%E5%90%8E%E9%9D%A2%EF%BC%882025%E5%B9%B49%E6%9C%8830%E6%97%A5%EF%BC%89.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "luxeed_r7_huawei/5.webp",
+        "sha256": "548887eb2520d455ff6c16ca860d72cd512de1d2f34ddc950e4e6efc63e1989b",
+        "size_bytes": 40304,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Hubei)_Showcar_Luxeed_R7_No-plate_rear_2024-12-04.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "deepal_s05_s07_g318": [
+      {
+        "file": "deepal_s05_s07_g318/1.webp",
+        "sha256": "d6cf367db23bcaa397462ea8dacbbac55b5952dd83cd3d115915cd703c2f15d6",
+        "size_bytes": 53006,
+        "author": "M Raisfath",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Front-right_look_of_Changan_Deepal_S05_during_GIIAS_2026_in_Bandung_20260913_165740.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "deepal_s05_s07_g318/2.webp",
+        "sha256": "3dabe1a9b66afa1d2d8a19621e8717c92a1446a4fa8c961f352a19a725b3978e",
+        "size_bytes": 54140,
+        "author": "M Raisfath",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Front_look_of_Changan_Deepal_S05_during_GIIAS_2026_in_Bandung_20260913_165614.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "deepal_s05_s07_g318/3.webp",
+        "sha256": "722f04c0726860b4d78c8e8209f52b1a0c13cd97fd40b6871af6a2e84f37519b",
+        "size_bytes": 57454,
+        "author": "Just a Man",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Expo_Auto_Chino_2026._Changan_Deepal_S05.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "deepal_s05_s07_g318/4.webp",
+        "sha256": "1a1777fabb7e94c54960e9af0edccb9a722ef2a004367346aa7481f314412a98",
+        "size_bytes": 53196,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Showcar_Deepal_S05_No-plate_rear_2026-01-09.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "deepal_s05_s07_g318/5.webp",
+        "sha256": "7993dfc15d6a6af0e9b777f80f312e9c1883f286a1a58d981249092f9680399b",
+        "size_bytes": 47112,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Showcar_Deepal_S05_No-plate_2026-01-09.jpg",
+        "attribution_required": true,
+        "share_alike": false,
         "modified": true
       }
     ]

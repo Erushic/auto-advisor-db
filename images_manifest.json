@@ -1,7 +1,7 @@
 {
-  "manifest_version": 30,
+  "manifest_version": 31,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-15T00:01:28Z",
+  "generated_at": "2026-12-15T00:11:22Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -21138,60 +21138,60 @@
     "lucid_gravity_ev": [
       {
         "file": "lucid_gravity_ev/1.webp",
-        "sha256": "0c0c62f3c4a21b20ba3f11a3a748b5eef859ea5aa092d1adba8804c2481c31ef",
-        "size_bytes": 54282,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074648).jpg",
+        "sha256": "a93362279e7f26a5533c104beac0ad45a5adfd56e01c8ae7e09eb25bc550002d",
+        "size_bytes": 102632,
+        "author": "4300streetcar",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_cars_at_parking_lot_in_Framingham,_MA_August_2026.jpg",
         "attribution_required": true,
-        "share_alike": true,
+        "share_alike": false,
         "modified": true
       },
       {
         "file": "lucid_gravity_ev/2.webp",
-        "sha256": "38e2e500489efbd08b1793bb9c1a528fb54b8515d397923ad3dbbef08ad54a4e",
-        "size_bytes": 41432,
+        "sha256": "dc2211ce3fd6dc5fbdcbdd08109e48859daa57b6cb2d546a7890eb6ab3f5d6d8",
+        "size_bytes": 51004,
         "author": "Matti Blume",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074649).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0047-3-RR).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "lucid_gravity_ev/3.webp",
-        "sha256": "a5268c81738d1102954647350cd7689cfa49606d808dad94836cf7ef0025a6b6",
-        "size_bytes": 62360,
+        "sha256": "d425401d6611cb4aae6e54fc9c3a18f30341bd96fca5b2b8ead8d80971b1b9a4",
+        "size_bytes": 61986,
         "author": "Matti Blume",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050480).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0051-3-RR).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "lucid_gravity_ev/4.webp",
-        "sha256": "23d915594a83f3fb0e8e137e8cb90e7bdd2db607ed54bfaa163da1f2b8896d4f",
-        "size_bytes": 58906,
+        "sha256": "b4532a7315675066245f29f216237da96b07ff23a80ecd4a61572b7540665b18",
+        "size_bytes": 52826,
         "author": "Matti Blume",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050482).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0054-3-RR).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "lucid_gravity_ev/5.webp",
-        "sha256": "6f3fe3210a0a70cbaa60ebd16b69ce4d3f38ed8ce3bc250b16ea7d8b9c714ab9",
-        "size_bytes": 68782,
+        "sha256": "420d3aad678e9606669f40b853d181449144c5f9721b6d7b3a5ba797de3324ab",
+        "size_bytes": 48146,
         "author": "Matti Blume",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050496).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_GIMS_2024,_Le_Grand-Saconnex_(GIMS0080-3).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -21431,18 +21431,6 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "onvo_l60_firefly_nio/5.webp",
-        "sha256": "3c2c40a9249c818299cd7cff9d4c4b7b78c24e478a54f10e1981f934e30d6cb2",
-        "size_bytes": 151486,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Onvo_L60_001.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
       }
     ],
     "volkswagen_talagon_tavendor": [
@@ -21504,6 +21492,316 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Talagon_005.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "alpine_a390_togg_t10x": [
+      {
+        "file": "alpine_a390_togg_t10x/1.webp",
+        "sha256": "e139ca9679155af08ddbdc00f40c9eaa2e467452e2519a070cdf89368bb22c63",
+        "size_bytes": 54934,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alpine_A390_GTS_Auto_Zuerich_2026_IMG_9203.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "alpine_a390_togg_t10x/2.webp",
+        "sha256": "a535211bb1fa427d6623bb582dcb5ff40176830645b8a706b48807f7f1d539a3",
+        "size_bytes": 78036,
+        "author": "Alexandre Prevot from Nancy, France",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alpine_A390_GT_(55046431319).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "alpine_a390_togg_t10x/3.webp",
+        "sha256": "4185cf7df79f2073e91c5e5ea932e4fcc337d56fc3a6f4692e29786837ff05be",
+        "size_bytes": 89716,
+        "author": "Alexandre Prevot from Nancy, France",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alpine_A390_GT_(55088754941).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "alpine_a390_togg_t10x/4.webp",
+        "sha256": "6ad4476993c279c9c9f9746431b528105158c365ddce1e8e313c51c3bb34590f",
+        "size_bytes": 89424,
+        "author": "Alexandre Prevot from Nancy, France",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alpine_A390_GT_(55090664028).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "alpine_a390_togg_t10x/5.webp",
+        "sha256": "9a449f133bdacfb380d6e3052c8141569d509f68d76fdb7f6b0ca6dce5176164",
+        "size_bytes": 121458,
+        "author": "Alexandre Prevot from Nancy, France",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alpine_A390_GT_(55097486013).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "baojun_yep_yunhai_wuling_starlight_s": [
+      {
+        "file": "baojun_yep_yunhai_wuling_starlight_s/1.webp",
+        "sha256": "99d92d4bbd090b474dc72974f14f80a309c0216d8b6fd19cca964b9faa3149cb",
+        "size_bytes": 62786,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Baojun_Yep.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "baojun_yep_yunhai_wuling_starlight_s/2.webp",
+        "sha256": "df1ea52e63f2536fdd34a447aaa0bca24f7415e736d6c17c245eb7ed64ed909c",
+        "size_bytes": 62540,
+        "author": "Aaroneroliveres",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baojun_Yep_electric_micro_SUV_1.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "baojun_yep_yunhai_wuling_starlight_s/3.webp",
+        "sha256": "9889b5b3b55bf1cfbe56f58c335f6afddeaad0d71aa065166b9b2d16b4bb1f91",
+        "size_bytes": 107392,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baojun_Yep_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "baojun_yep_yunhai_wuling_starlight_s/4.webp",
+        "sha256": "4da38575d44a946d06421669e0f0a49f54c4a3663197074b4010b3b95ecb1138",
+        "size_bytes": 89856,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baojun_Yep_002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "baojun_yep_yunhai_wuling_starlight_s/5.webp",
+        "sha256": "028e9f38e461f2440a6f62a0975f9bb4cc1a1e59e7805d09b79a48681ff27b87",
+        "size_bytes": 65424,
+        "author": "Zoerides",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Baojun_Yep_004.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "daihatsu_rocky_terios_taft": [
+      {
+        "file": "daihatsu_rocky_terios_taft/1.webp",
+        "sha256": "978b65f58a853b89b0af790c8703e90f2a85e54e81ca429134a19e91146837fc",
+        "size_bytes": 88520,
+        "author": "M Raisfath",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Front_view_of_Daihatsu_Rocky_Hybrid_ACTIVe_during_GIIAS_2026_in_Bandung_20260911_192724.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "daihatsu_rocky_terios_taft/2.webp",
+        "sha256": "c617c21bf5822e049c54419b0cf06b206241c7db6b153a15d017b4859a187183",
+        "size_bytes": 76650,
+        "author": "M Raisfath",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Back_view_of_Daihatsu_Rocky_Hybrid_ACTIVe_during_GIIAS_2026_in_Bandung_20260911_192814.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "daihatsu_rocky_terios_taft/3.webp",
+        "sha256": "e7946581cc5abec7f1642941f80a03d2a671af606057ac78908fa1dc4eb13bd1",
+        "size_bytes": 89122,
+        "author": "Sulthan Naufal",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Daihatsu_Rocky_e-Smart_Hybrid_ACTIVe_(GIIAS_2026).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "daihatsu_rocky_terios_taft/4.webp",
+        "sha256": "1818f47b9a403e8aa443f56c2c2846e14cbad11aef321c47dbc9d2e3659d38a2",
+        "size_bytes": 73398,
+        "author": "M Raisfath",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Right_view_of_Daihatsu_Rocky_Hybrid_ACTIVe_during_GIIAS_2026_in_Bandung_20260911_192752.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "daihatsu_rocky_terios_taft/5.webp",
+        "sha256": "8d47e11cb56776e6f4f97dc38f1a5091fa475398c761a5d060c6f37c11745744",
+        "size_bytes": 72798,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Daihatsu_Terios_1.5_LEi_Evolution.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "jeep_gladiator_jt": [
+      {
+        "file": "jeep_gladiator_jt/1.webp",
+        "sha256": "0887b505d532c20b67c955d7ea05e980c6b7efb5d42e6836dc010fea69470a38",
+        "size_bytes": 57476,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Jeep_Gladiator_(JT),_front_6.6.20.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_gladiator_jt/2.webp",
+        "sha256": "e5a70312b007d9e81f2f8846eb95e8f0cdd679016820976188ae2b4230a942aa",
+        "size_bytes": 101894,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Jeep_Gladiator_Rubicon,_front_10.25.20.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_gladiator_jt/3.webp",
+        "sha256": "4e8c36264dbf6ac4ab615212beac61c5accf2bc014b9cbffd8b0c035d1cc7dfd",
+        "size_bytes": 69676,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Jeep_Gladiator_Rubicon,_rear_2.1.20.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_gladiator_jt/4.webp",
+        "sha256": "cd217fd3d8e3c77a95f487462dd4c5a3022389652a1a9305f2f6a4b5052910fd",
+        "size_bytes": 71872,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Jeep_Gladiator_Sport,_rear_2.29.20.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_gladiator_jt/5.webp",
+        "sha256": "581796264e7573e50f63b5c36db266e01d3b4253a075ce96db40dc9c777d54de",
+        "size_bytes": 59588,
+        "author": "Optimuspedia",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Jeep_Gladiator.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "jeep_grand_cherokee_srt_trackhawk_wk2": [
+      {
+        "file": "jeep_grand_cherokee_srt_trackhawk_wk2/1.webp",
+        "sha256": "d30f295d5ad6de57babfac1dec1553b6e45a0d65979ac21eae8e8f9c7a05c4c6",
+        "size_bytes": 77718,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Jeep_Grand_Cherokee_SRT_Auto.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_grand_cherokee_srt_trackhawk_wk2/2.webp",
+        "sha256": "3bedbf25745b3ddda4ffd7023822190452ecab47a4cc803d42e4f1589106e34d",
+        "size_bytes": 77290,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Geiger_Jeep_Trackhawk,_TWB_2018,_Friedrichshafen_(OW1A0528).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_grand_cherokee_srt_trackhawk_wk2/3.webp",
+        "sha256": "2f174b4bddeee89c22319b7d93e5e0b05b112bc9ddfded497e810acc9801e199",
+        "size_bytes": 105556,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Geneva_International_Motor_Show_2018,_Le_Grand-Saconnex_(1X7A1810).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "jeep_grand_cherokee_srt_trackhawk_wk2/4.webp",
+        "sha256": "537c62219f997209216866670e12f0f3bc3d309823e6c5ee4f182f6b9844de04",
+        "size_bytes": 82944,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_SRT_Trackhawk_(2018)_(53802055129).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "jeep_grand_cherokee_srt_trackhawk_wk2/5.webp",
+        "sha256": "b87e00bb01c050fb3f41879d4d7ee69ea8529ef2ee2af812f00220704b2068a2",
+        "size_bytes": 121428,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Jeep_Grand_Cherokee_SRT_Trackhawk_(2018)_(54093454616).jpg",
+        "attribution_required": true,
+        "share_alike": false,
         "modified": true
       }
     ]

@@ -1,7 +1,7 @@
 {
-  "manifest_version": 29,
+  "manifest_version": 30,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-14T23:58:17Z",
+  "generated_at": "2026-12-15T00:01:28Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -21162,18 +21162,6 @@
       },
       {
         "file": "lucid_gravity_ev/3.webp",
-        "sha256": "f1ce6db07d2c22ee470e574ab1d8ed9ba330d88d09a6c61e3b2c98f6810efd51",
-        "size_bytes": 49388,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050476).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/4.webp",
         "sha256": "a5268c81738d1102954647350cd7689cfa49606d808dad94836cf7ef0025a6b6",
         "size_bytes": 62360,
         "author": "Matti Blume",
@@ -21185,13 +21173,25 @@
         "modified": true
       },
       {
-        "file": "lucid_gravity_ev/5.webp",
+        "file": "lucid_gravity_ev/4.webp",
         "sha256": "23d915594a83f3fb0e8e137e8cb90e7bdd2db607ed54bfaa163da1f2b8896d4f",
         "size_bytes": 58906,
         "author": "Matti Blume",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
         "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050482).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/5.webp",
+        "sha256": "6f3fe3210a0a70cbaa60ebd16b69ce4d3f38ed8ce3bc250b16ea7d8b9c714ab9",
+        "size_bytes": 68782,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050496).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -21318,6 +21318,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:(SGP-Singapore)_Showcar_Deepal_S05_No-plate_2026-01-09.jpg",
         "attribution_required": true,
         "share_alike": false,
+        "modified": true
+      }
+    ],
+    "vinfast_vf6_vf7_vf8_vf9": [
+      {
+        "file": "vinfast_vf6_vf7_vf8_vf9/1.webp",
+        "sha256": "46b9751b2cf6a77c4d5dae6fa5c6c1e51ff6daf515df54503119d14a65be97eb",
+        "size_bytes": 61102,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_Eco_AWD_(2025)_(55012870180).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "vinfast_vf6_vf7_vf8_vf9/2.webp",
+        "sha256": "ff84b44ea45bf047cd12274c62e7bd190d891be2b49c68e5bc14d7ecc6c0ffdd",
+        "size_bytes": 100812,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_Plus_AWD_(2024)_(55260055748).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "vinfast_vf6_vf7_vf8_vf9/3.webp",
+        "sha256": "d971dfb6a61036abe39936b180b6e36118d29f03be31d9ca82dc6e3946c26ff0",
+        "size_bytes": 75604,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VinFast_VF_6_%E2%80%93_f_18112022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vinfast_vf6_vf7_vf8_vf9/4.webp",
+        "sha256": "56711099e9c74f9570750d2f1a3dfe4c589442fb5d9ccf902e728f89643ad250",
+        "size_bytes": 61744,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VinFast_VF_6_%E2%80%93_h_18112022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vinfast_vf6_vf7_vf8_vf9/5.webp",
+        "sha256": "eff3460e5869561526d2da359cd4a75a072e787732ba5dbfb5933e1546fe17fa",
+        "size_bytes": 63062,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VinFast_VF_7_Eco_Crimson_Red.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "onvo_l60_firefly_nio": [
+      {
+        "file": "onvo_l60_firefly_nio/1.webp",
+        "sha256": "b7c29a6019119a7eb01a2703d9fab05b617103519f988b6833a2cb68dc4e27db",
+        "size_bytes": 34916,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Showcar_Onvo_L60_No-plate_rear_2024-11-24_-_1.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "onvo_l60_firefly_nio/2.webp",
+        "sha256": "671a2a2c9d46fa35638bf584259d87fbd7ec6ac5f04de2d2a07a37bf19d0b42f",
+        "size_bytes": 30980,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Showcar_Onvo_L60_No-plate_rear_2024-11-24_-_2.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "onvo_l60_firefly_nio/3.webp",
+        "sha256": "f54db6168d08bb4bad262a3214a315a8d68550eb212fb7af0f3c94ce6e5d3ff6",
+        "size_bytes": 34668,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Showcar_Onvo_L60_No-plate_2024-11-24_-_1.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "onvo_l60_firefly_nio/4.webp",
+        "sha256": "19fac9b02874a9c1425268144ca4a05cd7cbf17cfd9a62947192c67d46136c95",
+        "size_bytes": 29258,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Shanghai)_Showcar_Onvo_L60_No-plate_2024-11-24_-_2.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "onvo_l60_firefly_nio/5.webp",
+        "sha256": "3c2c40a9249c818299cd7cff9d4c4b7b78c24e478a54f10e1981f934e30d6cb2",
+        "size_bytes": 151486,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Onvo_L60_001.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "volkswagen_talagon_tavendor": [
+      {
+        "file": "volkswagen_talagon_tavendor/1.webp",
+        "sha256": "c8819560b13326a3af5089c68c800dee9e7bd67a267aaab72329dd22f08410ae",
+        "size_bytes": 66556,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TALAGON_China.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_talagon_tavendor/2.webp",
+        "sha256": "d767db4df04777c2eae648f6c46351c3c8eb9ce42fc2b707894487a34645e642",
+        "size_bytes": 100596,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TALAGON_China_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_talagon_tavendor/3.webp",
+        "sha256": "f677b351fbf8bfade3fe3199eef48b5ee71cca983e892f9ba2df29c277cc83fa",
+        "size_bytes": 58190,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TALAGON_China_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_talagon_tavendor/4.webp",
+        "sha256": "c69694d63ff8f77f437db5f31dc7c2785470a16058a536739756d54c9198aa0f",
+        "size_bytes": 54528,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_TALAGON_China_(4).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_talagon_tavendor/5.webp",
+        "sha256": "4648b9cfbabab4436a434034674b1261fea6f82ade8b0e3d1123235771a10b79",
+        "size_bytes": 77766,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Talagon_005.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ]

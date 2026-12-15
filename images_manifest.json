@@ -1,7 +1,7 @@
 {
-  "manifest_version": 31,
+  "manifest_version": 32,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-15T00:11:22Z",
+  "generated_at": "2026-12-15T00:17:03Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8472,12 +8472,12 @@
       },
       {
         "file": "genesis_gv90_2026/2.webp",
-        "sha256": "b0afaaa95c9411df066ed1cd9fa8d73ba62797252d74aee61e8a01e4a9464d07",
-        "size_bytes": 73216,
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
         "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -8496,6 +8496,18 @@
       },
       {
         "file": "genesis_gv90_2026/4.webp",
+        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
+        "size_bytes": 60654,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
         "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
         "size_bytes": 63358,
         "author": "Damian B Oh",
@@ -8505,58 +8517,9 @@
         "attribution_required": true,
         "share_alike": true,
         "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
-        "size_bytes": 59578,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
-    "acura_rsx_ev_2026": [
-      {
-        "file": "acura_rsx_ev_2026/1.webp",
-        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
-        "size_bytes": 61888,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/2.webp",
-        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
-        "size_bytes": 44668,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/3.webp",
-        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
-        "size_bytes": 44344,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      }
-    ],
+    "acura_rsx_ev_2026": [],
     "mitsubishi_grandis_2026": [
       {
         "file": "mitsubishi_grandis_2026/1.webp",
@@ -10594,60 +10557,12 @@
     "porsche_macan_electric_ppe": [
       {
         "file": "porsche_macan_electric_ppe/1.webp",
-        "sha256": "6b5b9f8348339e4c5fe58bef7e8aa477a6f105c956b1bb01ea605ca89484361d",
-        "size_bytes": 88186,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/2.webp",
-        "sha256": "2cda9eaede80cb5c89de7344cfe8b0a58d3b51f46c1119ddc88f15ed11f13777",
-        "size_bytes": 101180,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_002.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/3.webp",
-        "sha256": "f5d16437691b6f74eff60dab49b6bc3171bb1806601f147992abea2fe9c57adc",
-        "size_bytes": 61258,
-        "author": "Damian B Oh",
+        "sha256": "aef41eefedc4e2061b6788b11a2f1ca3af1ec6648c22c3c6f5b32b9d7c72a9aa",
+        "size_bytes": 77650,
+        "author": "Comyu",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "7cf710d978f853558a55efb7effe4752621f907be6b8b461c78b2cb500908c51",
-        "size_bytes": 56382,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(10).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "26935152219d9341d7b5f9ddcfefb6c79cf9996fbb392197daff70039cb24ef0",
-        "size_bytes": 52534,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(11).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Tokyo_Marathon_Technical_engineering_car_Porsche_Macan_Electric_at_Kuramae_Bridge.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -21804,6 +21719,131 @@
         "share_alike": false,
         "modified": true
       }
-    ]
+    ],
+    "audi_a4_a6_allroad": [
+      {
+        "file": "audi_a4_a6_allroad/1.webp",
+        "sha256": "c4521f031984f8e45228030569179b1cf98e996965be41a335ad1a14f4750e57",
+        "size_bytes": 64506,
+        "author": "Acgskup",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Audi_A4_B9_Avant_Allroad_-_front_buttons.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a4_a6_allroad/2.webp",
+        "sha256": "641da2c6292e10ef4ae4fa38494be297c75193af0e08d5192812e8c83e23a9d2",
+        "size_bytes": 115960,
+        "author": "Acgskup",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Audi_A4_B9_Avant_Allroad_-_front_exterior_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a4_a6_allroad/3.webp",
+        "sha256": "f667a87557db70fcc140e2122946aaedc8dea16521fcb229c651634cba9d1b34",
+        "size_bytes": 98924,
+        "author": "Acgskup",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Audi_A4_B9_Avant_Allroad_-_front_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a4_a6_allroad/4.webp",
+        "sha256": "298d7bbe1b8974668d94baf53959e1c668ff27245bdbf266c1d46d8f1f8cedc0",
+        "size_bytes": 87734,
+        "author": "Acgskup",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Audi_A4_B9_Avant_Allroad_-_left_side_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a4_a6_allroad/5.webp",
+        "sha256": "df8bbacf3ae290f1ee5b1a1184fd6e3f3305d6da7b0b0b8c9f5cc36af6ede4ae",
+        "size_bytes": 112664,
+        "author": "Acgskup",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Audi_A4_B9_Avant_Allroad_-_right_side_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "volvo_v60_v90_cross_country": [
+      {
+        "file": "volvo_v60_v90_cross_country/1.webp",
+        "sha256": "dda7af5b2e60fe56b1059b7df3fef3221064aef97151ae35bb5fa385707ff475",
+        "size_bytes": 65610,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_V90_CRoss_Country_D5_PP_Automatic_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_v60_v90_cross_country/2.webp",
+        "sha256": "73d9cd9df0386ad3a90170cd156821daf7e4cadcce58a79b29a5fdec74dca101",
+        "size_bytes": 74466,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_V90_CRoss_Country_D5_PP_Automatic_2.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_v60_v90_cross_country/3.webp",
+        "sha256": "808fa77806ebff391670ad40ee50aa581dbfaf568f285746a07d5e831b9f8a9a",
+        "size_bytes": 58564,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V90_Cross_Country_in_Maple_Brown_Metallic,_front_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_v60_v90_cross_country/4.webp",
+        "sha256": "a9e25e6f17fc3795522ec7fc9f1bcd3d11b1ac48e76139a58576a283adf0fc5a",
+        "size_bytes": 57070,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Volvo_V90_Cross_Country_in_Maple_Brown_Metallic,_rear_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volvo_v60_v90_cross_country/5.webp",
+        "sha256": "2653f103de3ba2eaa5ce06dcc0284cac0b359c56bb2dc8f4cb5a955a03228466",
+        "size_bytes": 60222,
+        "author": "Herranderssvensson",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volvo_V90_CC_1.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mercedes_e_all_terrain": []
   }
 }

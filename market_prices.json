@@ -113,9 +113,9 @@
     },
     "jeep_compass_mp": {
       "ua_usd": {
-        "median": 18500,
-        "p25": 15600,
-        "p75": 19900,
+        "median": 18400,
+        "p25": 15500,
+        "p75": 19800,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -284,16 +284,16 @@
     },
     "suzuki_vitara_ly": {
       "ua_usd": {
-        "median": 14600,
-        "p25": 13100,
-        "p75": 15600,
-        "sample_count": 18,
+        "median": 15000,
+        "p25": 13200,
+        "p75": 15800,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
     "hyundai_kona_os": {
       "ua_usd": {
-        "median": 19000,
+        "median": 18600,
         "p25": 15500,
         "p75": 20000,
         "sample_count": 20,
@@ -689,8 +689,8 @@
     },
     "audi_q5_fy": {
       "ua_usd": {
-        "median": 25100,
-        "p25": 22600,
+        "median": 25400,
+        "p25": 23800,
         "p75": 28000,
         "sample_count": 18,
         "source": "AUTO.RIA"
@@ -1031,9 +1031,9 @@
     },
     "jeep_compass_mp_rest": {
       "ua_usd": {
-        "median": 18700,
-        "p25": 16600,
-        "p75": 19900,
+        "median": 18500,
+        "p25": 16300,
+        "p75": 19800,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -1168,7 +1168,7 @@
       "ua_usd": {
         "median": 23500,
         "p25": 21300,
-        "p75": 31000,
+        "p75": 29200,
         "sample_count": 18,
         "source": "AUTO.RIA"
       }

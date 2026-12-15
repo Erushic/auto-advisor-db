@@ -662,10 +662,10 @@
     },
     "bmw_x3_g01": {
       "ua_usd": {
-        "median": 26000,
-        "p25": 24500,
-        "p75": 32800,
-        "sample_count": 18,
+        "median": 25600,
+        "p25": 21500,
+        "p75": 34900,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },

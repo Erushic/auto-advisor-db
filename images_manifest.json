@@ -1,7 +1,7 @@
 {
-  "manifest_version": 34,
+  "manifest_version": 35,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-17T14:10:39Z",
+  "generated_at": "2026-12-17T14:28:45Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8519,44 +8519,7 @@
         "modified": true
       }
     ],
-    "acura_rsx_ev_2026": [
-      {
-        "file": "acura_rsx_ev_2026/1.webp",
-        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
-        "size_bytes": 61888,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/2.webp",
-        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
-        "size_bytes": 44668,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/3.webp",
-        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
-        "size_bytes": 44344,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      }
-    ],
+    "acura_rsx_ev_2026": [],
     "mitsubishi_grandis_2026": [
       {
         "file": "mitsubishi_grandis_2026/1.webp",
@@ -10618,36 +10581,36 @@
       },
       {
         "file": "porsche_macan_electric_ppe/3.webp",
-        "sha256": "b104153708209510cb77c341604d8a17b701836a34d05596a168bc640d90a857",
-        "size_bytes": 87812,
-        "author": "Dinkun Chen",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:PORSCHE_MACAN_(XAB)_China.jpg",
-        "attribution_required": true,
-        "share_alike": true,
+        "sha256": "6b5b9f8348339e4c5fe58bef7e8aa477a6f105c956b1bb01ea605ca89484361d",
+        "size_bytes": 88186,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "801e8fbf22cb6f533b858655a3af152c387ed95da18e15215320cb846b5b8758",
-        "size_bytes": 83644,
-        "author": "Dinkun Chen",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:PORSCHE_MACAN_(XAB)_China_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
+        "sha256": "2cda9eaede80cb5c89de7344cfe8b0a58d3b51f46c1119ddc88f15ed11f13777",
+        "size_bytes": 101180,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_002.jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "b767c93326fc736b7a378a1298a1e5bd8a28d6fa5676ed1162058ac1a7b061d8",
-        "size_bytes": 93642,
-        "author": "Calreyn88",
+        "sha256": "f5d16437691b6f74eff60dab49b6bc3171bb1806601f147992abea2fe9c57adc",
+        "size_bytes": 61258,
+        "author": "Damian B Oh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(43618).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -11408,54 +11371,6 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_BIG854_Berlin_2025.jpg",
         "attribution_required": true,
         "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/2.webp",
-        "sha256": "db943c42a632d7fa7f05024400bb4001e1fd89c9d1c142fd4bd050899aedf822",
-        "size_bytes": 54216,
-        "author": "Y.Leclercq",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_01.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/3.webp",
-        "sha256": "226a824a24accb135977bbb94d588676dadf8dd21c73d76f25299c97aa8ebf3d",
-        "size_bytes": 56010,
-        "author": "Y.Leclercq",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_02.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/4.webp",
-        "sha256": "0e43b1e5b5d1ddebe8e265a02ed9af8951c75be01390b76b48135ef0c3f1babc",
-        "size_bytes": 138802,
-        "author": "Trop86",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/5.webp",
-        "sha256": "8532fe7101e6436297cd478ad4d31b5b7dffa2b0ca0d4f61d77bae41c327a007",
-        "size_bytes": 73954,
-        "author": "Trop86",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
         "modified": true
       }
     ],
@@ -22314,6 +22229,131 @@
         "share_alike": true,
         "modified": true
       }
-    ]
+    ],
+    "vw_tiguan_r_troc_r": [
+      {
+        "file": "vw_tiguan_r_troc_r/1.webp",
+        "sha256": "42f0d5d7502a85132872de3f20f59177930efdcee3596c05b7099ffeee9f9aff",
+        "size_bytes": 59466,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Tiguan_R-Line_TSi_BlueMotion_4Motion_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_tiguan_r_troc_r/2.webp",
+        "sha256": "d7602e7436d8106e4f87b09b65f35ac7ac6eba1e51efe896b496dd6cf9c2a5bf",
+        "size_bytes": 48636,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Tiguan_R-Line_TSi_BlueMotion_4Motion_2.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_tiguan_r_troc_r/3.webp",
+        "sha256": "2cbf64f10230784ea890e46b320cf54aaaa9a787213048b1f4cd078560471a3e",
+        "size_bytes": 49930,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Tiguan_Allspace_R-Line_TDi_4Motion_2.0.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_tiguan_r_troc_r/4.webp",
+        "sha256": "1a697eaad4850b6a9ae04549b9b653b1f45ec3ac849620822362c68502db7b25",
+        "size_bytes": 43778,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Tiguan_R-Line_Tech_TDi_Auto.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_tiguan_r_troc_r/5.webp",
+        "sha256": "c4883824cb969485f48ca9e0b21eeb97ff3c05580cbd408dcb5ea273b6ab5598",
+        "size_bytes": 63732,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VW_T-Roc_R-Line,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0777).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "audi_q5_55_tfsie": [
+      {
+        "file": "audi_q5_55_tfsie/1.webp",
+        "sha256": "a347d4aa5573d0a63704dab08c31565383efc100eed38412476b066442c9efe7",
+        "size_bytes": 94954,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_45_TFSI_quattro_(2021)_(52181855626).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_q5_55_tfsie/2.webp",
+        "sha256": "9b236c394608d4b7e4f9db8492cdbf2b1fae2bb7e7649eb9ae01d3c0b581694b",
+        "size_bytes": 87078,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_45_TFSI_quattro_(2021)_(52182104894).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_q5_55_tfsie/3.webp",
+        "sha256": "49a5386c6d3b44519f6a8baa1b4459f64e8303d15eeb2a8ce0bdd0a164a9a903",
+        "size_bytes": 100920,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_45_TFSI_quattro_(2021)_(52722208309).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_q5_55_tfsie/4.webp",
+        "sha256": "8217bb4f53b73e48de65ecdc1c39eb3e5c3e622a07ba2df35b41a0af253ad22b",
+        "size_bytes": 102480,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_45_TFSI_quattro_(2021)_(52913419552).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_q5_55_tfsie/5.webp",
+        "sha256": "a68c4e5a9de8799ad74ce8fdc4021243517119422517832300615eaad1ba93e6",
+        "size_bytes": 86254,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_Q5_Sportback_45_TFSI_quattro_(2021)_(52914455563).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "bmw_x3_xdrive30e": []
   }
 }

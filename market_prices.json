@@ -23,10 +23,10 @@
     },
     "volkswagen_tiguan_mk2": {
       "ua_usd": {
-        "median": 22900,
-        "p25": 20800,
-        "p75": 26100,
-        "sample_count": 20,
+        "median": 23500,
+        "p25": 20700,
+        "p75": 26500,
+        "sample_count": 19,
         "source": "AUTO.RIA"
       }
     },
@@ -43,7 +43,7 @@
       "ua_usd": {
         "median": 20000,
         "p25": 17800,
-        "p75": 23500,
+        "p75": 23000,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }
@@ -95,8 +95,8 @@
     },
     "ford_kuga_mk3": {
       "ua_usd": {
-        "median": 17700,
-        "p25": 14600,
+        "median": 17000,
+        "p25": 14500,
         "p75": 19900,
         "sample_count": 19,
         "source": "AUTO.RIA"
@@ -185,7 +185,7 @@
     },
     "seat_ateca_kh7": {
       "ua_usd": {
-        "median": 21900,
+        "median": 21000,
         "p25": 18100,
         "p75": 23400,
         "sample_count": 20,
@@ -286,7 +286,7 @@
       "ua_usd": {
         "median": 15600,
         "p25": 13600,
-        "p75": 19400,
+        "p75": 18800,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -410,7 +410,7 @@
     },
     "toyota_highlander_xu70": {
       "ua_usd": {
-        "median": 40400,
+        "median": 41300,
         "p25": 35100,
         "p75": 48500,
         "sample_count": 20,
@@ -637,7 +637,7 @@
       "ua_usd": {
         "median": 31500,
         "p25": 28100,
-        "p75": 39700,
+        "p75": 39600,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -761,10 +761,10 @@
     },
     "jaguar_fpace_x761_rest": {
       "ua_usd": {
-        "median": 29800,
-        "p25": 21800,
-        "p75": 39900,
-        "sample_count": 18,
+        "median": 32000,
+        "p25": 22800,
+        "p75": 55000,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
@@ -932,9 +932,9 @@
     },
     "tesla_model_y_juniper": {
       "ua_usd": {
-        "median": 27900,
-        "p25": 22600,
-        "p75": 29900,
+        "median": 27400,
+        "p25": 22000,
+        "p75": 29300,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -1058,9 +1058,9 @@
     },
     "bmw_x6_g06": {
       "ua_usd": {
-        "median": 75700,
+        "median": 82700,
         "p25": 65400,
-        "p75": 101800,
+        "p75": 104300,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }

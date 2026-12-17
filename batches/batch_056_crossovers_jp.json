@@ -161,7 +161,8 @@
               "bargain_usd": 450,
               "severity": "HIGH"
             }
-          ]
+          ],
+          "clearance_mm": 210
         },
         {
           "powertrain_id": "12_ehybrid_fwd_110_edcs6",

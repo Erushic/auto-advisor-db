@@ -784,7 +784,8 @@
               "bargain_usd": 350,
               "severity": "MEDIUM"
             }
-          ]
+          ],
+          "clearance_mm": 210
         }
       ]
     }

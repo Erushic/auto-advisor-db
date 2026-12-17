@@ -469,7 +469,8 @@
               "bargain_usd": 300,
               "severity": "MEDIUM"
             }
-          ]
+          ],
+          "clearance_mm": 213
         },
         {
           "powertrain_id": "16_hr16de_122_cvt_p15_lpg",

@@ -240,7 +240,8 @@
               "bargain_usd": 1000,
               "severity": "CRITICAL"
             }
-          ]
+          ],
+          "clearance_mm": 244
         }
       ]
     },

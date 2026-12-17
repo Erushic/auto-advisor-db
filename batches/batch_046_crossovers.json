@@ -720,7 +720,8 @@
               "bargain_usd": 550,
               "severity": "HIGH"
             }
-          ]
+          ],
+          "clearance_mm": 208
         }
       ]
     }

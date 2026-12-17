@@ -1,7 +1,7 @@
 {
-  "manifest_version": 33,
+  "manifest_version": 34,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-15T00:20:49Z",
+  "generated_at": "2026-12-17T14:10:39Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8519,7 +8519,44 @@
         "modified": true
       }
     ],
-    "acura_rsx_ev_2026": [],
+    "acura_rsx_ev_2026": [
+      {
+        "file": "acura_rsx_ev_2026/1.webp",
+        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
+        "size_bytes": 61888,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/2.webp",
+        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
+        "size_bytes": 44668,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/3.webp",
+        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
+        "size_bytes": 44344,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "mitsubishi_grandis_2026": [
       {
         "file": "mitsubishi_grandis_2026/1.webp",
@@ -22087,6 +22124,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
         "source_url": "https://commons.wikimedia.org/wiki/File:Land_Rover_Defender_Octa,_Auto_2026,_Zurich_(20261104-P1109657).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "gmc_hummer_ev_suv": [
+      {
+        "file": "gmc_hummer_ev_suv/1.webp",
+        "sha256": "1dc934e6279576bd800ef57a14c0079fdacc238d86f061174efcc9da0e133428",
+        "size_bytes": 80270,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_GMC_Hummer_EV3X_SUV,_front_left,_10-29-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gmc_hummer_ev_suv/2.webp",
+        "sha256": "f101493b22950558285cbd965cf7117bc555faa2fe0c78f58878dcf95423c80a",
+        "size_bytes": 89374,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_GMC_Hummer_EV3X_SUV,_rear_left,_10-29-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gmc_hummer_ev_suv/3.webp",
+        "sha256": "47440cb90484aa295cf9ffbb8a8ebbdd8e82ee1df18c78bdceeb17a6fce7df10",
+        "size_bytes": 94196,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GMC_Hummer_EV_Edition_1_SUV_(2024)_(53624376212).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "gmc_hummer_ev_suv/4.webp",
+        "sha256": "2d4f65434324227025febcbcec8c9a2be06d1143525308dfa43cd8a8a0856531",
+        "size_bytes": 94346,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GMC_Hummer_EV_Edition_1_SUV_(2024)_(53624376222).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "gmc_hummer_ev_suv/5.webp",
+        "sha256": "32f69939d07f878f08ddb681fd261c8497ca8ad8aecbd7cd5b45e02de7139456",
+        "size_bytes": 82014,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GMC_Hummer_EV_Edition_1_SUV_(2024)_(53624376257).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "ineos_grenadier": [
+      {
+        "file": "ineos_grenadier/1.webp",
+        "sha256": "ad47065304a8c2b08a9365c1f32c93a8c5fae5ef25305057ced5e01fd18eab16",
+        "size_bytes": 121654,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Ineos_Grenadier_3.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ineos_grenadier/2.webp",
+        "sha256": "3f52fa112012bed0c8e90871101b72a4504166bb45bbe28d9a88714c1b1bb7c4",
+        "size_bytes": 103386,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Ineos_Grenadier_Auto.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ineos_grenadier/3.webp",
+        "sha256": "4a5640c85b594a80f6caeebdc5728d6093fdc5d46a54ce2b6d1765b17f60f834",
+        "size_bytes": 155544,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Ineos_Grenadier_Trailmaster_Auto.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ineos_grenadier/4.webp",
+        "sha256": "bf09e62fca5ce629ed4fb1d412119945e4a63b40a9f7ee0dca145443fba008fe",
+        "size_bytes": 151930,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Ineos_Grenadier_Fieldmaster_Auto.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ineos_grenadier/5.webp",
+        "sha256": "1a2b560bc4a121842f953302a0d1d21ab7f32892825a6681f745d21e66de6232",
+        "size_bytes": 129104,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Ineos_Grenadier_Fieldmaster_Edition_Auto.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "subaru_crosstrek_phev": [
+      {
+        "file": "subaru_crosstrek_phev/1.webp",
+        "sha256": "54fd70038f3eac6ffba18679993693371deeec36e637317ca3a9cc24022a292e",
+        "size_bytes": 50278,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Subaru_Crosstrek_hybride_au_SIAM_2020.png",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "subaru_crosstrek_phev/2.webp",
+        "sha256": "5a1c0d407bbe3265a1ff80ab13077aa00755c69fd5e7b6a8d39bf7ee9f873259",
+        "size_bytes": 57424,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Subaru_Crosstrek_hybride_de_2022_au_salon_des_voitures_%C3%A9l%C3%A9ctriques_de_Montr%C3%A9al_2022.JPG",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "subaru_crosstrek_phev/3.webp",
+        "sha256": "d2fcacbdf4b16a55b6f51f65791fe6dbb3f0834740baa0da1f5989cbdb5a6e2b",
+        "size_bytes": 112872,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SUBARU_XV_(GP)_China_(14).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_crosstrek_phev/4.webp",
+        "sha256": "87f506ff8a76b6c1783eede794c19b1b14cb80f5a0a8e8085f726e0d0cd5d248",
+        "size_bytes": 88386,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SUBARU_XV_(GP)_China_(8).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "subaru_crosstrek_phev/5.webp",
+        "sha256": "46b2c8bac517c939eb086210f3e81c1ab383568e2e84a5541a96aa36ef2460de",
+        "size_bytes": 62652,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:SUBARU_XV_(GT)_China.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

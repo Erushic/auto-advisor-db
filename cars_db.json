@@ -39873,7 +39873,8 @@
               "bargain_usd": 1000,
               "severity": "CRITICAL"
             }
-          ]
+          ],
+          "clearance_mm": 244
         }
       ]
     },
@@ -41078,7 +41079,8 @@
               "bargain_usd": 550,
               "severity": "HIGH"
             }
-          ]
+          ],
+          "clearance_mm": 208
         }
       ]
     },
@@ -48799,7 +48801,8 @@
               "bargain_usd": 450,
               "severity": "MEDIUM"
             }
-          ]
+          ],
+          "clearance_mm": 170
         }
       ]
     },
@@ -49510,7 +49513,8 @@
               "bargain_usd": 450,
               "severity": "HIGH"
             }
-          ]
+          ],
+          "clearance_mm": 210
         },
         {
           "powertrain_id": "12_ehybrid_fwd_110_edcs6",
@@ -55861,7 +55865,8 @@
               "bargain_usd": 350,
               "severity": "MEDIUM"
             }
-          ]
+          ],
+          "clearance_mm": 210
         }
       ]
     },
@@ -57748,7 +57753,8 @@
               "bargain_usd": 300,
               "severity": "MEDIUM"
             }
-          ]
+          ],
+          "clearance_mm": 213
         },
         {
           "powertrain_id": "16_hr16de_122_cvt_p15_lpg",

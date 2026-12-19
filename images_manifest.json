@@ -1,7 +1,7 @@
 {
-  "manifest_version": 39,
+  "manifest_version": 40,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-19T18:15:52Z",
+  "generated_at": "2026-12-19T20:40:52Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8531,6 +8531,42 @@
         "attribution_required": false,
         "share_alike": false,
         "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/2.webp",
+        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
+        "size_bytes": 61888,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/3.webp",
+        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
+        "size_bytes": 44668,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/4.webp",
+        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
+        "size_bytes": 44344,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
       }
     ],
     "mitsubishi_grandis_2026": [
@@ -10594,36 +10630,36 @@
       },
       {
         "file": "porsche_macan_electric_ppe/3.webp",
-        "sha256": "85cac6963051d4473f038ce1649b53a220171db0a5c67a6df23f3bfb22635cf8",
-        "size_bytes": 60880,
-        "author": "Alexander-93",
+        "sha256": "b104153708209510cb77c341604d8a17b701836a34d05596a168bc640d90a857",
+        "size_bytes": 87812,
+        "author": "Dinkun Chen",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(XAB)_IMG_2425.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PORSCHE_MACAN_(XAB)_China.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "321fbea3b087f48400c8cb9fc2a2a702a2dc61153e63f32d1d9f22a691589246",
-        "size_bytes": 63794,
-        "author": "Ethan Llamas",
+        "sha256": "801e8fbf22cb6f533b858655a3af152c387ed95da18e15215320cb846b5b8758",
+        "size_bytes": 83644,
+        "author": "Dinkun Chen",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_XAB_Jet_Black_Metallic_01.jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PORSCHE_MACAN_(XAB)_China_(2).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "89598df91eb196689ce0ded47b8b85c894e96072b09ca2bfee43a26071933172",
-        "size_bytes": 89876,
-        "author": "Ethan Llamas",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_XAB_Jet_Black_Metallic_02.jpg",
+        "sha256": "cb657f7bcc061dfe37e20ec6fc0f00f84c2ba9c962b6fa8c901b1a9db8d39a1c",
+        "size_bytes": 59984,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(II)_%E2%80%93_f_22022025.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -23209,7 +23245,68 @@
         "modified": true
       }
     ],
-    "ford_f150_lightning": [],
+    "ford_f150_lightning": [
+      {
+        "file": "ford_f150_lightning/1.webp",
+        "sha256": "64cbb688fb65eb0abaf4935802143f25dd810349eb040fb288111cabfc52d730",
+        "size_bytes": 39670,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning_Lariat_in_Atlas_Blue_Metallic,_Front_Right,_08-06-2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_f150_lightning/2.webp",
+        "sha256": "aab9e8f3812791adc204b18b8726dff87870d0e371d6610639065f1425bb3154",
+        "size_bytes": 49188,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning_Lariat_in_Atlas_Blue_Metallic,_Rear_Left,_08-06-2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_f150_lightning/3.webp",
+        "sha256": "89d212d7334f427cfeee79c3892c161cf52d95a7b6e682cbc172f2930380492d",
+        "size_bytes": 67148,
+        "author": "UltraTech66",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ford_F-150_Lightning_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_f150_lightning/4.webp",
+        "sha256": "4206f7590866652ce2639f4005e6575bc6fb9b71a5169349cb9432da0a485025",
+        "size_bytes": 86688,
+        "author": "Corqe",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Denver_Auto_Show_Ford_F-150_Lightning_front_left_quarter.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "ford_f150_lightning/5.webp",
+        "sha256": "bd4af75869d49f25242d1047bcb2f037cf615532d004d85273e11ae4226c42bc",
+        "size_bytes": 75732,
+        "author": "The White House ( https://www.facebook.com/POTUS/videos )",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:President_Biden_Ford_F150_Lightning_05_20_2021.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "rivian_r1t": [
       {
         "file": "rivian_r1t/1.webp",
@@ -23331,6 +23428,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Cybertruck_au_SVEM_2025.JPG",
         "attribution_required": false,
         "share_alike": false,
+        "modified": true
+      }
+    ],
+    "vw_amarok_gen1_gen2": [
+      {
+        "file": "vw_amarok_gen1_gen2/1.webp",
+        "sha256": "6ad142ace42b261c8ea09a275208ef6e633fcf09908dea24ed22378c5c944dc2",
+        "size_bytes": 45400,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Volkswagen_Amarok_Trendline_TDi_4MOTION_2.0_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_amarok_gen1_gen2/2.webp",
+        "sha256": "455b4e6aa7a614a1b9d1ea4688ea7a0e3961103404059227e4dee59d63c18d49",
+        "size_bytes": 44304,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Volkswagen_Amarok_Trendline_TDi_4MOTION_2.0_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_amarok_gen1_gen2/3.webp",
+        "sha256": "23f794f84dcb4a02215fe3ece36a9b686b584aa2511e6fec20e4b3bdf72fd23a",
+        "size_bytes": 59662,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Amarok_Highline_V6_TDi_facelift_3.0.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_amarok_gen1_gen2/4.webp",
+        "sha256": "267e2b439e135a87d5a771b180541fb40be1149e844e42dd0d98010504c02dac",
+        "size_bytes": 33106,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Amarok_Highline_V6_TDi.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_amarok_gen1_gen2/5.webp",
+        "sha256": "3c787ed8b10e570b3590e993690570794f77f1913c02ddc37e16cfe41a2ae25c",
+        "size_bytes": 94588,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Amarok_Highline_V6_TDi_4Motion_Aut.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "isuzu_dmax_2017_2026": [
+      {
+        "file": "isuzu_dmax_2017_2026/1.webp",
+        "sha256": "30d5cb9b8e9077a360cef4dfa90ea4ea616f6a1fec66bebcf749c1785ca5f075",
+        "size_bytes": 64504,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Isuzu_D-Max_1.9_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "isuzu_dmax_2017_2026/2.webp",
+        "sha256": "a0bde9658760007e9963e621568480466c25537e95411aa49d705328f712bccd",
+        "size_bytes": 66618,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Isuzu_D-Max_1.9_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "isuzu_dmax_2017_2026/3.webp",
+        "sha256": "57bd17488ca08d9687a3ef7e3c1c97ec6f3329801414dacd53d062a2a1084104",
+        "size_bytes": 100052,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Isuzu_D-Max_250C_Fleetside_(2018)_(52715748416).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "isuzu_dmax_2017_2026/4.webp",
+        "sha256": "7bb6e89df3e1cf6224e5d001266f10fdcd90250198d5f6ad2d278477f9d3a11c",
+        "size_bytes": 69738,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Isuzu_D-Max_V-Cross_4-Door_2.2_Ddi_Max_Force_Biturbo_M_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "isuzu_dmax_2017_2026/5.webp",
+        "sha256": "354c63d13d5f70e5237cc0d167a66c28b09fb2203ae934e5b9ba18727e773bd3",
+        "size_bytes": 69800,
+        "author": "Thesupermat",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Isuzu_D-Max_-_Mondial_de_l%27Automobile_de_Paris_2018_-_001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "nissan_titan_a61": [
+      {
+        "file": "nissan_titan_a61/1.webp",
+        "sha256": "7b2ccdc804e8bb505c040bce0ff76cab011690c47aaf1fcc5643250464948cbb",
+        "size_bytes": 74658,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Titan_SV_Crew_Cab_in_Deep_Blue_Pearl,_rear_left,_2025-04-26.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_titan_a61/2.webp",
+        "sha256": "6682346d2e0481e481805164617ff53bd5fa417c4cb4b97f63e865e1fac937c8",
+        "size_bytes": 56386,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Titan_Platinum_Reserve_Crew_Cab_in_Deep_Blue_Pearl,_Front_Left,_2024-03-12.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_titan_a61/3.webp",
+        "sha256": "0ae83b742e16c591e36742d91e48f3e5f65d85e992460b0961f975e823d2f1ba",
+        "size_bytes": 67266,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Titan_Crew_Cab_PRO-4X_in_Super_Black,_Front_Right,_2024-03-08.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_titan_a61/4.webp",
+        "sha256": "be3b3922e71f0881798e967455cfb80997aad49910b99d90ff184c34b0abb732",
+        "size_bytes": 84490,
+        "author": "DestinationFearFan",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Titan_SV.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_titan_a61/5.webp",
+        "sha256": "1e56b2b3ae8b6c6ee29566d25014a2537c16e3c783454b0ad8b361583a72b4c4",
+        "size_bytes": 73556,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Titan_XD_SV_4x4_Single_Cab_5.0L,_Hagerty_6.1.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ]

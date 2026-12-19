@@ -781,7 +781,7 @@
       "ua_usd": {
         "median": 27900,
         "p25": 25000,
-        "p75": 31900,
+        "p75": 33000,
         "sample_count": 19,
         "source": "AUTO.RIA"
       }
@@ -1076,9 +1076,9 @@
     },
     "mercedes_gls_x167": {
       "ua_usd": {
-        "median": 73200,
-        "p25": 60600,
-        "p75": 90500,
+        "median": 68800,
+        "p25": 58900,
+        "p75": 90200,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }

@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "db_version": 161,
+  "db_version": 163,
   "generated_at": "2026-12-19",
   "cars": [
     {
@@ -92682,6 +92682,523 @@
               "what_to_look": "Убедись в отсутствии деградировавших модулей (проблема ранних MEB) и проверь, установлена ли свежая прошивка ID. Software 3.2+.",
               "bargain_usd": 900,
               "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "denza_d9",
+      "brand": "Denza",
+      "model": "D9",
+      "generation": "1-е поколение",
+      "year_from": 2022,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "В 2024 году обновили мультимедиа, добавили холодильник с охлаждением и подогревом, доработали шумоизоляцию и электроприводы кресел второго ряда, а также внедрили адаптивную подвеску DiSus-C.",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/denza_d9/1.webp|https://erushic.github.io/auto-advisor-db/images/denza_d9/2.webp|https://erushic.github.io/auto-advisor-db/images/denza_d9/3.webp|https://erushic.github.io/auto-advisor-db/images/denza_d9/4.webp|https://erushic.github.io/auto-advisor-db/images/denza_d9/5.webp",
+      "market_context": {
+        "price_min_usd": 42000,
+        "price_max_usd": 65000,
+        "common_origins": [
+          "CHINA"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "zeekr_009",
+          "voyah_dream",
+          "toyota_sienna_xl40"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Гибрид 1.5T DM-i (40.06 кВт·ч) 2023–2026 гг. с полным приводом — один из самых сбалансированных и экономичных китайских бизнес-вэнов с реальным запасом хода на токе до 140–150 км.",
+        "avoid_variants": [
+          "Базовые DM-i с маленькой батареей 20.39 кВт·ч (запас на токе всего ~70 км, хуже ликвидность)",
+          "Экземпляры без проверки работы адаптивных амортизаторов DiSus-C и без русификации/привязки мастер-аккаунта"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 145,
+        "clearance_note": "Около 145 мм без пневмоподвески — по городу и трассе хватает, но длинная база 3110 мм требует аккуратности на высоких лежачих полицейских и съездах.",
+        "trunk_liters": 410,
+        "trunk_note": "При трёх рядах сидений остаётся 410–570 л (в зависимости от сдвига третьего ряда) — без проблем встают 4–5 стандартных чемоданов."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Кузов от BYD / Daimler защищён хорошо, снизу закрыт пластиковыми щитками и алюминиевой защитой батареи Blade. Для зим с реагентами желателен лёгкий антикор подрамников."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Эталонная надёжность гибридной системы BYD DM-i и неубиваемой LFP-батареи Blade",
+        "Очень просторный второй ряд с капитанскими креслами, массажем, вентиляцией и встроенным холодильником",
+        "Отличная топливная экономичность на трассе (6.5–7.5 л при разряженной батарее — заметно экономичнее Voyah Dream)"
+      ],
+      "body_cons": [
+        "Нет пневмоподвески (стоят адаптивные пружинные стойки DiSus-C) — на крупной волне чуть жёстче Zeekr 009",
+        "Китайский порт зарядки GB/T на параллельном импорте и необходимость адаптации мультимедиа",
+        "Длинное ожидание оригинальных кузовных деталей при ДТП"
+      ],
+      "mileage_rollback_clues": [
+        "Заломы на светлой коже водительского и капитанских кресел (начинаются после 80–120 тыс. км).",
+        "Расхождение пробега в блоках VCU/BMS и сервисной истории в приложении Denza.",
+        "Потёртые кнопки электропривода сдвижных дверей и люфт ограничителей."
+      ],
+      "body_inspection": [
+        {
+          "zone": "INTERIOR",
+          "year_from": 2022,
+          "year_to": 2026,
+          "title": "Мастер-аккаунт, язык системы и работа холодильника",
+          "what_to_look": "Убедись, что продавец передаёт мастер-аккаунт, проверь стабильность работы русификации, сдвижных дверей и компрессора встроенного холодильника в подлокотнике.",
+          "bargain_usd": 700,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2022,
+          "year_to": 2026,
+          "title": "Защита батареи Blade и стойки DiSus-C",
+          "what_to_look": "Осмотри днище на вмятины в зоне тяговой батареи и проверь отсутствие запотеваний на адаптивных амортизаторах DiSus-C.",
+          "bargain_usd": 900,
+          "severity": "CRITICAL"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "15t_dmi_40kwh_awd",
+          "label": "1.5T DM-i PHEV (407 л.с.) • 40.06 кВт·ч AWD",
+          "is_recommended_default": true,
+          "fuel_type": "PHEV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "AWD",
+          "year_from": 2022,
+          "year_to": 2026,
+          "market_note": "China (бестселлер с лучшим балансом цены и ресурса)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Самый практичный и экономичный большой минивэн из Китая: надёжнейшая система DM-i с батареей Blade, реальные 140+ км на электротяге и всего 6.5–7.5 л на трассе без зарядки.",
+          "who_is_it_for": {
+            "ideal_for": "Для большой семьи и дальних поездок, когда важен комфорт бизнес-класса, полный привод и отсутствие привязки к зарядным станциям.",
+            "not_for": "Для тех, кто ищет ураганную динамику спорткара (разгон около 7.9 с до 100 км/ч)."
+          },
+          "engine_code": "1.5T BYD476ZQC + 2 электромотора",
+          "engine_plain": "Турбомотор с циклом Миллера (139 л.с.), работающий преимущественно в оптимальном режиме генератора. Обслуживание простое и дешёвое — замена масла раз в 8–10 тыс. км работы ДВС.",
+          "oil_consumption_note": "Масло не ест при регулярной замене 0W-20.",
+          "transmission_code": "EHS (гибридный редуктор)",
+          "transmission_plain": "Простая электромеханическая трансмиссия без классического автомата, вариатора и сцеплений.",
+          "resource_km_min": 350000,
+          "resource_note": "LFP-батарея Blade и ДВС BYD рассчитаны на 350 000+ км без серьёзных ремонтов.",
+          "real_world_metrics": {
+            "fuel_city_l": 1.2,
+            "fuel_highway_l": 7.2,
+            "fuel_note": "В городе при домашней зарядке — 0–2 л/100 км; на трассе при разряженной батарее — 6.8–8.0 л/100 км АИ-92/95."
+          },
+          "hybrid_specs": {
+            "battery_note": "Сверхнадёжная литий-железо-фосфатная (LFP) батарея BYD Blade на 40.06 кВт·ч (не боится зарядки до 100% и пожаробезопасна).",
+            "phev_real_ev_range_km": 145,
+            "phev_charge_note": "Порт GB/T: AC 7 кВт за ~6 часов; быстрая DC до 80 кВт (30–80% за ~25 минут)."
+          },
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Дешёвое ТО (масло, фильтры, масло в редукторах), нет капризной пневмоподвески.",
+            "first_maintenance_after_buy": "Масло ДВС и фильтры, масло в редукторах, диагностика батареи Blade и проверка ПО.",
+            "expensive_parts": [
+              "Адаптивные стойки DiSus-C",
+              "Матричная передняя оптика и кузовные панели"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Безопасная и долговечная LFP-батарея Blade на 40 кВт·ч",
+            "Реально низкий расход бензина на трассе даже с пустой батареей",
+            "Надёжная пружинная подвеска с адаптивными амортизаторами вместо капризной пневмы"
+          ],
+          "powertrain_cons": [
+            "Китайский порт зарядки GB/T на машинах параллельного импорта",
+            "Неспешная динамика при полной загрузке на трассе с разряженной батареей"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2022,
+              "year_to": 2026,
+              "title": "Диагностика батареи Blade и запуск ДВС",
+              "what_to_look": "Проверить сканером SOH батареи и разброс напряжения по ячейкам, а также принудительно запустить бензиновый мотор в режиме HEV.",
+              "bargain_usd": 1000,
+              "severity": "CRITICAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gac_m8_master",
+      "brand": "GAC",
+      "model": "M8 (Master / GX)",
+      "generation": "2-е поколение",
+      "year_from": 2022,
+      "year_to": 2026,
+      "restyling_year": null,
+      "restyling_note": "Второе поколение вышло в конце 2022 года: полностью новый кузов, классический 2.0T + 8AT Aisin либо экономичный гибрид с трансмиссией Toyota THS II.",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/gac_m8_master/1.webp|https://erushic.github.io/auto-advisor-db/images/gac_m8_master/2.webp|https://erushic.github.io/auto-advisor-db/images/gac_m8_master/3.webp|https://erushic.github.io/auto-advisor-db/images/gac_m8_master/4.webp|https://erushic.github.io/auto-advisor-db/images/gac_m8_master/5.webp",
+      "market_context": {
+        "price_min_usd": 36000,
+        "price_max_usd": 54000,
+        "common_origins": [
+          "CHINA",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "denza_d9",
+          "voyah_dream",
+          "toyota_sienna_xl40"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Гибрид 2.0T HEV (с лицензионной планетаркой Toyota THS II) — самый экономичный и неубиваемый по трансмиссии вариант, либо классический 2.0T + 8AT Aisin.",
+        "avoid_variants": [
+          "Экземпляры из китайского корпоративного такси/проката с затёртым светлым салоном и скрученным пробегом",
+          "Машины после ДТП в переднюю часть (гигантская хромированная решётка и LED-фары стоят очень дорого)"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 150,
+        "clearance_note": "Около 150 мм, длинный передний свес — требует аккуратности у бордюров.",
+        "trunk_liters": 516,
+        "trunk_note": "При трёх рядах сидений — 516 л, при сложенном третьем ряде — до 1586 л."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Кузов оцинкован неплохо, но для эксплуатации по солёным зимним дорогам рекомендуется сделать дополнительный антикор днища и скрытых полостей."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Впечатляющий дизайн «мини-Alphard» за вдвое меньшие деньги",
+        "Надёжнейшая японская техника на выбор: классический 8AT Aisin или гибридная e-CVT от Toyota",
+        "Очень просторный второй ряд с капитанскими креслами и достойной шумоизоляцией"
+      ],
+      "body_cons": [
+        "Только передний привод (версии AWD отсутствуют)",
+        "Бензиновая версия 2.0T + 8AT потребляет 12–14 л в городе",
+        "Уступающая Zeekr и Denza отзывчивость мультимедиа без адаптации"
+      ],
+      "mileage_rollback_clues": [
+        "Просевшие боковины капитанских кресел и затёртые подлокотники (после 100–130 тыс. км).",
+        "Расхождение пробега в блоках двигателя/АКПП при проверке дилерским сканером.",
+        "Следы износа на направляющих сдвижных дверей."
+      ],
+      "body_inspection": [
+        {
+          "zone": "BODY",
+          "year_from": 2022,
+          "year_to": 2026,
+          "title": "Передняя решётка, оптика и зазоры сдвижных дверей",
+          "what_to_look": "Проверь целостность хромированной решётки радиатора и плавность закрывания обеих электросдвижных дверей.",
+          "bargain_usd": 500,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20t_hev_ecvt",
+          "label": "2.0T Hybrid HEV (237 л.с.) • Toyota e-CVT",
+          "is_recommended_default": true,
+          "fuel_type": "HYBRID",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "FWD",
+          "year_from": 2022,
+          "year_to": 2026,
+          "market_note": "China (лицензионная трансмиссия Toyota THS II)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальный выбор для тех, кто не хочет заряжать машину от розетки, но хочет расход 6–7 литров и вечную планетарную коробку от Toyota.",
+          "who_is_it_for": {
+            "ideal_for": "Для семьи и бизнеса без доступа к домашней зарядке, кому нужна простота и ресурс на уровне Toyota Sienna.",
+            "not_for": "Для тех, кому принципиально нужен полный привод."
+          },
+          "engine_code": "2.0T 4B20J2 + Toyota THS II",
+          "engine_plain": "Турбированный мотор с циклом Аткинсона (190 л.с.), работающий в паре с японской гибридной трансмиссией Toyota. Обслуживание простое и недорогое.",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (0W-20).",
+          "transmission_code": "Toyota e-CVT (THS II)",
+          "transmission_plain": "Вечный планетарный редуктор без ремней, конусов и пакетов фрикционов.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км без капитальных вмешательств при регулярном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 6.4,
+            "fuel_highway_l": 7.4,
+            "fuel_note": "6.0–7.2 л в городе; 6.8–8.0 л на трассе."
+          },
+          "hybrid_specs": {
+            "battery_note": "Классическая самозаряжающаяся Ni-MH/Li-ion батарея (не требует розетки), ресурс 250–350 тыс. км.",
+            "phev_real_ev_range_km": null,
+            "phev_charge_note": null
+          },
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Недорогое плановое ТО, нет ремня вариатора и нет потребности в зарядках.",
+            "first_maintenance_after_buy": "Масло ДВС, жидкость в e-CVT, фильтры и чистка сетки охлаждения гибридной батареи.",
+            "expensive_parts": [
+              "Инвертор (при повреждении в ДТП)",
+              "Оригинальная решётка радиатора и LED-фары"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Лицензионная гибридная трансмиссия Toyota THS II",
+            "Не нужно заряжать от розетки при расходе 6–7 л в городе"
+          ],
+          "powertrain_cons": [
+            "Только передний привод",
+            "На трассе при резком обгоне слышен гул двигателя"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2022,
+              "year_to": 2026,
+              "title": "Диагностика гибридной батареи и инвертора",
+              "what_to_look": "Проверить баланс ячеек ВВБ и отсутствие ошибок по инвертору.",
+              "bargain_usd": 600,
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "powertrain_id": "20t_8at_aisin",
+          "label": "2.0T (252 л.с.) • Aisin 8AT",
+          "is_recommended_default": false,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "FWD",
+          "year_from": 2022,
+          "year_to": 2026,
+          "market_note": "China / Official",
+          "verdict_badge": "GOOD_CHOICE",
+          "wingman_verdict": "Классический вариант без гибридной электроники: бодрый 2.0 Turbo и неубиваемый 8-ступенчатый японский автомат Aisin.",
+          "who_is_it_for": {
+            "ideal_for": "Для консервативных водителей, которые не хотят гибрид или электромобиль.",
+            "not_for": "Для тех, кого смущает городской расход 12–14 л АИ-95."
+          },
+          "engine_code": "2.0T 4B20J1",
+          "engine_plain": "Чугунный турбомотор с прямым впрыском и хорошим запасом прочности (400 Н·м). Масло менять раз в 7–8 тыс. км.",
+          "oil_consumption_note": "Минимальный при регулярном ТО.",
+          "transmission_code": "Aisin TG-81SC (8AT)",
+          "transmission_plain": "Проверенный 8-ступенчатый гидроавтомат; замена масла раз в 60 тыс. км.",
+          "resource_km_min": 280000,
+          "resource_note": "280 000+ км при качественном топливе и своевременной замене масла.",
+          "real_world_metrics": {
+            "fuel_city_l": 12.8,
+            "fuel_highway_l": 8.4,
+            "fuel_note": "11.8–14.0 л в городе; 7.8–9.2 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Понятное и предсказуемое обслуживание как у обычной иномарки.",
+            "first_maintenance_after_buy": "Масло ДВС, частичная замена жидкости в 8AT, свечи и фильтры.",
+            "expensive_parts": [
+              "Турбокомпрессор и форсунки прямого впрыска",
+              "Передняя оптика и кузовные панели"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 5,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Классический 8-ступенчатый автомат Aisin",
+            "Уверенная тяга с низких оборотов (400 Н·м)"
+          ],
+          "powertrain_cons": [
+            "Высокий расход бензина в городских пробках",
+            "Только передний привод"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2022,
+              "year_to": 2026,
+              "title": "Плавность работы 8AT Aisin на горячую",
+              "what_to_look": "На прогретой коробке не должно быть толчков при переключениях 2–3 и 3–2.",
+              "bargain_usd": 500,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "li_mega",
+      "brand": "Li Auto",
+      "model": "MEGA",
+      "generation": "1-е поколение",
+      "year_from": 2024,
+      "year_to": 2026,
+      "restyling_year": null,
+      "restyling_note": "Флагманский полностью электрический минивэн Li Auto с рекордной аэродинамикой (Cx = 0.215) и сверхбыстрой 800-вольтовой зарядкой 5C (500 км запаса за 12 минут).",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/li_mega/1.webp|https://erushic.github.io/auto-advisor-db/images/li_mega/2.webp|https://erushic.github.io/auto-advisor-db/images/li_mega/3.webp|https://erushic.github.io/auto-advisor-db/images/li_mega/4.webp|https://erushic.github.io/auto-advisor-db/images/li_mega/5.webp",
+      "market_context": {
+        "price_min_usd": 68000,
+        "price_max_usd": 92000,
+        "common_origins": [
+          "CHINA"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "zeekr_009",
+          "voyah_dream",
+          "denza_d9"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Единственная топовая комплектация Max / Ultra с 800V батареей CATL Qilin 5C (102.7 кВт·ч), двухкамерной пневмоподвеской и мастер-аккаунтом.",
+        "avoid_variants": [
+          "Экземпляры без передачи мастер-аккаунта Li Auto (проблемы с приложением, картами и обновлениями OTA)",
+          "Машины со следами ударов в переднюю или заднюю часть (очень редкая и дорогая кузовщина)"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 150,
+        "clearance_note": "Двухкамерная пневмоподвеска регулирует клиренс от 135 до 190 мм, но длина 5.35 м — рекорд в классе, для тесных дворов подходит слабо.",
+        "trunk_liters": 500,
+        "trunk_note": "При трёх рядах сидений остаётся около 500–680 л (благодаря глубокой нише под полом), третий ряд складывается с электроприводом."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Современный алюминиево-стальной кузов с отличной жёсткостью; главная забота — защита огромного покатого лобового стекла и передка бронеплёнкой."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Фантастическая аэродинамика (Cx 0.215) и эталонный расход энергии на трассе для 5.35-метрового вэна",
+        "Самая быстрая зарядка в классе: батарея CATL Qilin 5C принимает до 520 кВт (10–80% за ~11 минут)",
+        "Невероятный простор на всех трёх рядах и лучшие кресла/мультимедиа в сегменте"
+      ],
+      "body_cons": [
+        "Спорный футуристичный дизайн задней части («скоростной поезд») — не всем нравится",
+        "Порт зарядки GB/T и огромная длина 5.35 м",
+        "Высокая цена и очень дорогие кузовные детали/лобовое стекло"
+      ],
+      "mileage_rollback_clues": [
+        "Износ кожи Nappa на водительском и капитанских креслах второго ряда.",
+        "Расхождение пробега в блоках электроники и приложении Li Auto."
+      ],
+      "body_inspection": [
+        {
+          "zone": "INTERIOR",
+          "year_from": 2024,
+          "year_to": 2026,
+          "title": "Передача мастер-аккаунта, экраны OLED и сдвижные двери",
+          "what_to_look": "Убедись в передаче мастер-аккаунта Li Auto, проверь работу обоих OLED-экранов спереди, потолочного экрана и холодильника.",
+          "bargain_usd": 1200,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2024,
+          "year_to": 2026,
+          "title": "Защита батареи CATL Qilin и пневмостойки",
+          "what_to_look": "Осмотри днище на удары и проверь скорость/тишину работы двухкамерной пневмоподвески.",
+          "bargain_usd": 1200,
+          "severity": "CRITICAL"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "102_kwh_awd_800v",
+          "label": "EV 102.7 кВт·ч AWD (544 л.с.) • 800V 5C",
+          "is_recommended_default": true,
+          "fuel_type": "EV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "AWD",
+          "year_from": 2024,
+          "year_to": 2026,
+          "market_note": "China (единственная силовая установка)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Технологическая вершина среди электроминивэнов: низкое сопротивление воздуха даёт отличный трассовый запас хода, а зарядка 5C реально закрывает вопрос дальних поездок.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто хочет самый просторный, тихий и технологичный электроминивэн в мире.",
+            "not_for": "Для узких парковок и тех, кому важна консервативная внешность."
+          },
+          "engine_code": "Dual Motor (передний 155 кВт + задний 245 кВт)",
+          "engine_plain": "Два электромотора общей мощностью 400 кВт (544 л.с.) на 800-вольтовой архитектуре.",
+          "oil_consumption_note": null,
+          "transmission_code": "Два одноступенчатых редуктора",
+          "transmission_plain": "Простые редукторы, замена масла раз в 40–50 тыс. км.",
+          "resource_km_min": 400000,
+          "resource_note": "Батарея CATL Qilin 5C рассчитана на длительную работу с высокими токами зарядки.",
+          "real_world_metrics": {
+            "fuel_city_l": null,
+            "fuel_highway_l": null,
+            "fuel_note": "Реальный расход 17–20 кВт·ч/100 км в городе и 22–25 кВт·ч на трассе (ниже, чем у Zeekr 009)."
+          },
+          "hybrid_specs": null,
+          "ev_specs": {
+            "battery_kwh": 102.7,
+            "battery_chemistry": "NMC (CATL Qilin 5C)",
+            "real_range_summer_km": 500,
+            "real_range_winter_km": 370,
+            "charge_note": "800V, порт GB/T (DC до 520 кВт, 10–80% за ~11–12 минут на станциях 5C; AC 7–11 кВт за 10–14 часов)."
+          },
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Минимальное регулярное ТО, но страховка, шины и редкая кузовщина стоят дорого.",
+            "first_maintenance_after_buy": "Диагностика батареи, проверка пневмоподвески, салонный фильтр, переходник CCS2–GB/T.",
+            "expensive_parts": [
+              "Огромное лобовое стекло с проекцией",
+              "Двухкамерные пневмостойки",
+              "Лидар на крыше и матричная оптика"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Рекордная скорость зарядки (до 520 кВт) и лучшая аэродинамика в классе",
+            "Огромный салон с премиальным комфортом на всех трёх рядах",
+            "Двухкамерная пневмоподвеска с эталонной плавностью хода"
+          ],
+          "powertrain_cons": [
+            "Порт зарядки GB/T (нужен мощный переходник или перепайка)",
+            "Очень дорогие кузовные детали и габариты 5.35 м"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2024,
+              "year_to": 2026,
+              "title": "Проверка SOH батареи 5C и тест быстрой зарядки",
+              "what_to_look": "Убедись в отсутствии разбалансировки ячеек и проверь стабильность зарядки на DC-станции.",
+              "bargain_usd": 1500,
+              "severity": "CRITICAL"
             }
           ]
         }

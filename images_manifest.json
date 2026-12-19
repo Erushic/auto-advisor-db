@@ -1,7 +1,7 @@
 {
-  "manifest_version": 40,
+  "manifest_version": 41,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-19T20:40:52Z",
+  "generated_at": "2026-12-19T20:44:02Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8531,42 +8531,6 @@
         "attribution_required": false,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/2.webp",
-        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
-        "size_bytes": 61888,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/3.webp",
-        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
-        "size_bytes": 44668,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/4.webp",
-        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
-        "size_bytes": 44344,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
       }
     ],
     "mitsubishi_grandis_2026": [
@@ -10626,42 +10590,6 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(2025)_(54732319476).jpg",
         "attribution_required": false,
         "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/3.webp",
-        "sha256": "b104153708209510cb77c341604d8a17b701836a34d05596a168bc640d90a857",
-        "size_bytes": 87812,
-        "author": "Dinkun Chen",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:PORSCHE_MACAN_(XAB)_China.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "801e8fbf22cb6f533b858655a3af152c387ed95da18e15215320cb846b5b8758",
-        "size_bytes": 83644,
-        "author": "Dinkun Chen",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:PORSCHE_MACAN_(XAB)_China_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "cb657f7bcc061dfe37e20ec6fc0f00f84c2ba9c962b6fa8c901b1a9db8d39a1c",
-        "size_bytes": 59984,
-        "author": "© M 93",
-        "license": "CC BY-SA 3.0 de",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(II)_%E2%80%93_f_22022025.jpg",
-        "attribution_required": true,
-        "share_alike": true,
         "modified": true
       }
     ],
@@ -23612,6 +23540,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Titan_XD_SV_4x4_Single_Cab_5.0L,_Hagerty_6.1.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "toyota_sienna_xl40": [
+      {
+        "file": "toyota_sienna_xl40/1.webp",
+        "sha256": "36f4d65ab5ac214cb2d47391effa129b348c649899873b72ddb392ca004c1474",
+        "size_bytes": 96558,
+        "author": "DestinationFearFan",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Sienna_Hybrid_LE_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_sienna_xl40/2.webp",
+        "sha256": "19bd3e8b7801e9b497def60ebd3d943dd535dcf9212fb69551e41c3502e964be",
+        "size_bytes": 100026,
+        "author": "DestinationFearFan",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Sienna_Hybrid_LE_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_sienna_xl40/3.webp",
+        "sha256": "d873a57e706bc9036a37a49144cf66d86d0b7f1601a18c960b401c4880c4bdc4",
+        "size_bytes": 71676,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Sienna_Hybrid_Limited,_front_1.14.21.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_sienna_xl40/4.webp",
+        "sha256": "2f1e0102d3b41c3f9235aa1eb710aafc2026825edda0ce074324ad86ca107a4d",
+        "size_bytes": 68800,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Sienna_Hybrid_Limited,_rear_1.14.21.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_sienna_xl40/5.webp",
+        "sha256": "11a0da244c289acf3ce21d9a86e67cc462cf4fb03f83a494afd5bdc69db38277",
+        "size_bytes": 89648,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Toyota_Sienna_LE,_front_7.2.22.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "chrysler_pacifica_ru": [
+      {
+        "file": "chrysler_pacifica_ru/1.webp",
+        "sha256": "403a7410d0b568fad2e04b56ee3410fa1e4a27e26df633a04899dc2f9c9fb7c7",
+        "size_bytes": 44912,
+        "author": "Accord14",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Chrysler_Pacifica,_side_view.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chrysler_pacifica_ru/2.webp",
+        "sha256": "2c4c0f933cff452ad06536711c730ab8c66c9077d7ed739ff13418535b0dcb8d",
+        "size_bytes": 51610,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Chrysler_Pacifica_Limited,_front_12.21.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chrysler_pacifica_ru/3.webp",
+        "sha256": "629c7e344a2ca5f383db64a3b8d81d42d79244a5bc65fd35972888dc2e001d06",
+        "size_bytes": 27106,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Chrysler_Pacifica_on_West_Side_Highway.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chrysler_pacifica_ru/4.webp",
+        "sha256": "4cd6f037e1d9ae358c5bf4ce563683164d5dd18b8e75904ba90c806ae81243bc",
+        "size_bytes": 56382,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Chrysler_Pacifica_Hybrid_3.6_PHEV_(51337252386).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "chrysler_pacifica_ru/5.webp",
+        "sha256": "008cb88a06ca3b995c4fcee4e680cfd2e60dcb8d7277f1604ae2f83851e33859",
+        "size_bytes": 131614,
+        "author": "CZmarlin — Christopher Ziemnowicz, a photo credit would be appreciated if this image is used anywhere other than Wikipedia.",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Chrysler_Pacifica_Touring_L_Plus_finished_in_Jazz_Blue_Pearlcoat_-_Maryland.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "honda_odyssey_rl6": [
+      {
+        "file": "honda_odyssey_rl6/1.webp",
+        "sha256": "cd62759093940eb1f5c1d178e05df8019cf590a17adaff302308c40d1b855f18",
+        "size_bytes": 45268,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Honda_Odyssey_EX-L_3.5L,_front_8.23.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_odyssey_rl6/2.webp",
+        "sha256": "e2262fc35ca112ac6feefecfb0cbfd93d558e135bcb10a757c5c6389740b8271",
+        "size_bytes": 55046,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Honda_Odyssey_Elite_3.5L,_rear_6.1.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_odyssey_rl6/3.webp",
+        "sha256": "9b329f493a9a6e3cf457fffec8f3952caae88b255005bfb990b3e7b494907de6",
+        "size_bytes": 49634,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Honda_Odyssey_Touring_3.5L,_front_8.18.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_odyssey_rl6/4.webp",
+        "sha256": "663cc7950ea837bb4902299d28e975c6309ba8fb4d54874ad423c26701eedbd1",
+        "size_bytes": 61608,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Honda_Odyssey_front_3.16.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_odyssey_rl6/5.webp",
+        "sha256": "ef90d994a160bc96e87ab1ee19785b711229a4dac399126c0ec4bd6b2f56e880",
+        "size_bytes": 61894,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Honda_Odyssey_front_6.9.18.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

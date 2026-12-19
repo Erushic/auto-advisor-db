@@ -77,10 +77,10 @@
     },
     "nissan_xtrail_t32": {
       "ua_usd": {
-        "median": 16000,
-        "p25": 15500,
-        "p75": 17200,
-        "sample_count": 19,
+        "median": 15900,
+        "p25": 15400,
+        "p75": 17300,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -456,7 +456,7 @@
     "jeep_grand_cherokee_wk2_rest": {
       "ua_usd": {
         "median": 20300,
-        "p25": 18100,
+        "p25": 17600,
         "p75": 30000,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -718,7 +718,7 @@
       "ua_usd": {
         "median": 58900,
         "p25": 46900,
-        "p75": 77000,
+        "p75": 76500,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -977,10 +977,10 @@
     },
     "skoda_karoq_nu7": {
       "ua_usd": {
-        "median": 20700,
+        "median": 20400,
         "p25": 18900,
-        "p75": 23000,
-        "sample_count": 19,
+        "p75": 22900,
+        "sample_count": 20,
         "source": "AUTO.RIA"
       }
     },
@@ -1212,7 +1212,7 @@
     "kia_ev6_cv": {
       "ua_usd": {
         "median": 23600,
-        "p25": 21900,
+        "p25": 21500,
         "p75": 29400,
         "sample_count": 19,
         "source": "AUTO.RIA"
@@ -1247,7 +1247,7 @@
     },
     "audi_etron_q8_etron_ge": {
       "ua_usd": {
-        "median": 30600,
+        "median": 30800,
         "p25": 26100,
         "p75": 35200,
         "sample_count": 20,

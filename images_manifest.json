@@ -1,7 +1,7 @@
 {
-  "manifest_version": 35,
+  "manifest_version": 36,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-17T14:28:45Z",
+  "generated_at": "2026-12-19T15:20:46Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8519,7 +8519,20 @@
         "modified": true
       }
     ],
-    "acura_rsx_ev_2026": [],
+    "acura_rsx_ev_2026": [
+      {
+        "file": "acura_rsx_ev_2026/1.webp",
+        "sha256": "ef198b3ee9004f486592b1ebccf5b6fb8de5baa673bdcd27796214d57fe67ed1",
+        "size_bytes": 70456,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Acura_RSX_(DC5)_white_rusty_Sept_2025_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "mitsubishi_grandis_2026": [
       {
         "file": "mitsubishi_grandis_2026/1.webp",
@@ -10578,42 +10591,6 @@
         "attribution_required": false,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/3.webp",
-        "sha256": "6b5b9f8348339e4c5fe58bef7e8aa477a6f105c956b1bb01ea605ca89484361d",
-        "size_bytes": 88186,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "2cda9eaede80cb5c89de7344cfe8b0a58d3b51f46c1119ddc88f15ed11f13777",
-        "size_bytes": 101180,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_002.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "f5d16437691b6f74eff60dab49b6bc3171bb1806601f147992abea2fe9c57adc",
-        "size_bytes": 61258,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
     "tesla_model_x_palladium": [
@@ -11371,6 +11348,54 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_BIG854_Berlin_2025.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/2.webp",
+        "sha256": "db943c42a632d7fa7f05024400bb4001e1fd89c9d1c142fd4bd050899aedf822",
+        "size_bytes": 54216,
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/3.webp",
+        "sha256": "226a824a24accb135977bbb94d588676dadf8dd21c73d76f25299c97aa8ebf3d",
+        "size_bytes": 56010,
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/4.webp",
+        "sha256": "0e43b1e5b5d1ddebe8e265a02ed9af8951c75be01390b76b48135ef0c3f1babc",
+        "size_bytes": 138802,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/5.webp",
+        "sha256": "8532fe7101e6436297cd478ad4d31b5b7dffa2b0ca0d4f61d77bae41c327a007",
+        "size_bytes": 73954,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754_(cropped).jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       }
     ],
@@ -22354,6 +22379,192 @@
         "modified": true
       }
     ],
-    "bmw_x3_xdrive30e": []
+    "bmw_x3_xdrive30e": [],
+    "ford_f150_p552_p702": [
+      {
+        "file": "ford_f150_p552_p702/1.webp",
+        "sha256": "1336476628be4786a10f1105425e8c186dee181e4ebd75cfdd62448e4f922d05",
+        "size_bytes": 73928,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_F-150_Crew_Cab_front_5.26.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_f150_p552_p702/2.webp",
+        "sha256": "ba0bc33554552c5fea4afd6b307e107ab6e36e8e1df178a3f56c14d210ceae7f",
+        "size_bytes": 58662,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_F-150_Crew_Cab_rear_5.26.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_f150_p552_p702/3.webp",
+        "sha256": "500c410f68e7e3bc7ee4ca56ed541931b5b8e5df5640a8b3eceabbca3a3b6b1a",
+        "size_bytes": 75994,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_F-150_XLT_Crew_Cab,_front_11.10.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_f150_p552_p702/4.webp",
+        "sha256": "d8329cc0d2b2d6f984a4a94b0c4afd6b47d55410a59ae35b730c3fc1e56442d5",
+        "size_bytes": 68288,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_F-150_XLT_front_(2)_5.19.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_f150_p552_p702/5.webp",
+        "sha256": "53b58aafbff0aa07198ab82617b133a217c18a0e0c9818ff5069599dc4a0cd66",
+        "size_bytes": 62536,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Ford_F-150_XLT_front_5.19.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "ram_1500_dt": [
+      {
+        "file": "ram_1500_dt/1.webp",
+        "sha256": "18d19a666d6d2551a3a4957bc40750db5cd1a5897b5ac452b58c4dca2f7377b0",
+        "size_bytes": 73778,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_RAM_1500_Sport_GT_in_Flame_Red,_front_right,_2026-06-28.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ram_1500_dt/2.webp",
+        "sha256": "d1166fbdb3d81656885894584c6368aaa238c6493b3ebc87b8ea2b959691ebf2",
+        "size_bytes": 53234,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_RAM_1500_Limited_in_Ivory_Tri-Coat_Pearl,_front_right,_2026-06-14.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ram_1500_dt/3.webp",
+        "sha256": "8ea96edbca6e5fd4fc64b9913be9d371a385190423d73419c30a9351d71bf1cd",
+        "size_bytes": 50924,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_RAM_1500_Limited_in_Ivory_Tri-Coat_Pearl,_rear_right,_2026-06-14.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ram_1500_dt/4.webp",
+        "sha256": "a83b0c00c2206b962ecc8a4a7be43c19faf6fd86f557dd92d9e3aa6a15fe0829",
+        "size_bytes": 57976,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Ram_1500_Crew_Cab_Short_Box_Sport_4x4_in_Bright_White,_front_left,_2026-04-05.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ram_1500_dt/5.webp",
+        "sha256": "883d06fbb1c42ea10b43257c149de48ea2cd6657c00ada92d8f77512e939dfbd",
+        "size_bytes": 55436,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Ram_1500_Crew_Cab_Short_Box_Sport_4x4_in_Bright_White,_rear_left,_2026-04-05.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "chevrolet_silverado_1500_t1xx": [
+      {
+        "file": "chevrolet_silverado_1500_t1xx/1.webp",
+        "sha256": "bbe203a8a8549e933fbaeaf39a45d52529d48b3046e07dcc7909fe318352e1a4",
+        "size_bytes": 98662,
+        "author": "Ghostofakina",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Silverado_1500_Crew_Cab_LT_(front),_10.20.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_silverado_1500_t1xx/2.webp",
+        "sha256": "a3f6ad2dbb9ac892128180155cf22b9384efe982e71290dfc1f543d5ccf800ac",
+        "size_bytes": 126270,
+        "author": "Ghostofakina",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Silverado_1500_Crew_Cab_LT_(rear),_10.20.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_silverado_1500_t1xx/3.webp",
+        "sha256": "ef55a25a96de8ba4b5d63d0b7b79e7a83d5c628ec72e1d718974366a6f3fbc0b",
+        "size_bytes": 67368,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Silverado_1500_High_Country,_rear_9.24.19.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_silverado_1500_t1xx/4.webp",
+        "sha256": "c136b161aef6b34f30e4d015bd9f522a1016d29fdf44359d5442843838b86865",
+        "size_bytes": 45668,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%2719_Chevrolet_Silverado_1500_Crew_Cab_@_Francos_2019.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_silverado_1500_t1xx/5.webp",
+        "sha256": "31c0c04ccb69f9497d7aca2c7d164cd13cab17e4f11b3113a844b8f822af9823",
+        "size_bytes": 118390,
+        "author": "MickOhrberg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Silverado_1500_LT_Z71.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ]
   }
 }

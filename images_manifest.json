@@ -1,7 +1,7 @@
 {
-  "manifest_version": 37,
+  "manifest_version": 38,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-19T15:47:41Z",
+  "generated_at": "2026-12-19T17:50:31Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8457,7 +8457,68 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [],
+    "genesis_gv90_2026": [
+      {
+        "file": "genesis_gv90_2026/1.webp",
+        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
+        "size_bytes": 53110,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/2.webp",
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
+        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
+        "size_bytes": 65334,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/4.webp",
+        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
+        "size_bytes": 60654,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
+        "size_bytes": 63358,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "acura_rsx_ev_2026": [
       {
         "file": "acura_rsx_ev_2026/1.webp",
@@ -8467,6 +8528,42 @@
         "license": "CC0",
         "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Acura_RSX_(DC5)_white_rusty_Sept_2025_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/2.webp",
+        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
+        "size_bytes": 61888,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/3.webp",
+        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
+        "size_bytes": 44668,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/4.webp",
+        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
+        "size_bytes": 44344,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
         "attribution_required": false,
         "share_alike": false,
         "modified": true
@@ -10529,6 +10626,42 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(2025)_(54732319476).jpg",
         "attribution_required": false,
         "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/3.webp",
+        "sha256": "6b5b9f8348339e4c5fe58bef7e8aa477a6f105c956b1bb01ea605ca89484361d",
+        "size_bytes": 88186,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/4.webp",
+        "sha256": "2cda9eaede80cb5c89de7344cfe8b0a58d3b51f46c1119ddc88f15ed11f13777",
+        "size_bytes": 101180,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_002.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "f5d16437691b6f74eff60dab49b6bc3171bb1806601f147992abea2fe9c57adc",
+        "size_bytes": 61258,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ],
@@ -22735,6 +22868,378 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2017_Toyota_Hilux_Invincible_D-4D_4WD_2.4.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "mitsubishi_l200_triton": [
+      {
+        "file": "mitsubishi_l200_triton/1.webp",
+        "sha256": "f4b8d02d97676727c0aea958e5635f994045df9adc85b6dbd05fe892fecd52e7",
+        "size_bytes": 68202,
+        "author": "Aciarium",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DSC04889_Mitsubishi_L200,_Bundesheer,_Rear_Right,_2023-10.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mitsubishi_l200_triton/2.webp",
+        "sha256": "c9454a82e5b6cfccc01070c83bf63a54d2450afaff64d6a0a82c1f8c7a66176f",
+        "size_bytes": 91170,
+        "author": "Aciarium",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DSC04890_Mitsubishi_L200,_Bundesheer,_Front_Right,_2023-10.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mitsubishi_l200_triton/3.webp",
+        "sha256": "b0c5cc8a4db923426f4daeec5d28f179c280de0bf13e0666c70c8623132c21e4",
+        "size_bytes": 75328,
+        "author": "Aciarium",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DSC04908_Mitsubishi_L200,_Bundesheer,_Front,_2023-10.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mitsubishi_l200_triton/4.webp",
+        "sha256": "dca0a90ce9a060baad1169e30016099cfe8df496777db0f539f4faf947292505",
+        "size_bytes": 94572,
+        "author": "Aciarium",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DSC05621_Mitsubishi_L200,_Bundesheer,_Rear_Left,_2023-10.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mitsubishi_l200_triton/5.webp",
+        "sha256": "47048c1c83ef3854031519f2263cd3d712cbd17e6a8fbb6cc7dec15d4b18e023",
+        "size_bytes": 100564,
+        "author": "Aciarium",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:DSC05661_Mitsubishi_L200,_Bundesheer,_Front_Right,_2023-10.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "nissan_navara_frontier": [
+      {
+        "file": "nissan_navara_frontier/1.webp",
+        "sha256": "876f95979fc6dde7c3bd3bb800b75245418f4ad4f03c379c7cf5759c16d3e693",
+        "size_bytes": 86798,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Navara_Tekna_DCi_2.3_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_navara_frontier/2.webp",
+        "sha256": "799ff38310e92ddc5e1c4f128e5a9bb4e9730b4d070de0ef7acec734c2b5a078",
+        "size_bytes": 76238,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Navara_Tekna_DCi_2.3_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_navara_frontier/3.webp",
+        "sha256": "2047d644e4eceeb39c538ea94a347606091ba3a932a47292b721b4687c07eb38",
+        "size_bytes": 68726,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Nissan_NP300_Navara_(D23)_ST_4-door_utility_(2017-09-22)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_navara_frontier/4.webp",
+        "sha256": "bc115181af47caf687c6868e34d64648af440ba380090f1605bddfe5170a3db6",
+        "size_bytes": 71254,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2016_Nissan_NP300_Navara_(D23)_ST_4-door_utility_(2017-09-22)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_navara_frontier/5.webp",
+        "sha256": "62862f2477a088481856244b01035ac70aff0a67aedabf1e0dd9a43ceea00fde",
+        "size_bytes": 44562,
+        "author": "Captainmorlypogi1959",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nissan_Navara_4x2_VE_2022_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "chevrolet_colorado_gmc_canyon": [
+      {
+        "file": "chevrolet_colorado_gmc_canyon/1.webp",
+        "sha256": "51868c9d9479d79e4cf0e62224291cff017554ff0fa9d5c8e7a2b0d8535aa3b2",
+        "size_bytes": 54414,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Chevrolet_Colorado_Z71,_Front_Left,_09-24-2020.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_colorado_gmc_canyon/2.webp",
+        "sha256": "5c424477f77cd1afd5684297b4abd6e3db85033ea139158e27ee1d7093d58e7c",
+        "size_bytes": 54804,
+        "author": "Poramin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Facelifted_Chevrolet_Colorado_2017.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_colorado_gmc_canyon/3.webp",
+        "sha256": "645f14685893d6de94790d1cde43ec99e31dba4decf845727fe2c20e65709e39",
+        "size_bytes": 69886,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%2718_Chevrolet_Colorado_Crew_Cab_(SIAM_2018).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_colorado_gmc_canyon/4.webp",
+        "sha256": "2e38b981aab85358409ce646ac524484b45eae7a9053ab5225cd7b02da670561",
+        "size_bytes": 41254,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Chevrolet_Colorado_High_Country.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_colorado_gmc_canyon/5.webp",
+        "sha256": "8d1b54e9d9781d9bea6b46e1ff735f22303e92965e78184e709e8aa427a1bd52",
+        "size_bytes": 38774,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Chevrolet_Colorado_High_Country_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "ford_maverick": [
+      {
+        "file": "ford_maverick/1.webp",
+        "sha256": "d3343f96f62a7d2b9a91eed2238bc4d1d384d304f3217f9d1d050deb20fa0d2b",
+        "size_bytes": 76566,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL,_Area_51_(front_right).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_maverick/2.webp",
+        "sha256": "fa0c16031f1d9bd5f3b88ad484dc4ea4cccd80e9c286e8152c53de2cfbf8ae73",
+        "size_bytes": 51294,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL,_front_5.4.22.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_maverick/3.webp",
+        "sha256": "083aeb13501e0d4671648a6f7053624afa29f38fc48effa662b42ae773ed9268",
+        "size_bytes": 52548,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XL,_rear_5.4.22.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_maverick/4.webp",
+        "sha256": "74f047332802a86d00e2006e39c31def66473c00ae2afe2b5f7f3b7b87a1ecde",
+        "size_bytes": 66130,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XLT_AWD,_Front_Right,_10-10-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_maverick/5.webp",
+        "sha256": "8485e9ed30149299b7dbd131db298345fc8731dcaf62cf064c9be97c0f400ec9",
+        "size_bytes": 61932,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XLT_AWD,_Rear_Right,_10-10-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "hyundai_santa_cruz": [
+      {
+        "file": "hyundai_santa_cruz/1.webp",
+        "sha256": "396215b3d1c7e1ec12fab95b49c6c96a7eb9dad408d7e0dff6dd1a6217385916",
+        "size_bytes": 64530,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Santa_Cruz_SEL_Premium,_front_left,_02-05-2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_santa_cruz/2.webp",
+        "sha256": "3a0cee9e86b7b2686ffa4c3c286805650c10f28b80a61225db0b61e30dbaa2a0",
+        "size_bytes": 91438,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Santa_Cruz_Ultimate_AWD_in_Hampton_Grey,_Front_Right,_07-29-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_santa_cruz/3.webp",
+        "sha256": "bcfaa58ccca7089ab48bf2d6c12cd2b8d0972dcecea41dd74c295a42cd8586be",
+        "size_bytes": 78180,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Santa_Cruz_Ultimate_AWD_in_Hampton_Grey,_Rear_Right,_07-29-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_santa_cruz/4.webp",
+        "sha256": "5935cdbdc509cd57df949a1ad39bd26da4eb2f48bd807116f11d215197d35f58",
+        "size_bytes": 72732,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Santa_Cruz,_Front_Left,_10-17-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_santa_cruz/5.webp",
+        "sha256": "ba8a6be246784f235901c7facf703d96278f2bc4d9e8b0b69a686da8c0106993",
+        "size_bytes": 83690,
+        "author": "Zeometric",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Santa_Cruz_2.5T_Limited_(United_States)_front_view_(cropped).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "honda_ridgeline": [
+      {
+        "file": "honda_ridgeline/1.webp",
+        "sha256": "47460986c55e4a756c7c2c8c033b7c96af5e7daa13540e38b8f528974608134e",
+        "size_bytes": 115946,
+        "author": "Kelvin Eng",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_RTL-front-end.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "honda_ridgeline/2.webp",
+        "sha256": "73ebe3904a108c2d7099a336f256cb8fd9f9f97bc07611f6f2af5be66cd97bf2",
+        "size_bytes": 48688,
+        "author": "User:McChizzle",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_RTL_and_Pilot_EX-L_front-end.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "honda_ridgeline/3.webp",
+        "sha256": "33f1090720f413006a70ab89b4139676cd69831466900f1e410753fb3b6d95c5",
+        "size_bytes": 110682,
+        "author": "User:McChizzle",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_Sport-In_Bed_side_storage_pocket.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "honda_ridgeline/4.webp",
+        "sha256": "9c22ebf8c9d239a3d76248582302d0d9eaf4217ee26b75976fb53fc66539a449",
+        "size_bytes": 66958,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_front_5.12.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "honda_ridgeline/5.webp",
+        "sha256": "c030d581df83d842e3f891914d7c516b8ee7f2990a252a2f5025ffb8cbfa384b",
+        "size_bytes": 67418,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_rear_5.12.18.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

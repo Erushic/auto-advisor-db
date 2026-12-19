@@ -86,9 +86,9 @@
     },
     "toyota_rav4_xa50": {
       "ua_usd": {
-        "median": 31300,
+        "median": 32500,
         "p25": 27200,
-        "p75": 35700,
+        "p75": 36700,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }
@@ -249,7 +249,7 @@
     "toyota_camry_xv80": {
       "ua_usd": {
         "median": 35100,
-        "p25": 31300,
+        "p25": 31200,
         "p75": 39600,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -689,8 +689,8 @@
     },
     "audi_q5_fy": {
       "ua_usd": {
-        "median": 29900,
-        "p25": 22500,
+        "median": 31200,
+        "p25": 23200,
         "p75": 36600,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -2102,10 +2102,10 @@
     },
     "alfa_romeo_tonale_junior": {
       "ua_usd": {
-        "median": 28800,
-        "p25": 26800,
-        "p75": 30500,
-        "sample_count": 7,
+        "median": 28200,
+        "p25": 26500,
+        "p75": 30100,
+        "sample_count": 8,
         "source": "AUTO.RIA"
       }
     },
@@ -2724,7 +2724,7 @@
     "toyota_tundra_tacoma": {
       "ua_usd": {
         "median": 58400,
-        "p25": 51400,
+        "p25": 51000,
         "p75": 71700,
         "sample_count": 20,
         "source": "AUTO.RIA"
@@ -2732,10 +2732,10 @@
     },
     "ford_ranger_t6_p703": {
       "ua_usd": {
-        "median": 30600,
-        "p25": 26800,
-        "p75": 35000,
-        "sample_count": 19,
+        "median": 30000,
+        "p25": 26700,
+        "p75": 32600,
+        "sample_count": 18,
         "source": "AUTO.RIA"
       }
     },
@@ -2840,7 +2840,7 @@
     },
     "dodge_journey_jc_rest": {
       "ua_usd": {
-        "median": 11200,
+        "median": 12200,
         "p25": 9900,
         "p75": 14200,
         "sample_count": 20,
@@ -2912,9 +2912,9 @@
     },
     "gmc_yukon_xl_k2xx_t1xx": {
       "ua_usd": {
-        "median": 62500,
-        "p25": 50800,
-        "p75": 68800,
+        "median": 65000,
+        "p25": 53000,
+        "p75": 95000,
         "sample_count": 6,
         "source": "AUTO.RIA"
       }
@@ -2930,9 +2930,9 @@
     },
     "volvo_xc90_spa_pre_rest": {
       "ua_usd": {
-        "median": 28000,
+        "median": 27700,
         "p25": 22500,
-        "p75": 33200,
+        "p75": 32400,
         "sample_count": 20,
         "source": "AUTO.RIA"
       }

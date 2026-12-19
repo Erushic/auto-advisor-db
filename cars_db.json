@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "db_version": 163,
+  "db_version": 165,
   "generated_at": "2026-12-19",
   "cars": [
     {
@@ -93198,6 +93198,435 @@
               "title": "Проверка SOH батареи 5C и тест быстрой зарядки",
               "what_to_look": "Убедись в отсутствии разбалансировки ячеек и проверь стабильность зарядки на DC-станции.",
               "bargain_usd": 1500,
+              "severity": "CRITICAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "citroen_spacetourer_k0",
+      "brand": "Citroën",
+      "model": "SpaceTourer",
+      "generation": "K0 (3-е поколение, платформа EMP2)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "В 2024 году обновили передок с новой эмблемой Citroën и LED-оптикой, добавили цифровую приборку и 10-дюймовый экран мультимедиа с беспроводным CarPlay/Android Auto.",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/citroen_spacetourer_k0/1.webp|https://erushic.github.io/auto-advisor-db/images/citroen_spacetourer_k0/2.webp|https://erushic.github.io/auto-advisor-db/images/citroen_spacetourer_k0/3.webp|https://erushic.github.io/auto-advisor-db/images/citroen_spacetourer_k0/4.webp|https://erushic.github.io/auto-advisor-db/images/citroen_spacetourer_k0/5.webp",
+      "market_context": {
+        "price_min_usd": 20500,
+        "price_max_usd": 42000,
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "toyota_proace_verso",
+          "mercedes_vclass_w447",
+          "kia_carnival_ka4"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "2.0 BlueHDi (150 или 177 л.с.) + 6AT/8AT Aisin в кузове M (4.95 м) или XL (5.30 м) — та же техника, что у Toyota Proace Verso, но часто на $2000–4000 дешевле.",
+        "avoid_variants": [
+          "Версии с 1.5 BlueHDi (DV5) до конца 2022 года без замены цепи распредвалов с 7 мм на усиленную 8 мм",
+          "Переделанные грузовые фургоны Jumpy с дешёвым неоригинальным салоном без шумоизоляции и задних подушек"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 175,
+        "clearance_note": "170–175 мм — комфортно для бордюров и разбитого асфальта; на версиях с шайбой Grip Control чуть легче выбираться из снега.",
+        "trunk_liters": 980,
+        "trunk_note": "В кузове XL (5.3 м) за третьим рядом почти 1000 л, а все задние ряды на рельсах полностью снимаются за пару минут."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Хорошая оцинковка кузова PSA, сквозной коррозии нет; осматривай кромку капота, низ сдвижных дверей и следы коммерческой эксплуатации."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Неубиваемый чугунный дизель 2.0 BlueHDi (DW10) и японский гидроавтомат Aisin",
+        "Дешевле соплатформенного Toyota Proace Verso при полном совпадении техники и запчастей",
+        "Огромный модульный салон на рельсах — легко превращается в фургон"
+      ],
+      "body_cons": [
+        "Хронические отказы насоса в баке мочевины AdBlue (ошибка UREA)",
+        "Полный привод отсутствует в массовых версиях (только передний привод)",
+        "Упрощённый жёсткий пластик салона и гулкая на ямах задняя подвеска пустого авто"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоке BSI, ЭБУ двигателя и истории дилерского обслуживания через DiagBox.",
+        "Затёртый руль, промятая боковина водительского кресла и потёртые направляющие сдвижных дверей (у машин из европейского трансфера — 250+ тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "BODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Электропривод сдвижных дверей и задняя дверь",
+          "what_to_look": "Проверь плавность закрывания обеих сдвижных дверей с кнопок и ключа (износ тросов и датчиков защемления) и работу отдельно открывающегося стекла багажника.",
+          "bargain_usd": 450,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_bluehdi_8at",
+          "label": "2.0 BlueHDi (150 / 177 л.с.) • Aisin 6AT / 8AT",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD",
+          "year_from": 2017,
+          "year_to": 2026,
+          "market_note": "EU / Official (лучший мотор для модели)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальная рабочая лошадка и семейный лайнер: чугунный дизель DW10 с ресурсом 350–400 тыс. км и классический японский автомат Aisin.",
+          "who_is_it_for": {
+            "ideal_for": "Для большой семьи, путешествий и трансферов, кому нужна вместимость V-Class по цене на $15 000–20 000 ниже.",
+            "not_for": "Для тех, кому критично нужен полный привод."
+          },
+          "engine_code": "2.0 BlueHDi (DW10FD / DW10FC)",
+          "engine_plain": "Чугунный ременной турбодизель (ремень ГРМ с помпой менять раз в 100–120 тыс. км). Единственная массовая болячка — бак и насос AdBlue.",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (0W-30 PSA B71 2312).",
+          "transmission_code": "Aisin AMN8 (EAT8) / AT6 III (EAT6)",
+          "transmission_plain": "Надёжные японские гидроавтоматы; масло менять раз в 60 тыс. км.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000–400 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 8.4,
+            "fuel_highway_l": 6.4,
+            "fuel_note": "7.5–9.2 л в городе; 5.8–7.0 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр с присадкой Eolys служит 200–250 тыс. км, раз в 120–150 тыс. км нужно доливать присадку.",
+            "adblue_note": "Насос в баке мочевины AdBlue и датчики NOx — частая поломка (ошибка UREA).",
+            "fuel_system_note": "Топливная Common Rail надёжна при замене топливного фильтра каждое ТО."
+          },
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Недорогие расходники и полная унификация с Peugeot Traveller / Toyota Proace Verso.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ с помпой, масло ДВС 0W-30, топливный фильтр, замена масла в АКПП Aisin, проверка уровня Eolys и системы AdBlue.",
+            "expensive_parts": [
+              "Бак AdBlue в сборе с насосом",
+              "Датчик NOx и форсунка впрыска мочевины"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Ресурсный чугунный дизель DW10 и надёжный автомат Aisin",
+            "Выгоднее на вторичке, чем Toyota Proace Verso"
+          ],
+          "powertrain_cons": [
+            "Отказы насоса бака AdBlue",
+            "Много европейских машин со скрученным пробегом"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2017,
+              "year_to": 2026,
+              "title": "Проверка пробега, DPF и системы AdBlue через DiagBox",
+              "what_to_look": "Сверь пробег в журнале ошибок BSI, проверь давление в системе AdBlue, массу сажи в DPF и остаток присадки Eolys.",
+              "bargain_usd": 700,
+              "severity": "CRITICAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renault_espace_mk5",
+      "brand": "Renault",
+      "model": "Espace",
+      "generation": "V (JFC)",
+      "year_from": 2017,
+      "year_to": 2023,
+      "restyling_year": 2020,
+      "restyling_note": "В рестайлинге 2020 года добавили матричные LED-фары, обновили мультимедиа Easy Link и перевели дизельные моторы на надёжный 2.0 Blue dCi (M9R, 160 и 200 л.с.) вместо раннего 1.6 dCi BiTurbo.",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_espace_mk5/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_espace_mk5/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_espace_mk5/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_espace_mk5/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_espace_mk5/5.webp",
+      "market_context": {
+        "price_min_usd": 15500,
+        "price_max_usd": 29000,
+        "common_origins": [
+          "EUROPE"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "volkswagen_caddy_mk5",
+          "citroen_spacetourer_k0",
+          "kia_carnival_ka4"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "2.0 Blue dCi (M9R, 160 или 200 л.с.) + «мокрый» робот 6EDC (DW6) выпуска 2019–2023 гг. — намного надёжнее и ресурснее ранних битурбо-моторов 1.6 dCi.",
+        "avoid_variants": [
+          "Ранние 1.6 dCi BiTurbo (R9M 160 л.с.) без идеальной истории обслуживания — склонны к трещинам блока/ГБЦ, проблемам с битурбо-узлом и дорогим ремонтам",
+          "Экземпляры из Европы с реальным пробегом 250–350 тыс. км, скрученным до 130 тыс. км"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 160,
+        "clearance_note": "160 мм — визуально и по посадке Espace V ближе к высокому кроссоверу-универсалу, чем к автобусу.",
+        "trunk_liters": 680,
+        "trunk_note": "680 л в 5-местной версии (и 247 л в 7-местной при поднятом третьем ряде) с удобным электроскладыванием кресел с кнопки в багажнике."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Отличная оцинковка кузова, пластиковые передние крылья, алюминиевый капот и двери — кузов практически не ржавеет."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Футуристичный дизайн, отличная трассовая устойчивость и полноуправляемое шасси 4Control (в топ-версиях)",
+        "Огромный набор опций за свои деньги: массаж, вентиляция, панорама, проекция, музыка Bose",
+        "На рестайлинге 2019+ стоит проверенный чугунный дизель 2.0 M9R"
+      ],
+      "body_cons": [
+        "Сложная электроника и капризная система 4Control (актуатор и сайлентблоки задней оси дорогие)",
+        "Тесноватый третий ряд сидений (только для детей)",
+        "Невысокая ликвидность и узкий круг мастеров по ремонту"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках ABS, сажевого фильтра и истории сервисных записей при проверке через PyRen / Clip.",
+        "Затёртый руль и промятая боковина водительского кресла Initiale Paris (после 180–220 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2017,
+          "year_to": 2023,
+          "title": "Полноуправляемое шасси 4Control и адаптивные амортизаторы",
+          "what_to_look": "На версиях Initiale Paris проверь отсутствие ошибок по системе подруливания задних колёс (4Control) и сухость адаптивных амортизаторов.",
+          "bargain_usd": 600,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_bluedci_6edc",
+          "label": "2.0 Blue dCi (160 / 200 л.с.) • 6EDC (DW6)",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD",
+          "year_from": 2019,
+          "year_to": 2023,
+          "market_note": "EU (лучший мотор для Espace V)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Главный апгрейд Espace V: вместо капризного 1.6 BiTurbo сюда вернули легендарный чугунный цепной дизель 2.0 M9R в паре с крепким «мокрым» роботом DW6.",
+          "who_is_it_for": {
+            "ideal_for": "Для комфортных дальних поездок по трассе, когда хочется стиль бизнес-класса и расход 6–7 л дизеля за разумные деньги.",
+            "not_for": "Для тех, кому нужен полноценный 7-местный автобус с огромным багажником за третьим рядом."
+          },
+          "engine_code": "2.0 Blue dCi (M9R)",
+          "engine_plain": "Чугунный цепной турбодизель с ресурсом за 350 тыс. км. Цепь ГРМ спокойно ходит 200+ тыс. км.",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (допуск RN17).",
+          "transmission_code": "Getrag 6DCT450 / DW6 («мокрый» 6-ступенчатый робот)",
+          "transmission_plain": "Выносливый «мокрый» робот под высокий крутящий момент (400 Н·м); замена масла раз в 50–60 тыс. км.",
+          "resource_km_min": 320000,
+          "resource_note": "320 000+ км при качественной солярке и своевременной замене масла в ДВС и DW6.",
+          "real_world_metrics": {
+            "fuel_city_l": 7.8,
+            "fuel_highway_l": 5.8,
+            "fuel_note": "7.0–8.6 л в городе; 5.3–6.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр и EGR на трассе ходят долго, в городе быстро зарастают сажей.",
+            "adblue_note": "Система SCR (AdBlue) установлена — чувствительна к морозам и кристаллизации реагента.",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна при заправке качественной соляркой."
+          },
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Мотор M9R отлично изучен и недорог в ТО, но кузовщина, фары и элементы 4Control стоят недёшево.",
+            "first_maintenance_after_buy": "Масло ДВС RN17, топливный фильтр, замена масла в DW6, диагностика 4Control и AdBlue через PyRen.",
+            "expensive_parts": [
+              "Двухмассовый маховик и комплект сцеплений DW6",
+              "Актуатор задней подруливающей оси 4Control"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 4,
+            "resale_value": 3
+          },
+          "powertrain_pros": [
+            "Ресурсный чугунный дизель 2.0 M9R и крепкий «мокрый» робот DW6",
+            "Богатейшая комплектация и отличная плавность хода на трассе"
+          ],
+          "powertrain_cons": [
+            "Сложная электроника и дорогие детали шасси 4Control",
+            "Невысокая ликвидность на вторичке"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2019,
+              "year_to": 2023,
+              "title": "Проверка пробега, DPF и ошибок по 4Control / AdBlue",
+              "what_to_look": "Через PyRen/Clip сверь пробег в блоке ABS, проверь массу сажи в DPF и отсутствие ошибок по AdBlue и 4Control.",
+              "bargain_usd": 650,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volkswagen_caddy_mk5",
+      "brand": "Volkswagen",
+      "model": "Caddy",
+      "generation": "Mk5 (SB)",
+      "year_from": 2020,
+      "year_to": 2026,
+      "restyling_year": null,
+      "restyling_note": "Пятое поколение полностью переехало на легковую платформу MQB: вместо задних рессор появились пружины и тяга Панара (резко вырос комфорт), а в салоне — цифровая приборка и сенсорное управление от Golf 8.",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_caddy_mk5/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_caddy_mk5/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_caddy_mk5/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_caddy_mk5/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_caddy_mk5/5.webp",
+      "market_context": {
+        "price_min_usd": 20000,
+        "price_max_usd": 36000,
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "citroen_spacetourer_k0",
+          "renault_espace_mk5",
+          "toyota_proace_verso"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "2.0 TDI Evo (122 л.с.) + «мокрая» 7-DSG (DQ381) в пассажирском кузове Life или Maxi — эталон практичности, экономичности и ликвидности.",
+        "avoid_variants": [
+          "Грузовые фургоны Cargo с базовым 2.0 TDI (75 л.с.), кустарно переделанные в пассажирские версии",
+          "Ранние экземпляры 2020–2021 гг. со старым ПО мультимедиа (частые перезагрузки экрана и глюки ассистентов)"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 160,
+        "clearance_note": "Около 160 мм, есть опциональный полный привод 4Motion — один из лучших универсальных семейных «каблуков» для любых дорог.",
+        "trunk_liters": 1213,
+        "trunk_note": "Гигантские 1213 л в 5-местной версии (и до 2556 л со снятым вторым рядом), а в длинном кузове Maxi места ещё больше."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Отличная оцинковка Volkswagen на платформе MQB; осматривай только следы коммерческой загрузки в проёме багажника и сколы на кромке крыши."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Легковой комфорт на ходу благодаря переходу с рессор на пружинную заднюю подвеску",
+        "Рекордная практичность и огромный квадратный багажник со сдвижными дверями",
+        "Высочайшая ликвидность и доступность запчастей платформы MQB"
+      ],
+      "body_cons": [
+        "Неудобное сенсорное управление климатом и светом (наследие Golf 8) и глюки ПО на ранних авто",
+        "Много бывших коммерческих машин из Европы с огромными реальными пробегами",
+        "Жёсткий пластик в отделке дверей и торпедо"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DSG, ABS и двигателя при проверке через VCDS / ODIS.",
+        "Затёртые резинки педалей, блестящий руль и поцарапанный пластик багажного отсека (признаки коммерческой эксплуатации)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "INTERIOR",
+          "year_from": 2020,
+          "year_to": 2026,
+          "title": "Стабильность мультимедиа и ошибок ассистентов на приборке",
+          "what_to_look": "Убедись, что экран не зависает и не перезагружается на ходу, а на приборке нет жёлтых предупреждений по Front Assist / Lane Assist.",
+          "bargain_usd": 350,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_tdi_evo_dsg",
+          "label": "2.0 TDI Evo (102 / 122 л.с.) • 7-DSG (DQ381) / 6MT",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD / AWD (4Motion)",
+          "year_from": 2020,
+          "year_to": 2026,
+          "market_note": "EU / Official (основной мотор модели)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Эталонная связка для Caddy Mk5: сверхэкономичный дизель EA288 Evo (5–6 л солярки) и крепкая «мокрая» коробка DQ381. На 122 л.с. едет заметно приятнее базовых версий на 75–102 л.с.",
+          "who_is_it_for": {
+            "ideal_for": "Для семьи, активного отдыха и малого бизнеса — максимум практичности при минимальном расходе топлива.",
+            "not_for": "Для сугубо коротких зимних поездок по 3–5 км (дизель долго греется и быстрее забивает DPF)."
+          },
+          "engine_code": "2.0 TDI EA288 Evo (DTRC / DTRD)",
+          "engine_plain": "Современный ременной турбодизель с двойным впрыском AdBlue. Ремень ГРМ менять раз в 120–150 тыс. км вместе с помпой (часто подтекает раньше).",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (0W-20 VW 508/509).",
+          "transmission_code": "DQ381 (7-DSG) или 6MT",
+          "transmission_plain": "Надёжная «мокрая» 7-ступенчатая DSG (ходить 200+ тыс. км при смене масла раз в 60 тыс. км) или вечная 6-ступенчатая механика.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 6.4,
+            "fuel_highway_l": 4.8,
+            "fuel_note": "5.8–7.0 л в городе; 4.4–5.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр и EGR на трассе живут долго, но не любят постоянных городских пробок.",
+            "adblue_note": "Двойной впрыск AdBlue (Twin Dosing) чувствителен к морозу — датчики NOx и форсунки периодически требуют внимания.",
+            "fuel_system_note": "Топливная Bosch Common Rail надёжна при своевременной замене топливного фильтра."
+          },
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Запчасти платформы MQB доступны везде, обслуживание простое и недорогое.",
+            "first_maintenance_after_buy": "Проверка ремня ГРМ и помпы, масло ДВС, топливный фильтр, замена масла в DSG (на пробеге 60+ тыс. км).",
+            "expensive_parts": [
+              "Датчики давления мехатроника DQ381 (P1735 / P1736)",
+              "Двухмассовый маховик и датчики NOx системы AdBlue"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Рекордная экономичность (4.5–6.5 л дизеля)",
+            "Надёжная «мокрая» коробка DQ381 и доступность запчастей MQB",
+            "Максимальная остаточная стоимость на вторичке"
+          ],
+          "powertrain_cons": [
+            "Риск поломки датчиков давления мехатроника на DQ381",
+            "Подтекающая помпа ОЖ на 80–120 тыс. км и капризный AdBlue"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2020,
+              "year_to": 2026,
+              "title": "Сверка пробега, масса золы в DPF и ошибки по DSG",
+              "what_to_look": "Через VCDS/ODIS сверь реальный пробег во всех блоках, проверь заполненность DPF и отсутствие ошибок по датчикам давления мехатроника.",
+              "bargain_usd": 650,
               "severity": "CRITICAL"
             }
           ]

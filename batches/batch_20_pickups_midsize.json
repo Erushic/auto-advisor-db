@@ -1,0 +1,633 @@
+{
+  "cars": [
+    {
+      "id": "toyota_tundra_tacoma",
+      "brand": "Toyota",
+      "model": "Tundra / Tacoma",
+      "generation": "Tundra III (XK70, 2022–2026) & Tacoma III/IV (N300 / N400, 2017–2026)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2022,
+      "restyling_note": "В 2022 году дебютировала новая Tundra (XK70) на платформе TNGA-F с пружинной задней подвеской вместо рессор и переходом с атмосферного 5.7 V8 на 3.4 V6 Twin-Turbo (i-FORCE / i-FORCE MAX). В 2024 году вышла Tacoma IV (N400) на той же раме TNGA-F с 2.4 Turbo (i-FORCE) и 8-ступенчатым автоматом.",
+      "body_type": "PICKUP",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_tundra_tacoma/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_tundra_tacoma/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_tundra_tacoma/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_tundra_tacoma/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_tundra_tacoma/5.webp",
+      "market_context": {
+        "price_min_usd": 25500,
+        "price_max_usd": 68000,
+        "common_origins": [
+          "USA_AUCTION"
+        ],
+        "us_auction_risk_note": "Почти 100% Tundra и Tacoma на рынке — с аукционов США (SR5, Limited, Platinum, 1794, TRD Off-Road, TRD Pro). На Tundra 2022–2023 гг. обязательно пробивайте VIN по глобальной отзывной кампании Toyota (замена шорт-блока V35A-FTS из-за стружки в коренных вкладышах).",
+        "competitor_ids": [
+          "ford_f150_p552_p702",
+          "ram_1500_dt",
+          "chevrolet_silverado_1500_t1xx"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Tacoma III (2017–2023 гг.) с атмосферным 3.5 V6 (2GR-FKS, 278 л.с.) и 6-ступенчатым автоматом — эталонный ресурс и минимальное падение цены, либо Tundra III (2024–2026 гг.) / 2022–2023 гг. с уже заменённым по отзывной кампании блоком двигателя.",
+        "avoid_variants": [
+          "Tundra 2022–2023 гг. (3.4 V6 Twin-Turbo V35A-FTS) с непройденной отзывной кампанией по замене двигателя (риск проворачивания коренных вкладышей из-за производственного мусора)",
+          "Tacoma/Tundra из северных штатов США со сквозной или рыхлой коррозией стальной рамы и задних рессор"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 235,
+        "clearance_note": "Около 220–245 мм на стандартных версиях 4x4 и до 275–285 мм на TRD Pro (усиленная подвеска Fox / Bilstein и блокировка заднего дифференциала).",
+        "trunk_liters": 1500,
+        "trunk_note": "Композитный грузовой кузов (не ржавеет вообще!): на Tundra длина от 1.67 м (5.5 ft) до 2.46 м (8.1 ft), на Tacoma — 1.52 м (5 ft) или 1.83 м (6 ft)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Композитный пол кузова и алюминиевые элементы на новом поколении не подвержены коррозии, но открытая стальная рама на машинах из «ржавого пояса» США требует обязательного осмотра и антикора."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Рекордная ликвидность и минимальное обесценивание на вторичном рынке среди всех пикапов",
+        "Неубиваемый композитный грузовой кузов, не боящийся царапин и ржавчины",
+        "Пружинная задняя подвеска на новой Tundra XK70 и Tacoma N400 заметно комфортнее рессорных конкурентов"
+      ],
+      "body_cons": [
+        "Глобальная отзывная кампания по замене двигателя V35A-FTS на ранней Tundra 2022–2023 гг.",
+        "Тесноватый задний ряд и специфическая «полулежачая» посадка в кабине Tacoma",
+        "Высокий расход топлива на бензиновых версиях и дорогие оригинальные кузовные детали"
+      ],
+      "mileage_rollback_clues": [
+        "Блестящий гладкий руль и заломы на боковине водительского кресла (на Toyota появляются после 160–200 тыс. км).",
+        "Сильная коррозия на раме и креплениях кузова при заявленном малом пробеге.",
+        "Выработка на передних тормозных дисках и люфт передних шаровых опор."
+      ],
+      "body_inspection": [
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Коррозия рамы, задний мост и редуктор 4x4",
+          "what_to_look": "На подъёмнике тщательно осмотри внутренние полки рамы, поперечины и крепления задней подвески на рыхлую ржавчину, а также сухость сальников раздатки и мостов.",
+          "bargain_usd": 700,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2022,
+          "year_to": 2026,
+          "title": "Проверка по VIN отзывной кампании по замене двигателя (Tundra 2022–2023)",
+          "what_to_look": "Обязательно пробей VIN на сайте Toyota/NHTSA: попадает ли авто под бесплатную замену шорт-блока/двигателя V35A-FTS в сборе.",
+          "bargain_usd": 2000,
+          "severity": "CRITICAL"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "34_v6_tt_v35a_10at",
+          "label": "Tundra • 3.4 V6 Twin-Turbo (389 / 437 л.с.) • 10AT 4x4",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "4WD / RWD",
+          "year_from": 2022,
+          "year_to": 2026,
+          "market_note": "US (i-FORCE & i-FORCE MAX Hybrid)",
+          "verdict_badge": "GOOD_CHOICE",
+          "wingman_verdict": "Очень тяговитый и современный битурбо-мотор V35A-FTS (650–790 Н·м) в паре с мягким 10-ступенчатым автоматом Aisin AWR10L65. Едет намного быстрее и тише старого 5.7 V8, но машины 2022–2023 гг. нужно проверять на закрытие отзывной по коренным вкладышам.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто хочет современный, комфортный полноразмерный пикап Toyota с отличной тягой для прицепа.",
+            "not_for": "Для покупки ранних 2022–2023 гг. без проверки отзывной кампании по VIN."
+          },
+          "engine_code": "3.4 V35A-FTS (V6 Twin-Turbo)",
+          "engine_plain": "Цепной алюминиевый V6 битурбо с комбинированным впрыском D-4S (клапаны чистые). ГБО не рекомендуется.",
+          "oil_consumption_note": "Масло не расходует при замене раз в 7–8 тыс. км (0W-20).",
+          "transmission_code": "Aisin AWR10L65 (10AT)",
+          "transmission_plain": "Классический 10-ступенчатый гидроавтомат; замена жидкости каждые 60 тыс. км.",
+          "resource_km_min": 320000,
+          "resource_note": "320 000+ км после устранения производственного дефекта ранних партий.",
+          "real_world_metrics": {
+            "fuel_city_l": 14.2,
+            "fuel_highway_l": 10.2,
+            "fuel_note": "i-FORCE: 13.5–16.0 л город / 9.8–11.5 л трасса; i-FORCE MAX Hybrid: 11.8–13.5 л город."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Регулярное ТО недорогое, но ремонт турбин или блока при запущенной проблеме стоит дорого.",
+            "first_maintenance_after_buy": "Проверка отзывной по VIN, масло ДВС 0W-20, замена масла в 10AT, раздатке и обоих мостах.",
+            "expensive_parts": [
+              "Два турбокомпрессора и актуаторы вестгейта",
+              "Шорт-блок двигателя V35A-FTS (на проблемных партиях)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Паровозная тяга (650–790 Н·м) и заметно ниже расход, чем у старого 5.7 V8",
+            "Комбинированный впрыск D-4S и максимальная ликвидность"
+          ],
+          "powertrain_cons": [
+            "Отзывная кампания по вкладышам на 2022–2023 гг.",
+            "Сложная компоновка под капотом по сравнению с атмосферником"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2022,
+              "year_to": 2023,
+              "title": "Проверка по VIN отзывной на замену двигателя и ошибок по вестгейтам",
+              "what_to_look": "Пробей статус отзывной Toyota и проверь сканером отсутствие ошибок по приводам вестгейтов турбин.",
+              "bargain_usd": 1500,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2022,
+              "year_to": 2026,
+              "title": "Плавность 10AT и работа полного привода 4H/4L",
+              "what_to_look": "Коробка должна переключаться плавно без пинков, а раздатка включать понижайку без задержек.",
+              "bargain_usd": 600,
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "powertrain_id": "35_v6_2gr_fks_tacoma_6at",
+          "label": "Tacoma III • 3.5 V6 (278 л.с.) • 6AT / 6MT 4x4",
+          "is_recommended_default": false,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "4WD (Part-Time)",
+          "year_from": 2017,
+          "year_to": 2023,
+          "market_note": "US (Tacoma III N300)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Эталон неубиваемого среднеразмерного пикапа: атмосферный 3.5 V6 с комбинированным впрыском D-4S (без турбин) в паре с простейшим 6-ступенчатым автоматом Aisin AC60F спокойно проходит 400+ тыс. км без капитальных вмешательств.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто ищет максимально надёжный и ликвидный пикап на 10+ лет.",
+            "not_for": "Для любителей динамичной езды (автомат настроен на спокойную езду)."
+          },
+          "engine_code": "3.5 2GR-FKS",
+          "engine_plain": "Цепной алюминиевый V6 с комбинированным впрыском D-4S (форсунки во впуске и в цилиндрах — клапаны чистые) и гидрокомпенсаторами. ГБО ставить дорого и редко окупается.",
+          "oil_consumption_note": "Масло не ест даже за 250 тыс. км при замене раз в 8–10 тыс. км (0W-20).",
+          "transmission_code": "Aisin AC60F (6AT) / 6MT",
+          "transmission_plain": "Классический 6-ступенчатый гидроавтомат; замена жидкости Toyota ATF WS каждые 60 тыс. км.",
+          "resource_km_min": 400000,
+          "resource_note": "400 000+ км при регулярном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 13.8,
+            "fuel_highway_l": 10.2,
+            "fuel_note": "12.5–15.5 л в городе; 9.5–11.5 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Минимальные затраты на ТО, любые запчасти и тюнинг-аксессуары есть в огромном ассортименте.",
+            "first_maintenance_after_buy": "Масло ДВС, жидкость в 6AT, раздатке и обоих мостах, осмотр рамы на антикор.",
+            "expensive_parts": [
+              "Запотевание крышки цепей ГРМ (на пробегах 150+ тыс. км)",
+              "Помпа системы охлаждения"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Феноменальная надёжность связки 2GR-FKS + 6AT Aisin",
+            "Минимальная потеря стоимости на вторичном рынке"
+          ],
+          "powertrain_cons": [
+            "Задумчивая настройка 6-ступенчатого автомата на трассе",
+            "Тесноватый задний ряд в кабине"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2023,
+              "title": "Запотевание стыка передней крышки ГРМ и водяной помпы",
+              "what_to_look": "Осмотри переднюю часть блока со стороны гидроусилителя/помпы на следы масла и розовые кристаллы антифриза.",
+              "bargain_usd": 450,
+              "severity": "MEDIUM"
+            },
+            {
+              "zone": "UNDERBODY",
+              "year_from": 2017,
+              "year_to": 2023,
+              "title": "Проверка заднего моста и рамы",
+              "what_to_look": "Проверь сухость сальников заднего дифференциала и отсутствие сквозной коррозии рамы.",
+              "bargain_usd": 600,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ford_ranger_t6_p703",
+      "brand": "Ford",
+      "model": "Ranger",
+      "generation": "IV рест. (T6 / P375, 2019–2022) & V (T6.2 / P703, 2022–2026)",
+      "year_from": 2018,
+      "year_to": 2026,
+      "restyling_year": 2022,
+      "restyling_note": "В 2022–2023 годах вышло новое поколение P703 с более широкой колеёй, вертикальным планшетом SYNC 4 (10.1–12 дюймов), новым 3.0 V6 дизелем Power Stroke / Lion и 3.0 V6 EcoBoost (до 405 л.с.) на версии Ranger Raptor.",
+      "body_type": "PICKUP",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/ford_ranger_t6_p703/1.webp|https://erushic.github.io/auto-advisor-db/images/ford_ranger_t6_p703/2.webp|https://erushic.github.io/auto-advisor-db/images/ford_ranger_t6_p703/3.webp|https://erushic.github.io/auto-advisor-db/images/ford_ranger_t6_p703/4.webp|https://erushic.github.io/auto-advisor-db/images/ford_ranger_t6_p703/5.webp",
+      "market_context": {
+        "price_min_usd": 22000,
+        "price_max_usd": 62000,
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "В Европе и официально продаётся с дизелями 2.0 EcoBlue (170 / 205–213 л.с.) и новым 3.0 V6 Diesel (240 л.с. в P703); на аукционах США — исключительно бензиновый 2.3 EcoBoost (270 л.с.) и 2.7 V6 EcoBoost (на новом поколении).",
+        "competitor_ids": [
+          "toyota_hilux_an120_an130",
+          "toyota_tundra_tacoma",
+          "jeep_gladiator_jt"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Американский 2.3 EcoBoost (270 л.с.) либо европейский 3.0 V6 Diesel (240 л.с., с 2022 г.) в комплектации Wildtrak — отличная тяга, комфорт и современная эргономика.",
+        "avoid_variants": [
+          "2.0 EcoBlue (особенно битурбо 205–213 л.с.) без подтверждённой ранней замены ремня ГРМ, работающего в масляной ванне (на пробегах 100–120 тыс. км)",
+          "Экземпляры с жёсткими пинками 10-ступенчатого автомата 10R80 (3–4 передача)"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 235,
+        "clearance_note": "230–237 мм на стандартных версиях 4x4 (до 272 мм на Ranger Raptor с амортизаторами Fox Live Valve и блокировками обоих мостов).",
+        "trunk_liters": 1200,
+        "trunk_note": "Стальной кузов с грузоподъёмностью до 1 тонны и буксировкой прицепа до 3.5 тонн."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Оцинковка кузова хорошая, но стальная рама и мосты после европейской/американской соли требуют регулярной антикоррозийной обработки."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Один из самых комфортных, тихих и хорошо управляемых среднеразмерных пикапов",
+        "Богатое оснащение (версии Wildtrak, Platinum, Raptor с подвеской Fox и матричным светом)",
+        "Широкий выбор моторов от экономичных дизелей до 3.0 V6 EcoBoost"
+      ],
+      "body_cons": [
+        "Ремень ГРМ в масляной ванне на дизелях 2.0 EcoBlue (высокая стоимость превентивной замены)",
+        "Пинки и рывки ранних 10-ступенчатых автоматов 10R80",
+        "Капризная система мочевины AdBlue на европейских дизелях"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках PCM, TCM и BCM при диагностике через FORScan.",
+        "Затёртый руль и промятая левая боковина кресла (появляются к 130–160 тыс. км).",
+        "Отпескоструенный передок и фары у рабочих пикапов из Европы."
+      ],
+      "body_inspection": [
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2018,
+          "year_to": 2026,
+          "title": "Коррозия рамы, рессоры и проверка подвески Fox (на Raptor)",
+          "what_to_look": "Осмотри раму на ржавчину и проверь отсутствие масляных подтёков на дорогих амортизаторах Fox (на версиях Raptor).",
+          "bargain_usd": 600,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "TEST_DRIVE",
+          "year_from": 2018,
+          "year_to": 2026,
+          "title": "Проверка 10-ступенчатого автомата 10R80 на пинки",
+          "what_to_look": "На хорошо прогретой коробке не должно быть толчков при переключении с 3-й на 4-ю и задержек включения реверса.",
+          "bargain_usd": 1000,
+          "severity": "CRITICAL"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "23_ecoboost_10r80_us",
+          "label": "2.3 EcoBoost (270 л.с.) • 10AT 4x4 (US)",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "4WD / RWD",
+          "year_from": 2019,
+          "year_to": 2026,
+          "market_note": "US (единственный мотор 2019–2023)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Бодрый и простой цепной турбомотор (родственник Mustang/Explorer), не имеющий проблемного ремня ГРМ в масле и дизельной системы AdBlue. При замене масла раз в 6–7 тыс. км и качественном АИ-95 спокойно ходит за 260 тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто везёт Ranger из США и хочет живую динамику без проблем дизельной экологии.",
+            "not_for": "Для тех, кто ищет расход 7–8 л солярки и установку ГБО."
+          },
+          "engine_code": "2.3 EcoBoost",
+          "engine_plain": "Цепной алюминиевый турбомотор с прямым впрыском и двухпоточной турбиной. ГБО не рекомендуется.",
+          "oil_consumption_note": "Минимальный при интервале замены 6–7 тыс. км (5W-30).",
+          "transmission_code": "Ford 10R80 (10AT)",
+          "transmission_plain": "10-ступенчатый гидроавтомат; замена жидкости каждые 50 тыс. км.",
+          "resource_km_min": 260000,
+          "resource_note": "250 000–280 000 км при регулярном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 12.6,
+            "fuel_highway_l": 9.2,
+            "fuel_note": "11.5–14.0 л в городе; 8.6–10.2 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Обслуживание дешевле европейских дизелей (нет AdBlue и ремня в масле).",
+            "first_maintenance_after_buy": "Масло ДВС 5W-30, свечи, замена масла в 10R80, раздатке и обоих мостах.",
+            "expensive_parts": [
+              "АКПП 10R80 (барабан CDF)",
+              "Турбокомпрессор и ТНВД"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Нет ремня ГРМ в масле и системы AdBlue",
+            "Хорошая динамика (около 7 с до 100 км/ч) и быстрый прогрев зимой"
+          ],
+          "powertrain_cons": [
+            "Выше расход топлива по сравнению с дизелем 2.0 EcoBlue",
+            "Рывки ранних версий АКПП 10R80"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2019,
+              "year_to": 2026,
+              "title": "Проверка 10AT на пинки и вибрации",
+              "what_to_look": "На прогретой коробке не должно быть рывков на переходе 3–4 и задержек при включении R.",
+              "bargain_usd": 1000,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "ENGINE",
+              "year_from": 2019,
+              "year_to": 2026,
+              "title": "Проверка уровня масла и отсутствия течей антифриза",
+              "what_to_look": "Проверь щуп масла (резкий запах бензина указывает на разжижение) и уровень ОЖ в расширительном бачке.",
+              "bargain_usd": 450,
+              "severity": "MEDIUM"
+            }
+          ]
+        },
+        {
+          "powertrain_id": "20_ecoblue_biturbo_10at_eu",
+          "label": "2.0 EcoBlue Bi-Turbo (205–213 л.с.) • 10AT 4x4 (EU)",
+          "is_recommended_default": false,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "4WD",
+          "year_from": 2018,
+          "year_to": 2026,
+          "market_note": "EU / Official (Wildtrak / Raptor)",
+          "verdict_badge": "CAUTION",
+          "wingman_verdict": "Очень экономичный и тяговитый европейский дизель (500 Н·м), но ремень ГРМ работает в масляной ванне и из-за разжижения масла соляркой при прожигах DPF требует превентивной замены уже на 100–120 тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для дальних трассовых пробегов, если сразу поменять ремень ГРМ в масле и вычистить маслоприёмник.",
+            "not_for": "Для коротких городских поездок и покупки без документов о замене ГРМ."
+          },
+          "engine_code": "2.0 EcoBlue Panther Bi-Turbo",
+          "engine_plain": "Чугунный битурбо-дизель с ремнём ГРМ в масляной ванне.",
+          "oil_consumption_note": "Следить за ростом уровня масла из-за солярки при частых регенерациях DPF.",
+          "transmission_code": "Ford 10R80 (10AT)",
+          "transmission_plain": "10-ступенчатый гидроавтомат; замена масла раз в 50 тыс. км.",
+          "resource_km_min": 280000,
+          "resource_note": "280 000+ км при ранней замене ремня ГРМ.",
+          "real_world_metrics": {
+            "fuel_city_l": 9.8,
+            "fuel_highway_l": 7.8,
+            "fuel_note": "9.0–11.0 л в городе; 7.0–8.8 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр и EGR быстро забиваются в городе.",
+            "adblue_note": "Система SCR (AdBlue) чувствительна к морозу и качеству реагента.",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна при заправке качественным дизелем."
+          },
+          "ownership_costs": {
+            "service_tier": "HIGH",
+            "service_plain": "Замена ремня ГРМ в масле со снятием поддона и чисткой сетки маслоприёмника обходится недёшево ($700–1000).",
+            "first_maintenance_after_buy": "Обязательная замена ремня ГРМ и чистка маслоприёмника (если нет подтверждения недавней замены), масло 0W-30 WSS-M2C950-A, масло в 10R80.",
+            "expensive_parts": [
+              "Комплект ремня ГРМ в масляной ванне и битурбо-узел",
+              "Датчики NOx системы AdBlue"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 3,
+            "maintenance_ease": 3,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Отличная тяга 500 Н·м и экономичность 8–10 л дизеля"
+          ],
+          "powertrain_cons": [
+            "Ремень ГРМ в масляной ванне (риск обрыва и забивания маслоприёмника)",
+            "Капризная система мочевины AdBlue"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2018,
+              "year_to": 2026,
+              "title": "Проверка щупа и истории замены ремня ГРМ в масле",
+              "what_to_look": "Уровень масла выше максимума и отсутствие документов о замене ГРМ — повод для торга минимум на $700–800.",
+              "bargain_usd": 800,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2018,
+              "year_to": 2026,
+              "title": "Проверка DPF, AdBlue и пробега через FORScan",
+              "what_to_look": "Сверь пробег во всех блоках и проверь отсутствие ошибок по системе SCR.",
+              "bargain_usd": 650,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toyota_hilux_an120_an130",
+      "brand": "Toyota",
+      "model": "Hilux",
+      "generation": "VIII (AN120 / AN130, 2017–2026, рестайлинги 2020 и 2024)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2020,
+      "restyling_note": "В крупном рестайлинге 2020 года обновили переднюю часть, улучшили шумоизоляцию и перенастроили рессоры для мягкости хода, а главное — модернизировали дизель 2.8 (1GD-FTV) до 204 л.с. (500 Н·м). В 2024 году добавили 48-вольтовый мягкий гибрид на 2.8.",
+      "body_type": "PICKUP",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/toyota_hilux_an120_an130/1.webp|https://erushic.github.io/auto-advisor-db/images/toyota_hilux_an120_an130/2.webp|https://erushic.github.io/auto-advisor-db/images/toyota_hilux_an120_an130/3.webp|https://erushic.github.io/auto-advisor-db/images/toyota_hilux_an120_an130/4.webp|https://erushic.github.io/auto-advisor-db/images/toyota_hilux_an120_an130/5.webp",
+      "market_context": {
+        "price_min_usd": 24000,
+        "price_max_usd": 49000,
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "ford_ranger_t6_p703",
+          "toyota_tundra_tacoma",
+          "jeep_gladiator_jt"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Рестайлинг 2020–2024 гг. с дизелем 2.8 D-4D (1GD-FTV, 204 л.с.) и классическим 6-ступенчатым автоматом Aisin AC60F — идеальный баланс тяги, ресурса за 400+ тыс. км и ликвидности.",
+        "avoid_variants": [
+          "Рабочие экземпляры из Европы или после коммерческой эксплуатации с перегрузами, гнилой рамой и уставшими форсунками Denso",
+          "Версии 2.4 D-4D (150 л.с.) для тех, кому важны уверенные обгоны на трассе при полной загрузке"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 227,
+        "clearance_note": "Честные 227 мм (до 293 мм в спецверсии GR Sport II), жёстко подключаемый полный привод Part-Time, понижающая передача и принудительная блокировка заднего дифференциала.",
+        "trunk_liters": 1150,
+        "trunk_note": "Стальной кузов длиной около 1.52 м (Double Cab) с грузоподъёмностью до 1 тонны и буксировкой до 3.5 тонн."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Кузов держится достойно, но рама, рессоры и дно стального кузова требуют регулярной мойки и антикора — особенно после эксплуатации в регионах с солью и реагентами."
+      },
+      "body_scores": {
+        "comfort_noise": 3,
+        "safety": 5
+      },
+      "body_pros": [
+        "Легендарная, эталонная неубиваемость рамы, мостов, подвески и дизелей 2.4 / 2.8 D-4D",
+        "Рекордная остаточная стоимость на вторичном рынке — продаётся за считаные дни",
+        "Простая конструкция с жёстким подключением передка (Part-Time) и блокировкой заднего дифференциала"
+      ],
+      "body_cons": [
+        "Жёстковатая задняя рессорная подвеска на пустом кузове (прыгает на лежачих полицейских)",
+        "Скромная шумоизоляция и простая эргономика салона по сравнению с Ford Ranger и Ram 1500",
+        "Капризный сажевый фильтр DPF при частой городской езде (и наличие AdBlue на свежих евро-версиях)"
+      ],
+      "mileage_rollback_clues": [
+        "Затёртый руль и промятая левая боковина водительского кресла (на Hilux салон очень крепкий — явный износ виден после 200–250 тыс. км).",
+        "Глубокие вмятины и следы перегруза на задних рессорах и в кузове.",
+        "Забитый сажевый фильтр и повышенные коррекции форсунок при диагностике через Techstream."
+      ],
+      "body_inspection": [
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Антикоррозийное состояние рамы, задних рессор и днища кузова",
+          "what_to_look": "На подъёмнике проверь внутренние полости рамы, состояние листов рессор (нет ли просевших или лопнувших) и сухость сальников обоих мостов.",
+          "bargain_usd": 600,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Подключение 4H/4L и блокировки заднего дифференциала",
+          "what_to_look": "На грунте или скользком покрытии убедись, что шайба полного привода и кнопка блокировки заднего моста срабатывают чётко без мигания индикаторов.",
+          "bargain_usd": 500,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "28_d4d_1gd_ftv_6at",
+          "label": "2.8 D-4D (177 / 204 л.с.) • 6AT Aisin 4x4",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "4WD (Part-Time)",
+          "year_from": 2017,
+          "year_to": 2026,
+          "market_note": "Official / EU (с 2020 г. — 204 л.с.)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Эталонный дизельный двигатель для рабочего и экспедиционного пикапа: цепной чугунный 1GD-FTV с тягой 450–500 Н·м в паре с неубиваемым 6-ступенчатым автоматом Aisin легко выхаживает 400–500+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для тяжёлой работы, экспедиций, охоты и буксировки, кому нужен максимально долговечный пикап на десятилетия.",
+            "not_for": "Для сугубо коротких городских поездок (сажевый фильтр требует периодических трассовых прожигов)."
+          },
+          "engine_code": "2.8 1GD-FTV",
+          "engine_plain": "Чугунный цепной турбодизель с гидрокомпенсаторами и топливной Denso Common Rail. В версии с 2020 года (204 л.с.) доработана поршневая группа, улучшено охлаждение и снижен шум.",
+          "oil_consumption_note": "Масло не расходует при замене раз в 7–8 тыс. км (0W-30 / 5W-30 C2).",
+          "transmission_code": "Aisin AC60F (6AT)",
+          "transmission_plain": "Сверхнадёжный классический 6-ступенчатый гидроавтомат; замена жидкости Toyota ATF WS каждые 50–60 тыс. км.",
+          "resource_km_min": 400000,
+          "resource_note": "400 000–500 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 10.2,
+            "fuel_highway_l": 7.8,
+            "fuel_note": "9.2–11.5 л в городе; 7.2–8.6 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "На дорестайлинге 2017–2019 гг. встречалась проблема забитого DPF и трещин впускного/выхлопного тракта — на рестайлинге 2020+ проблему устранили.",
+            "adblue_note": "На свежих европейских версиях Euro 6d установлена система SCR (AdBlue).",
+            "fuel_system_note": "Топливная Denso надёжна, но критична к чистоте солярки — менять топливный фильтр каждое ТО."
+          },
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Простейшее и недорогое ТО, все расходники есть в наличии в каждом городе.",
+            "first_maintenance_after_buy": "Масло ДВС C2, топливный фильтр, замена жидкости в 6AT, раздатке и обоих мостах, антикор рамы.",
+            "expensive_parts": [
+              "Форсунки Denso (на больших пробегах при плохой солярке)",
+              "Сажевый фильтр DPF"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Рекордный ресурс 400–500+ тыс. км и неубиваемый 6AT Aisin",
+            "Уверенная тяга 500 Н·м (на версиях с 2020 г.) и максимальная ликвидность"
+          ],
+          "powertrain_cons": [
+            "Жёсткий ход на пустом кузове",
+            "Требователен к чистоте дизеля и периодическим трассовым прожигам DPF"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2017,
+              "year_to": 2026,
+              "title": "Коррекции форсунок Denso и заполненность DPF через Techstream",
+              "what_to_look": "Проверь коррекции по всем 4 форсункам (в идеале до ±1.5 мм³), частоту регенераций DPF и отсутствие ошибок по системе AdBlue.",
+              "bargain_usd": 700,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2026,
+              "title": "Холодный пуск и герметичность патрубков наддува",
+              "what_to_look": "Убедись в отсутствии дыма при холодном старте и масляных подтёков на интеркулере и клапанной крышке.",
+              "bargain_usd": 450,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

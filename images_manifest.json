@@ -1,7 +1,7 @@
 {
-  "manifest_version": 41,
+  "manifest_version": 42,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-19T20:44:02Z",
+  "generated_at": "2026-12-19T20:51:48Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8457,68 +8457,7 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [
-      {
-        "file": "genesis_gv90_2026/1.webp",
-        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
-        "size_bytes": 53110,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
-        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
-        "size_bytes": 65334,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/4.webp",
-        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
-        "size_bytes": 60654,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
-        "size_bytes": 63358,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      }
-    ],
+    "genesis_gv90_2026": [],
     "acura_rsx_ev_2026": [
       {
         "file": "acura_rsx_ev_2026/1.webp",
@@ -8528,6 +8467,42 @@
         "license": "CC0",
         "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Acura_RSX_(DC5)_white_rusty_Sept_2025_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/2.webp",
+        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
+        "size_bytes": 61888,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/3.webp",
+        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
+        "size_bytes": 44668,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/4.webp",
+        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
+        "size_bytes": 44344,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
         "attribution_required": false,
         "share_alike": false,
         "modified": true
@@ -11348,54 +11323,6 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_BIG854_Berlin_2025.jpg",
         "attribution_required": true,
         "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/2.webp",
-        "sha256": "db943c42a632d7fa7f05024400bb4001e1fd89c9d1c142fd4bd050899aedf822",
-        "size_bytes": 54216,
-        "author": "Y.Leclercq",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_01.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/3.webp",
-        "sha256": "226a824a24accb135977bbb94d588676dadf8dd21c73d76f25299c97aa8ebf3d",
-        "size_bytes": 56010,
-        "author": "Y.Leclercq",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_02.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/4.webp",
-        "sha256": "0e43b1e5b5d1ddebe8e265a02ed9af8951c75be01390b76b48135ef0c3f1babc",
-        "size_bytes": 138802,
-        "author": "Trop86",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/5.webp",
-        "sha256": "8532fe7101e6436297cd478ad4d31b5b7dffa2b0ca0d4f61d77bae41c327a007",
-        "size_bytes": 73954,
-        "author": "Trop86",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
         "modified": true
       }
     ],
@@ -23726,6 +23653,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2018_Honda_Odyssey_front_6.9.18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "kia_carnival_ka4": [
+      {
+        "file": "kia_carnival_ka4/1.webp",
+        "sha256": "4afe05a1812213b8877018d1daa22c81b4c6e03a86238029e78795b832beefa7",
+        "size_bytes": 48280,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LX,_Front_Left,_05-02-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_carnival_ka4/2.webp",
+        "sha256": "493a39c23790b54b0c9efc593a9e1cb8e31e2ba4ea9d67b23aaceb428a39eddd",
+        "size_bytes": 42018,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LX,_Front_Right,_05-02-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_carnival_ka4/3.webp",
+        "sha256": "bb64d99c857f8ee86709836bf6da9b20b9d4fb74b49be4772c54499a50828355",
+        "size_bytes": 47828,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LXS,_Front_Left,_05-24-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_carnival_ka4/4.webp",
+        "sha256": "45d38d61207b2c96e5ca0463bb684732cf10206a2b2f61d339d1d6f42646df97",
+        "size_bytes": 53458,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Kia_Carnival_LXS,_Rear_Right,_05-24-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_carnival_ka4/5.webp",
+        "sha256": "f3b210abdf9ff14b3058f540a24170f2016f35999d15bdd8e401ac2c85c14f81",
+        "size_bytes": 68914,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Kia_Carnival_Limited.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "volkswagen_multivan_t61_t7": [
+      {
+        "file": "volkswagen_multivan_t61_t7/1.webp",
+        "sha256": "bac93d814fc61f4fdbd294aaa5a303e21d93b8a29a08cd5f8e346e50393da0a7",
+        "size_bytes": 55508,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VW_Multivan_6.1,_GIMS_2019,_Le_Grand-Saconnex_(GIMS0780).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_multivan_t61_t7/2.webp",
+        "sha256": "f3a831811ddcb1ae18856d4442db2aae88b5bab8c7a93f69b3962a0133ced536",
+        "size_bytes": 55796,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VW_Multivan_6.1_Genf_2019_1Y7A5928.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_multivan_t61_t7/3.webp",
+        "sha256": "47d6079d2a2fec0ad83e27c132116a46a9894664d6df3fb9b8fd5bce3e0fc390",
+        "size_bytes": 51950,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:VW_Multivan_6.1_Genf_2019_1Y7A5929.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_multivan_t61_t7/4.webp",
+        "sha256": "eb3ec648d7c1fbe0ee97bbf336285d8bbe00ea7e293c601eb5f6335ae5f5aa16",
+        "size_bytes": 97660,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Volkswagen_Transporter_Multivan_black,_May_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_multivan_t61_t7/5.webp",
+        "sha256": "b49bffe4d11f855906f1824dcc11c2d44b63e7634ce1b35dca234d1802b2e203",
+        "size_bytes": 165542,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_Multivan_Energetic.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "mercedes_v_class_w447": [
+      {
+        "file": "mercedes_v_class_w447/1.webp",
+        "sha256": "9884de22ddc0cd776a4b426d55d215559e1844ec27a6cece3597d0b58bfd9acf",
+        "size_bytes": 73766,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-Benz_V_250_d_(W_447)_van_(2017-08-26)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_v_class_w447/2.webp",
+        "sha256": "1b8030814d75d4f85557ad14ce0ff11be46c21440bb069bf44871487b75efc08",
+        "size_bytes": 91678,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-Benz_V_250_d_(W_447)_van_(2017-08-26)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_v_class_w447/3.webp",
+        "sha256": "ef852b71b570ff38b805e9ada1fc7054e3a02ed660b20d73c65dc429d19a88ef",
+        "size_bytes": 57214,
+        "author": "Travelarz",
+        "license": "CC BY-SA 3.0 pl",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blacklane_Mercedes-Benz_V-Class_(1)_ITB_2017.JPG",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_v_class_w447/4.webp",
+        "sha256": "f3f55e9ed6eacec9a853c5a3a4844e03eacc445a9e528213a42fd37095c2e079",
+        "size_bytes": 23210,
+        "author": "Travelarz",
+        "license": "CC BY-SA 3.0 pl",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/pl/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blacklane_Mercedes-Benz_V-Class_(2)_ITB_2017.JPG",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_v_class_w447/5.webp",
+        "sha256": "e36c72926ccc0e770932bb83eb62c4bc6a4f0761c5b3848413d4d052ce7f0914",
+        "size_bytes": 74306,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W447_V220D_2017.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

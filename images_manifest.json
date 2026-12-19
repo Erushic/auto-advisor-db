@@ -1,7 +1,7 @@
 {
-  "manifest_version": 38,
+  "manifest_version": 39,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-19T17:50:31Z",
+  "generated_at": "2026-12-19T18:15:52Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8531,42 +8531,6 @@
         "attribution_required": false,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/2.webp",
-        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
-        "size_bytes": 61888,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/3.webp",
-        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
-        "size_bytes": 44668,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/4.webp",
-        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
-        "size_bytes": 44344,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
       }
     ],
     "mitsubishi_grandis_2026": [
@@ -10630,36 +10594,36 @@
       },
       {
         "file": "porsche_macan_electric_ppe/3.webp",
-        "sha256": "6b5b9f8348339e4c5fe58bef7e8aa477a6f105c956b1bb01ea605ca89484361d",
-        "size_bytes": 88186,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg",
-        "attribution_required": false,
-        "share_alike": false,
+        "sha256": "85cac6963051d4473f038ce1649b53a220171db0a5c67a6df23f3bfb22635cf8",
+        "size_bytes": 60880,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(XAB)_IMG_2425.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "2cda9eaede80cb5c89de7344cfe8b0a58d3b51f46c1119ddc88f15ed11f13777",
-        "size_bytes": 101180,
-        "author": "JustAnotherCarDesigner",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_002.jpg",
-        "attribution_required": false,
-        "share_alike": false,
+        "sha256": "321fbea3b087f48400c8cb9fc2a2a702a2dc61153e63f32d1d9f22a691589246",
+        "size_bytes": 63794,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_XAB_Jet_Black_Metallic_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       },
       {
         "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "f5d16437691b6f74eff60dab49b6bc3171bb1806601f147992abea2fe9c57adc",
-        "size_bytes": 61258,
-        "author": "Damian B Oh",
+        "sha256": "89598df91eb196689ce0ded47b8b85c894e96072b09ca2bfee43a26071933172",
+        "size_bytes": 89876,
+        "author": "Ethan Llamas",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_XAB_Jet_Black_Metallic_02.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -23242,6 +23206,131 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:2017_Honda_Ridgeline_rear_5.12.18.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "ford_f150_lightning": [],
+    "rivian_r1t": [
+      {
+        "file": "rivian_r1t/1.webp",
+        "sha256": "4e5e3a30e5f95fabed28cee65ae151a8d517870f6fcd492a641c95c05792f49b",
+        "size_bytes": 110722,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Rivian_R1T_Adventure_in_Forest_Green,_front_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "rivian_r1t/2.webp",
+        "sha256": "2a4d9fbabea12fdd13254dc78f21828935b3547719ee3f2d087974990002db62",
+        "size_bytes": 94950,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Rivian_R1T_Adventure_in_Forest_Green,_rear_left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "rivian_r1t/3.webp",
+        "sha256": "83d35cb702a9486702764ff332bf41ef27150066c23e419647044f4c8a6988b9",
+        "size_bytes": 73476,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rivian_R1T_(2023)_(53487999620).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "rivian_r1t/4.webp",
+        "sha256": "63611c54225234bd537b16879b9a8d88812a3d1c269c887ecb907a99f490913f",
+        "size_bytes": 233666,
+        "author": "Benjamin Hollis from Seattle, WA, USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rivian_R1T_Front_Side_View_(52417313595).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "rivian_r1t/5.webp",
+        "sha256": "39804162a74d9d41fa5bab3baffc69adc332e0b98fc1c1124830e5e1a8aa3a14",
+        "size_bytes": 219528,
+        "author": "Benjamin Hollis from Seattle, WA, USA",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rivian_R1T_Front_View_(52417381858).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "tesla_cybertruck": [
+      {
+        "file": "tesla_cybertruck/1.webp",
+        "sha256": "1f5244f943290db768e53f04b975f3006c6da6d04db6ce482479305a7ddb999c",
+        "size_bytes": 103850,
+        "author": "Oleg Yunakov",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_(black).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_cybertruck/2.webp",
+        "sha256": "d7011a559d0067983b9acbf6b7c6461953ea68d1e141ab8668bd9432fbda397c",
+        "size_bytes": 121542,
+        "author": "Oleg Yunakov",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Tesla_Cybertruck_-_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_cybertruck/3.webp",
+        "sha256": "f04fbbe300869612be2c2d7421680e111d08376cd653002b83c5cf043f1c6641",
+        "size_bytes": 30004,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Tesla_Cybertruck_au_SIAM_2025.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "tesla_cybertruck/4.webp",
+        "sha256": "072d5558401a62eb1e4ac87060fcd4e75c7939f82fc8334ff878eb4b27dcec04",
+        "size_bytes": 32744,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Cybertruck_2025_au_salon_auto_Lanaudi%C3%A8re_2025.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "tesla_cybertruck/5.webp",
+        "sha256": "600cb730fe0e8a0d90fdfea5bdc6e7694483e23f6da479d4b9433a6951fa7756",
+        "size_bytes": 45350,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Cybertruck_au_SVEM_2025.JPG",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       }
     ]

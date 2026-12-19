@@ -1,7 +1,7 @@
 {
-  "manifest_version": 42,
+  "manifest_version": 43,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-19T20:51:48Z",
+  "generated_at": "2026-12-19T21:37:35Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8457,7 +8457,68 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [],
+    "genesis_gv90_2026": [
+      {
+        "file": "genesis_gv90_2026/1.webp",
+        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
+        "size_bytes": 53110,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/2.webp",
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
+        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
+        "size_bytes": 65334,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/4.webp",
+        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
+        "size_bytes": 60654,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
+        "size_bytes": 63358,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "acura_rsx_ev_2026": [
       {
         "file": "acura_rsx_ev_2026/1.webp",
@@ -8467,42 +8528,6 @@
         "license": "CC0",
         "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Acura_RSX_(DC5)_white_rusty_Sept_2025_02.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/2.webp",
-        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
-        "size_bytes": 61888,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/3.webp",
-        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
-        "size_bytes": 44668,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/4.webp",
-        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
-        "size_bytes": 44344,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
         "attribution_required": false,
         "share_alike": false,
         "modified": true
@@ -10566,6 +10591,42 @@
         "attribution_required": false,
         "share_alike": false,
         "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/3.webp",
+        "sha256": "6b5b9f8348339e4c5fe58bef7e8aa477a6f105c956b1bb01ea605ca89484361d",
+        "size_bytes": 88186,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_001.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/4.webp",
+        "sha256": "2cda9eaede80cb5c89de7344cfe8b0a58d3b51f46c1119ddc88f15ed11f13777",
+        "size_bytes": 101180,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Turbo_Electric_002.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "f5d16437691b6f74eff60dab49b6bc3171bb1806601f147992abea2fe9c57adc",
+        "size_bytes": 61258,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_XAB_Macan_Turbo_Electric_Provance_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
       }
     ],
     "tesla_model_x_palladium": [
@@ -11323,6 +11384,54 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_BIG854_Berlin_2025.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/2.webp",
+        "sha256": "db943c42a632d7fa7f05024400bb4001e1fd89c9d1c142fd4bd050899aedf822",
+        "size_bytes": 54216,
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/3.webp",
+        "sha256": "226a824a24accb135977bbb94d588676dadf8dd21c73d76f25299c97aa8ebf3d",
+        "size_bytes": 56010,
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/4.webp",
+        "sha256": "0e43b1e5b5d1ddebe8e265a02ed9af8951c75be01390b76b48135ef0c3f1babc",
+        "size_bytes": 138802,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/5.webp",
+        "sha256": "8532fe7101e6436297cd478ad4d31b5b7dffa2b0ca0d4f61d77bae41c327a007",
+        "size_bytes": 73954,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754_(cropped).jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       }
     ],
@@ -23841,6 +23950,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W447_V220D_2017.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "zeekr_009": [
+      {
+        "file": "zeekr_009/1.webp",
+        "sha256": "4ef7a0224c75b06828b9b4210d8b4924b6b1efc18c804666c0c6bd37ffc1eb81",
+        "size_bytes": 56584,
+        "author": "michel",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Zeekr_009_beige_front.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "zeekr_009/2.webp",
+        "sha256": "e9ddade111a1dbd043b2e8ff34ad16eeb200895948396ab2f742d49ea87cd24a",
+        "size_bytes": 45930,
+        "author": "Tim Wu",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zeekr_009_at_Auto_Guangzhou_2023_20231126.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "zeekr_009/3.webp",
+        "sha256": "9ed4e07ce0598b26219a078931e4500622def49cf0e78087949a836263dd8062",
+        "size_bytes": 64762,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zeekr_009_002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "zeekr_009/4.webp",
+        "sha256": "2e23a62f9700ee7f6ef6b61cd1fb6068690474a7287ea99896210d5e3ce2ebd3",
+        "size_bytes": 51166,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zeekr_009_003.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "zeekr_009/5.webp",
+        "sha256": "541bde9b9d098123f31a08bde63087e1277c6f8152c1cc7d56b66fd630f920cc",
+        "size_bytes": 55718,
+        "author": "JustAnotherCarDesigner",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zeekr_009_004.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "voyah_dream": [
+      {
+        "file": "voyah_dream/1.webp",
+        "sha256": "a6fbf61e7a68d9fdfbb3fab364a7055953689be5fa4e96bb6c52257691c8087f",
+        "size_bytes": 86526,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Voyah_Dream_Ultra_Comfort.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "voyah_dream/2.webp",
+        "sha256": "51a2acebd5fd5a112e69447b74cc714fc2bd1b5fd2d081c6c4651c891f4ee485",
+        "size_bytes": 100930,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Voyah_Dream,_Apr_2026_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "voyah_dream/3.webp",
+        "sha256": "31634d7f07f7ee845c10b9311e64654e3cfd9aefc6b6bea78138b74dff913359",
+        "size_bytes": 109838,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Voyah_Dream,_Mar_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "voyah_dream/4.webp",
+        "sha256": "0e0d9ba92acd5300431b45d62e7f6bc30c2b772e3d4dd37f763dc652c7af352d",
+        "size_bytes": 112614,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Voyah_Dream_beige,_May_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "voyah_dream/5.webp",
+        "sha256": "347a537af282c4847c3a6302aa240d5105c6855ad5bf5dda7212cd3b3f8fae4a",
+        "size_bytes": 62516,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Voyah_Dream_black,_Apr_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "vw_id_buzz": [
+      {
+        "file": "vw_id_buzz/1.webp",
+        "sha256": "687cfc9286c68212a4121200fdcdbc7a9e604f6c8a2f7a62c273043a79f212d3",
+        "size_bytes": 59038,
+        "author": "Wikisympathisant",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022-08_ID.Buzz_rear_Kopenhagen,_2022-08-24.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_id_buzz/2.webp",
+        "sha256": "060b9bea5cf1657352bd7786818a728679dad328dafb79b000e2f20e54a6227b",
+        "size_bytes": 75998,
+        "author": "Harvey Bold",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID.Buzz_Life_-_77kWh_(204PS)_Electric_-_Bay_Leaf_Green_-_01-2024,_Front.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "vw_id_buzz/3.webp",
+        "sha256": "053d2fc3ce4a274054e52eecb6871ca1059f717417a639c1f606ef1ace676246",
+        "size_bytes": 57464,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID.Buzz_at_NYIAS_2022,_front_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_id_buzz/4.webp",
+        "sha256": "649db1ffcd45b50d9adff225617f47a8c3e20fe9147f150a94d956b5b6b0a089",
+        "size_bytes": 35390,
+        "author": "AutobildEs",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID._Buzz_front_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "vw_id_buzz/5.webp",
+        "sha256": "46902c806fa62bc936b1506063811256087e96966a30becf65d78e67c6d7e5b5",
+        "size_bytes": 23314,
+        "author": "AutobildEs",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID._Buzz_rear_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
         "modified": true
       }
     ]

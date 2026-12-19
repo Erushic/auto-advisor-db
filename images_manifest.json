@@ -1,7 +1,7 @@
 {
-  "manifest_version": 36,
+  "manifest_version": 37,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-19T15:20:46Z",
+  "generated_at": "2026-12-19T15:47:41Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8457,68 +8457,7 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [
-      {
-        "file": "genesis_gv90_2026/1.webp",
-        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
-        "size_bytes": 53110,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
-        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
-        "size_bytes": 65334,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/4.webp",
-        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
-        "size_bytes": 60654,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
-        "size_bytes": 63358,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      }
-    ],
+    "genesis_gv90_2026": [],
     "acura_rsx_ev_2026": [
       {
         "file": "acura_rsx_ev_2026/1.webp",
@@ -22379,7 +22318,56 @@
         "modified": true
       }
     ],
-    "bmw_x3_xdrive30e": [],
+    "bmw_x3_xdrive30e": [
+      {
+        "file": "bmw_x3_xdrive30e/1.webp",
+        "sha256": "cd6821fcdbf94bbfd6827689d0908bc214757709b32ec4cc38dd9ab4127e112b",
+        "size_bytes": 49622,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X3_xDrive30e_(G01,_2024)_(54722668029).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_x3_xdrive30e/2.webp",
+        "sha256": "9ae86112053f2f9dad26aa2385205ed0001e7c571357e511db408056fa839915",
+        "size_bytes": 95676,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X3_xDrive30e_(G01,_2024)_(54818472218).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_x3_xdrive30e/3.webp",
+        "sha256": "23756f41c96783c8263153a64e34ac80cef37cd7bb481dfc651ad7e80609dc61",
+        "size_bytes": 68804,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X3_xDrive30e_M_Sportpaket_(G01,_Facelift)_%E2%80%93_f_29092024.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_x3_xdrive30e/4.webp",
+        "sha256": "b30f97cb39b378d731dcddb2d07a9f24048685ae033b5948b48a59203528866d",
+        "size_bytes": 47214,
+        "author": "© M 93",
+        "license": "CC BY-SA 3.0 de",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_X3_xDrive30e_M_Sportpaket_(G01,_Facelift)_%E2%80%93_h_29092024.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "ford_f150_p552_p702": [
       {
         "file": "ford_f150_p552_p702/1.webp",
@@ -22561,6 +22549,192 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2018_Silverado_1500_LT_Z71.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "toyota_tundra_tacoma": [
+      {
+        "file": "toyota_tundra_tacoma/1.webp",
+        "sha256": "a40a60f433f3b5e7b863ce3f986e25bb0b1b4e440d8f165e7e8e929d65631375",
+        "size_bytes": 85316,
+        "author": "TaurusEmerald",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Toyota_Tundra_4WD_Las_Vegas_Fall_2026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_tundra_tacoma/2.webp",
+        "sha256": "871aa672704be59630b565c7c5a72742fe863c91256fc6d4b7040e0af0331399",
+        "size_bytes": 65122,
+        "author": "Gogerr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Toyota_Tundra_TRD_Pro.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_tundra_tacoma/3.webp",
+        "sha256": "6c8d5d36f237b6ea081d27362c56c7da53c260b4ff236f00726604949618dda2",
+        "size_bytes": 121630,
+        "author": "TaurusEmerald",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:CVMA_33-7_Toyota_Tundra_Roseville_2026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_tundra_tacoma/4.webp",
+        "sha256": "7c751eed131764a0a3776e02876d82fdf67305167b18dbc8ba3200382ca7bfac",
+        "size_bytes": 59150,
+        "author": "BWard 1997",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kyle_Busch_Miccosukee_51_Toyota_Tundra_-_Brands_Hatch_2026.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "toyota_tundra_tacoma/5.webp",
+        "sha256": "041c4587042248ff42a0cf1f0975f20465c5b09380e04ba944efaadb47604ca9",
+        "size_bytes": 135034,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Toyota_Tundra,_Oct_2026_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "ford_ranger_t6_p703": [
+      {
+        "file": "ford_ranger_t6_p703/1.webp",
+        "sha256": "4bac937db1a1f4418e5b1819c23aaf1297d8f621020cb41a87cb05f3b66e3d57",
+        "size_bytes": 64124,
+        "author": "Hyins",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2nd_Gen_2025_Ford_Ranger_T6_RA_XLT_4WD_P789_China_Front_Three_Quarter_View.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "ford_ranger_t6_p703/2.webp",
+        "sha256": "d77e4d560bc45c3d28ff73fbae5299fd8e2096831e954895dc53ee701099f0e8",
+        "size_bytes": 66186,
+        "author": "Hyins",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2nd_Gen_2025_Ford_Ranger_T6_RA_XLT_4WD_P789_China_Rear_Three_Quarter_View.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "ford_ranger_t6_p703/3.webp",
+        "sha256": "77d40847f4c87b2e42415c987dec4b04e4da1a6abc24ab9d06aa50cfae7b1eb5",
+        "size_bytes": 128458,
+        "author": "Elcondelvp",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Ford_Ranger_XLT_in_Argentina.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "ford_ranger_t6_p703/4.webp",
+        "sha256": "2ecb76c6410a832cc4f2b10081128004be78aa390d67920f6fa4d3d08e975e52",
+        "size_bytes": 104662,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Ford_Ranger_SIAM_2026.jpeg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "ford_ranger_t6_p703/5.webp",
+        "sha256": "64a4558e4d8dacc6d444c52120e5ad6d39543a1900383319647909c972bc2f68",
+        "size_bytes": 63048,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Ford_Ranger_Wildtrak-X_Double-Cab_3.0L_Turbo_V6_4x4.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "toyota_hilux_an120_an130": [
+      {
+        "file": "toyota_hilux_an120_an130/1.webp",
+        "sha256": "13d71410b4d3c3cd907e7cc475450db3c81cb02caae583d505c2a7650a50a97f",
+        "size_bytes": 65200,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Toyota_Hilux_Invincible_X_D-4D_4WD_2.4_Front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_hilux_an120_an130/2.webp",
+        "sha256": "1f5bff5884b8f00541b3f3dea52170a224d04ccf1604cadca48295d1afb68e48",
+        "size_bytes": 48034,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Toyota_Hilux_Invincible_X_D-4D_4WD_2.4_Rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_hilux_an120_an130/3.webp",
+        "sha256": "a14cc8cc7dae8b91a65597ea38a6851c367f55ac5af42ab58ddcc4f7ad31f092",
+        "size_bytes": 66026,
+        "author": "Turbo-myu-z",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Toyota_hilux_2017_japan_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_hilux_an120_an130/4.webp",
+        "sha256": "ac0c0dd562740254f4094b3c923c31d0067f70a3d1e5ad50b1c7ba3f810af1d8",
+        "size_bytes": 78148,
+        "author": "Maxi-Napo-99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Toyota_Hilux_DX_4x2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_hilux_an120_an130/5.webp",
+        "sha256": "e901bcc9e06651ffe2b3f7ad2e62a5045e18733067e6707d8fa1550364388e9b",
+        "size_bytes": 50806,
+        "author": "Vauxford",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Toyota_Hilux_Invincible_D-4D_4WD_2.4.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

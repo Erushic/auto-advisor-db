@@ -20,6 +20,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
 
       - name: Merge batches and bump version
         run: |
@@ -98,5 +101,4 @@ jobs:
             exit 0
           fi
           git commit -m "Auto-merge DB v$(python3 -c 'import json; print(json.load(open("version.json", encoding="utf-8-sig"))["version"])')"
-          git pull --rebase origin main
-          git push
+          git push origin main

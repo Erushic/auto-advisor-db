@@ -1,7 +1,7 @@
 {
-  "manifest_version": 43,
+  "manifest_version": 44,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2026-12-19T21:37:35Z",
+  "generated_at": "2026-12-19T21:42:23Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8528,6 +8528,42 @@
         "license": "CC0",
         "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
         "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Acura_RSX_(DC5)_white_rusty_Sept_2025_02.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/2.webp",
+        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
+        "size_bytes": 61888,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/3.webp",
+        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
+        "size_bytes": 44668,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/4.webp",
+        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
+        "size_bytes": 44344,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
         "attribution_required": false,
         "share_alike": false,
         "modified": true
@@ -24135,6 +24171,192 @@
         "license_url": "https://creativecommons.org/licenses/by/3.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID._Buzz_rear_view.jpg",
         "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "denza_d9": [
+      {
+        "file": "denza_d9/1.webp",
+        "sha256": "3508e69b2aded3c91f0ba1b635e066f890142ff2e4f8a22cab5bad4b3a770c60",
+        "size_bytes": 49898,
+        "author": "Viaitaliawoodfire",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Denza_D9_2022MY_Songjiang,_Shanghai_IMG001.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "denza_d9/2.webp",
+        "sha256": "6de957238d21a1ffb00bde5d40942833884c132ba2184d8a14a9398e8e673093",
+        "size_bytes": 63592,
+        "author": "Viaitaliawoodfire",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Denza_D9_2022MY_Songjiang,_Shanghai_IMG002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "denza_d9/3.webp",
+        "sha256": "a8eea56f875e66f1a48f899e700a16c252af96bb25c19c2f3c295eb4b6e541d3",
+        "size_bytes": 54658,
+        "author": "Viaitaliawoodfire",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Denza_D9_2022MY_Songjiang,_Shanghai_IMG003.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "denza_d9/4.webp",
+        "sha256": "4259259a7c4408b4c758c303ac327eb5c25117b7144de26348c1f2e6d4f1c3f9",
+        "size_bytes": 56102,
+        "author": "Viaitaliawoodfire",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Denza_D9_2022MY_Songjiang,_Shanghai_IMG004.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "denza_d9/5.webp",
+        "sha256": "5496995e0ecb529ac40a20088763f517860e08e03743638363d43dbfa16cf759",
+        "size_bytes": 59614,
+        "author": "Nissangeniss",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Denza_D9_For_Guangzhou_International_Auto_Show_2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "gac_m8_master": [
+      {
+        "file": "gac_m8_master/1.webp",
+        "sha256": "56beb7f3120df82b2b76585daeac0d73cc018a16f5ad2be8d3f54d72d4bd58ec",
+        "size_bytes": 78050,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_GAC_Trumpchi_M8_hybrid_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gac_m8_master/2.webp",
+        "sha256": "447295efd9eff6295d658852d41d8e528ad6493d9cd4df6d65edefedf4e9d6c4",
+        "size_bytes": 59448,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_GAC_Trumpchi_M8_hybrid_(rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gac_m8_master/3.webp",
+        "sha256": "60da18dce241d1cfb49d7685995b974b4ae7fa4aa5fcf59ec6e5262721943365",
+        "size_bytes": 73492,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_GAC_Trumpchi_M8.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gac_m8_master/4.webp",
+        "sha256": "0b24815671125576a2535561c759b6704f824034929737c895ee7c57a4d658fc",
+        "size_bytes": 49850,
+        "author": "Nissangeniss",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:GAC_Trumpchi_M8_Grand_Master_For_Guangzhou_International_Auto_Show_2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "gac_m8_master/5.webp",
+        "sha256": "c4d243475cc0b893e3f0336060a3f191ed1beb4bbd1dd04a42141a9ef1163d7c",
+        "size_bytes": 67360,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_GAC_M8_white,_May_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "li_mega": [
+      {
+        "file": "li_mega/1.webp",
+        "sha256": "331086a757a65a20d23546d01a17e815fd08846d70f349eb5e5a38a0b8a3104e",
+        "size_bytes": 133018,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Private_Li_Mega_%E7%B2%A4BD988xx_rear_2024-05-27.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "li_mega/2.webp",
+        "sha256": "491a8e607a9d90fa7ed8df568478d819b25bcba49eb00d3e6d24b3ef73b60d9f",
+        "size_bytes": 118958,
+        "author": "S5A-0043",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(CHN-Guangdong)_Private_Li_Mega_%E7%B2%A4BD988xx_2024-05-27.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "li_mega/3.webp",
+        "sha256": "84b31927dd1b8f3be8d1dd6217b5a721cb895e5a5fbb00a3d8e43f6bd3daf37a",
+        "size_bytes": 78604,
+        "author": "Zoerides",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Li_Auto_Mega_004.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "li_mega/4.webp",
+        "sha256": "6fc5ca58a829c7a5d0f2206ca9497bf618bf65de6d1e8110a936248f5f860b86",
+        "size_bytes": 87236,
+        "author": "Zoerides",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Li_Auto_Mega_005.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "li_mega/5.webp",
+        "sha256": "9411a37259e4a0d96ed73918c2c56fb33a244a115640a9b41280433fe3a03b64",
+        "size_bytes": 53264,
+        "author": "Zoerides",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Li_Auto_Mega_006.jpg",
+        "attribution_required": false,
         "share_alike": false,
         "modified": true
       }

@@ -1,0 +1,562 @@
+{
+  "cars": [
+    {
+      "id": "kia_carnival_ka4",
+      "brand": "Kia",
+      "model": "Carnival",
+      "generation": "IV (KA4, 2021–2026, рестайлинг 2024)",
+      "year_from": 2021,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "В рестайлинге 2024 года (2025 MY) Carnival получил вертикальную переднюю оптику в стиле EV9, единый изогнутый экран мультимедиа с физическими переключателями климата и новую гибридную установку 1.6 T-GDI Hybrid (242 л.с.) с классическим 6-ступенчатым автоматом.",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_carnival_ka4/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_carnival_ka4/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_carnival_ka4/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_carnival_ka4/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_carnival_ka4/5.webp",
+      "market_context": {
+        "price_min_usd": 24500,
+        "price_max_usd": 49000,
+        "common_origins": [
+          "USA_AUCTION",
+          "KOREA",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Из США везут исключительно бензиновый 3.5 V6 (290 л.с., G6DU) с 8-ступенчатым автоматом (или 1.6T Hybrid с 2025 MY); из Кореи массово идут дизельные 2.2 CRDi (D4HE, 202 л.с.) в богатых 7/9/11-местных комплектациях (включая VIP Hi-Limousine).",
+        "competitor_ids": [
+          "toyota_sienna_xl40",
+          "chrysler_pacifica_ru",
+          "honda_odyssey_rl6"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Американский Carnival 3.5 V6 Smartstream (290 л.с.) с классическим 8-ступенчатым автоматом (комбинированный впрыск держит клапаны чистыми!) либо корейский дизель 2.2 CRDi (D4HE, 202 л.с.) с 8AT — идеальный семейный лайнер с внешностью кроссовера.",
+        "avoid_variants": [
+          "Корейские дизельные Carnival 2.2 CRDi с пробегом 200+ тыс. км без проверки сажевого фильтра DPF, системы AdBlue и истории замены ремня ГРМ (на новом алюминиевом D4HE стоит ремень вместо старой цепи!)",
+          "Экземпляры после сильного бокового удара со сбитыми направляющими электросдвижных дверей"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 172,
+        "clearance_note": "170–175 мм — один из лучших показателей среди минивэнов (почти на уровне городских кроссоверов), хотя привод строго передний на всех версиях.",
+        "trunk_liters": 1139,
+        "trunk_note": "Гигантский багажник: 1139 л даже за разложенным 3-м рядом сидений, до 2460 л со сложенным 3-м рядом и до 4110 л со снятыми креслами 2-го ряда (в 8-местной версии средний ряд съёмный)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Кузов оцинкован хорошо, критичной коррозии пока нет; на корейских и американских машинах из влажных регионов стоит проверять подрамники и выхлоп."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Стильный дизайн в духе большого SUV, просторный 7/8/9-местный салон и гигантский багажник",
+        "Надёжные классические 8-ступенчатые гидроавтоматы на всех версиях (3.5 V6 и 2.2 CRDi) и 6AT на гибриде",
+        "Богатое оснащение: капитанские кресла VIP Lounge с оттоманками и вентиляцией, камеры в зеркалах (BVM), двойные стёкла"
+      ],
+      "body_cons": [
+        "Отсутствует полный привод (строго передний привод FWD на всех рынках)",
+        "Сенсорное управление климатом и маркий чёрный глянец на дорестайлинге",
+        "Замена ремня ГРМ каждые 100–120 тыс. км на новом алюминиевом дизеле 2.2 CRDi (D4HE)"
+      ],
+      "mileage_rollback_clues": [
+        "Затёртый чёрный глянец центральной консоли и заломы на левой боковине водительского кресла (начинаются после 120–150 тыс. км).",
+        "Расхождение пробега в блоках АКПП, ABS и истории дилерского/корейского обслуживания (Encar)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "BODY",
+          "year_from": 2021,
+          "year_to": 2026,
+          "title": "Электроприводы сдвижных дверей, пятой двери и датчик защемления",
+          "what_to_look": "Несколько раз открой и закрой обе сдвижные двери: на ранних Carnival 2021–2022 гг. была отзывная кампания по перенастройке чувствительности датчика защемления дверей.",
+          "bargain_usd": 450,
+          "severity": "MEDIUM"
+        },
+        {
+          "zone": "INTERIOR",
+          "year_from": 2021,
+          "year_to": 2026,
+          "title": "Работа экранов, камер 360° и кресел VIP Lounge",
+          "what_to_look": "Проверь отсутствие ряби на камерах кругового обзора, плавность работы электрорегулировок оттоманок и обогрева/вентиляции задних сидений.",
+          "bargain_usd": 350,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "35_v6_smartstream_8at_carnival",
+          "label": "3.5 V6 Smartstream (272–290 л.с.) • 8AT FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "POSSIBLE_DIRECT_INJECTION",
+          "drive_type": "FWD (передний привод)",
+          "year_from": 2021,
+          "year_to": 2026,
+          "market_note": "US / Official (G6DU)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальный мотор для большого семейного минивэна: атмосферный 3.5 V6 Smartstream без турбин, с комбинированным впрыском (MPI + GDI — впускные клапаны остаются чистыми) и неубиваемым классическим 8-ступенчатым автоматом.",
+          "who_is_it_for": {
+            "ideal_for": "Для большой семьи и дальних путешествий, кому нужна надёжность атмосферного V6 и плавность классического автомата.",
+            "not_for": "Для экономии на топливе в пробках без гибрида (13–15 л бензина в городе)."
+          },
+          "engine_code": "3.5 Smartstream V6 (G6DU)",
+          "engine_plain": "Цепной алюминиевый V6 с комбинированным впрыском (MPI + GDI) и гидрокомпенсаторами. Очень ресурсный и тихий мотор; ГБО ставится сложно и дорого из-за двойного впрыска.",
+          "oil_consumption_note": "Масло не ест при замене раз в 7–8 тыс. км (0W-20 / 5W-30).",
+          "transmission_code": "Hyundai/Kia A8LF1 (8AT)",
+          "transmission_plain": "Надёжный классический 8-ступенчатый гидроавтомат; замена жидкости каждые 50–60 тыс. км.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при регулярном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 13.4,
+            "fuel_highway_l": 8.8,
+            "fuel_note": "12.5–15.0 л в городе; 8.2–9.6 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Понятное и недорогое ТО для V6, все расходники доступны и унифицированы с Kia Telluride / Hyundai Palisade.",
+            "first_maintenance_after_buy": "Масло ДВС, свечи, замена жидкости в 8AT, проверка состояния радиаторов и дренажей.",
+            "expensive_parts": [
+              "Механизмы электропривода сдвижных дверей",
+              "Цепи ГРМ (на больших пробегах) и форсунки прямого впрыска"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Ресурсный атмосферный V6 с комбинированным впрыском (чистые клапаны)",
+            "Классический 8-ступенчатый автомат без рывков и отличная динамика"
+          ],
+          "powertrain_cons": [
+            "Заметный расход бензина в городских пробках",
+            "Только передний привод"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Холодный пуск и отсутствие течей масла по передней крышке",
+              "what_to_look": "Послушай холодный запуск на отсутствие звона цепей и осмотри стыки клапанных крышек на запотевания.",
+              "bargain_usd": 450,
+              "severity": "MEDIUM"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Плавность 8AT на разгоне и при торможении",
+              "what_to_look": "Коробка должна переключаться мягко, без задержек при переходе в R и толчков при торможении.",
+              "bargain_usd": 500,
+              "severity": "HIGH"
+            }
+          ]
+        },
+        {
+          "powertrain_id": "22_crdi_d4he_8at_carnival",
+          "label": "2.2 CRDi Smartstream (194–202 л.с.) • 8AT FWD",
+          "is_recommended_default": false,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD (передний привод)",
+          "year_from": 2021,
+          "year_to": 2026,
+          "market_note": "Korea / Official (D4HE)",
+          "verdict_badge": "GOOD_CHOICE",
+          "wingman_verdict": "Очень тяговитый (441 Н·м) и экономичный корейский дизель: в городе укладывается в 8.5–10 л, на трассе — 6.5–7.5 л. В отличие от старого чугунного цепного D4HB, новый D4HE алюминиевый и имеет ремень ГРМ.",
+          "who_is_it_for": {
+            "ideal_for": "Для дальних семейных путешествий и трассы, когда важен большой запас хода на одном баке.",
+            "not_for": "Для сугубо коротких зимних поездок по городу без прогрева DPF."
+          },
+          "engine_code": "2.2 Smartstream D (D4HE)",
+          "engine_plain": "Алюминиевый ременной турбодизель (ремень ГРМ с помпой менять каждые 100–120 тыс. км) с гидрокомпенсаторами и топливной Bosch.",
+          "oil_consumption_note": "Масло не ест при замене раз в 7–8 тыс. км (0W-30 / 5W-30 C2/C3).",
+          "transmission_code": "Hyundai/Kia A8LF1 (8AT)",
+          "transmission_plain": "Классический 8-ступенчатый гидроавтомат; замена жидкости каждые 50–60 тыс. км.",
+          "resource_km_min": 320000,
+          "resource_note": "320 000+ км при качественной солярке и своевременной замене ремня ГРМ.",
+          "real_world_metrics": {
+            "fuel_city_l": 9.4,
+            "fuel_highway_l": 6.8,
+            "fuel_note": "8.5–10.5 л в городе; 6.2–7.6 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр и EGR на трассе служат долго, в городе быстрее забиваются.",
+            "adblue_note": "Система SCR (AdBlue) обязательна — чувствительна к качеству реагента и морозам.",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна при своевременной замене топливного фильтра."
+          },
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Запчасти доступны, важно соблюдать регламент замены ремня ГРМ и следить за системой AdBlue.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ с помпой, масло ДВС C2/C3, топливный фильтр, замена жидкости в 8AT, диагностика DPF и AdBlue.",
+            "expensive_parts": [
+              "Датчики NOx системы AdBlue и сажевый фильтр DPF",
+              "Форсунки Bosch Common Rail"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Паровозная тяга 441 Н·м и экономичность 7–9.5 л/100 км",
+            "Классический 8-ступенчатый гидроавтомат"
+          ],
+          "powertrain_cons": [
+            "Ременной привод ГРМ на новом D4HE (нужна замена раз в 100–120 тыс. км)",
+            "Капризная система мочевины AdBlue"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Диагностика DPF, AdBlue и коррекций форсунок",
+              "what_to_look": "Проверь массу сажи в сажевом фильтре, отсутствие ошибок по датчикам NOx и балансировку форсунок.",
+              "bargain_usd": 650,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "ENGINE",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "История замены ремня ГРМ и сухость впуска",
+              "what_to_look": "Убедись в наличии документов на замену ремня ГРМ (при пробеге 100+ тыс. км) и осмотри патрубки интеркулера.",
+              "bargain_usd": 450,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volkswagen_multivan_t61_t7",
+      "brand": "Volkswagen",
+      "model": "Multivan",
+      "generation": "T6.1 (2019–2024) & T7 (MQB Evo, 2022–2026)",
+      "year_from": 2019,
+      "year_to": 2026,
+      "restyling_year": 2022,
+      "restyling_note": "Важно различать два разных автомобиля: брутальный рамно-коммерческий T6.1 (построен на базе Transporter с неубиваемой ходовой и 2.0 TDI 4Motion) и совершенно новый легковой T7 (на платформе MQB Evo, с раздельными лёгкими креслами на рельсах, мягким ходом и гибридом eHybrid PHEV).",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_multivan_t61_t7/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_multivan_t61_t7/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_multivan_t61_t7/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_multivan_t61_t7/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_multivan_t61_t7/5.webp",
+      "market_context": {
+        "price_min_usd": 31000,
+        "price_max_usd": 68000,
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "mercedes_v_class_w447",
+          "kia_carnival_ka4",
+          "toyota_sienna_xl40"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Multivan T6.1 с однотурбинным дизелем 2.0 TDI (150 л.с., CXHA / DNAA), усиленной «мокрой» 7-ступенчатой DSG DQ500 и полным приводом 4Motion — эталонный ресурс и феноменальная ликвидность (почти не теряет в цене!).",
+        "avoid_variants": [
+          "Битурбо-дизели 2.0 BiTDI (199–204 л.с.) с пробегом 180+ тыс. км без эндоскопии цилиндров и истории замены охладителя EGR (риск повышенного масложора и трещин ГБЦ)",
+          "Европейские коммерческие шаттлы со скрученным с 350+ тыс. км пробегом"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 170,
+        "clearance_note": "На T6.1 честные 170–190 мм (и мощный полный привод Haldex 5 с блокировкой заднего дифференциала на опции); на легковом T7 клиренс меньше (~152 мм) и привод строго передний (или электрический eHybrid 4Motion с 2024 г.).",
+        "trunk_liters": 1200,
+        "trunk_note": "Колоссальная вариативность: рельсы во всю длину салона, сдвижной столик, поворотные кресла и огромный грузовой объём до 3672–4053 л при снятых сиденьях."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов отлично оцинкован; на T6.1 слабыми местами остаются лишь сколы вокруг ручек сдвижных дверей и кромки задней двери, на легковом T7 коррозии нет вообще."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Непревзойдённая ликвидность на вторичном рынке Европы (особенно T6.1 4Motion)",
+        "Образцовая эргономика салона с рельсовой системой крепления кресел и складным столиком",
+        "Крепчайшая «мокрая» 7-ступенчатая DSG DQ500 (на T6.1) и экономичный дизель 2.0 TDI (150 л.с.)"
+      ],
+      "body_cons": [
+        "Высокая цена покупки на вторичке и частые случаи скрутки пробега у пригнанных из Европы машин",
+        "Жёстковатая, коммерческая подвеска на T6.1 по сравнению с легковым T7 и Mercedes V-Class",
+        "Высокий риск масложора и трещин ГБЦ на форсированных битурбо-дизелях 2.0 BiTDI (199–204 л.с.)"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DSG (DQ500), ABS и двигателя при проверке через VCDS / ODIS.",
+        "Затёртый руль и промятая боковина водительского кресла (у Multivan очень выносливый салон — износ виден после 220–260 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2019,
+          "year_to": 2026,
+          "title": "Сверка пробега, масса золы в DPF и ошибки по AdBlue",
+          "what_to_look": "Обязательно проверь через VCDS/ODIS реальный пробег во всех блоках, заполненность сажевого фильтра и отсутствие ошибок по датчикам NOx / подогреву AdBlue.",
+          "bargain_usd": 900,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2019,
+          "year_to": 2026,
+          "title": "Работа электросдвижных дверей и автономного отопителя Webasto",
+          "what_to_look": "Проверь плавность открытия обеих сдвижных дверей и принудительно запусти штатную Webasto (частая проблема с закисшей горелкой или помпой).",
+          "bargain_usd": 500,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_tdi_150hp_dq500_4motion",
+          "label": "2.0 TDI (150 л.с.) • 7-DSG DQ500 (FWD / 4Motion)",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "AWD (4Motion) / FWD",
+          "year_from": 2019,
+          "year_to": 2026,
+          "market_note": "EU / Official (T6.1 & T7)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Абсолютный эталон надёжности Multivan: однотурбинный дизель 2.0 TDI (EA288 / Evo) на 150 л.с. не имеет проблем с масложором и трещинами ГБЦ, как форсированный BiTDI, а в паре с неубиваемой «мокрой» DSG DQ500 (на T6.1) спокойно ходит 350–400+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для большой семьи, путешествий, трансферов и бизнеса, когда нужен максимально ресурсный и ликвидный вэн.",
+            "not_for": "Для тех, кто ищет динамику спорт-кроссовера (разгон спокойный, около 12 с до 100 км/ч)."
+          },
+          "engine_code": "2.0 TDI EA288 / Evo (CXHA / DNAA / DTSA)",
+          "engine_plain": "Ременной турбодизель с одной турбиной (ремень ГРМ с помпой менять каждые 120 тыс. км). Надёжен и экономичен.",
+          "oil_consumption_note": "Масло не расходует при замене раз в 8–10 тыс. км (5W-30 / 0W-30 VW 507.00).",
+          "transmission_code": "DQ500 (на T6.1) / DQ381 (на T7)",
+          "transmission_plain": "«Мокрые» 7-ступенчатые роботы с большим запасом прочности; замена масла каждые 60 тыс. км.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000–450 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 8.8,
+            "fuel_highway_l": 6.8,
+            "fuel_note": "8.0–9.8 л в городе; 6.2–7.5 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр и EGR на трассе живут 220–250 тыс. км.",
+            "adblue_note": "Система SCR (AdBlue) обязательна — чувствительна к морозам и кристаллизации реагента.",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна при своевременной замене топливного фильтра."
+          },
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Все запчасти и аналоги в наличии в любом городе, обслуживание понятно каждому VAG-сервису.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ с помпой, масло ДВС, топливный фильтр, замена масла в DSG и муфте Haldex (для 4Motion).",
+            "expensive_parts": [
+              "Двухмассовый маховик (стучит на холодную к 180–220 тыс. км)",
+              "Датчики NOx и форсунка системы AdBlue"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Ресурсный однотурбинный дизель без болячек версии BiTDI",
+            "Крепчайшая «мокрая» коробка DQ500 и огромный спрос на вторичном рынке"
+          ],
+          "powertrain_cons": [
+            "Много машин из Европы с сильно скрученным пробегом",
+            "Капризная система AdBlue"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2019,
+              "year_to": 2026,
+              "title": "Стук двухмассового маховика на холодную и течь помпы",
+              "what_to_look": "Послушай холодный запуск на паркинге и в D: глухой металлический стук снизу указывает на износ маховика.",
+              "bargain_usd": 650,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2019,
+              "year_to": 2026,
+              "title": "Сверка пробега и состояния DPF/AdBlue через VCDS",
+              "what_to_look": "Проверь реальный пробег во всех блоках, массу золы в DPF и ошибки по системе мочевины.",
+              "bargain_usd": 800,
+              "severity": "CRITICAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercedes_v_class_w447",
+      "brand": "Mercedes-Benz",
+      "model": "V-Class",
+      "generation": "W447 (2017–2026, рестайлинги 2019 и 2024)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2019,
+      "restyling_note": "В рестайлинге 2019 года V-Class получил новый тихий и мощный алюминиевый дизель 2.0 OM654 (вместо старого 2.2 OM651) и классический 9-ступенчатый автомат 9G-Tronic (вместо 7G-Tronic). В 2024 году обновили решётку радиатора, поставили двойной широкоформатный экран MBUX и улучшили ассистенты.",
+      "body_type": "MINIVAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_v_class_w447/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_v_class_w447/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_v_class_w447/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_v_class_w447/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_v_class_w447/5.webp",
+      "market_context": {
+        "price_min_usd": 31000,
+        "price_max_usd": 78000,
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "volkswagen_multivan_t61_t7",
+          "kia_carnival_ka4",
+          "toyota_sienna_xl40"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "V 250 d или V 300 d (2019–2026 гг.) с новым дизелем 2.0 OM654 (190 / 237 л.с.), мягким 9-ступенчатым автоматом 9G-Tronic и постоянным полным приводом 4MATIC (в кузове Long или Extra-Long) — абсолютный эталон комфорта, тишины и статуса.",
+        "avoid_variants": [
+          "Коммерческие шаттлы и корпоративные такси с реальным пробегом 400+ тыс. км, скрученным до 150 тыс. км (обязательно проверять замок зажигания EZS и сажевый фильтр через Xentry)",
+          "Дорестайлинговые OM651 (2017–2018 гг.) с изношенным теплообменником, растянутой цепью ГРМ или ошибками по системе AdBlue"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 160,
+        "clearance_note": "Около 160 мм в стандарте (на опциональной пневмоподвеске Airmatic с 2020 г. можно приподнять кузов на скорости до 30 км/ч) — комфортный шоссейный лайнер.",
+        "trunk_liters": 1030,
+        "trunk_note": "В кузове Long — 1030 л даже с тремя рядами сидений, в Extra-Long — 1410 л (и до 4630–5010 л при снятых креслах)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Оцинковка кузова W447 на порядок лучше старого Viano/Vito W639, но на дверях, стыках молдингов и днище у пригнанных из Европы трассовых авто стоит делать профилактический осмотр."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Абсолютный лидер по престижу, тишине, комфорту подвески (особенно с Airmatic) и качеству отделки салона среди всех минивэнов",
+        "Тяговитый и экономичный дизель OM654 (до 500 Н·м) в паре с мягким 9G-Tronic и постоянным 4MATIC",
+        "Три длины кузова (Compact, Long, Extra-Long) и роскошные капитанские кресла"
+      ],
+      "body_cons": [
+        "Высокая стоимость покупки и обслуживания (датчики NOx системы AdBlue, пневмостойки Airmatic, передний кардан 4MATIC)",
+        "Огромная доля пригнанных из Европы машин со скрученным пробегом",
+        "Тяжёлая ручная перестановка сидений (требует двух человек)"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в замке зажигания (EZS), АКПП и сажевом фильтре при диагностике через Xentry.",
+        "Трещины на кожзаме Artico водительского кресла и потёртый руль (на V-Class материалы крепкие — явный износ виден после 200–250 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Проверка пробега в замке EZS, системы AdBlue и рокеров (OM654)",
+          "what_to_look": "Через Star Diagnosis / Xentry сверь реальный пробег во всех блоках, проверь ошибки по датчикам NOx и массе сажи в DPF.",
+          "bargain_usd": 1000,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Передний кардан 4MATIC, пневмоподвеска Airmatic и сдвижные двери",
+          "what_to_look": "На подъёмнике проверь люфт крестовины переднего карданного вала, работу пневмы (если установлена) и плавность хода электроприводов сдвижных дверей.",
+          "bargain_usd": 700,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_om654_9g_tronic_4matic",
+          "label": "V 250 d / V 300 d • 2.0 OM654 (190 / 237 л.с.) • 9G-Tronic 4MATIC",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "AWD (4MATIC) / RWD",
+          "year_from": 2019,
+          "year_to": 2026,
+          "market_note": "EU / Official (с 2019 г.)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальная силовая установка для бизнес-вэна: новый алюминиевый дизель 2.0 OM654 работает на порядок тише и мягче старого OM651, выдаёт до 500 Н·м тяги в паре с мягким 9-ступенчатым автоматом 9G-Tronic и легко выхаживает 350–450+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для большой семьи, дальних поездок и VIP-трансферов, кому нужен эталонный комфорт бизнес-класса.",
+            "not_for": "Для бюджетного содержания и покупки без диагностики Xentry."
+          },
+          "engine_code": "2.0 OM654 D20",
+          "engine_plain": "Цепной алюминиевый турбодизель со стальными поршнями и напылением стенок цилиндров Nanoslide. На ранних OM654 (2019 г.) стоит послушать верхнюю часть мотора на цокот рокеров клапанов.",
+          "oil_consumption_note": "Масло не расходует при замене раз в 7–8 тыс. км (5W-30 MB 229.52).",
+          "transmission_code": "9G-Tronic (725.0 • 9AT)",
+          "transmission_plain": "Классический 9-ступенчатый гидроавтомат Mercedes; замена масла с поддоном каждые 60 тыс. км.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000–450 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 9.2,
+            "fuel_highway_l": 6.8,
+            "fuel_note": "8.4–10.2 л в городе; 6.2–7.6 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр и EGR на трассе живут 220–250 тыс. км, в городе забиваются быстрее.",
+            "adblue_note": "Система мочевины SCR (AdBlue) обязательна — часто требуют замены датчики NOx или модуль подогрева.",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна при заправке качественным дизелем."
+          },
+          "ownership_costs": {
+            "service_tier": "HIGH",
+            "service_plain": "Дорогой ремонт датчиков NOx AdBlue, пневмостоек Airmatic и кузовных деталей.",
+            "first_maintenance_after_buy": "Масло ДВС MB 229.52, топливный фильтр, проверка рокеров (на ранних OM654), замена масла и поддона в 9G-Tronic, масло в раздатке и редукторах 4MATIC.",
+            "expensive_parts": [
+              "Датчики NOx системы AdBlue и бак мочевины",
+              "Пневмостойки Airmatic и рокеры клапанов (на ранних 2019 г.)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Ресурс 350–450+ тыс. км и тихая работа дизеля OM654",
+            "Мягкий 9-ступенчатый автомат 9G-Tronic и постоянный полный привод 4MATIC"
+          ],
+          "powertrain_cons": [
+            "Хронические отказы датчиков NOx системы AdBlue",
+            "Большая доля машин из Европы со скрученным пробегом"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2019,
+              "year_to": 2020,
+              "title": "Прослушка клапанной крышки на цокот рокеров (ранний OM654)",
+              "what_to_look": "На прогретом моторе на холостых послушай верхнюю часть двигателя — отчётливый металлический цокот говорит об износе подшипников рокеров.",
+              "bargain_usd": 650,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2019,
+              "year_to": 2026,
+              "title": "Диагностика AdBlue, DPF и форсунок через Xentry",
+              "what_to_look": "Проверь отсутствие ошибок по датчикам NOx, массу сажи в сажевом фильтре и балансировку форсунок.",
+              "bargain_usd": 800,
+              "severity": "CRITICAL"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

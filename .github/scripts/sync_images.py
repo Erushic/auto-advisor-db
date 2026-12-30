@@ -19,7 +19,7 @@ REPO_BASE_PAGES_URL = os.getenv(
 
 USER_AGENT = os.getenv(
     "WIKIMEDIA_USER_AGENT",
-    "CarWingmanImageBot/1.2 (https://github.com/erushic/auto-advisor-db; contact: support@erush.com)",
+    "CarWingmanImageBot/1.3 (https://github.com/erushic/auto-advisor-db; contact: support@erush.com)",
 )
 
 MIN_IMAGES_PER_CAR = 3
@@ -29,6 +29,7 @@ MIN_SOURCE_WIDTH_PX = 600
 WEBP_QUALITY = 80
 REQUEST_DELAY_SEC = 0.55
 
+CATALOG_MIN_YEAR = int(os.getenv("CATALOG_MIN_YEAR", "2017"))
 MAX_CARS_PER_RUN = int(os.getenv("MAX_CARS_PER_RUN", "0"))
 CURRENT_YEAR = datetime.now(timezone.utc).year
 
@@ -84,6 +85,8 @@ EXCLUDED_KEYWORDS = [
 EXCLUDED_REGEX = re.compile(
     r"(?:^|[^a-z0-9])(?:" + "|".join(re.escape(k) for k in EXCLUDED_KEYWORDS) + r")(?:e?s|ed|ing)?\d*(?:[^a-z0-9]|$)"
 )
+
+PRE_RESTYLING_RE = re.compile(r"дорестайл|pre[-\s]?rest|pre[-\s]?facelift", re.IGNORECASE)
 
 GENERIC_MODEL_WORDS = {
     "class", "series", "generation", "hybrid", "electric",
@@ -334,6 +337,40 @@ def extract_exif_year(extmetadata: dict | None) -> int | None:
     return int(m.group(1)) if m else None
 
 
+def effective_photo_year_bounds(
+    year_from: int | None,
+    year_to: int | None,
+) -> tuple[int | None, int | None]:
+    if year_from is None:
+        return (None, None)
+
+    if year_to is not None and year_to < CATALOG_MIN_YEAR:
+        effective_min = year_from
+    else:
+        effective_min = max(year_from, CATALOG_MIN_YEAR)
+
+    if year_to is None or year_to >= CURRENT_YEAR:
+        max_model_year = CURRENT_YEAR + 1
+    else:
+        max_model_year = year_to
+
+    return (effective_min, max_model_year)
+
+
+def effective_restyling_year(
+    generation: str,
+    year_to: int | None,
+    restyling_year: int | None,
+) -> int | None:
+    if restyling_year is None:
+        return None
+    if PRE_RESTYLING_RE.search(generation or ""):
+        return None
+    if year_to is not None and restyling_year > year_to:
+        return None
+    return restyling_year
+
+
 def matches_year_range(
     title: str,
     model: str,
@@ -341,32 +378,42 @@ def matches_year_range(
     year_from: int | None,
     year_to: int | None,
     extmetadata: dict | None = None,
+    enforce_catalog_min: bool = True,
 ) -> bool:
     if year_from is None:
         return True
 
-    min_allowed = year_from - 1
-    if year_to is None or year_to >= CURRENT_YEAR:
-        max_allowed = CURRENT_YEAR + 1
+    if enforce_catalog_min:
+        effective_min, max_model_year = effective_photo_year_bounds(year_from, year_to)
+        if effective_min is None or max_model_year is None:
+            return True
+        min_model_year = effective_min
+        min_capture_year = effective_min - 1
     else:
-        max_allowed = year_to + 1
+        min_model_year = year_from - 1
+        min_capture_year = year_from - 1
+        if year_to is None or year_to >= CURRENT_YEAR:
+            max_model_year = CURRENT_YEAR + 1
+        else:
+            max_model_year = year_to + 1
 
     capture_years = extract_capture_years(title)
-    if any(y < min_allowed for y in capture_years):
+    if any(y < min_capture_year for y in capture_years):
         return False
 
     exif_year = extract_exif_year(extmetadata)
-    if exif_year is not None and exif_year < min_allowed:
+    if exif_year is not None and exif_year < min_capture_year:
         return False
 
     model_years = extract_model_years(title, model)
-    if any(y < min_allowed or y > max_allowed for y in model_years):
+    if any(y < min_model_year or y > max_model_year for y in model_years):
         return False
 
     if year_from >= 2024:
         has_valid_year = (
-            any(min_allowed <= y <= max_allowed for y in model_years + capture_years)
-            or (exif_year is not None and min_allowed <= exif_year <= max_allowed)
+            any(min_model_year <= y <= max_model_year for y in model_years)
+            or any(min_capture_year <= y <= max_model_year + 1 for y in capture_years)
+            or (exif_year is not None and min_capture_year <= exif_year <= max_model_year + 1)
         )
         chassis_codes = extract_chassis_codes(generation)
         norm_title = re.sub(r"[^a-z0-9]", "", title.lower())
@@ -377,20 +424,35 @@ def matches_year_range(
     return True
 
 
-def build_queries(brand: str, model: str, generation: str, year_from: int | None, year_to: int | None) -> list[str]:
+def build_queries(
+    brand: str,
+    model: str,
+    generation: str,
+    year_from: int | None,
+    year_to: int | None,
+    restyling_year: int | None = None,
+) -> list[str]:
     brand_variants = clean_brand_variants(brand) or [brand]
     model_variants = [m.replace("-", " ") for m in clean_model_variants(model)] or [model.replace("-", " ")]
     gen_tokens = extract_generation_tokens(generation)
 
-    target_years = []
-    if year_from:
-        target_years.append(year_from)
-        if year_to:
-            recent = min(year_to, CURRENT_YEAR)
-            if recent not in target_years:
-                target_years.append(recent)
-        if year_from + 1 <= CURRENT_YEAR and (year_from + 1) not in target_years:
-            target_years.append(year_from + 1)
+    target_years: list[int] = []
+    effective_min, _ = effective_photo_year_bounds(year_from, year_to)
+    if effective_min is not None:
+        upper_year = min(year_to, CURRENT_YEAR) if year_to else CURRENT_YEAR
+        if upper_year >= effective_min:
+            eff_rest = effective_restyling_year(generation, year_to, restyling_year)
+            candidates: list[int] = [upper_year, upper_year - 1]
+            if eff_rest is not None:
+                candidates.extend([eff_rest + 1, eff_rest])
+            candidates.extend(range(upper_year, effective_min - 1, -1))
+            seen: set[int] = set()
+            for yr in candidates:
+                if effective_min <= yr <= upper_year and yr not in seen:
+                    seen.add(yr)
+                    target_years.append(yr)
+                    if len(target_years) >= 4:
+                        break
 
     queries = []
     if len(brand_variants) > 1 and len(model_variants) >= len(brand_variants):
@@ -425,12 +487,16 @@ def search_wikimedia_candidates(
     year_to: int | None,
     blacklist_filenames: set[str],
     blacklist_urls: set[str],
+    restyling_year: int | None = None,
 ) -> list[dict]:
-    queries = build_queries(brand, model, generation, year_from, year_to)
+    queries = build_queries(brand, model, generation, year_from, year_to, restyling_year=restyling_year)
+    effective_min, max_model_year = effective_photo_year_bounds(year_from, year_to)
+    eff_rest = effective_restyling_year(generation, year_to, restyling_year)
     candidates_by_title: dict[str, dict] = {}
+    queries_with_hits = 0
 
     for query in queries:
-        if len(candidates_by_title) >= MAX_IMAGES_PER_CAR * 2:
+        if len(candidates_by_title) >= MAX_IMAGES_PER_CAR * 3 and queries_with_hits >= 2:
             break
 
         params = {
@@ -453,6 +519,7 @@ def search_wikimedia_candidates(
             print(f"  [WARN] Wikimedia request failed for '{query}': {exc}")
             continue
 
+        added_in_query = False
         for page in pages:
             title = page.get("title", "")
             lower_title = title.lower()
@@ -488,18 +555,29 @@ def search_wikimedia_candidates(
 
             if not matches_identity(title, brand, model, generation):
                 continue
-            if not matches_year_range(title, model, generation, year_from, year_to, extmetadata):
+            if not matches_year_range(title, model, generation, year_from, year_to, extmetadata, enforce_catalog_min=True):
                 continue
 
             author = strip_html(extmetadata.get("Artist", {}).get("value", "")) or "Wikimedia Commons contributor"
             exterior_bonus = 25_000 if any(w in lower_title for w in EXTERIOR_BOOST_KEYWORDS) else 0
             model_years = extract_model_years(title, model)
-            in_range_year = any(
-                (year_from - 1) <= y <= ((year_to or CURRENT_YEAR) + 1)
-                for y in model_years
-            ) if year_from else False
-            year_bonus = 50_000 if in_range_year else 0
-            score = width + exterior_bonus + year_bonus
+            if effective_min is not None and max_model_year is not None:
+                valid_model_years = [y for y in model_years if effective_min <= y <= max_model_year]
+            else:
+                valid_model_years = []
+            best_year = max(valid_model_years) if valid_model_years else None
+            year_bonus = 50_000 if best_year is not None else 0
+            recency_bonus = (
+                min(max(best_year - effective_min, 0), 10) * 3_000
+                if (best_year is not None and effective_min is not None)
+                else 0
+            )
+            restyling_bonus = (
+                15_000
+                if (best_year is not None and eff_rest is not None and best_year >= eff_rest)
+                else 0
+            )
+            score = width + exterior_bonus + year_bonus + recency_bonus + restyling_bonus
             if title not in candidates_by_title or score > candidates_by_title[title]["score"]:
                 candidates_by_title[title] = {
                     "title": title,
@@ -513,6 +591,10 @@ def search_wikimedia_candidates(
                     "share_alike": lic["share_alike"],
                     "score": score,
                 }
+                added_in_query = True
+
+        if added_in_query:
+            queries_with_hits += 1
 
     return sorted(candidates_by_title.values(), key=lambda x: x["score"], reverse=True)
 
@@ -565,6 +647,17 @@ def safe_car_slug(car_id: str) -> str:
     return re.sub(r"[^a-zA-Z0-9_\-]", "_", car_id).strip("_").lower()
 
 
+def remove_entry_files(entries: list[dict], protected_files: set[str] | None = None) -> bool:
+    removed_any = False
+    protected = protected_files or set()
+    for entry in entries:
+        rel_file = entry.get("file", "")
+        if rel_file and rel_file not in protected:
+            (IMAGES_DIR / rel_file).unlink(missing_ok=True)
+        removed_any = True
+    return removed_any
+
+
 def main() -> None:
     db_files = collect_db_files()
     if not db_files:
@@ -598,16 +691,18 @@ def main() -> None:
 
     processed_new = 0
     manifest_changed = False
+    outdated_fallback_by_car: dict[str, list[dict]] = {}
 
     for cid, entries in list(manifest_cars.items()):
         car = unique_cars.get(cid)
         valid_entries = []
+        stale_entries = []
         for entry in entries:
             rel_file = entry.get("file", "")
             src_url = entry.get("source_url", "")
             orig_name = unquote(src_url.rsplit("/", 1)[-1]).removeprefix("File:")
             file_path = IMAGES_DIR / rel_file
-            wrong_year = (
+            hard_wrong_year = (
                 car is not None
                 and not matches_year_range(
                     orig_name,
@@ -615,32 +710,71 @@ def main() -> None:
                     car.get("generation", ""),
                     car.get("year_from"),
                     car.get("year_to"),
+                    enforce_catalog_min=False,
                 )
             )
-            is_blocked = (
+            hard_blocked = (
                 src_url in blocked_urls
                 or orig_name.lower() in blocked_filenames
                 or is_junk_title(orig_name)
-                or wrong_year
+                or hard_wrong_year
             )
-            if is_blocked:
+            if hard_blocked:
                 if file_path.exists():
                     file_path.unlink()
                 manifest_changed = True
                 continue
-            if file_path.exists() and file_path.stat().st_size > 1000:
-                valid_entries.append(entry)
-            else:
+            if not (file_path.exists() and file_path.stat().st_size > 1000):
                 manifest_changed = True
+                continue
+
+            outdated_pre_catalog = (
+                car is not None
+                and not matches_year_range(
+                    orig_name,
+                    car.get("model", ""),
+                    car.get("generation", ""),
+                    car.get("year_from"),
+                    car.get("year_to"),
+                    enforce_catalog_min=True,
+                )
+            )
+            if outdated_pre_catalog:
+                stale_entries.append(entry)
+            else:
+                valid_entries.append(entry)
+
+        if stale_entries:
+            if len(valid_entries) >= MIN_IMAGES_PER_CAR:
+                protected = {e.get("file", "") for e in valid_entries}
+                if remove_entry_files(stale_entries, protected):
+                    manifest_changed = True
+            else:
+                outdated_fallback_by_car[cid] = stale_entries
         manifest_cars[cid] = valid_entries
 
     for cid, car in unique_cars.items():
         existing_entries = manifest_cars.get(cid, [])
         if len(existing_entries) >= MIN_IMAGES_PER_CAR:
+            stale_entries = outdated_fallback_by_car.pop(cid, [])
+            if stale_entries:
+                protected = {e.get("file", "") for e in existing_entries}
+                if remove_entry_files(stale_entries, protected):
+                    manifest_changed = True
             continue
 
         if MAX_CARS_PER_RUN > 0 and processed_new >= MAX_CARS_PER_RUN:
             print(f"Достигнут лимит MAX_CARS_PER_RUN={MAX_CARS_PER_RUN}. Остальные обработаются при следующем запуске.")
+            for rem_cid, rem_entries in list(outdated_fallback_by_car.items()):
+                if rem_entries:
+                    merged = list(manifest_cars.get(rem_cid, []))
+                    seen_src = {e.get("source_url") for e in merged}
+                    for entry in rem_entries:
+                        if entry.get("source_url") not in seen_src:
+                            merged.append(entry)
+                            seen_src.add(entry.get("source_url"))
+                    manifest_cars[rem_cid] = merged
+            outdated_fallback_by_car.clear()
             break
 
         brand = car.get("brand", "")
@@ -648,7 +782,12 @@ def main() -> None:
         generation = car.get("generation", "")
         year_from = car.get("year_from")
         year_to = car.get("year_to")
-        print(f"Поиск фото для [{cid}] {brand} {model} ({generation}, {year_from}-{year_to})...")
+        restyling_year = car.get("restyling_year")
+        eff_min, eff_max = effective_photo_year_bounds(year_from, year_to)
+        print(
+            f"Поиск фото для [{cid}] {brand} {model} "
+            f"({generation}, база {year_from}-{year_to}, целевые фото {eff_min}-{eff_max}, рест. {restyling_year})..."
+        )
 
         candidates = search_wikimedia_candidates(
             brand=brand,
@@ -658,50 +797,83 @@ def main() -> None:
             year_to=year_to,
             blacklist_filenames=blocked_filenames,
             blacklist_urls=blocked_urls,
+            restyling_year=restyling_year,
         )
 
         existing_sources = {e.get("source_url") for e in existing_entries}
-        slug = safe_car_slug(cid)
-        next_index = 1
         existing_files = {e.get("file") for e in existing_entries}
+        slug = safe_car_slug(cid)
+        slots_left = MAX_IMAGES_PER_CAR - len(existing_entries)
+        downloaded_new: list[tuple[Path, dict]] = []
 
         for cand in candidates:
-            if len(existing_entries) >= MAX_IMAGES_PER_CAR:
+            if len(downloaded_new) >= slots_left:
                 break
             if cand["source_url"] in existing_sources:
                 continue
 
-            while f"{slug}/{next_index}.webp" in existing_files:
-                next_index += 1
-
-            rel_path = f"{slug}/{next_index}.webp"
-            dest_path = IMAGES_DIR / rel_path
-            sha256 = download_and_convert_webp(cand["download_url"], dest_path)
+            tmp_path = IMAGES_DIR / slug / f".tmp_{len(downloaded_new)}.webp"
+            sha256 = download_and_convert_webp(cand["download_url"], tmp_path)
             if not sha256:
                 continue
 
-            existing_entries.append(
-                {
-                    "file": rel_path,
-                    "sha256": sha256,
-                    "size_bytes": dest_path.stat().st_size,
-                    "author": cand["author"],
-                    "license": cand["license"],
-                    "license_url": cand["license_url"],
-                    "source_url": cand["source_url"],
-                    "attribution_required": cand["attribution_required"],
-                    "share_alike": cand["share_alike"],
-                    "modified": True,
-                }
+            downloaded_new.append(
+                (
+                    tmp_path,
+                    {
+                        "sha256": sha256,
+                        "size_bytes": tmp_path.stat().st_size,
+                        "author": cand["author"],
+                        "license": cand["license"],
+                        "license_url": cand["license_url"],
+                        "source_url": cand["source_url"],
+                        "attribution_required": cand["attribution_required"],
+                        "share_alike": cand["share_alike"],
+                        "modified": True,
+                    },
+                )
             )
             existing_sources.add(cand["source_url"])
-            existing_files.add(rel_path)
-            next_index += 1
-            manifest_changed = True
 
-        manifest_cars[cid] = existing_entries
+        if len(existing_entries) + len(downloaded_new) > 0:
+            stale_entries = outdated_fallback_by_car.pop(cid, [])
+            if stale_entries and remove_entry_files(stale_entries, existing_files):
+                manifest_changed = True
+
+            next_index = 1
+            for tmp_path, entry_meta in downloaded_new:
+                while f"{slug}/{next_index}.webp" in existing_files:
+                    next_index += 1
+                rel_path = f"{slug}/{next_index}.webp"
+                dest_path = IMAGES_DIR / rel_path
+                dest_path.parent.mkdir(parents=True, exist_ok=True)
+                tmp_path.replace(dest_path)
+                existing_entries.append({"file": rel_path, **entry_meta})
+                existing_files.add(rel_path)
+                next_index += 1
+                manifest_changed = True
+
+            manifest_cars[cid] = existing_entries
+        else:
+            fallback_entries = outdated_fallback_by_car.pop(cid, [])
+            if fallback_entries:
+                print(f"  -> Нет свежих фото {eff_min}+ для {cid}, временно сохранены старые ({len(fallback_entries)} шт.)")
+                manifest_cars[cid] = fallback_entries
+            else:
+                manifest_cars[cid] = existing_entries
+
         processed_new += 1
-        print(f"  -> Итого фото для {cid}: {len(existing_entries)}")
+        print(f"  -> Итого фото для {cid}: {len(manifest_cars[cid])}")
+
+    for rem_cid, rem_entries in outdated_fallback_by_car.items():
+        if rem_entries:
+            merged = list(manifest_cars.get(rem_cid, []))
+            seen_src = {e.get("source_url") for e in merged}
+            for entry in rem_entries:
+                if entry.get("source_url") not in seen_src:
+                    merged.append(entry)
+                    seen_src.add(entry.get("source_url"))
+            manifest_cars[rem_cid] = merged
 
     db_files_changed = False
     for path, db_data in parsed_dbs:

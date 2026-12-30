@@ -10,7 +10,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2024 года обновили фирменную 7-секционную решётку радиатора, поставили 12.3-дюймовый горизонтальный сенсорный экран Uconnect 5 в базе, добавили стандартные боковые шторки безопасности для обоих рядов, интегрировали лебёдку Warn в версии Rubicon и убрали дизель 3.0 EcoDiesel.",
       "body_type": "PICKUP",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_gladiator_jt/4.webp",
       "market_context": {
         "price_min_usd": 25500,
         "price_max_usd": 48000,
@@ -245,7 +245,7 @@
       "restyling_year": 2017,
       "restyling_note": "В рестайлинге 2017 года (2017–2021 MY) SRT получил обновлённый передний бампер с улучшенным охлаждением, в 2018 году вышла легендарная 707-сильная версия Trackhawk с компрессорным V8 Hellcat, а с 2018 года мультимедиа Uconnect получила поддержку Apple CarPlay/Android Auto и страницы телеметрии Performance Pages.",
       "body_type": "CROSSOVER",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/1.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/2.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/3.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/4.webp|https://erushic.github.io/auto-advisor-db/images/jeep_grand_cherokee_srt_trackhawk_wk2/5.webp",
       "market_context": {
         "price_min_usd": 36000,
         "price_max_usd": 85000,

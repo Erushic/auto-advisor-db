@@ -320,7 +320,7 @@
     "restyling_year": 2019,
     "restyling_note": "В рестайлинге 2019 года обновили бамперы и оптику (появились матричные фары Crystal Lighting), добавили цифровую приборку, улучшили шумоизоляцию и перевели дизели на семейство EA288 Evo (150 и 200 л.с.).",
     "body_type": "SEDAN",
-    "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/5.webp",
+    "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_b8/5.webp",
     "market_context": {
       "price_min_usd": 15500,
       "price_max_usd": 31000,
@@ -1171,7 +1171,7 @@
     "restyling_year": 2020,
     "restyling_note": "В 2020 году вышло 7-е поколение (CN7) с гранёным дизайном и цифровой приборкой, в котором классический 6-ступенчатый автомат на 2.0 MPI заменили на цепной вариатор IVT, а в 2023 году провели рестайлинг CN7 FL с новой узкой оптикой.",
     "body_type": "SEDAN",
-    "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_elantra_ad_cn7/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_elantra_ad_cn7/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_elantra_ad_cn7/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_elantra_ad_cn7/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_elantra_ad_cn7/5.webp",
+    "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_elantra_ad_cn7/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_elantra_ad_cn7/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_elantra_ad_cn7/4.webp",
     "market_context": {
       "price_min_usd": 11500,
       "price_max_usd": 23500,

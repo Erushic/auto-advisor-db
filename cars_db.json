@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "db_version": 184,
+  "db_version": 186,
   "generated_at": "2027-01-01",
   "cars": [
     {
@@ -99028,6 +99028,477 @@
               "what_to_look": "Мягкое переключение передач без толчков на горячую.",
               "bargain_usd": 450,
               "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bmw_2_gran_coupe_f44_f74",
+      "brand": "BMW",
+      "model": "2 Series Gran Coupe",
+      "generation": "F44 (2019–2024) & F74 (2024–2026)",
+      "year_from": 2019,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "Компактное четырёхдверное купе с безрамочными дверьми на переднеприводной платформе UKL2 (родственник X1/X2 и Mini). В 2024–2025 гг. вышло обновлённое поколение F74 с новым передним бампером, решёткой, единым изогнутым экраном iDrive 9 и переходом на «мокрый» робот 7DCT вместо классического 8AT Aisin на ряде версий.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_2_gran_coupe_f44_f74/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_2_gran_coupe_f44_f74/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_2_gran_coupe_f44_f74/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_2_gran_coupe_f44_f74/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_2_gran_coupe_f44_f74/5.webp",
+      "market_context": {
+        "price_min_usd": 19500,
+        "price_max_usd": 38500,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "На аукционах США массово встречается 228i xDrive и заряженный M235i xDrive (обе с 2.0 Turbo B48 и классическим 8-ступенчатым автоматом Aisin!). Из Европы чаще везут 218i (1.5 B38), 218d и 220d (B47). Обязательно проверяйте правую гидроопору двигателя и пластиковый корпус масляного стакана.",
+        "competitor_ids": [
+          "mercedes_cla_c117_c118",
+          "audi_a3_sedan_8v_8y",
+          "mercedes_a_class_v177"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "F44 228i xDrive (231 л.с., 2.0 B48) с классическим японским 8-ступенчатым автоматом Aisin (AWF8F45) — отличная динамика, проверенный мотор, надёжная коробка и выгодная цена на аукционах США по сравнению с CLA 250.",
+        "avoid_variants": [
+          "Европейский 218i с 3-цилиндровым мотором 1.5 B38 и «мокрым» роботом 7DCT для тех, кто ищет характер BMW (вибрации на холостых и скромная динамика)",
+          "Экземпляры с изношенной правой опорой двигателя (вибрации на кузове) и подтекающим пластиковым корпусом масляного фильтра B48"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 135,
+        "clearance_note": "Около 130–140 мм — жёсткий городской седан-купе, требует аккуратности у бордюров.",
+        "trunk_liters": 430,
+        "trunk_note": "430 л с удобным подпольем и складывающейся спинкой заднего дивана 40/20/40."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов отлично оцинкован и защищён от коррозии."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Надёжнейший 2.0 Turbo (B48) + классический японский 8-ступенчатый автомат Aisin (на F44 228i / M235i)",
+        "Стильные безрамочные двери, качественный салон BMW и современная эргономика iDrive",
+        "Выгоднее на вторичном рынке США, чем Mercedes CLA C118"
+      ],
+      "body_cons": [
+        "Тесноватый по высоте задний ряд и жёстковатая подвеска на шинах RunFlat",
+        "Типичные болячки платформы UKL2: правая опора двигателя и пластиковый корпус масляного фильтра"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DME, EGS и ключе при диагностике через ISTA+.",
+        "Затёртый руль и складки на боковине водительского кресла (обычно появляются после 130–160 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2019,
+          "year_to": 2026,
+          "title": "Корпус масляного фильтра (B48) и правая гидроопора двигателя",
+          "what_to_look": "Проверь отсутствие течей масла/антифриза в районе пластикового масляного стакана и оцени вибрацию на кузове (признак просевшей правой опоры ДВС).",
+          "bargain_usd": 450,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2019,
+          "year_to": 2026,
+          "title": "Регулировка безрамочных стёкол и состояние передней LED-оптики",
+          "what_to_look": "Убедись в плотном прилегании стёкол к уплотнителям (без свиста ветра) и отсутствии запотевания фар.",
+          "bargain_usd": 350,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_b48_8at_aisin_228i",
+          "label": "228i / M235i • 2.0 Turbo B48 (231–306 л.с.) • 8AT Aisin xDrive",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "AWD (xDrive) / FWD",
+          "year_from": 2019,
+          "year_to": 2024,
+          "market_note": "US / EU (F44)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Самая удачная версия 2 Series Gran Coupe: поперечный B48 с закрытым блоком цилиндров не имеет проблем с поршневой и в паре с неубиваемым классическим 8-ступенчатым автоматом Aisin спокойно выхаживает 250–300 тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто хочет быстрый, компактный и всесезонный седан BMW с классическим автоматом.",
+            "not_for": "Для установки ГБО и перевозки высоких взрослых пассажиров сзади."
+          },
+          "engine_code": "2.0 BMW B48A20",
+          "engine_plain": "Цепной алюминиевый турбомотор с прямым впрыском и закрытой рубашкой охлаждения. Типичные мелочи — течь пластикового корпуса масляного фильтра и помпы к 90–120 тыс. км.",
+          "oil_consumption_note": "Масло не ест при замене раз в 7–8 тыс. км (0W-20 / 5W-30 BMW LL-01 / LL-04).",
+          "transmission_code": "Aisin AWF8F45 (8AT)",
+          "transmission_plain": "Надёжный классический японский 8-ступенчатый гидроавтомат; замена жидкости каждые 50–60 тыс. км.",
+          "resource_km_min": 280000,
+          "resource_note": "260 000–300 000 км при регулярном ТО и замене пластикового масляного стакана.",
+          "real_world_metrics": {
+            "fuel_city_l": 10.6,
+            "fuel_highway_l": 6.6,
+            "fuel_note": "9.6–11.8 л в городе; 6.0–7.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Расходники полностью унифицированы с BMW X1/X2 и Mini Cooper — всё в наличии.",
+            "first_maintenance_after_buy": "Масло ДВС, свечи, ревизия корпуса масляного фильтра и правой опоры ДВС, замена жидкости в 8AT Aisin и раздатке.",
+            "expensive_parts": [
+              "Пластиковый корпус масляного фильтра в сборе и помпа",
+              "Правая гидроопора двигателя"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Надёжнейший мотор B48 и классический 8-ступенчатый автомат Aisin",
+            "Отличная динамика (~6.0 с до 100 км/ч на 228i) и полный привод xDrive"
+          ],
+          "powertrain_cons": [
+            "Пластиковый масляный стакан и правая опора ДВС требуют периодической замены",
+            "Тесноватый задний ряд"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2019,
+              "year_to": 2024,
+              "title": "Осмотр корпуса масляного фильтра и системы охлаждения",
+              "what_to_look": "Проверь уровень антифриза и сухость стыка теплообменника/масляного стакана.",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2019,
+              "year_to": 2024,
+              "title": "Плавность 8AT Aisin и отсутствие вибраций на D",
+              "what_to_look": "Сильная вибрация на руле в режиме D на месте указывает на порванную правую опору ДВС.",
+              "bargain_usd": 300,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audi_a5_f5_b10",
+      "brand": "Audi",
+      "model": "A5 Sportback / A5 B10",
+      "generation": "F5 (2017–2024, рест. 2020) & B10 (2024–2026)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2020,
+      "restyling_note": "В рестайлинге 2020 года A5 F5 получил новую матричную оптику, тачскрин MIB3 и 12В/48В мягкий гибрид. В 2024 году вышло новое поколение Audi A5 B10 (фактический преемник A4 и A5 Sportback в одном кузове лифтбэк/универсал!) с панорамным изогнутым экраном, гибридом MHEV Plus и обновлёнными 2.0 TFSI / 2.0 TDI.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_a5_f5_b10/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_a5_f5_b10/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_a5_f5_b10/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_a5_f5_b10/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_a5_f5_b10/5.webp",
+      "market_context": {
+        "price_min_usd": 17500,
+        "price_max_usd": 56000,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Один из самых любимых премиум-лифтбэков с аукционов США (40 TFSI / 45 TFSI quattro с EA888 Gen3/Gen4 и 7-ступенчатым S tronic DL382). Из Европы массово везут дизельные 2.0 TDI (150–204 л.с.) и редкий 3.0 TDI.",
+        "competitor_ids": [
+          "bmw_4_gran_coupe_f36_g26",
+          "volvo_s60_spa",
+          "alfa_romeo_giulia_952"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Audi A5 Sportback F5 45 TFSI quattro (249–265 л.с., 2.0 EA888 Gen3/Gen4) с «мокрой» 7-ступенчатой DSG DL382 — идеальный баланс эффектного дизайна с безрамочными дверьми, практичности огромного багажника лифтбэка и эталонной динамики.",
+        "avoid_variants": [
+          "Экземпляры с течью пластикового модуля помпы/термостата и несвоевременно обслуженной коробкой S tronic DL382 (пинки при трогании)",
+          "Европейские дизели 2.0 TDI со скрученным с 300+ тыс. км пробегом и забитым сажевым фильтром / ошибками по AdBlue"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 135,
+        "clearance_note": "Около 130–145 мм (в S-line около 125 мм) — низкий трассовый лифтбэк, требует аккуратности у бордюров.",
+        "trunk_liters": 480,
+        "trunk_note": "465–480 л до полки с огромным удобным проёмом пятой двери (до 1300 л со сложенным задним диваном)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов гибридный (широкое применение алюминия и оцинкованной стали) — коррозии не подвержен."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Невероятно стильный дизайн Sportback с безрамочными дверями и практичностью огромного лифтбэка",
+        "Отличная шумоизоляция, качественный интерьер (особенно в F5) и полная унификация техники с массовой Audi A4 B9",
+        "Надёжный мотор 2.0 TFSI (EA888 Gen3/Gen4) и крепкий «мокрый» робот DL382"
+      ],
+      "body_cons": [
+        "Хронические течи пластикового корпуса помпы/термостата на бензиновых 2.0 TFSI",
+        "Дорогие матричные фары, безрамочные стёкла и передняя многорычажная алюминиевая подвеска"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DL382, ABS и двигателя при диагностике через VCDS / ODIS.",
+        "Затёртый руль и складки на боковине водительского кресла (обычно появляются после 150–180 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Течь помпы/термостата (2.0 TFSI) и работа гидроопор двигателя",
+          "what_to_look": "На 2.0 TFSI осмотри стык пластиковой помпы под впуском на розовые подтёки антифриза и проверь отсутствие вибрации на руле в режиме D (износ гидроопор ДВС).",
+          "bargain_usd": 550,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Регулировка безрамочных стёкол и состояние оптики Matrix LED",
+          "what_to_look": "Проверь плотность прилегания всех безрамочных стёкол (отсутствие свиста ветра на трассе) и работоспособность фар.",
+          "bargain_usd": 450,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_tfsi_ea888_dl382_quattro_a5",
+          "label": "45 TFSI • 2.0 Turbo EA888 (249–265 л.с.) • 7-S tronic quattro",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "AWD (quattro ultra)",
+          "year_from": 2017,
+          "year_to": 2026,
+          "market_note": "US / EU / Official (F5 & B10)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Эталонный силовой агрегат для A5 Sportback: проверенный продольный EA888 Gen3/Gen4 (чугунные гильзы, ресурс 260–300+ тыс. км) в связке с быстрым «мокрым» роботом DL382 разгоняет лифтбэк до 100 км/ч за 5.6–5.9 с.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто хочет красивый, быстрый, всесезонный и практичный премиум-лифтбэк на каждый день.",
+            "not_for": "Для установки дешёвого ГБО и экономии на масле/бензине (лить строго АИ-95/98)."
+          },
+          "engine_code": "2.0 EA888 Gen3 / Gen4 (CYMC / DMSA)",
+          "engine_plain": "Цепной алюминиевый турбомотор с чугунными гильзами и комбинированным/прямым впрыском. Слабое место — пластиковый корпус помпы/термостата.",
+          "oil_consumption_note": "Масло не ест при замене раз в 6–7 тыс. км (5W-30 / 0W-20).",
+          "transmission_code": "DL382 (7-ступенчатый «мокрый» S tronic)",
+          "transmission_plain": "Надёжный продольный «мокрый» робот; замена масла каждые 50–60 тыс. км.",
+          "resource_km_min": 280000,
+          "resource_note": "260 000–300 000 км при регулярном ТО и отсутствии агрессивного тюнинга.",
+          "real_world_metrics": {
+            "fuel_city_l": 11.4,
+            "fuel_highway_l": 6.8,
+            "fuel_note": "10.2–12.6 л в городе; 6.2–7.6 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Полная унификация запчастей с массовой Audi A4 B9 / Q5 FY.",
+            "first_maintenance_after_buy": "Масло ДВС, свечи, ревизия помпы/термостата, замена масла в обеих частях DL382 и муфте quattro ultra.",
+            "expensive_parts": [
+              "Модуль термостата с помпой в сборе",
+              "Комплект сцеплений/мехатроника DL382 и гидроопоры ДВС"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Ураганная динамика (5.6–5.9 с до 100 км/ч) и отличная ликвидность",
+            "Все расходники в наличии от Audi A4 B9 / Q5"
+          ],
+          "powertrain_cons": [
+            "Течи пластикового корпуса помпы/термостата",
+            "Много машин после чип-тюнинга Stage 1/2"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2026,
+              "title": "Течь помпы/термостата и проверка на тюнинг (TD1)",
+              "what_to_look": "Осмотри помпу на следы антифриза и проверь через ODIS отсутствие чип-тюнинга.",
+              "bargain_usd": 550,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2017,
+              "year_to": 2026,
+              "title": "Плавность переключений DL382",
+              "what_to_look": "Ровное трогание без пинков и толчков при переключении 1–2–3.",
+              "bargain_usd": 600,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bmw_4_gran_coupe_f36_g26",
+      "brand": "BMW",
+      "model": "4 Series Gran Coupe",
+      "generation": "F36 (2017–2020) & G26 (2021–2026)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2021,
+      "restyling_note": "В 2021 году на смену элегантному F36 пришло новое поколение G26 (на платформе CLAR от 3-series G20) с крупной вертикальной решёткой радиатора, более просторным салоном, изогнутым экраном iDrive 8 (с 2023 г.) и модернизированными моторами B48 / B58 в паре с 8AT ZF. В 2024 г. прошёл рестайлинг LCI.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_4_gran_coupe_f36_g26/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_4_gran_coupe_f36_g26/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_4_gran_coupe_f36_g26/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_4_gran_coupe_f36_g26/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_4_gran_coupe_f36_g26/5.webp",
+      "market_context": {
+        "price_min_usd": 17500,
+        "price_max_usd": 52000,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Один из лучших драйверских лифтбэков с аукционов США (430i, 430i xDrive, M440i xDrive) и из Европы (дизели 420d / 430d B47/B57). Главный плюс обоих поколений (особенно с 2017 г.) — надёжнейшие модульные моторы BMW B-серии (B48 / B58) и неубиваемый автомат ZF 8HP.",
+        "competitor_ids": [
+          "audi_a5_f5_b10",
+          "bmw_i4_g26",
+          "volvo_s60_spa"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "F36 LCI (2017–2020 гг.) или G26 (2021–2026 гг.) в версии 430i (2.0 B48, 252–258 л.с.) или M440i xDrive (3.0 B58, 374–387 л.с.) с вечным 8-ступенчатым автоматом ZF 8HP — абсолютный эталон управляемости, динамики и ресурса.",
+        "avoid_variants": [
+          "Экземпляры с пробегом 130+ тыс. км без замены пластикового корпуса масляного фильтра и патрубков системы охлаждения двигателя B48/B58",
+          "Машины после некачественного тюнинга (Stage 2/3) с удалёнными катализаторами и изношенным редуктором/раздаткой xDrive"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 136,
+        "clearance_note": "Около 130–140 мм — собранный и низкий спортивный лифтбэк.",
+        "trunk_liters": 470,
+        "trunk_note": "Удобный широкий проём пятой двери: 480 л на F36 и 470 л на G26 (до 1290–1300 л со сложенным задним диваном)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов гибридный (алюминиевый капот, передние крылья и элементы шасси + оцинкованная сталь) — коррозии не подвержен."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Эталонная управляемость, идеальная развесовка 50/50 и острый руль",
+        "Культовые, сверхнадёжные моторы B48 / B58 + неубиваемый 8-ступенчатый автомат ZF 8HP",
+        "Практичный кузов лифтбэк с широкой пятой дверью и безрамочными дверьми"
+      ],
+      "body_cons": [
+        "Слабые пластиковые патрубки охлаждения и корпус масляного фильтра на B48/B58",
+        "Тесноватый по высоте задний ряд и недёшевые кузовные детали / лазерные фары"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DME, EGS и ключе при диагностике через ISTA+.",
+        "Затёртый руль и складки на боковине водительского кресла."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Течи пластикового корпуса масляного фильтра и патрубков ОЖ (B48 / B58)",
+          "what_to_look": "Осмотри подкапотное пространство на следы антифриза/масла в районе масляного стакана и помпы, проверь уровень ОЖ в обоих бачках.",
+          "bargain_usd": 500,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Регулировка безрамочных стёкол и состояние передних LED/Laser фар",
+          "what_to_look": "Проверь плотность прилегания стёкол (отсутствие свиста ветра на трассе) и отсутствие запотевания дорогой оптики.",
+          "bargain_usd": 450,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_b48_8hp51_430i",
+          "label": "430i • 2.0 Turbo B48 (245–258 л.с.) • 8AT ZF (RWD / xDrive)",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "RWD / AWD (xDrive)",
+          "year_from": 2017,
+          "year_to": 2026,
+          "market_note": "US / EU / Official (F36 LCI & G26)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальная конфигурация BMW 4 Series Gran Coupe: 2.0 B48 с закрытым блоком цилиндров едет до 100 км/ч за 5.7–6.0 с и в паре с вечным 8-ступенчатым автоматом ZF 8HP спокойно выхаживает 280–320+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто хочет драйверский, стильный и практичный лифтбэк BMW на каждый день.",
+            "not_for": "Для установки ГБО и экономии на качественном бензине (лить АИ-95/98)."
+          },
+          "engine_code": "2.0 BMW B48B20",
+          "engine_plain": "Цепной алюминиевый турбомотор с закрытой рубашкой охлаждения и прямым впрыском. Слабое место — пластиковый корпус масляного фильтра и патрубки ОЖ.",
+          "oil_consumption_note": "Масло не ест при замене раз в 7–8 тыс. км (0W-20 / 5W-30 BMW LL-01 / LL-04).",
+          "transmission_code": "ZF 8HP50 / 8HP51 (8AT)",
+          "transmission_plain": "Неубиваемый классический 8-ступенчатый гидроавтомат ZF; замена масла с поддоном каждые 50–60 тыс. км.",
+          "resource_km_min": 300000,
+          "resource_note": "280 000–320 000+ км при регулярном ТО и замене пластикового масляного стакана.",
+          "real_world_metrics": {
+            "fuel_city_l": 10.6,
+            "fuel_highway_l": 6.6,
+            "fuel_note": "9.6–11.8 л в городе; 6.0–7.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Полная унификация запчастей с массовой 3 Series F30/G20 — всё в наличии.",
+            "first_maintenance_after_buy": "Масло ДВС, свечи, ревизия корпуса масляного фильтра и патрубков ОЖ, замена масла в ZF 8HP и раздатке (для xDrive).",
+            "expensive_parts": [
+              "Пластиковый корпус масляного фильтра и помпа",
+              "Фары Laserlight (на G26)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Надёжнейшая связка B48 + ZF 8HP с ресурсом за 300 тыс. км",
+            "Эталонная управляемость и удобный лифтбэк-багажник"
+          ],
+          "powertrain_cons": [
+            "Пластиковые патрубки охлаждения и масляный стакан требуют внимания",
+            "Дорогие кузовные детали"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2026,
+              "title": "Течи корпуса масляного фильтра и проверка на тюнинг",
+              "what_to_look": "Осмотри масляный стакан и патрубки ОЖ на подтёки, проверь через ISTA+ отсутствие чип-тюнинга.",
+              "bargain_usd": 500,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2017,
+              "year_to": 2026,
+              "title": "Плавность ZF 8HP и отсутствие рывков раздатки (xDrive)",
+              "what_to_look": "При разгоне в повороте не должно быть толчков и вибраций от раздаточной коробки.",
+              "bargain_usd": 550,
+              "severity": "HIGH"
             }
           ]
         }

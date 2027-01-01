@@ -41335,7 +41335,7 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/4.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/5.webp",
+      "image_url": "",
       "market_context": {
         "price_min_usd": 78000,
         "price_max_usd": 125000,
@@ -82806,7 +82806,7 @@
       "restyling_year": null,
       "restyling_note": "Первый полноразмерный 7-местный кроссовер от американского стартапа Lucid Motors (построен на эволюции 926-вольтовой платформы седана Lucid Air): отличается рекордной энергоэффективностью в классе, запасом хода более 700 км по циклу EPA, встроенным зарядным портом NACS и 34-дюймовым изогнутым OLED-дисплеем.",
       "body_type": "CROSSOVER",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/1.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/2.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/3.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/4.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/1.webp",
       "market_context": {
         "price_min_usd": 79900,
         "price_max_usd": 115000,
@@ -97770,7 +97770,7 @@
       "restyling_year": 2020,
       "restyling_note": "В рестайлинге 2020 года Tipo получил новый логотип, светодиодную оптику (фары и фонари), цифровую приборку, 10.25-дюймовый экран Uconnect 5 и новый турбомотор 1.0 FireFly (100 л.с.), но на официальных рынках сохранил и простой атмосферник 1.4 Fire.",
       "body_type": "SEDAN",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/1.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/2.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/3.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/4.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/1.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/2.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/3.webp",
       "market_context": {
         "price_min_usd": 6800,
         "price_max_usd": 14500,

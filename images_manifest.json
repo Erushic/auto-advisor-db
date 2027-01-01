@@ -1,7 +1,7 @@
 {
-  "manifest_version": 52,
+  "manifest_version": 53,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T19:32:05Z",
+  "generated_at": "2027-01-01T19:43:00Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8325,68 +8325,7 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [
-      {
-        "file": "genesis_gv90_2026/1.webp",
-        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
-        "size_bytes": 53110,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
-        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
-        "size_bytes": 65334,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/4.webp",
-        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
-        "size_bytes": 60654,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
-        "size_bytes": 63358,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      }
-    ],
+    "genesis_gv90_2026": [],
     "acura_rsx_ev_2026": [
       {
         "file": "acura_rsx_ev_2026/1.webp",
@@ -20607,54 +20546,6 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/2.webp",
-        "sha256": "34b81840fcea421900688d39b9e607ac62f1521d5231dad2be6d2a3d94a1d698",
-        "size_bytes": 21528,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050526).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/3.webp",
-        "sha256": "0eeb15f44b0941a02466d219eb01a91ceb357f9424ff57aec014d95ed059ed13",
-        "size_bytes": 71306,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050533).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/4.webp",
-        "sha256": "1760010fa1407c362bf5dc9f79695dd09a3250d9d8ee1788444c3c9c5d6022b6",
-        "size_bytes": 67010,
-        "author": "Premeditated",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/5.webp",
-        "sha256": "526556c025950819058239c86f6073fe0b1643e90ae524c1ff816a56f319550f",
-        "size_bytes": 66100,
-        "author": "Joseph Zadeh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_gravity.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
     "luxeed_r7_huawei": [
@@ -25098,6 +24989,540 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:2023_Polestar_2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "renault_dacia_logan_ii_iii": [
+      {
+        "file": "renault_dacia_logan_ii_iii/1.webp",
+        "sha256": "652287eb9bd174de61cb28fed1cc23424ac2a3633744d009ff26766bd996522f",
+        "size_bytes": 90874,
+        "author": "(G)jabz",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2023_(front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_dacia_logan_ii_iii/2.webp",
+        "sha256": "5b203b47176fb7cb33f729b7afe4eb1bbb16a06f67c73d3dacd0c5bc7d3d9a1a",
+        "size_bytes": 106160,
+        "author": "Mihnea Lazăr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2023_Front_(cropped).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_dacia_logan_ii_iii/3.webp",
+        "sha256": "5ade0e7a82bcd20ee1ce242c852ba831cc1f8b53069696f088a0915c39f858f3",
+        "size_bytes": 75464,
+        "author": "Mihnea Lazăr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2023_Front_2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_dacia_logan_ii_iii/4.webp",
+        "sha256": "193e1f768ed80ab09fadd2b817aba7930fc27797f92b55af18545dd647132c12",
+        "size_bytes": 77584,
+        "author": "Mihnea Lazăr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2023_Front_3.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_dacia_logan_ii_iii/5.webp",
+        "sha256": "8f329244d29f736a055d66c85d57c92a3f009617f2bebbe140a7502a848df4a0",
+        "size_bytes": 59628,
+        "author": "Mihnea Lazăr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Logan_2023_Rear_2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "vw_polo_sedan_liftback": [
+      {
+        "file": "vw_polo_sedan_liftback/1.webp",
+        "sha256": "d25ea54018aa4aa7e0b9954ed522ce1539a5079d2482177b03cea3538d1d1806",
+        "size_bytes": 107654,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_A.Solzhenitsyna_29-18_Polo_Sedan_2022-05-12.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "vw_polo_sedan_liftback/2.webp",
+        "sha256": "82666d474df916d50e7a2d4de482b37d3a46be64f7ccd5e39177daf8734823bf",
+        "size_bytes": 85944,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Pyatnitskaya_9..23,_VW_Polo_sedan_taxi,_2024-08-06.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "vw_polo_sedan_liftback/3.webp",
+        "sha256": "07488e3c5e7e931d373a4ae69f7445c4406e7ebe5a2917af56ae25ae0b8cee2b",
+        "size_bytes": 90152,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_VW_Polo_sedan,_2022-05-11.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "vw_polo_sedan_liftback/4.webp",
+        "sha256": "e9dc6923a2f4ec7a94c58bae9385248d981437d91e5f9ec7fb1227fc6b7a6841",
+        "size_bytes": 26368,
+        "author": "JamesYoung8167",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_Jinqu_Facelift_II_Sanming_01_2022-08-05.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "vw_polo_sedan_liftback/5.webp",
+        "sha256": "0140151625fdb1118ad3355b0d9826bc3da4e3b5796f105e9a7a576fd2558dd2",
+        "size_bytes": 69618,
+        "author": "JamesYoung8167",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_Jinqu_Facelift_Sanming_01_2022-08-13.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "skoda_rapid_nh3_ii": [
+      {
+        "file": "skoda_rapid_nh3_ii/1.webp",
+        "sha256": "cc68031607a0c6a2c0e370aa87ea0d9ab91077561c49411ec82cc6a5dcb2c6dc",
+        "size_bytes": 39714,
+        "author": "Querye",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Skoda_Rapid_Spaceback_rear_quarter_view.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_rapid_nh3_ii/2.webp",
+        "sha256": "4a24eb7c43057f3c1fde940625f544cf7697d4f02d13d8c64b8ec32466640356",
+        "size_bytes": 73096,
+        "author": "Mike-fiesta",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Rapid_2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_rapid_nh3_ii/3.webp",
+        "sha256": "cf4b9273d42f5b3430a709aa8d6af3be6c75cf62ffbd1c348a54d914c31eb043",
+        "size_bytes": 68236,
+        "author": "Mike-fiesta",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Rapid_2021_(cropped).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_rapid_nh3_ii/4.webp",
+        "sha256": "03c4d4247285566cc1b534ab106915390b682561a5b5fe1a73d481a7c6e9b32a",
+        "size_bytes": 47996,
+        "author": "Mike-fiesta",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Rapid_2021_1.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_rapid_nh3_ii/5.webp",
+        "sha256": "89e968f381ba42bd19d3fedf260b5041f04f09aa6e2df05d8b059e9cfec5ef94",
+        "size_bytes": 50786,
+        "author": "Mike-fiesta",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Skoda_Rapid_2021_2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "peugeot_301_citroen_c_elysee": [
+      {
+        "file": "peugeot_301_citroen_c_elysee/1.webp",
+        "sha256": "98098000edaf90f0d1f1c13b7dec4fec1e475529b00a3253255db741049ed7f3",
+        "size_bytes": 60082,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Peugeot_301_Allure_(Chile)_front_view_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "peugeot_301_citroen_c_elysee/2.webp",
+        "sha256": "0ccf4a799c9ef83a4899f233a0b22df4ab44014d65245991d13705556b7ed2c7",
+        "size_bytes": 71234,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Peugeot_301_(facelift,_front).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "peugeot_301_citroen_c_elysee/3.webp",
+        "sha256": "12ea6ea87ba53ba2f449bcf3496f96f6540feaaf1a2cac2a0d37f2128fdf295c",
+        "size_bytes": 68418,
+        "author": "User 3204",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Peugeot_301_(facelift,_rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "peugeot_301_citroen_c_elysee/4.webp",
+        "sha256": "78a7012d4522e48ff58b6f7f019522a927c74faa6bda94783084799b61580f76",
+        "size_bytes": 81676,
+        "author": "Anhibg",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Peugeot_301_2017_Facelift.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "peugeot_301_citroen_c_elysee/5.webp",
+        "sha256": "dc1b50179fc248857990b17f9f3e045827d3ca3db9e098d0c56fc0dc3bdb62f5",
+        "size_bytes": 45928,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Peugeot_301_Allure.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "fiat_tipo_sedan_356": [
+      {
+        "file": "fiat_tipo_sedan_356/1.webp",
+        "sha256": "c277230cccc8d081496b231dae14a41f852835d1ac4de06852a7fcb2890677c3",
+        "size_bytes": 67884,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Fiat_Tipo_1.6_Easy.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "fiat_tipo_sedan_356/2.webp",
+        "sha256": "27a59db7babbdd6f3d3d995cae2848e5d8c52cff58455596c24714b606a1a904",
+        "size_bytes": 61848,
+        "author": "Corvettec6r",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Fiat_Tipo_berlina_4-porte.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "fiat_tipo_sedan_356/3.webp",
+        "sha256": "fc83b7d5594b99e9cd8b88e3de308528285f088609df6eb4efa6e861693b5e1a",
+        "size_bytes": 66030,
+        "author": "Dennis Elzinga",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fiat_Tipo_1.4_Sedan_(49182414416).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "opel_insignia_b": [
+      {
+        "file": "opel_insignia_b/1.webp",
+        "sha256": "9a810b22dd6a6dc531d2f8242466b4714abc7f488bf7a4c4f758219b600ec087",
+        "size_bytes": 42164,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Opel_Insignia_B_Sports_Tourer_2.0_Turbo_D_(2022)_(53473511176).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "opel_insignia_b/2.webp",
+        "sha256": "5cb3f45d96dc59a81c07de0fde8d1463444d6746e1910517e45730f0aa902e52",
+        "size_bytes": 124944,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Opel_Insignia_B_Sports_Tourer_2.0_Turbo_D_(2021)_(53137860229).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "opel_insignia_b/3.webp",
+        "sha256": "0e2b148e56bd0d3c3c1a2bc8c57632536789085068fd7b3ae3dfcc9c7648cb77",
+        "size_bytes": 121006,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Opel_Insignia_B_Sports_Tourer_2.0_Turbo_D_(2021)_(53137860244).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "opel_insignia_b/4.webp",
+        "sha256": "9463f4d17ab22cc9c82f573664d1982e4e18f5d9710ae8e819b615347469e85d",
+        "size_bytes": 64364,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Opel_Insignia_2.0T_Innovation_OPC_Line_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "opel_insignia_b/5.webp",
+        "sha256": "d6d4072a7f8e286cc0c294c2efbbe517e19664939a70f88f52c29ff812d17b03",
+        "size_bytes": 54676,
+        "author": "PantheraLeo1359531",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Opel_Insignia_Sports_Tourer_20220313_HOF09506_RAW-Export_20220314001571cens.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "renault_talisman_sm6": [
+      {
+        "file": "renault_talisman_sm6/1.webp",
+        "sha256": "7b24af57cfe36c0e8729bd04d92477734e57c5de53cb9804012db9a45d485be9",
+        "size_bytes": 108402,
+        "author": "Benespit",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:0_Samsung_SM6.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_talisman_sm6/2.webp",
+        "sha256": "108719f13db29032576bc4b482b65fdf4db340fa3d20032d18c2347cda637a7b",
+        "size_bytes": 87828,
+        "author": "Benespit",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:0_Samsung_SM6_1.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_talisman_sm6/3.webp",
+        "sha256": "979f0c3381a35a1491ea753f757c94e17c71e9190a9f08802234a92c0b8dcc0a",
+        "size_bytes": 115410,
+        "author": "Benespit",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:0_Samsung_SM6_2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_talisman_sm6/4.webp",
+        "sha256": "e435a4c358872ad9966af1ee2e16999fae8aad32be7fe60f1eb669c8d8b68c31",
+        "size_bytes": 113300,
+        "author": "Benespit",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:0_Samsung_SM6_3.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "renault_talisman_sm6/5.webp",
+        "sha256": "51b5c82c5d4326c54667a47f4e500acbd194c264a601643068565045ce73867e",
+        "size_bytes": 107812,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Renault-Samsung_SM6_Premiere_Diplomatic_Amethyst_Black_(1).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "volkswagen_arteon_3h": [
+      {
+        "file": "volkswagen_arteon_3h/1.webp",
+        "sha256": "69cf51b43244901cef691784070d924cf0070d264b5a07389f99be62cab9f39b",
+        "size_bytes": 59564,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_2.0_TSI_(2024)_(54732529038).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_arteon_3h/2.webp",
+        "sha256": "03bf83678824cda9f24ea81916c521b6b843921f4fc8feb62e0ca20ee16ce5cb",
+        "size_bytes": 68032,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_2.0_TSI_(2024)_(54732670250).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_arteon_3h/3.webp",
+        "sha256": "2926dd8c79ca4d566124b019e8698f20227eb56d1189c765aa8676d49acd5f90",
+        "size_bytes": 65184,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_2.0_TSI_(2024)_(54826349645).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_arteon_3h/4.webp",
+        "sha256": "97e4e01c39a5ba3bea70180c4b7d672fdd84b3026da766f223f554d858a03e46",
+        "size_bytes": 59846,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_2.0_TSI_4MOTION_(2024)_(54723708151).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_arteon_3h/5.webp",
+        "sha256": "b945f59038722da10eef10fb1ed9cd5f3d20b18d2d84f85a32babecbbf48ff76",
+        "size_bytes": 83288,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_Arteon_2.0_TSI_4MOTION_(2024)_(54732949872).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "skoda_superb_iv_b9": [
+      {
+        "file": "skoda_superb_iv_b9/1.webp",
+        "sha256": "a8343625d7001733811f5745e5cbd3beddb67cc43520174bcd228eaa4e482c88",
+        "size_bytes": 67016,
+        "author": "Ssu",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Skoda_Superb_station_wagon.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_superb_iv_b9/2.webp",
+        "sha256": "7302e25b24c6ee570605da087f18d001f88adc5d9b6fcb41e786d9e3b519cc5f",
+        "size_bytes": 112536,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_%C5%A0koda_Superb.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "skoda_superb_iv_b9/3.webp",
+        "sha256": "37745fdc79e8c80ea8cbda7c48a3e430be00528d255ca570470b66cf6d102622",
+        "size_bytes": 75350,
+        "author": "Ssu",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Skoda_Superb_stasjonsvogn.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "skoda_superb_iv_b9/4.webp",
+        "sha256": "d6f2d6e10ac553f2cdfcfb617aee9a89ee3974330471ead6d7322ae895190b0f",
+        "size_bytes": 77808,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_%C5%A0koda_Superb_(cropped).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "skoda_superb_iv_b9/5.webp",
+        "sha256": "572bbbfb32dc147fc8f35011396ab29845cfb91844f3251b69075c5844d4b48b",
+        "size_bytes": 78464,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_IV_Combi_Automesse_Ludwigsburg_2024_IMG_1400.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

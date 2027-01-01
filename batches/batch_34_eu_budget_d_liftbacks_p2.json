@@ -1,0 +1,481 @@
+{
+  "cars": [
+    {
+      "id": "peugeot_301_citroen_c_elysee",
+      "brand": "Peugeot / Citroën",
+      "model": "301 / C-Elysée",
+      "generation": "FL (2017–2023)",
+      "year_from": 2017,
+      "year_to": 2023,
+      "restyling_year": 2017,
+      "restyling_note": "В рестайлинге 2017 года оба близнеца получили обновлённую переднюю часть с LED-ДХО, задние 3D-фонари и новую мультимедиа с 7-дюймовым экраном (поддержка Apple CarPlay и Android Auto), а главная техническая модернизация — замена старого 4-ступенчатого автомата AL4 на надёжный 6-ступенчатый японский Aisin EAT6 на моторе 1.6 VTi.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/peugeot_301_citroen_c_elysee/1.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_301_citroen_c_elysee/2.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_301_citroen_c_elysee/3.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_301_citroen_c_elysee/4.webp|https://erushic.github.io/auto-advisor-db/images/peugeot_301_citroen_c_elysee/5.webp",
+      "market_context": {
+        "price_min_usd": 6500,
+        "price_max_usd": 12500,
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "renault_dacia_logan_ii_iii",
+          "fiat_tipo_sedan_356",
+          "skoda_rapid_nh3_ii"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Рестайлинг 2017–2023 гг. с дизелем 1.6 HDi / BlueHDi (92–100 л.с.) на 5-ступенчатой механике (расход 4–5 л и огромный ресурс) либо проверенный атмосферный 1.6 VTi (EC5, 115 л.с.) в паре с новым 6-ступенчатым автоматом Aisin (EAT6).",
+        "avoid_variants": [
+          "Трёхцилиндровый 1.2 PureTech (EB2) с ремнём ГРМ в масляной ванне — при несвоевременной замене масла ремень расслаивается и забивает маслоприёмник",
+          "Экземпляры после работы в такси с огромным скрученным пробегом и уставшим салоном"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 165,
+        "clearance_note": "Честные 160–165 мм и энергоёмкая подвеска (адаптированная для плохих дорог) — один из лучших клиренсов в бюджетном классе.",
+        "trunk_liters": 506,
+        "trunk_note": "Огромный багажник (506 л), но крышка крепится на массивных петлях, съедающих часть полезного пространства по бокам."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Кузов оцинкован достойно — ржавеет намного медленнее Renault Logan II, следить стоит лишь за сколами на арках и кромке крышки багажника."
+      },
+      "body_scores": {
+        "comfort_noise": 3,
+        "safety": 4
+      },
+      "body_pros": [
+        "Неубиваемый, ресурсный дизель 1.6 HDi (DV6) и отличный 1.6 VTi (EC5) в паре с 6AT Aisin",
+        "Очень просторный задний ряд (благодаря базе 2652 мм) и большой багажник (506 л)",
+        "Мягкая энергоёмкая подвеска и низкая стоимость содержания"
+      ],
+      "body_cons": [
+        "Бюджетный пластик, кнопки стеклоподъёмников на центральной консоли и слабая шумоизоляция",
+        "Проблемный ремень ГРМ в масле на 1.2 PureTech"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках BSI и ABS при диагностике через DiagBox.",
+        "Затёртый руль и следы работы в такси (задний диван, петли дверей)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2017,
+          "year_to": 2023,
+          "title": "Проверка типа двигателя (избегай 1.2 PureTech) и течей масла",
+          "what_to_look": "На 1.6 HDi проверь сухость поддона, турбины и форсунок; на 1.6 EC5 (VTi) — отсутствие течей антифриза из корпуса термостата и масла из-под клапанной крышки.",
+          "bargain_usd": 350,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2017,
+          "year_to": 2023,
+          "title": "Передние рычаги, стойки стабилизатора и задняя балка",
+          "what_to_look": "Проверь отсутствие стуков в передней подвеске на мелких кочках.",
+          "bargain_usd": 200,
+          "severity": "LOW"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "16_hdi_dv6_5mt",
+          "label": "1.6 HDi / BlueHDi (92–100 л.с.) • 5MT FWD",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD",
+          "year_from": 2017,
+          "year_to": 2021,
+          "market_note": "Official / EU (DV6)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Главный козырь 301 / C-Elysée: проверенный временем 8-клапанный чугунный дизель DV6DTED в паре с простой механикой расходует 4–5 л солярки и спокойно выхаживает 400+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для больших пробегов, работы, семьи и плохих дорог с минимальными расходами на топливо.",
+            "not_for": "Для коротких зимних поездок по городу без прогрева."
+          },
+          "engine_code": "1.6 DV6DTED / DV6FD",
+          "engine_plain": "Ременной 8-клапанный турбодизель (ремень ГРМ с помпой менять раз в 80–100 тыс. км). Простой, тяговитый и очень надёжный.",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (5W-30 C2).",
+          "transmission_code": "BE4 (5MT)",
+          "transmission_plain": "Классическая надёжная 5-ступенчатая механика.",
+          "resource_km_min": 400000,
+          "resource_note": "400 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 5.4,
+            "fuel_highway_l": 4.0,
+            "fuel_note": "4.8–5.8 л в городе; 3.6–4.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр на трассе живёт долго, в городе требует периодических прожигов.",
+            "adblue_note": "На версиях BlueHDi (99–100 л.с.) стоит система AdBlue (на 92 л.с. её обычно нет).",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна при своевременной замене топливного фильтра."
+          },
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Копеечные расходники и огромное количество недорогих аналогов PSA.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ с помпой, масло ДВС, топливный фильтр, проверка форсунок и DPF.",
+            "expensive_parts": [
+              "Форсунки и турбокомпрессор (на больших пробегах)",
+              "Бак AdBlue (на версиях BlueHDi)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Рекордная экономичность (4–5.5 л дизеля) и огромный ресурс",
+            "Отличная тяга с низких оборотов"
+          ],
+          "powertrain_cons": [
+            "Только механика на дизеле",
+            "Много машин после работы в такси"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2017,
+              "year_to": 2021,
+              "title": "Проверка пробега в BSI, коррекций форсунок и AdBlue",
+              "what_to_look": "Через DiagBox сверь пробег и проверь отсутствие ошибок по системе мочевины (на BlueHDi).",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2021,
+              "title": "Холодный пуск и сухость форсунок",
+              "what_to_look": "Отсутствие дыма и следов солярки/масла в колодцах форсунок.",
+              "bargain_usd": 300,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fiat_tipo_sedan_356",
+      "brand": "Fiat",
+      "model": "Tipo Sedan",
+      "generation": "356 (2016–2026, рестайлинг 2020)",
+      "year_from": 2016,
+      "year_to": 2026,
+      "restyling_year": 2020,
+      "restyling_note": "В рестайлинге 2020 года Tipo получил новый логотип, светодиодную оптику (фары и фонари), цифровую приборку, 10.25-дюймовый экран Uconnect 5 и новый турбомотор 1.0 FireFly (100 л.с.), но на официальных рынках сохранил и простой атмосферник 1.4 Fire.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/1.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/2.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/3.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/4.webp|https://erushic.github.io/auto-advisor-db/images/fiat_tipo_sedan_356/5.webp",
+      "market_context": {
+        "price_min_usd": 6800,
+        "price_max_usd": 14500,
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "renault_dacia_logan_ii_iii",
+          "peugeot_301_citroen_c_elysee",
+          "skoda_rapid_nh3_ii"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Fiat Tipo 1.6 E-torQ (110 л.с.) с классическим 6-ступенчатым автоматом Aisin (для города под ГБО) либо экономичный итальянский дизель 1.6 MultiJet II (120–130 л.с.) на механике — намного комфортнее и тише Logan/301 при сопоставимой цене.",
+        "avoid_variants": [
+          "Базовый 1.4 Fire (95 л.с.) для частой езды по трассе (очень скромная динамика и умеренный аппетит к маслу на больших пробегах)",
+          "Экземпляры со скрученным пробегом после корпоративных парков и такси"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 150,
+        "clearance_note": "Около 145–155 мм — комфортный, собранный европейский седан.",
+        "trunk_liters": 520,
+        "trunk_note": "Огромный багажник на 520 л правильной формы."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Кузов оцинкован хорошо (собирается в Турции на современном заводе Tofas) — коррозия для свежих машин нехарактерна."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 4
+      },
+      "body_pros": [
+        "Заметно тише, комфортнее и солиднее внутри, чем Logan и 301/C-Elysée",
+        "Классический 6-ступенчатый автомат Aisin на версии 1.6 E-torQ и сверхнадёжный дизель 1.6 MultiJet",
+        "Огромный багажник (520 л) и выгодная цена покупки на вторичном рынке"
+      ],
+      "body_cons": [
+        "Невысокая ликвидность по сравнению с Skoda Rapid и Renault Logan",
+        "Простая отделка нижней части салона и скромная динамика базового 1.4 Fire (95 л.с.)"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках MultiECUScan (ABS, ЭБУ двигателя).",
+        "Затёртый руль и выработка на тормозных дисках."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2016,
+          "year_to": 2026,
+          "title": "Проверка уровня масла (на 1.4 Fire) и состояния теплообменника",
+          "what_to_look": "На 1.4 Fire проверь щуп масла (двигатель любит подъедать масло при трассовой езде на высоких оборотах) и отсутствие течей антифриза.",
+          "bargain_usd": 300,
+          "severity": "MEDIUM"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2016,
+          "year_to": 2026,
+          "title": "Стойки стабилизатора, опорные подшипники и передние рычаги",
+          "what_to_look": "Проверь отсутствие стуков в передней подвеске на мелких неровностях.",
+          "bargain_usd": 200,
+          "severity": "LOW"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "16_etorq_6at_aisin",
+          "label": "1.6 E-torQ (110 л.с.) • 6AT Aisin FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "EXCELLENT",
+          "drive_type": "FWD",
+          "year_from": 2016,
+          "year_to": 2020,
+          "market_note": "Official / EU (с 6AT)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальный выбор для города: простой цепной атмосферник с распределённым впрыском MPI отлично дружит с ГБО 4-го поколения, а в паре с неубиваемым 6-ступенчатым автоматом Aisin спокойно выхаживает 300+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для спокойной городской езды под ГБО, когда хочется комфортнее и тише Logan.",
+            "not_for": "Для динамичных обгонов на трассе."
+          },
+          "engine_code": "1.6 E-torQ (55268036)",
+          "engine_plain": "Чугунный цепной атмосферник с распределённым впрыском MPI и гидрокомпенсаторами. Очень простой и ресурсный.",
+          "oil_consumption_note": "Минимальный при замене раз в 8–10 тыс. км (5W-30).",
+          "transmission_code": "Aisin AW60T (6AT)",
+          "transmission_plain": "Надёжный классический 6-ступенчатый гидроавтомат; замена масла раз в 60 тыс. км.",
+          "resource_km_min": 300000,
+          "resource_note": "300 000+ км при своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 9.2,
+            "fuel_highway_l": 6.2,
+            "fuel_note": "8.4–10.2 л бензина (или 10.5–12 л газа) в городе; 5.6–6.8 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Простое и недорогое обслуживание, доступные запчасти.",
+            "first_maintenance_after_buy": "Масло ДВС, свечи, замена жидкости в 6AT Aisin.",
+            "expensive_parts": [
+              "Модуль термостата",
+              "Цепь ГРМ (на пробегах 200+ тыс. км)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Простой чугунный мотор с гидрокомпенсаторами под ГБО 4-го поколения",
+            "Классический 6-ступенчатый автомат Aisin"
+          ],
+          "powertrain_cons": [
+            "Невысокая динамика в городе и на трассе",
+            "Ниже ликвидность, чем у VAG и Renault"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2016,
+              "year_to": 2020,
+              "title": "Плавность 6AT Aisin на горячую",
+              "what_to_look": "Убедись в мягких переключениях без пинков на переходе 2–3.",
+              "bargain_usd": 400,
+              "severity": "MEDIUM"
+            },
+            {
+              "zone": "ENGINE",
+              "year_from": 2016,
+              "year_to": 2020,
+              "title": "Проверка уровня масла и сухости блока",
+              "what_to_look": "Отсутствие подтёков масла и антифриза.",
+              "bargain_usd": 250,
+              "severity": "LOW"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "opel_insignia_b",
+      "brand": "Opel",
+      "model": "Insignia B",
+      "generation": "Grand Sport / Sports Tourer (Z18, 2017–2022, рестайлинг 2020)",
+      "year_from": 2017,
+      "year_to": 2022,
+      "restyling_year": 2020,
+      "restyling_note": "Последняя настоящая разработка Opel на платформе GM E2XX (родственник Chevrolet Malibu IX, но на голову выше по материалам и оснащению!). В рестайлинге 2020 года обновили матричные фары IntelliLux LED (до 84 диодов), бамперы и перешли на новые моторы 1.5/2.0 Turbo и дизель 2.0.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/opel_insignia_b/1.webp|https://erushic.github.io/auto-advisor-db/images/opel_insignia_b/2.webp|https://erushic.github.io/auto-advisor-db/images/opel_insignia_b/3.webp|https://erushic.github.io/auto-advisor-db/images/opel_insignia_b/4.webp|https://erushic.github.io/auto-advisor-db/images/opel_insignia_b/5.webp",
+      "market_context": {
+        "price_min_usd": 12500,
+        "price_max_usd": 24500,
+        "common_origins": [
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "renault_talisman_sm6",
+          "volkswagen_arteon_3h",
+          "skoda_superb_iv_b9"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Insignia B (2018–2020 гг.) в кузове лифтбэк Grand Sport или универсал Sports Tourer с проверенным дизелем 2.0 CDTi (B20DTH, 170 л.с.) и классическим 8-ступенчатым автоматом Aisin — максимум автомобиля, опций (матричные фары, кресла AGR) и тишины за деньги бюджетного кроссовера.",
+        "avoid_variants": [
+          "Бензиновый 1.5 Turbo (B15SFT) первых лет (2017–2018 гг.) без эндоскопии поршней (эффект LSPI от плохого бензина и старого масла)",
+          "Дизели 1.6 CDTi (B16DTH) с громким лязгом цепи ГРМ при холодном пуске (цепь стоит со стороны КПП — дорогая замена)"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 145,
+        "clearance_note": "Около 140–145 мм (на редкой приподнятой версии Country Tourer 4x4 — до 165–170 мм).",
+        "trunk_liters": 490,
+        "trunk_note": "Практичный кузов лифтбэк Grand Sport (490 л до полки, 1450 л со сложенным диваном); у универсала Sports Tourer — 560 л."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов на платформе E2XX отлично оцинкован — коррозии не подвержен."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Фантастическое соотношение «цена / количество автомобиля»: выглядит и едет на уровне VW Arteon / Passat, но стоит заметно дешевле",
+        "Шикарные ортопедические кресла AGR, матричные фары IntelliLux LED и тихий просторный салон",
+        "Надёжный классический 8-ступенчатый автомат Aisin на дизеле 2.0 CDTi"
+      ],
+      "body_cons": [
+        "Очень дорогие матричные фары IntelliLux LED (при повреждении в ДТП)",
+        "Скрученные пробеги у многих пригнанных из Европы дизельных машин",
+        "Замена межраспредвальной цепочки (между валами) на дизеле 2.0 B20DTH к 180–200 тыс. км"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках ЭБУ двигателя, АКПП и DPF при диагностике.",
+        "Затёртый руль и складки на боковине кресла AGR (обычно после 180–220 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2017,
+          "year_to": 2020,
+          "title": "Звук межраспредвальной цепи на 2.0 CDTi (B20DTH) и система AdBlue",
+          "what_to_look": "На холодную послушай верхнюю часть двигателя (шелест/лязг — износ цепи между распредвалами) и проверь отсутствие ошибок по датчикам NOx / AdBlue.",
+          "bargain_usd": 600,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2017,
+          "year_to": 2022,
+          "title": "Проверка матричных фар IntelliLux LED и электроники",
+          "what_to_look": "Проверь отсутствие запотевания и ошибок по матричному свету (замена одной фары стоит очень дорого).",
+          "bargain_usd": 500,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_cdti_b20dth_8at_aisin",
+          "label": "2.0 CDTi (170 л.с.) • 8AT Aisin FWD",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD (или AWD Twinster)",
+          "year_from": 2017,
+          "year_to": 2020,
+          "market_note": "EU / Official (B20DTH)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальная Insignia B для трассы и семьи: тяговитый 2.0 CDTi (400 Н·м) в паре с неубиваемым японским 8-ступенчатым автоматом Aisin расходует всего 5–7 л солярки и легко проходит 300–350 тыс. км при контроле цепи между распредвалами и AdBlue.",
+          "who_is_it_for": {
+            "ideal_for": "Для дальних поездок и тех, кто хочет большой, тихий и богато оснащённый лифтбэк D-класса за разумный бюджет.",
+            "not_for": "Для коротких городских поездок в мороз."
+          },
+          "engine_code": "2.0 CDTi B20DTH (D20DTH)",
+          "engine_plain": "Чугунный ременной турбодизель (ремень ГРМ менять раз в 100 тыс. км, а малую цепь между распредвалами — по звуку к 180–200 тыс. км).",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (5W-30 dexos2).",
+          "transmission_code": "Aisin AWF8F35 (8AT)",
+          "transmission_plain": "Надёжный классический 8-ступенчатый гидроавтомат; замена масла каждые 50–60 тыс. км.",
+          "resource_km_min": 320000,
+          "resource_note": "320 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 7.6,
+            "fuel_highway_l": 5.2,
+            "fuel_note": "6.8–8.4 л в городе; 4.6–5.8 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр на трассе живёт 220+ тыс. км.",
+            "adblue_note": "Система SCR (AdBlue) обязательна — часто требуют замены датчики NOx.",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна при своевременной замене топливного фильтра."
+          },
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Доступное ТО, но датчики NOx AdBlue, матричные фары и цепь между распредвалами требуют бюджета.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ с помпой, проверка малой цепи между распредвалами, масло ДВС dexos2, замена жидкости в 8AT Aisin.",
+            "expensive_parts": [
+              "Датчики NOx системы AdBlue и сажевый фильтр",
+              "Матричные фары IntelliLux LED"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 4,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Отличная тяга 400 Н·м и экономичность 5–7.5 л дизеля",
+            "Классический 8-ступенчатый автомат Aisin"
+          ],
+          "powertrain_cons": [
+            "Капризные датчики NOx системы AdBlue",
+            "Межраспредвальная цепочка требует внимания к 180–200 тыс. км"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2017,
+              "year_to": 2020,
+              "title": "Проверка DPF, AdBlue и коррекций форсунок",
+              "what_to_look": "Убедись в отсутствии ошибок по датчикам NOx и массе сажи в сажевом фильтре.",
+              "bargain_usd": 650,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2017,
+              "year_to": 2020,
+              "title": "Плавность 8AT Aisin",
+              "what_to_look": "Мягкие переключения без толчков на горячую.",
+              "bargain_usd": 450,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

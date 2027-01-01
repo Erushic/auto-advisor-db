@@ -1,7 +1,7 @@
 {
-  "manifest_version": 54,
+  "manifest_version": 55,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T19:49:31Z",
+  "generated_at": "2027-01-01T20:22:21Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8325,7 +8325,68 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [],
+    "genesis_gv90_2026": [
+      {
+        "file": "genesis_gv90_2026/1.webp",
+        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
+        "size_bytes": 53110,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/2.webp",
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
+        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
+        "size_bytes": 60654,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/4.webp",
+        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
+        "size_bytes": 63358,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
+        "size_bytes": 59578,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "acura_rsx_ev_2026": [],
     "mitsubishi_grandis_2026": [
       {
@@ -11106,6 +11167,54 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_BIG854_Berlin_2025.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/2.webp",
+        "sha256": "db943c42a632d7fa7f05024400bb4001e1fd89c9d1c142fd4bd050899aedf822",
+        "size_bytes": 54216,
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/3.webp",
+        "sha256": "226a824a24accb135977bbb94d588676dadf8dd21c73d76f25299c97aa8ebf3d",
+        "size_bytes": 56010,
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/4.webp",
+        "sha256": "0e43b1e5b5d1ddebe8e265a02ed9af8951c75be01390b76b48135ef0c3f1babc",
+        "size_bytes": 138802,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/5.webp",
+        "sha256": "8532fe7101e6436297cd478ad4d31b5b7dffa2b0ca0d4f61d77bae41c327a007",
+        "size_bytes": 73954,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754_(cropped).jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       }
     ],
@@ -20461,54 +20570,6 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/2.webp",
-        "sha256": "0c0c62f3c4a21b20ba3f11a3a748b5eef859ea5aa092d1adba8804c2481c31ef",
-        "size_bytes": 54282,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074648).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/3.webp",
-        "sha256": "38e2e500489efbd08b1793bb9c1a528fb54b8515d397923ad3dbbef08ad54a4e",
-        "size_bytes": 41432,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074649).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/4.webp",
-        "sha256": "f1ce6db07d2c22ee470e574ab1d8ed9ba330d88d09a6c61e3b2c98f6810efd51",
-        "size_bytes": 49388,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050476).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/5.webp",
-        "sha256": "a5268c81738d1102954647350cd7689cfa49606d808dad94836cf7ef0025a6b6",
-        "size_bytes": 62360,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050480).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
     "luxeed_r7_huawei": [
@@ -25491,8 +25552,130 @@
         "modified": true
       }
     ],
-    "audi_a3_sedan_8v_8y": [],
-    "mercedes_cla_c117_c118": [],
+    "audi_a3_sedan_8v_8y": [
+      {
+        "file": "audi_a3_sedan_8v_8y/1.webp",
+        "sha256": "4f9b886f3b27e10e5afa42aee3b10a3cd743a6d6c24a50a95a30254f32230265",
+        "size_bytes": 56944,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Audi_A3_TFSI_110KW_S-Line_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a3_sedan_8v_8y/2.webp",
+        "sha256": "62ec8f421425d6155b1562049e3118b3cdb1e5b9bd5dc7e5a9113e077278a662",
+        "size_bytes": 51736,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Audi_A3_TFSI_110KW_S-Line_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a3_sedan_8v_8y/3.webp",
+        "sha256": "abc8ac226242c5baa314c6b6db55208ee1e12c2ad094e22b353f6a479b21525d",
+        "size_bytes": 74956,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:AUDI_A3_SEDAN_Typ_8V_China_(13).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_a3_sedan_8v_8y/4.webp",
+        "sha256": "5aa493cf52bd51be3f173cbd136cd76e679a1a0cbb55eba63e861bf5cc52321c",
+        "size_bytes": 224300,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A3_083116579.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a3_sedan_8v_8y/5.webp",
+        "sha256": "61632871e42144626a5baa10e31f0852fb90b4ef09a7068e574a4c2fd517a796",
+        "size_bytes": 132350,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A3_175029.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "mercedes_cla_c117_c118": [
+      {
+        "file": "mercedes_cla_c117_c118/1.webp",
+        "sha256": "a24a9178fd4cdbcd57eb8ab7bf008beebb4f70ad39ebb730b03e476a4bf29436",
+        "size_bytes": 70486,
+        "author": "Cutlass",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Mercedes-Benz_CLA_250_4MATIC_in_Polar_White,_front_left,_07-04-2026.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_cla_c117_c118/2.webp",
+        "sha256": "170ba547ec4ccf89dde836c6b0517d37b5775baf470942ec9134d12b1947043e",
+        "size_bytes": 73646,
+        "author": "Cutlass",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Mercedes-Benz_CLA_250_4MATIC_in_Polar_White,_rear_left,_07-04-2026.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_cla_c117_c118/3.webp",
+        "sha256": "b281d11bbf2f27be69af8fc0a2e91795dd297f55b35cfd5043d14010c3a3d15f",
+        "size_bytes": 118760,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B_Coup%C3%A9_(C174,_2025)_(54837710776).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_cla_c117_c118/4.webp",
+        "sha256": "bfee7c7c22d6de2430ca061270781909fe89db09bb283e57326d5795c861791a",
+        "size_bytes": 107214,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B_Coup%C3%A9_(C174,_2025)_(54837938564).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_cla_c117_c118/5.webp",
+        "sha256": "a96541db56d06307832c3495a214d0ce40f6e13c05bac0b56a217ea844ede793",
+        "size_bytes": 122992,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLA_250%2B_Coup%C3%A9_(C174,_2025)_(54837958238).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "mercedes_a_class_v177": [
       {
         "file": "mercedes_a_class_v177/1.webp",
@@ -25552,6 +25735,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_C-CLASS_LWB_SEDAN_(W205)_China_(12).jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "bmw_2_gran_coupe_f44_f74": [
+      {
+        "file": "bmw_2_gran_coupe_f44_f74/1.webp",
+        "sha256": "280d01d1ee74d321689e749076dce022e5ff12f7f16bb09dd0098622df035898",
+        "size_bytes": 52632,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_BMW_2-Series_220_Gran_Coup%C3%A9_M_Sport_Pro.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_2_gran_coupe_f44_f74/2.webp",
+        "sha256": "6a16bdfb081147a2ab452b93c1489306676adc68cb78b23cc0dceab506cc7ee4",
+        "size_bytes": 46300,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_BMW_218i_Gran_Coupe_Sport_in_Metallic_Black_Sapphire,_front_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_2_gran_coupe_f44_f74/3.webp",
+        "sha256": "ea9e4166e9375d5400ffeb3d44042742949f195792aca27a74866295d9be1af3",
+        "size_bytes": 108890,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_2-Series_Gran_Coup%C3%A9_(F44)_218i_(2023)_(53327033390).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_2_gran_coupe_f44_f74/4.webp",
+        "sha256": "348557f84bec290ceb513845e78e3d33755453828ba1ccfa0b43d8680f9b1ff2",
+        "size_bytes": 71260,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_2-Series_Gran_Coup%C3%A9_(F44)_218i_(2022)_(53334141869).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_2_gran_coupe_f44_f74/5.webp",
+        "sha256": "66146ab0716071ca320d83361c3d9d7964e4e576404a7c921ad84d51f7c537d7",
+        "size_bytes": 77024,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_4-Series_Gran_Coup%C3%A9_(G26)_420d_(2022)_(52915642563).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "audi_a5_f5_b10": [
+      {
+        "file": "audi_a5_f5_b10/1.webp",
+        "sha256": "a8b67e9f1114c94002e764ce3cc5dfa694c2472efc1a72b7a848af26251eb506",
+        "size_bytes": 63602,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A5_Sportback_50_TDI_(2023)_(54723688919).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a5_f5_b10/2.webp",
+        "sha256": "043f09c3eb34da6fc0ba9f3dd1246a8697311260bc1649fa95fe9e0bffae168d",
+        "size_bytes": 52874,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A5_Sportback_35_TDI_(F5,_2023)_(53333797881).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a5_f5_b10/3.webp",
+        "sha256": "bf9c9b8ae941d7c98393e25f1171d2690c6f90eb82e2569107a8faf1ec8562bd",
+        "size_bytes": 42938,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A5_Sportback_2.0_TDI_(2021)_(53513766376).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a5_f5_b10/4.webp",
+        "sha256": "83a700571e9e7355431762a1c44aa80269aa9e7de155247c16e8cc38207b69e2",
+        "size_bytes": 67884,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A5_Sportback_40_TFSI_(F5,_2020)_(52914443203).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "audi_a5_f5_b10/5.webp",
+        "sha256": "7a3485205dcaf80d54b69769172f486f3505956bd302a5f2e72625ef358d08cc",
+        "size_bytes": 102152,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_A5_Sportback_2.0_TFSI_S_Line_(2018)_(54857908499).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "bmw_4_gran_coupe_f36_g26": [
+      {
+        "file": "bmw_4_gran_coupe_f36_g26/1.webp",
+        "sha256": "b8b5019a8fa1303e561490230a13736798a95ec0feb478c909ed6204d54cf675",
+        "size_bytes": 71342,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_M440i_xDrive_Gran_Coup%C3%A9_(G26,_2025)_(54858606027).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_4_gran_coupe_f36_g26/2.webp",
+        "sha256": "b9d4774c6feb0e419424124612589efc450e9d3d9f312daa6a773f5c5bdc0f38",
+        "size_bytes": 75900,
+        "author": "Charles",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_M850i_xDrive_Gran_Coup%C3%A9_(G16,_2022)_(55682581548).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_4_gran_coupe_f36_g26/3.webp",
+        "sha256": "7b93b0ed65854395f17dd02278b2aa92d804a9ac6ff36f57f6202e7d6258a691",
+        "size_bytes": 73762,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2022_(422)_-_Roman-tei_a_g_s._BMW_4_series_GranCoupe_Complete_ver.I.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_4_gran_coupe_f36_g26/4.webp",
+        "sha256": "337dae8a9dff3d93d8c27ca928f20840cc90a39b3534bec5158dac3427164a87",
+        "size_bytes": 77426,
+        "author": "Tokumeigakarinoaoshima",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2022_(423)_-_Roman-tei_a_g_s._BMW_4_series_GranCoupe_Complete_ver.I.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_4_gran_coupe_f36_g26/5.webp",
+        "sha256": "4e11fdce3a52f5cf621bd8cc2cc2bf210507191240251d8066f2e6b556cb18bb",
+        "size_bytes": 167124,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_4-Series_Gran_Coup%C3%A9_(F36)_430xi_(2019)_(52018412786).jpg",
+        "attribution_required": true,
+        "share_alike": false,
         "modified": true
       }
     ]

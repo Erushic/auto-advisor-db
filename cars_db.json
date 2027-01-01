@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "db_version": 181,
+  "db_version": 182,
   "generated_at": "2027-01-01",
   "cars": [
     {
@@ -98071,6 +98071,489 @@
               "title": "Плавность 8AT Aisin",
               "what_to_look": "Мягкие переключения без толчков на горячую.",
               "bargain_usd": 450,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "renault_talisman_sm6",
+      "brand": "Renault / Samsung",
+      "model": "Talisman / SM6",
+      "generation": "I (2016–2022, рестайлинг 2020)",
+      "year_from": 2016,
+      "year_to": 2022,
+      "restyling_year": 2020,
+      "restyling_note": "В рестайлинге 2020 года Talisman получил матричные фары LED Matrix Vision, цифровую приборку 10.2 дюйма, обновлённую мультимедиа Easy Link (вместо R-Link 2) и перешёл на дизели 1.7 / 2.0 Blue dCi (с AdBlue) и бензиновый 1.3 TCe.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_talisman_sm6/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_talisman_sm6/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_talisman_sm6/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_talisman_sm6/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_talisman_sm6/5.webp",
+      "market_context": {
+        "price_min_usd": 11500,
+        "price_max_usd": 22500,
+        "common_origins": [
+          "EUROPE",
+          "KOREA"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "opel_insignia_b",
+          "volkswagen_arteon_3h",
+          "skoda_superb_iv_b9"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Европейский Talisman 1.5 dCi (K9K, 110 л.с., 2016–2018 гг. — эталон экономичности без AdBlue) либо 1.6 dCi (130 л.с., одна турбина) с 6-ступенчатой механикой или «мокрой» EDC6 (DW6) в комплектации Initiale Paris с подруливающей задней осью 4Control.",
+        "avoid_variants": [
+          "Битурбо-дизель 1.6 dCi BiTurbo (R9M 160 л.с.) на пробегах 200+ тыс. км без истории обслуживания (тепловые нагрузки, трещины блока и дорогая двойная турбина)",
+          "Корейский Samsung SM6 2.0 LPi с «сухим» роботом или уставшей задней полузависимой балкой"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 145,
+        "clearance_note": "Около 145 мм — комфортный европейский трассовый лайнер.",
+        "trunk_liters": 608,
+        "trunk_note": "Огромный багажник седана (608 л) с удобной глубиной; у универсала Grandtour — 572 л до шторки и 1681 л со сложенным диваном."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов (с пластиковыми передними крыльями) отлично оцинкован и почти не ржавеет."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Фантастическое соотношение цены, дизайна и опций (массаж, вентиляция, музыка Bose, подруливающая задняя ось 4Control)",
+        "Сверхнадёжный и экономичный 1.5 dCi (K9K) на ранних машинах 2016–2018 гг. (расход 4.5–6 л)",
+        "Огромный багажник (608 л) и хорошая шумоизоляция"
+      ],
+      "body_cons": [
+        "Капризный и дорогой в ремонте битурбо-дизель 1.6 dCi (160 л.с.)",
+        "Мало места по высоте сзади и жёстковатая на ямах задняя балка (даже на версиях с 4Control)",
+        "Скрученные пробеги у большинства пригнанных из Европы дизельных машин"
+      ],
+      "mileage_rollback_clues": [
+        "Реальный пробег в блоке ABS, сажевом фильтре и EDC через PyRen / Clip.",
+        "Затёртый руль и складки на боковине водительского кресла (обычно после 180–220 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2016,
+          "year_to": 2022,
+          "title": "Проверка пробега в ABS, коррекций форсунок и состояния DPF/AdBlue",
+          "what_to_look": "Обязательно подключи PyRen/Clip: сверь реальный пробег, проверь ошибки по системе AdBlue (на версиях с 2019 г.) и остаток сцеплений в роботе EDC.",
+          "bargain_usd": 650,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2016,
+          "year_to": 2022,
+          "title": "Механизм 4Control (задняя подруливающая ось) и передние стойки",
+          "what_to_look": "На версиях с 4Control проверь отсутствие скрипов, люфта и ошибок по актуатору поворота задних колёс, а также сухость амортизаторов с регулируемой жёсткостью.",
+          "bargain_usd": 500,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "15_dci_k9k_edc6_6mt",
+          "label": "1.5 dCi K9K (110 л.с.) • 6MT / 6-EDC (DW6) FWD",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD",
+          "year_from": 2016,
+          "year_to": 2019,
+          "market_note": "EU (без AdBlue, до 2019 г.)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Самый беспроблемный Talisman: легендарный чугунный K9K на 110 л.с. прост, дёшев в ремонте, не имеет проблемной системы мочевины AdBlue и легко проходит 350–400+ тыс. км с расходом 4.5–6 л солярки.",
+          "who_is_it_for": {
+            "ideal_for": "Для спокойной семейной и трассовой езды с минимальными затратами на топливо и обслуживание.",
+            "not_for": "Для любителей динамичных обгонов на автобане (разгон около 11.9 с до 100 км/ч)."
+          },
+          "engine_code": "1.5 dCi K9K",
+          "engine_plain": "Чугунный ременной турбодизель (ремень ГРМ менять раз в 60–80 тыс. км). Простой, ресурсный и очень экономичный.",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (5W-30 RN0720).",
+          "transmission_code": "TL4 (6MT) / Getrag 6DCT450 (DW6 «мокрый» робот)",
+          "transmission_plain": "Механика вечна; «мокрый» робот EDC6 требует замены масла каждые 50–60 тыс. км.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000–400 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 5.8,
+            "fuel_highway_l": 4.4,
+            "fuel_note": "5.2–6.4 л в городе; 4.0–4.8 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр на трассе живёт 220–250 тыс. км.",
+            "adblue_note": "На дорестайлинговых 1.5 dCi 110 л.с. (Euro 6b) системы AdBlue нет.",
+            "fuel_system_note": "Топливная система Continental/Siemens надёжна при своевременной замене топливного фильтра."
+          },
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Копеечные расходники по мотору K9K и огромное количество аналогов Renault.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ с помпой, масло ДВС RN0720, топливный фильтр, замена масла в EDC (если робот).",
+            "expensive_parts": [
+              "Форсунки и турбокомпрессор (на больших пробегах)",
+              "Сцепление и маховик EDC"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Рекордная экономичность (4.5–6 л дизеля) и отсутствие AdBlue",
+            "Простой и ресурсный мотор K9K (350–400+ тыс. км)"
+          ],
+          "powertrain_cons": [
+            "Спокойная динамика в таком крупном кузове",
+            "Большая доля машин со скрученным пробегом из Европы"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2016,
+              "year_to": 2019,
+              "title": "Проверка пробега, форсунок и сухости патрубков турбины",
+              "what_to_look": "Убедись в отсутствии дыма на холодную и ошибок по давлению в топливной рампе.",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2016,
+              "year_to": 2019,
+              "title": "Плавность переключений EDC",
+              "what_to_look": "Робот должен трогаться мягко, без рывков и вибрации при переходе 1–2–3.",
+              "bargain_usd": 500,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volkswagen_arteon_3h",
+      "brand": "Volkswagen",
+      "model": "Arteon",
+      "generation": "3H (2017–2024, рестайлинг 2020)",
+      "year_from": 2017,
+      "year_to": 2024,
+      "restyling_year": 2020,
+      "restyling_note": "В рестайлинге 2020 года Arteon получил переднюю светодиодную перемычку в решётке радиатора, новый руль (с сенсорными кнопками), обновлённый блок климата, шумоизолирующие стёкла, кузов универсал Shooting Brake, гибрид eHybrid и заряженную версию R (320 л.с.).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_arteon_3h/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_arteon_3h/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_arteon_3h/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_arteon_3h/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_arteon_3h/5.webp",
+      "market_context": {
+        "price_min_usd": 19500,
+        "price_max_usd": 41000,
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Очень популярен и из Европы (дизель 2.0 TDI 150/190/200/240 л.с.), и с аукционов США (исключительно бензиновый 2.0 TSI 268–300 л.с. с классическим 8-ступенчатым автоматом Aisin на 2019–2021 гг. и с DSG DQ381 на 2022–2023 гг.).",
+        "competitor_ids": [
+          "skoda_superb_iv_b9",
+          "opel_insignia_b",
+          "renault_talisman_sm6"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Европейский Arteon 2.0 TDI (150 или 190/200 л.с.) с «мокрой» 7-ступенчатой DSG DQ381 (желательно 4Motion) либо американский 2.0 TSI (268 л.с.) с классическим 8-ступенчатым автоматом Aisin (2019–2021 гг.) — один из самых красивых и практичных лифтбэков D-класса.",
+        "avoid_variants": [
+          "Европейский битурбо-дизель 2.0 BiTDI (240 л.с.) на пробегах 200+ тыс. км без эндоскопии (повышенные тепловые нагрузки и дорогая двойная турбина)",
+          "Экземпляры с разбитой передней LED-оптикой или безрамочными стёклами после сильных ДТП (очень дорогие кузовные панели)"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 138,
+        "clearance_note": "Около 135–145 мм (европейская настройка под автобаны; длинный передний свес требует аккуратности у бордюров).",
+        "trunk_liters": 563,
+        "trunk_note": "Огромный и очень практичный кузов лифтбэк: 563 л до полки и 1557 л со сложенным задним диваном (у Shooting Brake — 565 л)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Отличная двухсторонняя оцинковка VAG — коррозии не подвержен."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Потрясающий дизайн с безрамочными дверями в сочетании с огромным салоном и багажником лифтбэка (563 л)",
+        "Полная техническая унификация по моторам, коробкам и подвеске с массовым VW Passat B8",
+        "Американская версия 2.0 TSI (2019–2021) комплектуется неубиваемым классическим 8AT Aisin"
+      ],
+      "body_cons": [
+        "Высокая стоимость кузовных деталей, оптики и безрамочных стёкол",
+        "Хронические течи пластикового корпуса помпы/термостата на бензиновых 2.0 TSI",
+        "Сенсорные кнопки на руле и климате (на рестайлинге 2020+)"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DSG, ABS и двигателя при диагностике через VCDS / ODIS.",
+        "Затёртый руль и складки на боковине кресла (обычно после 150–180 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "BODY",
+          "year_from": 2017,
+          "year_to": 2024,
+          "title": "Регулировка безрамочных стёкол и состояние адаптивных стоек DCC",
+          "what_to_look": "Проверь плотность прилегания всех четырёх безрамочных стёкол (не должно быть свиста ветра на трассе и протечек) и осмотри дорогие амортизаторы DCC на подтёки.",
+          "bargain_usd": 600,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "ENGINE",
+          "year_from": 2017,
+          "year_to": 2024,
+          "title": "Течь помпы/термостата (2.0 TSI) или AdBlue/маховик (2.0 TDI)",
+          "what_to_look": "На 2.0 TSI осмотри стык пластиковой помпы под впуском на антифриз; на 2.0 TDI проверь стук маховика на холодную и ошибки по датчикам NOx.",
+          "bargain_usd": 650,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_tdi_ea288_dq381_arteon",
+          "label": "2.0 TDI EA288 / Evo (150–200 л.с.) • 7-DSG DQ381 (FWD / 4Motion)",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD / AWD (4Motion)",
+          "year_from": 2017,
+          "year_to": 2024,
+          "market_note": "EU / Official (Arteon TDI)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальный дальнебойный гран-турер: экономичный и тяговитый дизель EA288 (расход на трассе 4.5–5.5 л!) в паре с крепкой «мокрой» 7-ступенчатой DSG DQ381 спокойно выхаживает 350+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для дальних поездок и тех, кто хочет эффектный, вместительный и экономичный лифтбэк D-класса.",
+            "not_for": "Для сугубо коротких зимних поездок по городу."
+          },
+          "engine_code": "2.0 TDI EA288 / Evo",
+          "engine_plain": "Ременной турбодизель (ремень ГРМ с помпой менять каждые 120 тыс. км). Надёжен, экономичен и отлично изучен.",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (5W-30 / 0W-30 VW 507.00).",
+          "transmission_code": "DQ381 (7-ступенчатая «мокрая» DSG)",
+          "transmission_plain": "Надёжный «мокрый» робот; замена масла каждые 50–60 тыс. км.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 7.2,
+            "fuel_highway_l": 5.0,
+            "fuel_note": "6.5–8.0 л в городе; 4.5–5.6 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр на трассе живёт 220–250 тыс. км.",
+            "adblue_note": "Система SCR (AdBlue) обязательна — чувствительна к качеству реагента и морозам.",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна."
+          },
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Полная унификация расходников с массовым Passat B8.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ с помпой, масло ДВС, топливный фильтр, замена масла в DQ381 и муфте Haldex (для 4Motion).",
+            "expensive_parts": [
+              "Двухмассовый маховик и датчики NOx AdBlue",
+              "Амортизаторы DCC и фары IQ.Light"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Фантастическая экономичность (4.5–7.5 л дизеля) и ресурс 350+ тыс. км",
+            "Все запчасти ходовой и мотора в наличии от Passat B8"
+          ],
+          "powertrain_cons": [
+            "Капризная система AdBlue",
+            "Дорогие кузовные детали"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2017,
+              "year_to": 2024,
+              "title": "Сверка пробега, DPF и AdBlue через VCDS",
+              "what_to_look": "Убедись в честном пробеге, малом количестве золы в DPF и отсутствии ошибок по NOx.",
+              "bargain_usd": 700,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2024,
+              "title": "Стук двухмассового маховика на холодную",
+              "what_to_look": "При холодном запуске не должно быть глухого металлического лязга снизу.",
+              "bargain_usd": 600,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skoda_superb_iv_b9",
+      "brand": "Skoda",
+      "model": "Superb IV",
+      "generation": "IV (B9, 2024–2026)",
+      "year_from": 2024,
+      "year_to": 2026,
+      "restyling_year": null,
+      "restyling_note": "Новейшее 4-е поколение (на модернизированной платформе MQB Evo): выросло в размерах, сохранило фирменный кузов лифтбэк (и универсал Combi), получило матричные фары второго поколения, три крутилки Smart Dials с мини-экранами на консоли (возврат к физическому управлению!) и обновлённые моторы 1.5 eTSI, 2.0 TSI, 2.0 TDI и PHEV (батарея 25.7 кВт·ч).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_superb_iv_b9/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_iv_b9/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_iv_b9/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_iv_b9/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_superb_iv_b9/5.webp",
+      "market_context": {
+        "price_min_usd": 36000,
+        "price_max_usd": 58000,
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "volkswagen_arteon_3h",
+          "opel_insignia_b",
+          "volkswagen_id7"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Superb IV 2.0 TDI (150 или 193 л.с. 4x4) или 2.0 TSI (204 / 265 л.с. 4x4) с «мокрой» 7-ступенчатой DSG DQ381 — абсолютный эталон простора, практичности и комфорта в D/E-классе.",
+        "avoid_variants": [
+          "Базовый 1.5 eTSI (150 л.с.) с «сухим» роботом DQ200 для езды с полной загрузкой и частых трассовых обгонов (слабая динамика для 5-метрового кузова)"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 148,
+        "clearance_note": "Около 145–155 мм (с пакетом для плохих дорог до 160 мм) — комфортный, собранный семейный и бизнес-лайнер.",
+        "trunk_liters": 645,
+        "trunk_note": "Рекордные в классе 645 л в лифтбэке (1795 л со сложенным диваном) и гигантские 690 л в универсале Combi (1920 л)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Двухсторонняя оцинковка VAG — кузов отлично защищён от коррозии."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Непревзойдённый простор на заднем ряду и рекордный багажник лифтбэка (645 л)",
+        "Блестящий возврат физических крутилок Smart Dials с мини-экранами вместо неудобных сенсорных слайдеров",
+        "Проверенные моторы 2.0 TSI / 2.0 TDI и «мокрая» DSG DQ381"
+      ],
+      "body_cons": [
+        "Высокая цена нового и почти нового автомобиля",
+        "Подрулевой селектор КПП требует привыкания (освободил место на центральной консоли)",
+        "На ранних партиях 2024 года встречались мелкие программные глюки мультимедиа"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DSG, ABS и двигателя через ODIS.",
+        "Следы пескоструя на передней части у трассовых машин."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2024,
+          "year_to": 2026,
+          "title": "Проверка актуального ПО мультимедиа, ассистентов и DCC Pro",
+          "what_to_look": "Убедись в отсутствии ошибок по матричному свету, ассистентам безопасности и работе новых двухклапанных амортизаторов DCC Pro (если установлены).",
+          "bargain_usd": 500,
+          "severity": "MEDIUM"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2024,
+          "year_to": 2026,
+          "title": "Проверка сухости DSG DQ381 и стоек DCC Pro",
+          "what_to_look": "Осмотри днище на отсутствие ударов и подтёков масла.",
+          "bargain_usd": 450,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_tdi_ea288_evo_dq381_b9",
+          "label": "2.0 TDI EA288 Evo (150 / 193 л.с.) • 7-DSG DQ381 (FWD / 4x4)",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD / AWD (4x4)",
+          "year_from": 2024,
+          "year_to": 2026,
+          "market_note": "EU / Official (Superb B9)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальная конфигурация Superb IV для дальних поездок и семьи: модернизированный 2.0 TDI Evo расходует 4.5–6.5 л дизеля, а «мокрая» 7-ступенчатая DSG DQ381 обеспечивает мягкий ход и высокий ресурс.",
+          "who_is_it_for": {
+            "ideal_for": "Для семьи и бизнеса, когда нужен максимально просторный, комфортный и экономичный автомобиль на каждый день.",
+            "not_for": "Для сугубо коротких зимних поездок по городу."
+          },
+          "engine_code": "2.0 TDI EA288 Evo",
+          "engine_plain": "Ременной турбодизель с двойным впрыском AdBlue (Twindosing) и обновлённой терморегуляцией.",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (0W-20 / 0W-30 VW 507.00).",
+          "transmission_code": "DQ381 (7-ступенчатая «мокрая» DSG)",
+          "transmission_plain": "Надёжный «мокрый» робот; замена масла каждые 50–60 тыс. км.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 6.8,
+            "fuel_highway_l": 4.8,
+            "fuel_note": "6.2–7.6 л в городе; 4.3–5.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр на трассе живёт очень долго.",
+            "adblue_note": "Система Twindosing (два катализатора SCR и две форсунки AdBlue) чувствительна к качеству реагента.",
+            "fuel_system_note": "Топливная система Bosch Common Rail надёжна."
+          },
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Полная доступность расходников VAG.",
+            "first_maintenance_after_buy": "Масло ДВС, топливный фильтр, проверка ПО и диагностика DPF/AdBlue.",
+            "expensive_parts": [
+              "Амортизаторы DCC Pro и матричные фары второго поколения",
+              "Датчики NOx системы AdBlue"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Феноменальная экономичность и огромный запас хода на одном баке (>1000 км)",
+            "Максимальный комфорт и простор в классе"
+          ],
+          "powertrain_cons": [
+            "Сложная система Twindosing AdBlue",
+            "Высокая цена нового/свежего авто"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2024,
+              "year_to": 2026,
+              "title": "Проверка ошибок по Twindosing AdBlue и DPF",
+              "what_to_look": "Убедись в отсутствии ошибок по датчикам NOx и системе мочевины.",
+              "bargain_usd": 600,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2024,
+              "year_to": 2026,
+              "title": "Плавность DQ381 и работа DCC Pro",
+              "what_to_look": "Проверь мягкость переключений коробки и отсутствие стуков подвески.",
+              "bargain_usd": 500,
               "severity": "MEDIUM"
             }
           ]

@@ -41577,7 +41577,7 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/acura_rsx_ev_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/acura_rsx_ev_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/acura_rsx_ev_2026/3.webp",
+      "image_url": "",
       "market_context": {
         "price_min_usd": 44000,
         "price_max_usd": 58000,
@@ -55409,7 +55409,7 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/dacia_bigster_2025/1.webp|https://erushic.github.io/auto-advisor-db/images/dacia_bigster_2025/2.webp|https://erushic.github.io/auto-advisor-db/images/dacia_bigster_2025/3.webp|https://erushic.github.io/auto-advisor-db/images/dacia_bigster_2025/4.webp|https://erushic.github.io/auto-advisor-db/images/dacia_bigster_2025/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/dacia_bigster_2025/1.webp",
       "market_context": {
         "price_min_usd": 22500,
         "price_max_usd": 31500,
@@ -82806,7 +82806,7 @@
       "restyling_year": null,
       "restyling_note": "Первый полноразмерный 7-местный кроссовер от американского стартапа Lucid Motors (построен на эволюции 926-вольтовой платформы седана Lucid Air): отличается рекордной энергоэффективностью в классе, запасом хода более 700 км по циклу EPA, встроенным зарядным портом NACS и 34-дюймовым изогнутым OLED-дисплеем.",
       "body_type": "CROSSOVER",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/1.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/1.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/2.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/3.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/4.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/5.webp",
       "market_context": {
         "price_min_usd": 79900,
         "price_max_usd": 115000,
@@ -98570,7 +98570,7 @@
       "restyling_year": 2024,
       "restyling_note": "В рестайлинге 2016 г. (8V FL) появилась цифровая приборка Virtual Cockpit и обновлённая оптика. В 2020 г. вышло 4-е поколение 8Y (MQB Evo) с гранёным дизайном и 48-вольтовым мягким гибридом eTFSI, а в 2024 г. — обновление с новой решёткой радиатора, изменёнными фарами и версией allstreet (хэтч).",
       "body_type": "SEDAN",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/5.webp",
+      "image_url": "",
       "market_context": {
         "price_min_usd": 13500,
         "price_max_usd": 31000,
@@ -98728,7 +98728,7 @@
       "restyling_year": 2019,
       "restyling_note": "В 2019 году вышло 2-е поколение C118: заметно просторнее, мягче и современнее (двойной широкоформатный экран MBUX, новые турбомоторы M260 / M282 и 7/8-ступенчатые «мокрые» роботы). В 2023 г. C118 получил лёгкий фейслифтинг, а в 2025 г. дебютировал новый CLA III (платформа MMA, 800V EV и гибрид).",
       "body_type": "SEDAN",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/5.webp",
+      "image_url": "",
       "market_context": {
         "price_min_usd": 14500,
         "price_max_usd": 42000,

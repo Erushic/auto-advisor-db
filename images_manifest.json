@@ -1,7 +1,7 @@
 {
-  "manifest_version": 53,
+  "manifest_version": 54,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T19:43:00Z",
+  "generated_at": "2027-01-01T19:49:31Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8326,44 +8326,7 @@
       }
     ],
     "genesis_gv90_2026": [],
-    "acura_rsx_ev_2026": [
-      {
-        "file": "acura_rsx_ev_2026/1.webp",
-        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
-        "size_bytes": 61888,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/2.webp",
-        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
-        "size_bytes": 44668,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/3.webp",
-        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
-        "size_bytes": 44344,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      }
-    ],
+    "acura_rsx_ev_2026": [],
     "mitsubishi_grandis_2026": [
       {
         "file": "mitsubishi_grandis_2026/1.webp",
@@ -11143,54 +11106,6 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_BIG854_Berlin_2025.jpg",
         "attribution_required": true,
         "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/2.webp",
-        "sha256": "db943c42a632d7fa7f05024400bb4001e1fd89c9d1c142fd4bd050899aedf822",
-        "size_bytes": 54216,
-        "author": "Y.Leclercq",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_01.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/3.webp",
-        "sha256": "226a824a24accb135977bbb94d588676dadf8dd21c73d76f25299c97aa8ebf3d",
-        "size_bytes": 56010,
-        "author": "Y.Leclercq",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_02.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/4.webp",
-        "sha256": "0e43b1e5b5d1ddebe8e265a02ed9af8951c75be01390b76b48135ef0c3f1babc",
-        "size_bytes": 138802,
-        "author": "Trop86",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "dacia_bigster_2025/5.webp",
-        "sha256": "8532fe7101e6436297cd478ad4d31b5b7dffa2b0ca0d4f61d77bae41c327a007",
-        "size_bytes": 73954,
-        "author": "Trop86",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
         "modified": true
       }
     ],
@@ -20546,6 +20461,54 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/2.webp",
+        "sha256": "0c0c62f3c4a21b20ba3f11a3a748b5eef859ea5aa092d1adba8804c2481c31ef",
+        "size_bytes": 54282,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074648).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/3.webp",
+        "sha256": "38e2e500489efbd08b1793bb9c1a528fb54b8515d397923ad3dbbef08ad54a4e",
+        "size_bytes": 41432,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074649).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/4.webp",
+        "sha256": "f1ce6db07d2c22ee470e574ab1d8ed9ba330d88d09a6c61e3b2c98f6810efd51",
+        "size_bytes": 49388,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050476).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/5.webp",
+        "sha256": "a5268c81738d1102954647350cd7689cfa49606d808dad94836cf7ef0025a6b6",
+        "size_bytes": 62360,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050480).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
       }
     ],
     "luxeed_r7_huawei": [
@@ -25523,6 +25486,70 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "source_url": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Superb_IV_Combi_Automesse_Ludwigsburg_2024_IMG_1400.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "audi_a3_sedan_8v_8y": [],
+    "mercedes_cla_c117_c118": [],
+    "mercedes_a_class_v177": [
+      {
+        "file": "mercedes_a_class_v177/1.webp",
+        "sha256": "f3c7b03ac0da4b6894d0549a631749af89401354087f991bdd35f01bc393266e",
+        "size_bytes": 83360,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Mercedes-Benz_A-Class_A200_Sedan_AMG_Dynamic.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_a_class_v177/2.webp",
+        "sha256": "f038291cd4002ed157ecf0f6248bf4d2bd85ce2540fc163c316f6d99d7c72073",
+        "size_bytes": 81804,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_A-Class_A200_Sedan_AMG_Dynamic.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_a_class_v177/3.webp",
+        "sha256": "4887f873119b4b6ee8731e02ab3a38b41e4aa715de169d50ab79ad8eb5f90d94",
+        "size_bytes": 39646,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-Benz_A-Class_A200_Sedan_Progressive.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_a_class_v177/4.webp",
+        "sha256": "8c4a47e0349f71a40bde5f23f6e56ebcb4492ffbe8e55f4087bbd4358cc05c97",
+        "size_bytes": 52444,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-Benz_A-Class_A200_Sedan_AMG_Dynamic.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_a_class_v177/5.webp",
+        "sha256": "064a62f84faa9a19e74aac5c74a122fd722364cb74d9cf322af81c9adaabec38",
+        "size_bytes": 42772,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:MERCEDES-BENZ_C-CLASS_LWB_SEDAN_(W205)_China_(12).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true

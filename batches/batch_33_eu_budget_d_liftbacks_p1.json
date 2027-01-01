@@ -1,0 +1,550 @@
+{
+  "cars": [
+    {
+      "id": "renault_dacia_logan_ii_iii",
+      "brand": "Renault / Dacia",
+      "model": "Logan / Taliant",
+      "generation": "II FL (2017–2020) & III / Taliant (2020–2026)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2020,
+      "restyling_note": "В рестайлинге 2017 года Logan II получил обновлённые фары с C-образными ДХО и новый руль. В 2020 году вышло 3-е поколение (Dacia Logan III / Renault Taliant) на современной платформе CMF-B (как у Clio V), с более жёстким кузовом, LED-светом в базе, мультимедиа с CarPlay и заводским газовым мотором 1.0 TCe ECO-G (100 л.с.).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/renault_dacia_logan_ii_iii/1.webp|https://erushic.github.io/auto-advisor-db/images/renault_dacia_logan_ii_iii/2.webp|https://erushic.github.io/auto-advisor-db/images/renault_dacia_logan_ii_iii/3.webp|https://erushic.github.io/auto-advisor-db/images/renault_dacia_logan_ii_iii/4.webp|https://erushic.github.io/auto-advisor-db/images/renault_dacia_logan_ii_iii/5.webp",
+      "market_context": {
+        "price_min_usd": 6500,
+        "price_max_usd": 14500,
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "peugeot_301_citroen_c_elysee",
+          "fiat_tipo_sedan_356",
+          "vw_polo_sedan_liftback"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Logan II (2017–2020 гг.) с легендарным дизелем 1.5 dCi (K9K, 90 л.с.) или атмосферником 0.9 TCe / 1.0 SCe на механике — феноменальная всеядность подвески и копеечный ремонт, либо свежий Logan III / Taliant 1.0 TCe ECO-G (заводской газ, 100 л.с.) на 6-ступенчатой механике.",
+        "avoid_variants": [
+          "Экземпляры после работы в такси с реальным пробегом 350–500 тыс. км (главный рынок для Logan)",
+          "Роботизированная коробка Easy-R (односцепленческий «робот» на Logan II) — задумчивая, дёргается в пробках и требует дорогой замены актуатора сцепления"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 162,
+        "clearance_note": "155–165 мм и непробиваемая, длинноходная подвеска — лучший автомобиль в бюджетном классе для плохих дорог и сельской местности.",
+        "trunk_liters": 510,
+        "trunk_note": "Огромный практичный багажник: 510 л на Logan II и 528 л на Logan III / Taliant."
+      },
+      "body_and_rust": {
+        "rust_resistance": "AVERAGE",
+        "rust_plain": "На Logan II ЛКП тонкое, сколы на арках, порогах и кромке багажника быстро зацветают без подкраски. На Logan III (CMF-B) оцинковка и защита от коррозии заметно улучшились."
+      },
+      "body_scores": {
+        "comfort_noise": 3,
+        "safety": 4
+      },
+      "body_pros": [
+        "Неубиваемая, всеядная подвеска и огромный багажник (510–528 л)",
+        "Рекордно дешёвое обслуживание и наличие любых запчастей в каждом автомагазине",
+        "Очень экономичные двигатели: дизель 1.5 dCi (K9K) и заводской газовый 1.0 TCe ECO-G"
+      ],
+      "body_cons": [
+        "Скромная шумоизоляция, бюджетный жёсткий пластик и простая эргономика (особенно на II поколении)",
+        "Огромная доля машин со скрученным пробегом после работы в такси",
+        "Капризный односцепленческий робот Easy-R (на Logan II)"
+      ],
+      "mileage_rollback_clues": [
+        "Пробег в блоке ABS и сажевом фильтре (для дизелей K9K) через PyRen / Clip.",
+        "Затёртый до дыр пластиковый руль, промятая левая боковина кресла и стёртые накладки педалей (начинаются после 150–180 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "BODY",
+          "year_from": 2017,
+          "year_to": 2020,
+          "title": "Проверка на работу в такси и очаги коррозии (арки, пороги, крышка багажника)",
+          "what_to_look": "Осмотри задние арки, нижние кромки дверей и проёмы на ржавчину, проверь петли и уплотнители задних дверей (главный признак бывшего такси).",
+          "bargain_usd": 400,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Передние рычаги, шаровые, рулевая рейка и задняя балка",
+          "what_to_look": "Проверь отсутствие стуков в рулевой рейке и люфта передних шаровых (менять рычаги в сборе дёшево и просто).",
+          "bargain_usd": 200,
+          "severity": "LOW"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "15_dci_k9k_5mt",
+          "label": "1.5 dCi K9K (90–95 л.с.) • 5MT / 6MT FWD",
+          "is_recommended_default": true,
+          "fuel_type": "DIESEL",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "FWD",
+          "year_from": 2017,
+          "year_to": 2022,
+          "market_note": "Official / EU (Logan II FL)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Легендарная рабочая лошадка: чугунный турбодизель K9K с ресурсом 400+ тыс. км расходует всего 4.5–5.5 л солярки в смешанном цикле и абсолютно не напрягается на плохих дорогах.",
+          "who_is_it_for": {
+            "ideal_for": "Для больших пробегов, работы, семьи и плохих дорог с минимальными затратами на топливо.",
+            "not_for": "Для коротких зимних поездок по 3 км (дизель долго греется)."
+          },
+          "engine_code": "1.5 K9K (dCi)",
+          "engine_plain": "Чугунный ременной турбодизель (ремень ГРМ менять раз в 60–80 тыс. км). Очень простой и ремонтопригодный.",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (5W-30 / 5W-40 RN0720).",
+          "transmission_code": "JR5 (5MT) / TL4 (6MT)",
+          "transmission_plain": "Неубиваемая классическая механика.",
+          "resource_km_min": 400000,
+          "resource_note": "400 000+ км при качественной солярке и своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 5.5,
+            "fuel_highway_l": 4.2,
+            "fuel_note": "5.0–6.0 л в городе; 3.8–4.6 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": {
+            "dpf_egr_note": "Сажевый фильтр на трассе живёт 250+ тыс. км.",
+            "adblue_note": "На официальных версиях до 2019–2020 гг. AdBlue чаще всего нет.",
+            "fuel_system_note": "Топливная система надёжна при своевременной замене топливного фильтра."
+          },
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Один из самых дешёвых в содержании автомобилей на рынке.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ с помпой, масло ДВС, топливный фильтр, проверка коррекций форсунок и состояния DPF.",
+            "expensive_parts": [
+              "Форсунки и турбокомпрессор (на пробегах 300+ тыс. км)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Рекордная экономичность (4–5.5 л дизеля) и ресурс за 400 тыс. км",
+            "Копеечные запчасти в наличии везде"
+          ],
+          "powertrain_cons": [
+            "Большая доля машин со скрученным пробегом после такси",
+            "Шумноватая работа на холостых"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2017,
+              "year_to": 2022,
+              "title": "Проверка пробега в блоке ABS и коррекций форсунок через PyRen",
+              "what_to_look": "Убедись, что реальный пробег соответствует одометру, а коррекции форсунок в норме.",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2022,
+              "title": "Холодный запуск и сухость патрубков турбины",
+              "what_to_look": "Отсутствие сизого/чёрного дыма и сильных масляных подтёков на интеркулере.",
+              "bargain_usd": 300,
+              "severity": "MEDIUM"
+            }
+          ]
+        },
+        {
+          "powertrain_id": "10_tce_ecog_lpg_6mt",
+          "label": "1.0 TCe ECO-G (100 л.с., заводской газ) • 6MT FWD",
+          "is_recommended_default": false,
+          "fuel_type": "LPG",
+          "lpg_compatibility": "EXCELLENT",
+          "drive_type": "FWD",
+          "year_from": 2020,
+          "year_to": 2026,
+          "market_note": "EU / Official (Logan III / Taliant)",
+          "verdict_badge": "GOOD_CHOICE",
+          "wingman_verdict": "Отличный современный мотор: заводское ГБО, распределённый впрыск MPI и цепной ГРМ. В паре с 6-ступенчатой механикой даёт приятную динамику и копеечную стоимость километра.",
+          "who_is_it_for": {
+            "ideal_for": "Для города и трассы, когда нужен свежий, безопасный и сверхэкономичный бюджетник на заводском газе.",
+            "not_for": "Для тех, кому критичен классический автомат."
+          },
+          "engine_code": "1.0 H4Dt (TCe 100 ECO-G)",
+          "engine_plain": "Трёхцилиндровый цепной алюминиевый турбомотор с распределённым впрыском MPI и заводским газовым оборудованием (тороидальный баллон вместо запаски).",
+          "oil_consumption_note": "Масло не ест при замене раз в 8–10 тыс. км (5W-30 RN17).",
+          "transmission_code": "6MT (механика)",
+          "transmission_plain": "Надёжная 6-ступенчатая механика.",
+          "resource_km_min": 300000,
+          "resource_note": "300 000+ км при регулярном ТО и замене газовых фильтров.",
+          "real_world_metrics": {
+            "fuel_city_l": 8.4,
+            "fuel_highway_l": 6.4,
+            "fuel_note": "7.8–9.2 л газа в городе; 5.8–7.0 л газа на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Очень доступное регулярное ТО.",
+            "first_maintenance_after_buy": "Масло ДВС RN17, газовые фильтры (грубой и тонкой очистки), свечи.",
+            "expensive_parts": [
+              "Газовые форсунки (при некачественном газе)",
+              "Турбокомпрессор (на больших пробегах)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Заводское ГБО (баллон вместо запаски) и копеечная стоимость километра",
+            "Цепной привод ГРМ и хорошая тяга с низких оборотов"
+          ],
+          "powertrain_cons": [
+            "Характерные вибрации 3-цилиндрового мотора на холостых",
+            "Только механика на газовой версии"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2020,
+              "year_to": 2026,
+              "title": "Переключение бензин/газ и ровность работы на холостых",
+              "what_to_look": "Убедись, что авто плавно переходит на газ и не троит под нагрузкой.",
+              "bargain_usd": 300,
+              "severity": "MEDIUM"
+            },
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2020,
+              "year_to": 2026,
+              "title": "Проверка пробега и ошибок по наддуву/ГБО",
+              "what_to_look": "Проверь отсутствие ошибок по давлению газа и наддуву турбины.",
+              "bargain_usd": 350,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "vw_polo_sedan_liftback",
+      "brand": "Volkswagen",
+      "model": "Polo Sedan / Лифтбек",
+      "generation": "Mk5 FL (2015–2020) & Mk6 Лифтбек (2020–2022)",
+      "year_from": 2015,
+      "year_to": 2022,
+      "restyling_year": 2020,
+      "restyling_note": "В рестайлинге 2015 года седан получил обновлённую оптику и новые моторы EA211 (1.6 MPI и 1.4 TSI). В 2020 году вышло новое поколение в кузове лифтбэк (фактический близнец Skoda Rapid II) с LED-оптикой в базе и значительно более удобным проёмом багажника.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/vw_polo_sedan_liftback/1.webp|https://erushic.github.io/auto-advisor-db/images/vw_polo_sedan_liftback/2.webp|https://erushic.github.io/auto-advisor-db/images/vw_polo_sedan_liftback/3.webp|https://erushic.github.io/auto-advisor-db/images/vw_polo_sedan_liftback/4.webp|https://erushic.github.io/auto-advisor-db/images/vw_polo_sedan_liftback/5.webp",
+      "market_context": {
+        "price_min_usd": 7800,
+        "price_max_usd": 15500,
+        "common_origins": [
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "skoda_rapid_nh3_ii",
+          "renault_dacia_logan_ii_iii",
+          "hyundai_accent_solaris"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Атмосферный 1.6 MPI (CWVA, 110 л.с.) с классическим японским 6-ступенчатым автоматом Aisin 09G (AQ160) — эталонная надёжность, идеальная управляемость VAG и простая установка ГБО 4-го поколения.",
+        "avoid_variants": [
+          "Бывшие такси и каршеринг с огромными скрученными пробегами",
+          "Версии 1.4 TSI с «сухим» роботом DSG DQ200 для плотных городских пробок без проверки остатка сцеплений и мехатроника"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 163,
+        "clearance_note": "163–170 мм с пакетом для плохих дорог (ППД) — уверенно для города и зимы.",
+        "trunk_liters": 530,
+        "trunk_note": "На седане — 460 л; на лифтбэке (с 2020 г.) — огромные 530 л с широчайшим проёмом пятой двери."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Отличная двухсторонняя оцинковка VAG — кузов держится лучше большинства бюджетных конкурентов; следить стоит лишь за сколами на кромках арок и задней крышке."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 4
+      },
+      "body_pros": [
+        "Немецкая эргономика, отличная устойчивость на трассе и крепкая оцинковка кузова",
+        "Связка 1.6 MPI (CWVA) + классический 6-ступенчатый автомат Aisin 09G",
+        "Огромный удобный багажник (530 л) на лифтбэке 2020–2022 гг."
+      ],
+      "body_cons": [
+        "Умеренный масложор на части моторов 1.6 CWVA (требуется регулярный контроль щупа)",
+        "Скрипы подвески и втулок стабилизатора в холодную погоду",
+        "Много автомобилей после работы в такси и каршеринге"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках ABS, АКПП и приборки при диагностике через VCDS / Carista.",
+        "Затёртый руль и промятая левая боковина кресла (появляются после 140–170 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2015,
+          "year_to": 2022,
+          "title": "Проверка уровня масла (CWVA), помпы и течи сальников",
+          "what_to_look": "На 1.6 CWVA обязательно вытащи щуп (известна склонность к угару масла при затянутых интервалах замены), осмотри помпу на следы антифриза.",
+          "bargain_usd": 350,
+          "severity": "MEDIUM"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2015,
+          "year_to": 2022,
+          "title": "Проверка истории на такси/каршеринг и стуков подвески",
+          "what_to_look": "Проверь износ заднего дивана, петель дверей и отсутствие стуков в стойках стабилизатора и передних сайлентблоках.",
+          "bargain_usd": 300,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "16_mpi_cwva_6at_aisin",
+          "label": "1.6 MPI CWVA (110 л.с.) • 6AT Aisin FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "EXCELLENT",
+          "drive_type": "FWD",
+          "year_from": 2015,
+          "year_to": 2022,
+          "market_note": "Official",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальная бюджетная связка VAG: простой ременной атмосферник с распределённым впрыском MPI и гидрокомпенсаторами в паре с неубиваемым японским 6-ступенчатым автоматом Aisin. Отлично работает на ГБО и ходит за 300+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для города и трассы, когда нужен надёжный, понятный и ликвидный автомобиль с классическим автоматом под ГБО.",
+            "not_for": "Для тех, кто хочет динамику турбомотора."
+          },
+          "engine_code": "1.6 EA211 (CWVA)",
+          "engine_plain": "Ременной алюминиевый атмосферник с распределённым впрыском MPI и гидрокомпенсаторами (ремень ГРМ менять раз в 90–120 тыс. км).",
+          "oil_consumption_note": "Склонен к умеренному расходу масла (до 0.5–1 л на 7–8 тыс. км) из-за особенностей поршневой и вентиляции картера.",
+          "transmission_code": "Aisin 09G (AQ160 • 6AT)",
+          "transmission_plain": "Неубиваемый классический 6-ступенчатый гидроавтомат; замена масла каждые 50–60 тыс. км.",
+          "resource_km_min": 300000,
+          "resource_note": "300 000+ км при регулярной замене масла (раз в 7–8 тыс. км) и контроле уровня.",
+          "real_world_metrics": {
+            "fuel_city_l": 8.6,
+            "fuel_highway_l": 5.8,
+            "fuel_note": "7.8–9.5 л бензина (или 9.5–11 л газа) в городе; 5.3–6.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Очень доступные расходники и огромное количество качественных аналогов VAG.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ (при пробеге 90+ тыс. км), масло ДВС 5W-40, замена жидкости в 6AT Aisin.",
+            "expensive_parts": [
+              "Модуль помпы с термостатами",
+              "Катализатор"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Классический 6-ступенчатый автомат Aisin и гидрокомпенсаторы (идеален под ГБО)",
+            "Высочайшая ликвидность и крепкая оцинковка"
+          ],
+          "powertrain_cons": [
+            "Склонность 1.6 CWVA к умеренному расходу масла",
+            "Требователен к качеству ремня ГРМ"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2015,
+              "year_to": 2022,
+              "title": "Уровень масла по щупу и проверка помпы",
+              "what_to_look": "Проверь уровень и состояние масла, осмотри район помпы на белёсые/розовые следы антифриза.",
+              "bargain_usd": 350,
+              "severity": "MEDIUM"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2015,
+              "year_to": 2022,
+              "title": "Плавность 6AT Aisin на горячую",
+              "what_to_look": "Не должно быть толчков и задержек при переходе в R/D и переключениях 2–3.",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "skoda_rapid_nh3_ii",
+      "brand": "Skoda",
+      "model": "Rapid",
+      "generation": "NH3 FL (2017–2020) & II (2020–2022)",
+      "year_from": 2017,
+      "year_to": 2022,
+      "restyling_year": 2017,
+      "restyling_note": "Технический близнец VW Polo, но изначально в практичном кузове лифтбэк (огромный багажник 530–550 л). В 2017 году обновил фары (появился биксенон/LED-ДХО), а в 2020 году получил рестайлинг со стреловидной оптикой в стиле Scala, новой передней панелью и дисплеем мультимедиа.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/skoda_rapid_nh3_ii/1.webp|https://erushic.github.io/auto-advisor-db/images/skoda_rapid_nh3_ii/2.webp|https://erushic.github.io/auto-advisor-db/images/skoda_rapid_nh3_ii/3.webp|https://erushic.github.io/auto-advisor-db/images/skoda_rapid_nh3_ii/4.webp|https://erushic.github.io/auto-advisor-db/images/skoda_rapid_nh3_ii/5.webp",
+      "market_context": {
+        "price_min_usd": 8200,
+        "price_max_usd": 16000,
+        "common_origins": [
+          "OFFICIAL",
+          "EUROPE"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "vw_polo_sedan_liftback",
+          "peugeot_301_citroen_c_elysee",
+          "fiat_tipo_sedan_356"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Rapid 1.6 MPI (CWVA, 110 л.с.) с классическим 6-ступенчатым автоматом Aisin — максимум практичности за счёт кузова лифтбэк и эталонная ликвидность, либо европейский 1.0 TSI на механике.",
+        "avoid_variants": [
+          "Бывшие такси со скрученным пробегом и уставшим салоном",
+          "1.4 TSI с «сухой» DSG DQ200 в городских пробках без проверки сцеплений и мехатроника"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 163,
+        "clearance_note": "163–170 мм с пакетом для плохих дорог (ППД) — уверенно для города и зимы.",
+        "trunk_liters": 550,
+        "trunk_note": "Рекордные в классе 550 л (1490 л со сложенным диваном) с огромным проёмом лифтбэка — без проблем влезает холодильник или стиральная машина."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Отличная двухсторонняя оцинковка Skoda — кузов очень стойкий к коррозии."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 4
+      },
+      "body_pros": [
+        "Непревзойдённая практичность кузова лифтбэк (багажник 550 л) и решения Simply Clever",
+        "Крепкая оцинковка, отличная управляемость и надёжный 6AT Aisin на версии 1.6 MPI",
+        "Максимальная ликвидность на вторичном рынке"
+      ],
+      "body_cons": [
+        "Жёсткий пластик салона и скромная шумоизоляция колёсных арок",
+        "Умеренный расход масла на части моторов 1.6 CWVA"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках ABS, АКПП и приборки через VCDS.",
+        "Затёртый руль и следы работы в такси."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2017,
+          "year_to": 2022,
+          "title": "Проверка уровня масла (1.6 CWVA) и состояния помпы",
+          "what_to_look": "Проверь уровень масла на щупе и осмотри корпус помпы/термостата на подтёки антифриза.",
+          "bargain_usd": 350,
+          "severity": "MEDIUM"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2017,
+          "year_to": 2022,
+          "title": "Проверка на работу в такси и состояние подвески",
+          "what_to_look": "Осмотри петли дверей, задний диван и отсутствие стуков в стойках стабилизатора.",
+          "bargain_usd": 300,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "16_mpi_cwva_6at_rapid",
+          "label": "1.6 MPI CWVA (110 л.с.) • 6AT Aisin FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "EXCELLENT",
+          "drive_type": "FWD",
+          "year_from": 2017,
+          "year_to": 2022,
+          "market_note": "Official",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Полностью аналогичен VW Polo 1.6 AT, но в более практичном кузове лифтбэк: простой ременной атмосферник под ГБО и неубиваемый 6-ступенчатый автомат Aisin.",
+          "who_is_it_for": {
+            "ideal_for": "Для семьи, работы и города, кому нужен максимально практичный и надёжный бюджетник на классическом автомате.",
+            "not_for": "Для любителей динамичного разгона на трассе."
+          },
+          "engine_code": "1.6 EA211 (CWVA)",
+          "engine_plain": "Ременной алюминиевый атмосферник с распределённым впрыском MPI и гидрокомпенсаторами.",
+          "oil_consumption_note": "Склонен к умеренному расходу масла (до 0.5–1 л на 7–8 тыс. км).",
+          "transmission_code": "Aisin 09G (AQ160 • 6AT)",
+          "transmission_plain": "Надёжный классический 6-ступенчатый гидроавтомат; замена жидкости раз в 50–60 тыс. км.",
+          "resource_km_min": 300000,
+          "resource_note": "300 000+ км при своевременном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 8.6,
+            "fuel_highway_l": 5.8,
+            "fuel_note": "7.8–9.5 л бензина (или 9.5–11 л газа) в городе; 5.3–6.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Копеечные расходники и наличие любых деталей VAG.",
+            "first_maintenance_after_buy": "Комплект ремня ГРМ (при пробеге 90+ тыс. км), масло ДВС 5W-40, жидкость в 6AT Aisin.",
+            "expensive_parts": [
+              "Модуль помпы с термостатами",
+              "Катализатор"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Неубиваемый 6-ступенчатый автомат Aisin и идеальная работа на ГБО 4-го поколения",
+            "Огромный багажник лифтбэка (550 л)"
+          ],
+          "powertrain_cons": [
+            "Умеренный расход масла на части моторов 1.6 CWVA",
+            "Жёсткий пластик в салоне"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2022,
+              "title": "Уровень масла по щупу и сухость помпы",
+              "what_to_look": "Убедись в отсутствии сильного угара масла и течей антифриза в районе помпы.",
+              "bargain_usd": 350,
+              "severity": "MEDIUM"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2017,
+              "year_to": 2022,
+              "title": "Плавность 6AT Aisin",
+              "what_to_look": "Мягкие переключения без толчков на переходе 2–3.",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

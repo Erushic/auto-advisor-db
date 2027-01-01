@@ -1,0 +1,477 @@
+{
+  "cars": [
+    {
+      "id": "audi_a3_sedan_8v_8y",
+      "brand": "Audi",
+      "model": "A3 Sedan",
+      "generation": "8V FL (2016–2020) & 8Y (2020–2026, рест. 2024)",
+      "year_from": 2016,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "В рестайлинге 2016 г. (8V FL) появилась цифровая приборка Virtual Cockpit и обновлённая оптика. В 2020 г. вышло 4-е поколение 8Y (MQB Evo) с гранёным дизайном и 48-вольтовым мягким гибридом eTFSI, а в 2024 г. — обновление с новой решёткой радиатора, изменёнными фарами и версией allstreet (хэтч).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_a3_sedan_8v_8y/5.webp",
+      "market_context": {
+        "price_min_usd": 13500,
+        "price_max_usd": 31000,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Очень популярен с аукционов США (исключительно бензиновый 2.0 TFSI EA888 с полным приводом quattro или передним приводом). Из Европы чаще везут 1.0/1.5 TFSI, 2.0 TDI (150 л.с.) и PHEV 40/45 TFSI e. На американских 8Y обязательно проверяйте 48-вольтовый стартер-генератор BSG (на 2.0 TFSI 2022+).",
+        "competitor_ids": [
+          "mercedes_cla_c117_c118",
+          "mercedes_a_class_v177",
+          "bmw_2_gran_coupe_f44_f74"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Audi A3 Sedan 8V FL (2017–2020 гг.) 2.0 TFSI quattro (220–228 л.с., EA888 Gen3) с «мокрой» 7-ступенчатой DSG DQ381 (или DQ250) — эталонная динамика (~5.4–6.0 с до 100 км/ч), отличная эргономика и надёжный полный привод Haldex 5.",
+        "avoid_variants": [
+          "Версии 1.4/1.5 TFSI с «сухой» 7-ступенчатой DSG DQ200 для постоянной езды в плотных городских пробках",
+          "Экземпляры 8Y с 48-вольтовым стартер-генератором без проверки на ошибки по заряду бортсети и неисправным электронным селектором КПП"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 140,
+        "clearance_note": "Около 135–145 мм (на спорт-подвеске S-line около 125 мм) — компактный городской и трассовый седан.",
+        "trunk_liters": 425,
+        "trunk_note": "425 л на переднеприводных версиях (на quattro около 390 л из-за заднего редуктора)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Двухсторонняя оцинковка VAG — кузов отлично противостоит коррозии."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Фирменная управляемость Audi, качественный интерьер (особенно в 8V FL) и отличная шумоизоляция для C-класса",
+        "Надёжная и быстрая связка 2.0 TFSI (EA888 Gen3) + «мокрая» DSG + полный привод quattro",
+        "Небольшие габариты и лёгкая парковка в городе"
+      ],
+      "body_cons": [
+        "Тесный задний ряд для высоких пассажиров",
+        "Течи пластикового корпуса помпы/термостата на бензиновых 2.0 TFSI",
+        "Мелкие программные глюки мультимедиа и селектора КПП на ранних 8Y (2020–2021 гг.)"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DSG, ABS и двигателя при диагностике через VCDS / ODIS.",
+        "Затёртый руль и складки на боковине кресла (обычно после 140–170 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2016,
+          "year_to": 2026,
+          "title": "Течь помпы/термостата (2.0 TFSI) и состояние муфты Haldex",
+          "what_to_look": "На 2.0 TFSI осмотри стык пластиковой помпы под впуском на розовые подтёки антифриза; на quattro проверь, когда менялось масло в муфте Haldex.",
+          "bargain_usd": 450,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2020,
+          "year_to": 2026,
+          "title": "Проверка 48В системы (на 8Y) и дренажей панорамы",
+          "what_to_look": "На 8Y проверь отсутствие ошибок по 48-вольтовому стартер-генератору (BSG) и электронному селектору КПП, а также сухость ковра (люк/панорама).",
+          "bargain_usd": 500,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_tfsi_ea888_dq381_quattro",
+          "label": "2.0 TFSI EA888 (190–228 л.с.) • 7-DSG DQ381 quattro",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "AWD (quattro / Haldex 5)",
+          "year_from": 2016,
+          "year_to": 2026,
+          "market_note": "US / EU (самый удачный вариант)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальная конфигурация Audi A3 Sedan: проверенный EA888 Gen3/Evo4 с чугунными гильзами в паре с «мокрой» 7-ступенчатой DSG DQ381 и полным приводом Haldex 5 даёт ураганную динамику и спокойно ходит 250–300 тыс. км при качественном АИ-95/98.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто хочет быстрый, компактный и всесезонный премиум-седан с полным приводом.",
+            "not_for": "Для установки дешёвого ГБО 4-го поколения и экономии на масле."
+          },
+          "engine_code": "2.0 EA888 Gen3 / Evo4",
+          "engine_plain": "Цепной алюминиевый турбомотор с чугунными гильзами и прямым/комбинированным впрыском. Слабое место — пластиковый модуль помпы/термостата. ГБО не рекомендуется.",
+          "oil_consumption_note": "Масло не ест при замене раз в 6–7 тыс. км (5W-30 / 0W-20).",
+          "transmission_code": "DQ381 (7-ступенчатая «мокрая» DSG)",
+          "transmission_plain": "Крепкий «мокрый» робот; замена масла каждые 50–60 тыс. км.",
+          "resource_km_min": 260000,
+          "resource_note": "250 000–300 000 км при регулярном ТО и качественном топливе.",
+          "real_world_metrics": {
+            "fuel_city_l": 10.6,
+            "fuel_highway_l": 6.6,
+            "fuel_note": "9.5–11.8 л в городе; 6.0–7.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Полная унификация запчастей с VW Golf GTI / Skoda Octavia — всё в наличии и недорого.",
+            "first_maintenance_after_buy": "Масло ДВС, свечи, ревизия помпы/термостата, замена масла в DQ381 и муфте Haldex.",
+            "expensive_parts": [
+              "Модуль термостата с помпой в сборе",
+              "Датчики давления мехатроника DQ381"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Отличная динамика (5.5–6.2 с до 100 км/ч) и честный полный привод Haldex",
+            "Расходники полностью унифицированы с массовыми моделями VAG"
+          ],
+          "powertrain_cons": [
+            "Хронические течи пластикового корпуса помпы/термостата",
+            "Много машин после чип-тюнинга Stage 1/2"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2016,
+              "year_to": 2026,
+              "title": "Течь помпы/термостата и проверка на тюнинг (TD1)",
+              "what_to_look": "Осмотри стык помпы на следы антифриза и проверь через ODIS отсутствие чип-тюнинга.",
+              "bargain_usd": 500,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2016,
+              "year_to": 2026,
+              "title": "Плавность переключений DQ381",
+              "what_to_look": "Мягкие переключения без рывков и ошибок по датчикам давления (P1735 / P1736).",
+              "bargain_usd": 600,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercedes_cla_c117_c118",
+      "brand": "Mercedes-Benz",
+      "model": "CLA",
+      "generation": "C117 FL (2016–2019), C118 (2019–2025) & новый CLA (2025–2026)",
+      "year_from": 2016,
+      "year_to": 2026,
+      "restyling_year": 2019,
+      "restyling_note": "В 2019 году вышло 2-е поколение C118: заметно просторнее, мягче и современнее (двойной широкоформатный экран MBUX, новые турбомоторы M260 / M282 и 7/8-ступенчатые «мокрые» роботы). В 2023 г. C118 получил лёгкий фейслифтинг, а в 2025 г. дебютировал новый CLA III (платформа MMA, 800V EV и гибрид).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_cla_c117_c118/5.webp",
+      "market_context": {
+        "price_min_usd": 14500,
+        "price_max_usd": 42000,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "На аукционах США массово встречается CLA 250 (2.0 Turbo M270 на C117 и M260 на C118). На новом поколении C118 (2019–2022 гг.) с мотором M260 обязательно проверяйте историю замены головки блока цилиндров (ГБЦ) по расширенной гарантии Mercedes (проблема с сёдлами клапанов и пропусками зажигания!).",
+        "competitor_ids": [
+          "mercedes_a_class_v177",
+          "audi_a3_sedan_8v_8y",
+          "bmw_2_gran_coupe_f44_f74"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "CLA C118 (2020–2025 гг.) в версии CLA 200 d / 220 d (дизель 2.0 OM654q с 8G-DCT из Европы) либо CLA 250 (M260, 224 л.с.) после проверки отсутствия пропусков зажигания в цилиндрах и обновления ПО.",
+        "avoid_variants": [
+          "CLA 250 C118 (2019–2021 гг.) с пропусками зажигания на холодную (частая проблема износа направляющих/сёдел выпускных клапанов ГБЦ на ранних M260)",
+          "Дорестайлинговый C117 с жёсткой подвеской, тесным задним рядом и изношенной коробкой 7G-DCT"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 135,
+        "clearance_note": "Низкий и жёсткий купе-седан (~130–140 мм, с пакетом AMG Line ещё ниже) — строго для хорошего асфальта.",
+        "trunk_liters": 460,
+        "trunk_note": "460 л (470 л на C117), но узкий проём крышки багажника (у версии Shooting Brake практичность значительно выше)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов отлично оцинкован и защищён от коррозии."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Один из самых эффектных дизайнов в классе с безрамочными дверями",
+        "Шикарный интерьер MBUX с атмосферной подсветкой в поколении C118",
+        "Экономичный и ресурсный дизель 2.0 OM654q (на европейских 200 d / 220 d)"
+      ],
+      "body_cons": [
+        "Очень тесный по высоте задний ряд и узкий проём дверей/багажника",
+        "Жёстковатая подвеска (особенно на R18/R19 RunFlat)",
+        "Риск ремонта ГБЦ на ранних бензиновых M260 (2019–2021 гг.)"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках Xentry и истории ТО.",
+        "Затёртый руль и трещины на кожзаме Artico боковины водительского кресла."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2019,
+          "year_to": 2022,
+          "title": "Проверка пропусков зажигания и компрессии на M260 (CLA 250)",
+          "what_to_look": "На холодном пуске и через Xentry проверь отсутствие ошибок P0300–P0304 (пропуски воспламенения) — ранние M260 имели дефект ГБЦ.",
+          "bargain_usd": 1200,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2016,
+          "year_to": 2026,
+          "title": "Регулировка безрамочных стёкол и состояние экранов MBUX",
+          "what_to_look": "Убедись, что стёкла плотно прилегают к уплотнителям (без свиста ветра на скорости), а дисплеи MBUX работают без мерцаний.",
+          "bargain_usd": 450,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "20_m260_7g_dct_cla250",
+          "label": "CLA 250 • 2.0 Turbo M260 (224 л.с.) • 7G-DCT (FWD / 4MATIC)",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "FWD / AWD (4MATIC)",
+          "year_from": 2019,
+          "year_to": 2025,
+          "market_note": "US / EU (C118)",
+          "verdict_badge": "GOOD_CHOICE",
+          "wingman_verdict": "Бодрый (6.3 с до 100 км/ч) и современный мотор с хорошим крутящим моментом. При отсутствии дефекта ГБЦ (на ранних 2019–2021 гг.) и своевременной замене масла в двигателе и «мокром» роботе 7G-DCT спокойно проходит 220–260+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто ищет стильное, быстрое и эффектное четырёхдверное купе Mercedes на каждый день.",
+            "not_for": "Для регулярной перевозки взрослых пассажиров сзади."
+          },
+          "engine_code": "2.0 M260 DE20 LA",
+          "engine_plain": "Цепной алюминиевый турбомотор с прямым впрыском и двухпоточной турбиной. ГБО не ставится.",
+          "oil_consumption_note": "Минимальный при замене раз в 7 тыс. км (5W-30 / 0W-40 MB 229.52).",
+          "transmission_code": "7G-DCT (724.0 «мокрый» робот)",
+          "transmission_plain": "Крепкий «мокрый» робот с двумя сцеплениями; замена масла каждые 50–60 тыс. км.",
+          "resource_km_min": 240000,
+          "resource_note": "220 000–260 000 км при регулярном ТО и контроле ГБЦ.",
+          "real_world_metrics": {
+            "fuel_city_l": 10.2,
+            "fuel_highway_l": 6.4,
+            "fuel_note": "9.2–11.5 л в городе; 5.8–7.0 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Обычное ТО умеренное, но кузовные детали, безрамочные стёкла и ремонт ГБЦ дороги.",
+            "first_maintenance_after_buy": "Масло ДВС, свечи, эндоскопия цилиндров/замер компрессии, замена масла в 7G-DCT.",
+            "expensive_parts": [
+              "ГБЦ (на проблемных партиях 2019–2021 гг.)",
+              "Термостат и корпус масляного фильтра"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Эффектный дизайн с безрамочными дверьми и шикарный салон MBUX",
+            "Бодрая динамика (6.3 с до 100 км/ч) и быстрый «мокрый» робот 7G-DCT"
+          ],
+          "powertrain_cons": [
+            "Дефект ГБЦ на ранних M260 (2019–2021 гг.)",
+            "Тесный задний ряд"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2019,
+              "year_to": 2022,
+              "title": "Диагностика пропусков зажигания и замер компрессии",
+              "what_to_look": "Проверь наличие ошибок по пропускам воспламенения на холодную и историю замены ГБЦ.",
+              "bargain_usd": 1200,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2019,
+              "year_to": 2025,
+              "title": "Плавность 7G-DCT на малых скоростях",
+              "what_to_look": "Мягкое трогание без рывков и посторонних стуков.",
+              "bargain_usd": 500,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercedes_a_class_v177",
+      "brand": "Mercedes-Benz",
+      "model": "A-Class Sedan",
+      "generation": "V177 (2018–2025, рестайлинг 2023)",
+      "year_from": 2018,
+      "year_to": 2025,
+      "restyling_year": 2023,
+      "restyling_note": "Классический компактный седан на базе A-Class W177: более практичный и просторный по высоте на заднем ряду, чем CLA (плюс обычные двери с рамками). В рестайлинге 2023 г. обновили оптику, руль, убрали тачпад с консоли и добавили 48В мягкий гибрид.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_a_class_v177/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_a_class_v177/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_a_class_v177/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_a_class_v177/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_a_class_v177/5.webp",
+      "market_context": {
+        "price_min_usd": 17500,
+        "price_max_usd": 34000,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "В США продавался как A 220 (2.0 Turbo M260, 188 л.с., 2019–2022 гг.); в Европе массово встречаются A 180 / A 200 (1.33 Turbo M282, совместная разработка Mercedes/Renault) и дизели A 180 d / A 200 d.",
+        "competitor_ids": [
+          "mercedes_cla_c117_c118",
+          "audi_a3_sedan_8v_8y",
+          "bmw_2_gran_coupe_f44_f74"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "A 200 (1.33 Turbo M282, 163 л.с. — неожиданно удачный и экономичный мотор) с 7G-DCT либо европейский дизель A 200 d (2.0 OM654q, 150 л.с.) с 8G-DCT — практичнее, тише и удобнее CLA при том же роскошном салоне MBUX.",
+        "avoid_variants": [
+          "Американский A 220 (2019–2021 гг.) с пропусками зажигания на холодную (та же проблема ранней ГБЦ M260, что на CLA 250)",
+          "Базовый европейский A 180 d (1.5 dCi OM608) с пробегом 200+ тыс. км без проверки AdBlue и сажевого фильтра"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 135,
+        "clearance_note": "Около 135–140 мм — чисто городской асфальтовый седан.",
+        "trunk_liters": 420,
+        "trunk_note": "420 л (410 л на дизеле) с более удобным и широким проёмом, чем у купеобразного CLA."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов отлично оцинкован и защищён от коррозии."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Роскошный интерьер MBUX, отличный комфорт и заметно больше места над головой сзади, чем в CLA",
+        "Обычные двери с рамками (не замерзают зимой в отличие от безрамочных на CLA)",
+        "Удачный и экономичный мотор 1.33 Turbo (M282) и крепкий дизель 2.0 (OM654q)"
+      ],
+      "body_cons": [
+        "Риск ремонта ГБЦ на ранних американских A 220 (M260 2019–2021 гг.)",
+        "Небольшой клиренс (~135 мм) и жёстковатая подвеска на плохих дорогах"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках Xentry.",
+        "Трещины на кожзаме Artico и потёртый руль."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2019,
+          "year_to": 2022,
+          "title": "Проверка пропусков зажигания (M260 на A 220) и термостата (M282)",
+          "what_to_look": "На A 220 проверь отсутствие пропусков зажигания на холодную; на A 180 / A 200 (1.33 M282) осмотри корпус термостата на течь антифриза.",
+          "bargain_usd": 800,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "INTERIOR",
+          "year_from": 2018,
+          "year_to": 2025,
+          "title": "Проверка экранов MBUX и работы климата",
+          "what_to_look": "Убедись в отсутствии зависаний мультимедиа и корректной работе всех заслонок климат-контроля.",
+          "bargain_usd": 350,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "133_m282_7g_dct_a200",
+          "label": "A 200 • 1.33 Turbo M282 (163 л.с.) • 7G-DCT FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "FWD",
+          "year_from": 2018,
+          "year_to": 2025,
+          "market_note": "EU / Official (M282)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Удивительно удачный и экономичный современный мотор (совместная разработка Daimler и Renault): цепной ГРМ, бодрая тяга 250 Н·м и реальный расход 6–8 л/100 км в паре с «мокрой» 7G-DCT.",
+          "who_is_it_for": {
+            "ideal_for": "Для спокойной и динамичной городской езды с минимальными расходами на бензин.",
+            "not_for": "Для установки ГБО и тюнинга."
+          },
+          "engine_code": "1.33 M282 DE14 LA",
+          "engine_plain": "Цепной алюминиевый турбомотор с прямым впрыском и плазменным напылением цилиндров. Типичная мелочь — течь пластикового корпуса термостата.",
+          "oil_consumption_note": "Масло не ест при замене раз в 7–8 тыс. км (5W-30 MB 229.52).",
+          "transmission_code": "Getrag 7G-DCT (724.0 «мокрый» робот)",
+          "transmission_plain": "Надёжный «мокрый» робот; замена масла каждые 50–60 тыс. км.",
+          "resource_km_min": 250000,
+          "resource_note": "240 000–280 000 км при регулярном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 7.8,
+            "fuel_highway_l": 5.2,
+            "fuel_note": "7.2–8.6 л в городе; 4.8–5.8 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Очень доступное регулярное ТО (малый объём масла ~4.5 л, много аналогов Renault/Mercedes).",
+            "first_maintenance_after_buy": "Масло ДВС, свечи, ревизия корпуса термостата, замена масла в 7G-DCT.",
+            "expensive_parts": [
+              "Корпус термостата",
+              "ТНВД и форсунки прямого впрыска"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Отличная экономичность (5.2–7.8 л) и бодрая тяга с низов",
+            "Нет проблемы ГБЦ, как на раннем 2.0 M260"
+          ],
+          "powertrain_cons": [
+            "Течь пластикового корпуса термостата",
+            "Прямой впрыск (не подходит под ГБО)"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2018,
+              "year_to": 2025,
+              "title": "Осмотр корпуса термостата и уровня антифриза",
+              "what_to_look": "Проверь уровень ОЖ и отсутствие подтёков на пластиковом корпусе термостата справа от блока.",
+              "bargain_usd": 350,
+              "severity": "MEDIUM"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2018,
+              "year_to": 2025,
+              "title": "Плавность работы 7G-DCT",
+              "what_to_look": "Мягкое переключение передач без толчков на горячую.",
+              "bargain_usd": 450,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

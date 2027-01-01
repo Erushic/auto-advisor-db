@@ -1,7 +1,7 @@
 {
-  "manifest_version": 55,
+  "manifest_version": 56,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T20:22:21Z",
+  "generated_at": "2027-01-01T20:44:21Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8325,68 +8325,7 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [
-      {
-        "file": "genesis_gv90_2026/1.webp",
-        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
-        "size_bytes": 53110,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
-        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
-        "size_bytes": 60654,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/4.webp",
-        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
-        "size_bytes": 63358,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "78700398fe8ecfd0a590e908f709b5f0e3292e609d86ddd5176aafb926e26043",
-        "size_bytes": 59578,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(8).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      }
-    ],
+    "genesis_gv90_2026": [],
     "acura_rsx_ev_2026": [],
     "mitsubishi_grandis_2026": [
       {
@@ -20570,6 +20509,54 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/2.webp",
+        "sha256": "8dd5933e588203fca52853d403c6d3a672201712087440b6fcb691ae8be3ab6f",
+        "size_bytes": 58300,
+        "author": "Q116983635 # Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gravity_Grand_Touring,_Frankfurt_(LRM_20260905_160244).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/3.webp",
+        "sha256": "e11fa30478db1a3fa5c28eaa4de32e6891c2d42041dcfae66e0b2299a86b0bea",
+        "size_bytes": 58448,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Insude_Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/4.webp",
+        "sha256": "1760010fa1407c362bf5dc9f79695dd09a3250d9d8ee1788444c3c9c5d6022b6",
+        "size_bytes": 67010,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/5.webp",
+        "sha256": "15c793ba188eeee22f2ec5a3958c65840d856ab5e54f03f15b434b00aad859b2",
+        "size_bytes": 60024,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
       }
     ],
     "luxeed_r7_huawei": [
@@ -25921,6 +25908,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:BMW_4-Series_Gran_Coup%C3%A9_(F36)_430xi_(2019)_(52018412786).jpg",
         "attribution_required": true,
         "share_alike": false,
+        "modified": true
+      }
+    ],
+    "volvo_s60_spa": [
+      {
+        "file": "volvo_s60_spa/1.webp",
+        "sha256": "71052fec9a75de9e6b1b988396f2c182124b6d356375d324559573dc7ef8c4a7",
+        "size_bytes": 55844,
+        "author": "OWS Photography",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volvo_S60_(Mk_III)_Washington_DC_Metro_Area,_USA.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volvo_s60_spa/2.webp",
+        "sha256": "86c38cda8e56c1e6d3f181a6ac2febd3ee201a6eda327418ed3d9ae6de16b95f",
+        "size_bytes": 50480,
+        "author": "OWS Photography",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volvo_S60_(Mk_III)_Washington_DC_Metro_Area,_USA_(1).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volvo_s60_spa/3.webp",
+        "sha256": "55a816d7aaec77b53bbcc1410839eb5fe759cebab32ba2f421664b8aa27cb273",
+        "size_bytes": 64176,
+        "author": "OWS Photography",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volvo_S60_(Mk_III)_Washington_DC_Metro_Area,_USA_(2).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volvo_s60_spa/4.webp",
+        "sha256": "1b9d4f3a339a4fe0a64fa82265cb98cc21c46c58e47e7af358d44c6a887a017a",
+        "size_bytes": 56362,
+        "author": "OWS Photography",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volvo_S60_(Mk_III)_Washington_DC_Metro_Area,_USA_(3).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "volvo_s60_spa/5.webp",
+        "sha256": "a9fc2c9bad9481e1d2c545c056717f06b671fbc4d91628cdbcc44ac75bb90d84",
+        "size_bytes": 93526,
+        "author": "OWS Photography",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volvo_S60_(Mk_III)_Washington_DC_Metro_Area,_USA_(4).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "alfa_romeo_giulia_952": [
+      {
+        "file": "alfa_romeo_giulia_952/1.webp",
+        "sha256": "aaa50c51d4f15f15e42708e5c3435784b26307cef39384a95639baf4c95c2e1c",
+        "size_bytes": 42836,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Alfa_Romeo_Giulia_Sprint_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "alfa_romeo_giulia_952/2.webp",
+        "sha256": "2c29cc682bc7f4d34bc8d0e04fa8572033994460b1a8a34e20e9d11bc3f92f11",
+        "size_bytes": 42986,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Alfa_Romeo_Giulia_Sprint.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "alfa_romeo_giulia_952/3.webp",
+        "sha256": "7b58003970734b4a673cb6317604f4ce56edee445b76d4f5a11f82df96a82dac",
+        "size_bytes": 85370,
+        "author": "Yu Chu Chin",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_Quadrifoglio_at_the_2025_Shannons_Adelaide_Rally_(028A4451).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "alfa_romeo_giulia_952/4.webp",
+        "sha256": "eb2217af6449ff2d46ef19c3f85816bce7c6bbffaf1b1274c6106d31fee0954a",
+        "size_bytes": 80652,
+        "author": "MrWalkr",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Alfa_Romeo_Giulia_GTAm_Autobau.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "alfa_romeo_giulia_952/5.webp",
+        "sha256": "dcfbf50f108bb63228556e93799ab61761a13cd480a62c2462a737814b9f8579",
+        "size_bytes": 104564,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_2.2_Multijet_(2018)_(53548012097).jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "infiniti_q50_v37": [
+      {
+        "file": "infiniti_q50_v37/1.webp",
+        "sha256": "cd997affe696ee9cf58d609157f33c7f96ac9e3e37d2fa207abbd8c8709d974d",
+        "size_bytes": 76466,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:INFINITI_Q50_(V37)_China_(10).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_q50_v37/2.webp",
+        "sha256": "e57a9700bd3e7a4c3f579dfdb95515f44415db20e0623b94a5bde9350ccfcc8f",
+        "size_bytes": 83534,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:INFINITI_Q50_(V37)_China_(11).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_q50_v37/3.webp",
+        "sha256": "af6c9dac841c28cd168846070dbffa23c40e00b10c5d2ec313f934d54aac0e0f",
+        "size_bytes": 76172,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:INFINITI_Q50_(V37)_China_(12).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_q50_v37/4.webp",
+        "sha256": "7a12782c3e1b897c7edc8b7ad515908295f27e0836d116880a4e9c1fb24d70eb",
+        "size_bytes": 42430,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:INFINITI_Q50_(V37)_China_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "infiniti_q50_v37/5.webp",
+        "sha256": "db39ff4b6f5516b19d8ea87c4cd615581bf7c71ddbfbb42c64f8bc9e0b5fd17d",
+        "size_bytes": 58638,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:INFINITI_Q50_(V37)_China_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ]

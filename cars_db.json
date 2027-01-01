@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "db_version": 174,
+  "db_version": 176,
   "generated_at": "2027-01-01",
   "cars": [
     {
@@ -95916,6 +95916,495 @@
               "what_to_look": "Проверь отсутствие вмятин на коробе ВВБ снизу и подтёков на стойках подвески.",
               "bargain_usd": 1500,
               "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bmw_i4_g26",
+      "brand": "BMW",
+      "model": "i4",
+      "generation": "G26 (2021–2026, рестайлинг LCI 2024)",
+      "year_from": 2021,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "В рестайлинге LCI 2024 года i4 получил обновлённую оптику со светодиодными «стрелами», лазерные задние фонари (опция), новую решётку радиатора, обновлённый руль и мультимедиа iDrive 8.5 с улучшенной навигацией по зарядным станциям.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/bmw_i4_g26/1.webp|https://erushic.github.io/auto-advisor-db/images/bmw_i4_g26/2.webp|https://erushic.github.io/auto-advisor-db/images/bmw_i4_g26/3.webp|https://erushic.github.io/auto-advisor-db/images/bmw_i4_g26/4.webp|https://erushic.github.io/auto-advisor-db/images/bmw_i4_g26/5.webp",
+      "market_context": {
+        "price_min_usd": 28500,
+        "price_max_usd": 62000,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Один из самых удачных европейских электро-лифтбэков на аукционах США и в Европе (eDrive35, eDrive40, xDrive40, M50). Построен на универсальной платформе CLAR (родственник 4-series Gran Coupe) — большинство кузовных деталей, оптики и элементов салона совпадает с обычной бензиновой «четвёркой». В США — порт CCS1, в Европе — CCS2.",
+        "competitor_ids": [
+          "tesla_model_3_highland",
+          "hyundai_ioniq_6_ce",
+          "polestar_2_lucid_air"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "BMW i4 eDrive40 (340 л.с., задний привод, батарея ~83.9 кВт·ч) — лучший баланс запаса хода (480–540 км летом), азартной классической управляемости BMW, отличной шумоизоляции и умеренной цены на вторичке.",
+        "avoid_variants": [
+          "Базовая версия eDrive35 (~70 кВт·ч) для частых трассовых поездок (зимой реальный пробег падает до 260–310 км)",
+          "Битые экземпляры с аукционов США с вмятинами на алюминиевом коробе тяговой батареи снизу или ошибками по высоковольтной изоляции"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 125,
+        "clearance_note": "Низкий спортивный лифтбэк (~125–130 мм) с длинной колёсной базой — строго для ровного асфальта и аккуратной парковки у бордюров.",
+        "trunk_liters": 470,
+        "trunk_note": "Очень практичный кузов лифтбэк (470 л до полки и 1290 л со сложенным диваном) с широким проёмом и электроприводом пятой двери."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов гибридный (алюминиевый капот, передние крылья и элементы шасси + оцинкованная сталь) — коррозии не подвержен."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Классическая посадка, эталонная эргономика и настоящая управляемость BMW без странностей минимализма Tesla",
+        "Удобный кузов лифтбэк с широкой пятой дверью и отличной шумоизоляцией",
+        "Высокая надёжность бесщёточных электромоторов BMW eDrive Gen5 и задней пневмоподвески (в базе)"
+      ],
+      "body_cons": [
+        "Тесноватый задний ряд по высоте и большой центральный тоннель (наследие платформы CLAR)",
+        "Малый дорожный просвет (~125 мм) и немалая масса (~2.1–2.3 тонны)",
+        "На ранних i4 2022–2023 гг. встречалась отзывная по клапану охлаждения батареи (coolant changeover valve)"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках DME, EME и ключе при диагностике через ISTA+.",
+        "Затёртый руль и заломы на боковине водительского кресла (обычно появляются после 130–160 тыс. км)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2021,
+          "year_to": 2026,
+          "title": "Защита тяговой батареи, задние пневмобаллоны и клапан ОЖ",
+          "what_to_look": "На подъёмнике осмотри алюминиевый поддон ВВБ на вмятины, проверь состояние задних пневмобаллонов (выравнивают корму под нагрузкой) и отсутствие течей антифриза в районе клапана терморегулирования.",
+          "bargain_usd": 1000,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2021,
+          "year_to": 2026,
+          "title": "Лючок зарядки, лазерные/LED-фары и изогнутый дисплей iDrive 8",
+          "what_to_look": "Проверь плавность открытия зарядного порта, отсутствие запотевания фар и отсутствие мерцаний/ошибок на изогнутом экране.",
+          "bargain_usd": 500,
+          "severity": "MEDIUM"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "edrive40_84kwh_rwd",
+          "label": "eDrive40 (340 л.с.) • 83.9 кВт·ч RWD",
+          "is_recommended_default": true,
+          "fuel_type": "EV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "RWD (задний привод)",
+          "year_from": 2021,
+          "year_to": 2026,
+          "market_note": "EU / US / Official",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Самая сбалансированная версия BMW i4: электромотор eDrive Gen5 (без редкоземельных магнитов — с обмоткой возбуждения ротора!) выдаёт 340 л.с., разгоняет лифтбэк до 100 км/ч за 5.7 с и обеспечивает реальные 480–540 км пробега летом.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто хочет привычную, тихую и отлично управляемую BMW, но на электротяге с запасом хода 500 км.",
+            "not_for": "Для тех, кому критичен полный привод в снежных регионах (тогда лучше xDrive40 или M50)."
+          },
+          "engine_code": "BMW eDrive Gen5 (EESM, 250 кВт / 340 л.с.)",
+          "engine_plain": "Синхронный электромотор с возбуждением ротора (щёткодержатель рассчитан на 250–300+ тыс. км) и одноступенчатым редуктором.",
+          "oil_consumption_note": null,
+          "transmission_code": "Одноступенчатый редуктор",
+          "transmission_plain": "Прямой привод без КПП.",
+          "resource_km_min": 300000,
+          "resource_note": "Электромотор и батарея 83.9 кВт·ч рассчитаны на 300 000+ км.",
+          "real_world_metrics": {
+            "fuel_city_l": 0.0,
+            "fuel_highway_l": 0.0,
+            "fuel_note": "Расход: ~15–18 кВт·ч/100 км летом и ~20–25 кВт·ч/100 км зимой; реальный пробег ~480–540 км летом и ~350–410 км зимой."
+          },
+          "hybrid_specs": null,
+          "ev_specs": {
+            "battery_kwh": 83.9,
+            "real_range_km": 510,
+            "fast_charge_kw": 205,
+            "charge_port_note": "Европа: порт CCS2 (AC 11 кВт / DC до 205 кВт); США: порт CCS1 (нужен переходник)."
+          },
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Минимальные затраты на регулярное ТО (салонные фильтры, тормозная жидкость, масло в редукторе раз в 60 тыс. км).",
+            "first_maintenance_after_buy": "Диагностика ВВБ и клапана ОЖ в ISTA+, салонные фильтры, замена масла в редукторе.",
+            "expensive_parts": [
+              "Модули тяговой батареи 83.9 кВт·ч и блок управления зарядкой",
+              "Клапан переключения охлаждающей жидкости и лазерные фары"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Реальный запас хода 480–540 км летом и отличная шумоизоляция",
+            "Унификация кузова, подвески и салона с обычной BMW 4-series Gran Coupe"
+          ],
+          "powertrain_cons": [
+            "Высокий центральный тоннель сзади",
+            "Американский порт CCS1 (на авто из США)"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Диагностика модулей ВВБ (SOH) и тест быстрой зарядки (DC)",
+              "what_to_look": "Проверь через ISTA+ баланс ячеек батареи, отсутствие ошибок по клапану ОЖ и стабильный приём мощности на быстрой зарядке.",
+              "bargain_usd": 1000,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Проверка задней пневмоподвески и рулевого",
+              "what_to_look": "Убедись в отсутствии стуков и ошибок по пневмобаллонам.",
+              "bargain_usd": 500,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyundai_ioniq_6_ce",
+      "brand": "Hyundai",
+      "model": "Ioniq 6",
+      "generation": "CE (2022–2026)",
+      "year_from": 2022,
+      "year_to": 2026,
+      "restyling_year": null,
+      "restyling_note": "Обтекаемый электрический седан на платформе E-GMP (800-вольтовая архитектура от Ioniq 5 / EV6) с выдающейся аэродинамикой (Cd 0.21), благодаря которой Ioniq 6 стал одним из самых дальнобойных и экономичных электромобилей на рынке.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq_6_ce/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq_6_ce/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq_6_ce/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq_6_ce/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_ioniq_6_ce/5.webp",
+      "market_context": {
+        "price_min_usd": 24500,
+        "price_max_usd": 48000,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "KOREA"
+        ],
+        "us_auction_risk_note": "Поставляется из США (CCS1), Европы (CCS2) и Кореи. Обязательно проверяйте закрытие глобальной отзывной кампании Hyundai/Kia по интегрированному блоку управления зарядкой ICCU (внезапный отказ зарядки 12В батареи).",
+        "competitor_ids": [
+          "tesla_model_3_highland",
+          "bmw_i4_g26",
+          "volkswagen_id7"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Ioniq 6 Long Range RWD (77.4 кВт·ч, 229 л.с.) на 18-дюймовых дисках — абсолютный чемпион по реальному запасу хода (530–600+ км летом!) и сверхбыстрой зарядке 800V (10–80% за 18 минут).",
+        "avoid_variants": [
+          "Базовая версия Standard Range (53 кВт·ч) для дальних трассовых поездок",
+          "Экземпляры 2023 года без подтверждённого обновления ПО или замены блока ICCU по отзывной кампании"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 141,
+        "clearance_note": "Около 140 мм с длинной колёсной базой (2950 мм) — строго для ровного асфальта.",
+        "trunk_liters": 401,
+        "trunk_note": "Небольшой багажник седана (401 л) с узковатым проёмом + символический передний багажник (14–45 л)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов на современной платформе E-GMP отлично защищён от коррозии."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Рекордная аэродинамика (Cd 0.21) и реальный запас хода до 530–600+ км на батарее 77.4 кВт·ч",
+        "800-вольтовая зарядка DC до 240 кВт (10–80% всего за 18 минут!) и функция V2L (питание внешних приборов до 3.6 кВт)",
+        "Гигантский простор для ног на заднем ряду и отличная плавность хода"
+      ],
+      "body_cons": [
+        "Скромный багажник седана с узким проёмом (проигрывает лифтбэку BMW i4)",
+        "Риск поломки блока управления зарядкой ICCU (разряжает 12В АКБ на ходу)",
+        "Небольшой запас пространства над головой сзади для высоких пассажиров"
+      ],
+      "mileage_rollback_clues": [
+        "Остаточная ёмкость тяговой батареи (SOH) и история быстрых зарядок в диагностике.",
+        "Затёртый руль и выработка на тормозных дисках."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2022,
+          "year_to": 2026,
+          "title": "Проверка отзывной кампании по блоку ICCU и тест зарядки (AC/DC)",
+          "what_to_look": "Пробей VIN на закрытие отзывной Hyundai по ICCU, проверь заряд 12В батареи и обязательно протестируй зарядку от сети переменного (AC) и постоянного (DC) тока.",
+          "bargain_usd": 1000,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2022,
+          "year_to": 2026,
+          "title": "Осмотр защиты батареи снизу",
+          "what_to_look": "На подъёмнике осмотри поддон тяговой батареи 77.4 кВт·ч на отсутствие вмятин и следов ударов.",
+          "bargain_usd": 1200,
+          "severity": "CRITICAL"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "lr_77kwh_rwd_awd_egmp",
+          "label": "Long Range (229 л.с. RWD / 325 л.с. AWD) • 77.4 кВт·ч (800V)",
+          "is_recommended_default": true,
+          "fuel_type": "EV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "RWD / AWD",
+          "year_from": 2022,
+          "year_to": 2026,
+          "market_note": "US / EU / Korea (E-GMP 800V)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Эталон дальнобойности и скорости зарядки в среднем классе: благодаря выдающейся обтекаемости и 800-вольтовой архитектуре Ioniq 6 на трассе расходует минимум энергии и заряжается с 10 до 80% всего за 18 минут.",
+          "who_is_it_for": {
+            "ideal_for": "Для дальних трассовых поездок и тех, кто хочет максимальный запас хода и быструю зарядку за разумные деньги.",
+            "not_for": "Для перевозки габаритных грузов (маленький проём багажника седана)."
+          },
+          "engine_code": "Single Rear (168 кВт) / Dual Motor (239 кВт) E-GMP",
+          "engine_plain": "Синхронные электромоторы с одноступенчатыми редукторами (масло в редукторах желательно менять каждые 60 тыс. км).",
+          "oil_consumption_note": null,
+          "transmission_code": "Одноступенчатые редукторы",
+          "transmission_plain": "Прямой привод без КПП.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при исправной системе охлаждения и обновлённом ПО ICCU.",
+          "real_world_metrics": {
+            "fuel_city_l": 0.0,
+            "fuel_highway_l": 0.0,
+            "fuel_note": "Расход энергии: ~13–16 кВт·ч/100 км летом и ~18–23 кВт·ч/100 км зимой; реальный запас хода ~510–600 км летом и ~380–450 км зимой."
+          },
+          "hybrid_specs": null,
+          "ev_specs": {
+            "battery_kwh": 77.4,
+            "real_range_km": 540,
+            "fast_charge_kw": 240,
+            "charge_port_note": "Европа: CCS2 (AC 11 кВт / DC до 240 кВт); США: CCS1. Поддерживает V2L (отдачу 220В до 3.6 кВт)."
+          },
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Минимальные затраты на ТО (замена низкопроводящего антифриза контура ВВБ раз в 60 тыс. км и салонные фильтры).",
+            "first_maintenance_after_buy": "Проверка статуса ICCU, замена салонных фильтров, диагностика низкопроводящего антифриза.",
+            "expensive_parts": [
+              "Интегрированный блок зарядки ICCU",
+              "Тяговая батарея 77.4 кВт·ч"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 4,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Рекордный запас хода 510–600 км и сверхбыстрая зарядка 800V (18 минут 10–80%)",
+            "Функция V2L для питания бытовых приборов до 3.6 кВт"
+          ],
+          "powertrain_cons": [
+            "Отзывная кампания по блоку ICCU",
+            "Маленький проём багажника седана"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2022,
+              "year_to": 2026,
+              "title": "Диагностика ВВБ, ICCU и низкопроводящего антифриза",
+              "what_to_look": "Убедись в отсутствии ошибок по блоку ICCU и проверь ровный баланс ячеек батареи.",
+              "bargain_usd": 900,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2022,
+              "year_to": 2026,
+              "title": "Тест быстрой зарядки (DC) и функции V2L",
+              "what_to_look": "Подключи автомобиль к быстрой станции и проверь стабильность приёма мощности.",
+              "bargain_usd": 700,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercedes_eqe_v295",
+      "brand": "Mercedes-Benz",
+      "model": "EQE",
+      "generation": "V295 (2022–2026)",
+      "year_from": 2022,
+      "year_to": 2026,
+      "restyling_year": null,
+      "restyling_note": "Электрический бизнес-седан на платформе EVA2 (младший брат EQS): гигантский запас хода до 550–620 км летом, роскошная шумоизоляция, опциональная пневмоподвеска Airmatic и подруливающая задняя ось (до 10°), разворачивающая почти 5-метровый седан как компактный хэтчбек.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_eqe_v295/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_eqe_v295/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_eqe_v295/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_eqe_v295/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_eqe_v295/5.webp",
+      "market_context": {
+        "price_min_usd": 36000,
+        "price_max_usd": 74000,
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Сильно дешевеет на вторичном рынке Европы и США (EQE 300, EQE 350+, EQE 350 4MATIC, EQE 500 4MATIC, AMG EQE 43/53), что делает покупку 2–3-летней машины очень выгодной. В США — порт CCS1, в Европе — CCS2.",
+        "competitor_ids": [
+          "bmw_i4_g26",
+          "tesla_model_s_palladium",
+          "mercedes_eqs_v297"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "EQE 350+ (292 л.с., задний привод, батарея ~90.6–96 кВт·ч) или EQE 500 4MATIC с пневмоподвеской Airmatic и задней подруливающей осью (10°) — невероятный комфорт, тишина уровня S-Class и реальный пробег за 520–580 км летом.",
+        "avoid_variants": [
+          "Битые экземпляры с повреждённым передним щитом/оптикой Digital Light или вмятинами на алюминиевом коробе батареи",
+          "Машины без теплового насоса (появился в процессе выпуска) при покупке для холодных регионов, если важен максимальный зимний пробег"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 135,
+        "clearance_note": "Около 135 мм (на опциональной пневмоподвеске Airmatic приподнимается на +25 мм для лежачих полицейских).",
+        "trunk_liters": 430,
+        "trunk_note": "Скромный багажник седана (430 л) с небольшим проёмом (в отличие от лифтбэка EQS)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов гибридный (алюминий + оцинкованная сталь) — коррозии не подвержен."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Роскошная шумоизоляция, плавность хода (особенно с Airmatic) и маневренность с подруливающей задней осью до 10°",
+        "Огромный реальный запас хода (500–580 км летом на батарее 90+ кВт·ч)",
+        "Сильное падение цены на вторичке — можно купить почти новый бизнес-седан с огромной скидкой от прайса"
+      ],
+      "body_cons": [
+        "Небольшой багажник седана (430 л) с узким проёмом",
+        "Своеобразный «каплевидный» дизайн и открывающийся только на сервисе капот",
+        "Высокая стоимость фар Digital Light, пневмостоек и экрана MBUX Hyperscreen"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках Xentry и остаточная ёмкость ВВБ.",
+        "Затёртый руль и складки на боковине водительского кресла."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2022,
+          "year_to": 2026,
+          "title": "Диагностика ВВБ в Xentry, тест зарядки (AC/DC) и Hyperscreen",
+          "what_to_look": "Проверь баланс ячеек батареи, отсутствие ошибок по изоляции, работу быстрой зарядки DC и отсутствие глюков мультимедиа MBUX.",
+          "bargain_usd": 1200,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2022,
+          "year_to": 2026,
+          "title": "Пневмоподвеска Airmatic, задняя подруливающая ось и днище ВВБ",
+          "what_to_look": "Осмотри алюминиевую защиту батареи на вмятины, проверь работу пневмы и поворот задних колёс без ошибок.",
+          "bargain_usd": 1000,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "eqe350_plus_90kwh_rwd",
+          "label": "EQE 350+ (292 л.с.) • 90.6 кВт·ч RWD",
+          "is_recommended_default": true,
+          "fuel_type": "EV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "RWD (задний привод)",
+          "year_from": 2022,
+          "year_to": 2026,
+          "market_note": "EU / US / Official",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Идеальный дальнобойный электро-бизнес-седан: большая батарея (~90.6 кВт·ч полезной) и обтекаемый кузов дают реальные 520–580 км летом и очень комфортную кривую зарядки.",
+          "who_is_it_for": {
+            "ideal_for": "Для дальних трассовых поездок и ценителей тишины, плавности хода и комфорта Mercedes-Benz.",
+            "not_for": "Для тех, кому критичен большой проём багажника или яркий спортивный характер."
+          },
+          "engine_code": "Single Rear eATS (215 кВт / 292 л.с.)",
+          "engine_plain": "Синхронный электромотор с одноступенчатым редуктором.",
+          "oil_consumption_note": null,
+          "transmission_code": "Одноступенчатый редуктор",
+          "transmission_plain": "Прямой привод без КПП.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при бережной эксплуатации.",
+          "real_world_metrics": {
+            "fuel_city_l": 0.0,
+            "fuel_highway_l": 0.0,
+            "fuel_note": "Расход энергии: ~15–18 кВт·ч/100 км летом и ~20–25 кВт·ч/100 км зимой; реальный пробег ~520–580 км летом и ~390–450 км зимой."
+          },
+          "hybrid_specs": null,
+          "ev_specs": {
+            "battery_kwh": 90.6,
+            "real_range_km": 540,
+            "fast_charge_kw": 170,
+            "charge_port_note": "Европа: CCS2 (AC 11 / опц. 22 кВт; DC до 170 кВт); США: CCS1."
+          },
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Регулярное ТО недорогое (салонные фильтры, тормозная жидкость), но кузовные детали, фары Digital Light и пневмоподвеска стоят по-мерседесовски дорого.",
+            "first_maintenance_after_buy": "Диагностика ВВБ в Xentry, салонные фильтры (особенно HEPA-фильтр, если установлен), проверка 12В АКБ.",
+            "expensive_parts": [
+              "Модули тяговой батареи 90.6 кВт·ч и бортовое ЗУ",
+              "Пневмостойки Airmatic и фары Digital Light"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Реальный запас хода 520–580 км и эталонная шумоизоляция",
+            "Выгодная цена на вторичном рынке относительно прайса нового авто"
+          ],
+          "powertrain_cons": [
+            "Сравнительно невысокая пиковая мощность DC (170 кВт)",
+            "Скромный проём багажника седана"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2022,
+              "year_to": 2026,
+              "title": "Проверка SOH батареи и тест быстрой зарядки (DC)",
+              "what_to_look": "Убедись в отсутствии ошибок по изоляции и ровной кривой приёма мощности на быстрой зарядке.",
+              "bargain_usd": 1000,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2022,
+              "year_to": 2026,
+              "title": "Проверка Airmatic и подруливающей задней оси",
+              "what_to_look": "Прогони пневму по уровням высоты и проверь манёвренность при развороте.",
+              "bargain_usd": 600,
+              "severity": "MEDIUM"
             }
           ]
         }

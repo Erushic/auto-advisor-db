@@ -1,7 +1,7 @@
 {
-  "manifest_version": 49,
+  "manifest_version": 50,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T18:56:09Z",
+  "generated_at": "2027-01-01T18:58:14Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8325,7 +8325,68 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [],
+    "genesis_gv90_2026": [
+      {
+        "file": "genesis_gv90_2026/1.webp",
+        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
+        "size_bytes": 53110,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/2.webp",
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
+        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
+        "size_bytes": 65334,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/4.webp",
+        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
+        "size_bytes": 60654,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
+        "size_bytes": 63358,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
     "acura_rsx_ev_2026": [],
     "mitsubishi_grandis_2026": [
       {
@@ -10336,6 +10397,42 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(2025)_(54732319476).jpg",
         "attribution_required": false,
         "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/3.webp",
+        "sha256": "984f751ec20666e5e54812ad69990a1032933732eba5e7be9ac81961ebbcfb66",
+        "size_bytes": 59502,
+        "author": "Charles",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Porsche_Macan_Turbo_(United_States)_front_view.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/4.webp",
+        "sha256": "321fbea3b087f48400c8cb9fc2a2a702a2dc61153e63f32d1d9f22a691589246",
+        "size_bytes": 63794,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_XAB_Jet_Black_Metallic_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_macan_electric_ppe/5.webp",
+        "sha256": "89598df91eb196689ce0ded47b8b85c894e96072b09ca2bfee43a26071933172",
+        "size_bytes": 89876,
+        "author": "Ethan Llamas",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_XAB_Jet_Black_Metallic_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ],
@@ -20449,54 +20546,6 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/2.webp",
-        "sha256": "8dd5933e588203fca52853d403c6d3a672201712087440b6fcb691ae8be3ab6f",
-        "size_bytes": 58300,
-        "author": "Q116983635 # Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Gravity_Grand_Touring,_Frankfurt_(LRM_20260905_160244).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/3.webp",
-        "sha256": "e11fa30478db1a3fa5c28eaa4de32e6891c2d42041dcfae66e0b2299a86b0bea",
-        "size_bytes": 58448,
-        "author": "Premeditated",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Insude_Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/4.webp",
-        "sha256": "1760010fa1407c362bf5dc9f79695dd09a3250d9d8ee1788444c3c9c5d6022b6",
-        "size_bytes": 67010,
-        "author": "Premeditated",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/5.webp",
-        "sha256": "15c793ba188eeee22f2ec5a3958c65840d856ab5e54f03f15b434b00aad859b2",
-        "size_bytes": 60024,
-        "author": "Premeditated",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
     "luxeed_r7_huawei": [
@@ -24201,7 +24250,68 @@
         "modified": true
       }
     ],
-    "chevrolet_cruze_ii": [],
+    "chevrolet_cruze_ii": [
+      {
+        "file": "chevrolet_cruze_ii/1.webp",
+        "sha256": "0a0b1cfb7175f208fbb4cc1e9e6c549ef803d6d502ed2b5aa65b9d19273874f7",
+        "size_bytes": 60842,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Cruze_LS_in_Silver_Ice_Metallic,_Front_Left,_05-22-2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_cruze_ii/2.webp",
+        "sha256": "a8ec4f34133951764cee6be8dd530fd3ae3a83cb118a0c42ffd0cb51fd6aca97",
+        "size_bytes": 48604,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Cruze_LS_in_Silver_Ice_Metallic,_Front_Left.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_cruze_ii/3.webp",
+        "sha256": "99428fd5b1ae08f8ee84ed6263a6fc558bb07b9500ab7ab8995c4c68493ebabb",
+        "size_bytes": 57456,
+        "author": "SsmIntrigue",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Cruze_LT_RS,_Front_Right,_06-22-2021.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_cruze_ii/4.webp",
+        "sha256": "4f735031756a7b73c10210db096f98e3b7d009b11e221953ebdcec433cdc8c84",
+        "size_bytes": 170906,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Cruze_LT_USDM_front.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "chevrolet_cruze_ii/5.webp",
+        "sha256": "49992ca654547f552bf7681860df8fa8a1fc13fbe0afa57dc7ab4598b11eecef",
+        "size_bytes": 159800,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Cruze_LT_USDM_rear.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "nissan_versa_ford_focus": [
       {
         "file": "nissan_versa_ford_focus/1.webp",
@@ -24261,6 +24371,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Versa_au_SIAM_2025.jpg",
         "attribution_required": false,
         "share_alike": false,
+        "modified": true
+      }
+    ],
+    "tesla_model_3_highland": [
+      {
+        "file": "tesla_model_3_highland/1.webp",
+        "sha256": "2162a3a096f2e5287f7692284513a8e6efc1aef2957d402d31ca5b726f399847",
+        "size_bytes": 56504,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Tesla_Model_3_Highland_Premium_Long_Range_RWD_(Rear).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_3_highland/2.webp",
+        "sha256": "f71734add9346b8f544ae41d53fa5e9853ec3b4134aed3c3889e4489f0841062",
+        "size_bytes": 45216,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Tesla_Model_3_RWD_front.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_3_highland/3.webp",
+        "sha256": "cf217aa950f3c0e731712d381b7e2dc76fc621416fb3bfbd051c94747d85ea93",
+        "size_bytes": 40980,
+        "author": "LuvsMG481",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Tesla_Model_3_RWD_rear.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_3_highland/4.webp",
+        "sha256": "93e1e5a8f45a1676904ec26044efc90ce85e34f2d7747e86c8f6c25ad4a3c159",
+        "size_bytes": 48728,
+        "author": "Chanokchon",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2026_Tesla_Model_3_Highland_Premium_Long_Range_RWD.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_3_highland/5.webp",
+        "sha256": "02a24fa3c5fdde87e9b814c100d246079597dd4b744b7b1a780d24751c3d1f61",
+        "size_bytes": 89236,
+        "author": "4300streetcar",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_next_to_Model_Y_in_Framingham_MA_August_2026.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "tesla_model_s_palladium": [
+      {
+        "file": "tesla_model_s_palladium/1.webp",
+        "sha256": "3bc45302c92bb50e8baed9071e55feac5baaf8d88887499602df9b5277da2bd5",
+        "size_bytes": 27510,
+        "author": "Dllu",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Tesla_Model_S_P2_Long_Range_front_right_view.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_s_palladium/2.webp",
+        "sha256": "02a24fa3c5fdde87e9b814c100d246079597dd4b744b7b1a780d24751c3d1f61",
+        "size_bytes": 89236,
+        "author": "4300streetcar",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_3_next_to_Model_Y_in_Framingham_MA_August_2026.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_s_palladium/3.webp",
+        "sha256": "c00090bfa5a60e4c704d0fe974c0461982ad33b14715e5398958ce2fcc5c4ce6",
+        "size_bytes": 93302,
+        "author": "Correlated alembic",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_2024_Blue.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_s_palladium/4.webp",
+        "sha256": "c2750540f07cf4f4466fcb9826ed456e438ffd6a2363ebfad2bc8660602547c3",
+        "size_bytes": 224602,
+        "author": "Chuq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Tesla_Model_3_among_autumn_foilage,_New_Norfolk,_Tasmania,_April_2022_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "tesla_model_s_palladium/5.webp",
+        "sha256": "7fc2856da93b9ea5481b8d9aa94b54c2918713d9c6fc79d9c953893dbd169492",
+        "size_bytes": 216610,
+        "author": "Chuq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blue_Tesla_Model_3_among_autumn_foilage,_New_Norfolk,_Tasmania,_April_2022_03.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "porsche_taycan_j1_j12": [
+      {
+        "file": "porsche_taycan_j1_j12/1.webp",
+        "sha256": "e7264d62b936f6e4dc2b087ca5b8b383b38f1ea479c9dc6c7fbaf427bb8fe0ac",
+        "size_bytes": 43656,
+        "author": "Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_GTS,_IAA_Open_Space_2025,_Munich_(20250909-P1050259).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_taycan_j1_j12/2.webp",
+        "sha256": "a04416a6be6a494c5a0efc13a565f72fd2a2f59ed8195c25d5ca8dc1cb13317a",
+        "size_bytes": 115298,
+        "author": "Yu Chu Chin",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Taycan_GTS_(Safety_Car)_at_the_2025_Adelaide_Grand_Final_Parade_-_08.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_taycan_j1_j12/3.webp",
+        "sha256": "fe1c948068a16ee8bc21fbcfe14abd0bfe5f3110092d5bf4ecb1b9bfe8071a2a",
+        "size_bytes": 54730,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Cross_Turismo_DSC_7028.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_taycan_j1_j12/4.webp",
+        "sha256": "73c2794d4fc4ad93ac218640ef286b7402f53ff681e925b6a287fc1daff04b40",
+        "size_bytes": 50808,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Cross_Turismo_DSC_7029.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "porsche_taycan_j1_j12/5.webp",
+        "sha256": "525a4af7d67e63a4749c40132031dfce2d3f23020504c2d306a0d35a75252935",
+        "size_bytes": 74692,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Cross_Turismo_IMG_9332.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ]

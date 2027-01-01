@@ -1,7 +1,7 @@
 {
-  "manifest_version": 48,
+  "manifest_version": 49,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T18:48:16Z",
+  "generated_at": "2027-01-01T18:56:09Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -10337,42 +10337,6 @@
         "attribution_required": false,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/3.webp",
-        "sha256": "122e38690f1c8f40cb3966164fdbd6b7dd5495f62ffc491d7466fdfe5dd9c2ac",
-        "size_bytes": 91060,
-        "author": "Aos.1905",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_(XAB)_(front_three-quarter_view).jpg",
-        "attribution_required": true,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "d1816a2a9fce4d2b441b33c6985dcc3718fd3b2ef2b3cabb030093220fc48d69",
-        "size_bytes": 88460,
-        "author": "Aos.1905",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_(XAB)_(rear_three-quarter_view).jpg",
-        "attribution_required": true,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "85cac6963051d4473f038ce1649b53a220171db0a5c67a6df23f3bfb22635cf8",
-        "size_bytes": 60880,
-        "author": "Alexander-93",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_(XAB)_IMG_2425.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
     "tesla_model_x_palladium": [
@@ -20485,6 +20449,54 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/2.webp",
+        "sha256": "8dd5933e588203fca52853d403c6d3a672201712087440b6fcb691ae8be3ab6f",
+        "size_bytes": 58300,
+        "author": "Q116983635 # Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gravity_Grand_Touring,_Frankfurt_(LRM_20260905_160244).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/3.webp",
+        "sha256": "e11fa30478db1a3fa5c28eaa4de32e6891c2d42041dcfae66e0b2299a86b0bea",
+        "size_bytes": 58448,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Insude_Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/4.webp",
+        "sha256": "1760010fa1407c362bf5dc9f79695dd09a3250d9d8ee1788444c3c9c5d6022b6",
+        "size_bytes": 67010,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/5.webp",
+        "sha256": "15c793ba188eeee22f2ec5a3958c65840d856ab5e54f03f15b434b00aad859b2",
+        "size_bytes": 60024,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
       }
     ],
     "luxeed_r7_huawei": [
@@ -24062,6 +24074,193 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Maxima_SR_Midnight_Edition.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "hyundai_accent_solaris": [
+      {
+        "file": "hyundai_accent_solaris/1.webp",
+        "sha256": "348e463eb6ce76b417a6f20adce4220075b024d2b9f9843c497e3a8394754077",
+        "size_bytes": 62344,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2022_Hyundai_Accent,_rear_2.5.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_accent_solaris/2.webp",
+        "sha256": "2dd894f3d6a4b8220bdfc2ca9e29f68fde3f9ca00168b14b26e9b53381cd2ac4",
+        "size_bytes": 86332,
+        "author": "Elise240SX",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Accent_Essential_in_Urban_Grey,_Front_Right,_05-23-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_accent_solaris/3.webp",
+        "sha256": "02c3bd996438c637727ed3652d728d53731ebc015f2472c1e37b2872087f0372",
+        "size_bytes": 28302,
+        "author": "The Drivers Hub",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2020_Hyundai_Verna_SX(O)_1.5_Diesel_front_view_(India).png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "hyundai_accent_solaris/4.webp",
+        "sha256": "4a6fb2a0d7c80ecabb81cd85bc37b593af2cbc61eb9e0e80028cd23ecb8f8a4a",
+        "size_bytes": 58758,
+        "author": "JamesYoung8167",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Verna_RC_Sedan_Facelift_Sanming_01_2022-07-18.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_accent_solaris/5.webp",
+        "sha256": "d8c5c9c4dc4c26eae440fb5b1f7006809ddc4d08f01de06c930e987d53263c84",
+        "size_bytes": 79868,
+        "author": "JamesYoung8167",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hyundai_Verna_RC_Sedan_Facelift_Shishi_01_2022-09-17.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "kia_rio_k4": [
+      {
+        "file": "kia_rio_k4/1.webp",
+        "sha256": "d4ace9d6f05d68cac50ba687cb65034fb1d446d490c66abf642020d3fcc127c2",
+        "size_bytes": 66204,
+        "author": "Cutlass",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Kia_Rio_S_in_Steel_Gray,_front_right,_12-13-2026.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "kia_rio_k4/2.webp",
+        "sha256": "6916ad92d0ae7ff824b933b564bc92978648cbc0354b7f128713b29e76cc3cdb",
+        "size_bytes": 71586,
+        "author": "Cutlass",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Kia_Rio_S_in_Steel_Gray,_rear_right,_12-13-2026.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "kia_rio_k4/3.webp",
+        "sha256": "46ceacfc3b8860510fdbecf5b48b29dad0780637df8f2f60e67da4f540d9b6d1",
+        "size_bytes": 75796,
+        "author": "RL GNZLZ",
+        "license": "CC BY-SA 2.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kia_Rio4_1.4_EX_sedan_2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_rio_k4/4.webp",
+        "sha256": "fb813ee1ce94abebeed4f39ddc9e2f72443f712901cc551f7464ce73ad839382",
+        "size_bytes": 74604,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Kia_Rio_S_(facelift),_front_3.12.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "kia_rio_k4/5.webp",
+        "sha256": "66037f7061de05e367038b2aa079fad56f654aa43a5722df40ce2df93082e83e",
+        "size_bytes": 64620,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Kia_Rio_S_(facelift),_rear_3.12.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "chevrolet_cruze_ii": [],
+    "nissan_versa_ford_focus": [
+      {
+        "file": "nissan_versa_ford_focus/1.webp",
+        "sha256": "ee37bb056dd8d661c3ac2f244f02a44dc026ac2755e362502acc0768628c6791",
+        "size_bytes": 84032,
+        "author": "BuickRiviera99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Versa_S_CVT,_front_left,_10-17-2026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_versa_ford_focus/2.webp",
+        "sha256": "469291a9c08c29bf68f961971ffcfe0bd0115753a22bedd680c40ff0ea84e861",
+        "size_bytes": 83024,
+        "author": "BuickRiviera99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Nissan_Versa_S_CVT,_rear_left,_10-17-2026.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_versa_ford_focus/3.webp",
+        "sha256": "5f0447e5cdada2019311e8302368d7592f083ba935fa52abb0f1a50c376a1ab2",
+        "size_bytes": 47672,
+        "author": "Gold Pony",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Versa_SR_(United_States)_front_view.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "nissan_versa_ford_focus/4.webp",
+        "sha256": "616a462ba5eed1509f038380b6bf96a5751028f4789f6b4a9cb67ae86ae0f3b6",
+        "size_bytes": 48348,
+        "author": "Gold Pony",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Nissan_Versa_SR_(United_States)_rear_view.png",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "nissan_versa_ford_focus/5.webp",
+        "sha256": "6621eb62ae886272da0039870cd373543de51130a742aa261a1949061f50af18",
+        "size_bytes": 89334,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Nissan_Versa_au_SIAM_2025.jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       }
     ]

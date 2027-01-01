@@ -1,7 +1,7 @@
 {
-  "manifest_version": 51,
+  "manifest_version": 52,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T19:23:23Z",
+  "generated_at": "2027-01-01T19:32:05Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8325,8 +8325,106 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [],
-    "acura_rsx_ev_2026": [],
+    "genesis_gv90_2026": [
+      {
+        "file": "genesis_gv90_2026/1.webp",
+        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
+        "size_bytes": 53110,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/2.webp",
+        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
+        "size_bytes": 62120,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/3.webp",
+        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
+        "size_bytes": 65334,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/4.webp",
+        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
+        "size_bytes": 60654,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "genesis_gv90_2026/5.webp",
+        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
+        "size_bytes": 63358,
+        "author": "Damian B Oh",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "acura_rsx_ev_2026": [
+      {
+        "file": "acura_rsx_ev_2026/1.webp",
+        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
+        "size_bytes": 61888,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/2.webp",
+        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
+        "size_bytes": 44668,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "acura_rsx_ev_2026/3.webp",
+        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
+        "size_bytes": 44344,
+        "author": "TTTNIS",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
     "mitsubishi_grandis_2026": [
       {
         "file": "mitsubishi_grandis_2026/1.webp",
@@ -11106,6 +11204,54 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_BIG854_Berlin_2025.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/2.webp",
+        "sha256": "db943c42a632d7fa7f05024400bb4001e1fd89c9d1c142fd4bd050899aedf822",
+        "size_bytes": 54216,
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/3.webp",
+        "sha256": "226a824a24accb135977bbb94d588676dadf8dd21c73d76f25299c97aa8ebf3d",
+        "size_bytes": 56010,
+        "author": "Y.Leclercq",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/4.webp",
+        "sha256": "0e43b1e5b5d1ddebe8e265a02ed9af8951c75be01390b76b48135ef0c3f1babc",
+        "size_bytes": 138802,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "dacia_bigster_2025/5.webp",
+        "sha256": "8532fe7101e6436297cd478ad4d31b5b7dffa2b0ca0d4f61d77bae41c327a007",
+        "size_bytes": 73954,
+        "author": "Trop86",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Dacia_Bigster_135754_(cropped).jpg",
+        "attribution_required": false,
+        "share_alike": false,
         "modified": true
       }
     ],
@@ -20464,24 +20610,24 @@
       },
       {
         "file": "lucid_gravity_ev/2.webp",
-        "sha256": "8dd5933e588203fca52853d403c6d3a672201712087440b6fcb691ae8be3ab6f",
-        "size_bytes": 58300,
-        "author": "Q116983635 # Matti Blume",
+        "sha256": "34b81840fcea421900688d39b9e607ac62f1521d5231dad2be6d2a3d94a1d698",
+        "size_bytes": 21528,
+        "author": "Matti Blume",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Gravity_Grand_Touring,_Frankfurt_(LRM_20260905_160244).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050526).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
       },
       {
         "file": "lucid_gravity_ev/3.webp",
-        "sha256": "e11fa30478db1a3fa5c28eaa4de32e6891c2d42041dcfae66e0b2299a86b0bea",
-        "size_bytes": 58448,
-        "author": "Premeditated",
+        "sha256": "0eeb15f44b0941a02466d219eb01a91ceb357f9424ff57aec014d95ed059ed13",
+        "size_bytes": 71306,
+        "author": "Matti Blume",
         "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Insude_Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050533).jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -20500,12 +20646,12 @@
       },
       {
         "file": "lucid_gravity_ev/5.webp",
-        "sha256": "15c793ba188eeee22f2ec5a3958c65840d856ab5e54f03f15b434b00aad859b2",
-        "size_bytes": 60024,
-        "author": "Premeditated",
+        "sha256": "526556c025950819058239c86f6073fe0b1643e90ae524c1ff816a56f319550f",
+        "size_bytes": 66100,
+        "author": "Joseph Zadeh",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo_(2).jpg",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_gravity.jpg",
         "attribution_required": true,
         "share_alike": true,
         "modified": true
@@ -24706,6 +24852,254 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQE_350%2B_(V295,_2023)_(52922074581).jpg",
         "attribution_required": true,
         "share_alike": false,
+        "modified": true
+      }
+    ],
+    "mercedes_eqs_v297": [
+      {
+        "file": "mercedes_eqs_v297/1.webp",
+        "sha256": "ba27a11b51638887052b7e8a768ee8658622dc2a5527ab76ee16b583f97fbffe",
+        "size_bytes": 140898,
+        "author": "Oleg Yunakov",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Mercedes-Maybach_EQS_680_SUV_-_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_eqs_v297/2.webp",
+        "sha256": "38229a27c66670d51e8ead815bdf76a23cfde6aa256f875917612f5a481b9e5c",
+        "size_bytes": 117076,
+        "author": "Oleg Yunakov",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Mercedes-Maybach_EQS_680_SUV_-_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_eqs_v297/3.webp",
+        "sha256": "c72eb84ff45312740cafb5d22002d1715eb2c46b44ea537207fcfd8f061a8d1d",
+        "size_bytes": 64442,
+        "author": "Mr.choppers",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Mercedes-Maybach_EQS_680_SUV_in_Black_and_Kalahari_Gold,_rear_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "mercedes_eqs_v297/4.webp",
+        "sha256": "701d1bc90ef4ffa3c1272474b973d1e53aaa223f1fa822755a4f245930d7e14c",
+        "size_bytes": 73878,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Mercedes-Benz_EQS_580_4matic,_Aug_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_eqs_v297/5.webp",
+        "sha256": "433dae499bb40a686cf2e857168b3313a25fb55101b99ac93ced6e94870d6ab5",
+        "size_bytes": 60890,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQS_450%2B_(V297,_2024)_(54734161040).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "volkswagen_id7": [
+      {
+        "file": "volkswagen_id7/1.webp",
+        "sha256": "293f922d3c6ffbb5e322294fcd84f393b5e821f0fa7a9e2b2ad81b69c529b6bb",
+        "size_bytes": 168324,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_GTX_IAA_2025_DSC_1796.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_id7/2.webp",
+        "sha256": "bf1bfd0192cb3556a196dda62ba42d181327ae3f23c464bba813f41a74ac5416",
+        "size_bytes": 83798,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_Tourer_Automesse_Ludwigsburg_2024_IMG_1464.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_id7/3.webp",
+        "sha256": "40e7c66c1625fdc6e8456effcc59868c465dbe695f7e184bf0f9cefcf5ec7a55",
+        "size_bytes": 71694,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_Tourer_Automesse_Ludwigsburg_2024_IMG_1466.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_id7/4.webp",
+        "sha256": "13980c71c9413dff2cef3df51a87e90b8aaa681efb657c0dddea13a5e7857e0b",
+        "size_bytes": 86044,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_Tourer_Leonberg_2024_IMG_1042.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "volkswagen_id7/5.webp",
+        "sha256": "5261ec9ff257af96f70bd9e1746037ab3491cb2d8cace1b05e5ba0ec0270264a",
+        "size_bytes": 43512,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.7_Auto_Zuerich_2023_1X7A1002.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "audi_etron_gt_a6_etron": [
+      {
+        "file": "audi_etron_gt_a6_etron/1.webp",
+        "sha256": "74f457520fb5fd0e763f780c55916227606c3254bb7b19212cfb6805d82ac485",
+        "size_bytes": 103258,
+        "author": "This picture has been taken by Oleg Yunakov . Contact e-mail: yunakov gmail.com . Image can be used in accordance with the terms of the СС-BY-SA license. Other photos can be seen h",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2025_Audi_e-tron_GT.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_etron_gt_a6_etron/2.webp",
+        "sha256": "80c1c0c025521ead142cfe972e7414699c4792a7f8cedafd339290334670ffd8",
+        "size_bytes": 87738,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Audi_S_e-tron_GT_DSC_2914.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_etron_gt_a6_etron/3.webp",
+        "sha256": "ee4ed64bdb841bc0eb56c7aa2e38638aeabfbb62bd9793a9fb765bf943198ca0",
+        "size_bytes": 74086,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_Audi_S_e-tron_GT_DSC_2915.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_etron_gt_a6_etron/4.webp",
+        "sha256": "2afded23fd5baa85dce7e32a07326fbe5ee3661f3e56ef0ccdcb96b4e803e7ec",
+        "size_bytes": 94138,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2021_Audi_RS_e-tron_GT.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "audi_etron_gt_a6_etron/5.webp",
+        "sha256": "375878e76f4be3d870d713f4925a5a5ee81a5520adb43bdfb40db83c61659e1d",
+        "size_bytes": 88372,
+        "author": "Alexandre Prevot from Nancy, France",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Audi_RS_e-tron_GT_(55099262051).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "polestar_2_lucid_air": [
+      {
+        "file": "polestar_2_lucid_air/1.webp",
+        "sha256": "07860c4fbe8b51bf088a0c6415199e1174caba5d4db19376fe59864305f15e4c",
+        "size_bytes": 80520,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Polestar_2_(Facelift)_IAA_2023_1X7A0506.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "polestar_2_lucid_air/2.webp",
+        "sha256": "5f4b63ef743972397982ae68ec0d478314c366b648ccfe4551f898d9322c2ead",
+        "size_bytes": 88348,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Polestar_2_(Facelift)_IAA_2023_1X7A0508.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "polestar_2_lucid_air/3.webp",
+        "sha256": "8da42fa6d22c0c2b5a38ff8083a4d31f6dba84e5c1aaf05e048e7abc3c61f0c3",
+        "size_bytes": 56012,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Polestar_2_white,_Feb_2026_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "polestar_2_lucid_air/4.webp",
+        "sha256": "8d9cb712f8826af59a0d8a05ba963e6f30164e1d5d4aef13f4e6239de1db4ac0",
+        "size_bytes": 87968,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Polestar_2_(2025)_(54818199231).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "polestar_2_lucid_air/5.webp",
+        "sha256": "a1f412c7db61c745c609b5f6979a275512742e111bf50362461a5499469733d1",
+        "size_bytes": 38390,
+        "author": "Calreyn88",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Polestar_2.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ]

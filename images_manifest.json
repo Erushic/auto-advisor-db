@@ -1,7 +1,7 @@
 {
-  "manifest_version": 47,
+  "manifest_version": 48,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T18:39:27Z",
+  "generated_at": "2027-01-01T18:48:16Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8325,106 +8325,8 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [
-      {
-        "file": "genesis_gv90_2026/1.webp",
-        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
-        "size_bytes": 53110,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
-        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
-        "size_bytes": 65334,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/4.webp",
-        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
-        "size_bytes": 60654,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
-        "size_bytes": 63358,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      }
-    ],
-    "acura_rsx_ev_2026": [
-      {
-        "file": "acura_rsx_ev_2026/1.webp",
-        "sha256": "dcc98fbfdbb9d939c21688926dffda9c348ee202fe1fb643156b368bd870bc19",
-        "size_bytes": 61888,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_rear.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/2.webp",
-        "sha256": "8d13f660b23e025cec280afd54dd2ab4bb98929d3557dfb5640d5179c3524819",
-        "size_bytes": 44668,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype.jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "acura_rsx_ev_2026/3.webp",
-        "sha256": "022577eb90562322d5053e61ea9b97b4bc4f48016d6a8bd1c4f13e68f0d86e3a",
-        "size_bytes": 44344,
-        "author": "TTTNIS",
-        "license": "CC0",
-        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Acura_RSX_Prototype_(cropped).jpg",
-        "attribution_required": false,
-        "share_alike": false,
-        "modified": true
-      }
-    ],
+    "genesis_gv90_2026": [],
+    "acura_rsx_ev_2026": [],
     "mitsubishi_grandis_2026": [
       {
         "file": "mitsubishi_grandis_2026/1.webp",
@@ -20583,54 +20485,6 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/2.webp",
-        "sha256": "0c0c62f3c4a21b20ba3f11a3a748b5eef859ea5aa092d1adba8804c2481c31ef",
-        "size_bytes": 54282,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074648).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/3.webp",
-        "sha256": "38e2e500489efbd08b1793bb9c1a528fb54b8515d397923ad3dbbef08ad54a4e",
-        "size_bytes": 41432,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity,_Frankfurt_(20251115-P1074649).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/4.webp",
-        "sha256": "a5268c81738d1102954647350cd7689cfa49606d808dad94836cf7ef0025a6b6",
-        "size_bytes": 62360,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050480).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "lucid_gravity_ev/5.webp",
-        "sha256": "23d915594a83f3fb0e8e137e8cb90e7bdd2db607ed54bfaa163da1f2b8896d4f",
-        "size_bytes": 58906,
-        "author": "Matti Blume",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_European_Premiere,_Munich_(20250909-P1050482).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
       }
     ],
     "luxeed_r7_huawei": [
@@ -24022,6 +23876,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:2018_Kia_Optima_GT_blue_front.jpg",
         "attribution_required": false,
         "share_alike": false,
+        "modified": true
+      }
+    ],
+    "hyundai_sonata_lf_rest": [
+      {
+        "file": "hyundai_sonata_lf_rest/1.webp",
+        "sha256": "6d4646cc78c61c3ec61f86a0bb2fd9cb07f5d5d8651284092d1bcef3ab9c7088",
+        "size_bytes": 61020,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Sonata_(DN8)_front_in_bright_red,_NYIAS_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_sonata_lf_rest/2.webp",
+        "sha256": "7da5fae7af1487b1a39e26a6516c6ae8650a14651f616d618028236f0a822015",
+        "size_bytes": 65764,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Sonata_(DN8)_rear_NYIAS_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_sonata_lf_rest/3.webp",
+        "sha256": "7cce194023560a8ffe4557ec9e0aed13833da93ad491b7e4924344297426e07b",
+        "size_bytes": 52360,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2019_Hyundai_Sonata_(DN8)_rear_in_bright_red,_NYIAS_2019.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_sonata_lf_rest/4.webp",
+        "sha256": "1be8d8f84b2dec30ecdaad6de6cbaa94646c7e59ec30c2a943104e2ed2220d6b",
+        "size_bytes": 67088,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_Sonata_(LF)_Active_2.4_sedan_(2018-05-05)_01.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_sonata_lf_rest/5.webp",
+        "sha256": "d70e655cf5b7b414414f3f7d55a4962c674626e482f78e3d7008c620e2c6878a",
+        "size_bytes": 95176,
+        "author": "EurovisionNim",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Hyundai_Sonata_(LF)_Active_2.4_sedan_(2018-05-05)_02.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "toyota_avalon_xx50": [
+      {
+        "file": "toyota_avalon_xx50/1.webp",
+        "sha256": "a155e2e29e998535d00b6c83c516e677756e86aae51e97cd4a87d78e9e678bd6",
+        "size_bytes": 87894,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TOYOTA_AVALON_China_(140).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_avalon_xx50/2.webp",
+        "sha256": "a22ac9b9b23c6e60ae114aa5085e6835adf971b0084cd1c41d2204beb1f0e9bb",
+        "size_bytes": 48578,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TOYOTA_AVALON_China_(141).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_avalon_xx50/3.webp",
+        "sha256": "1dfb1026d5ab917925a41e140b4de1aaff5a2cbf8d0a4de4d7921166d9e280c7",
+        "size_bytes": 43914,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TOYOTA_AVALON_China_(142).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_avalon_xx50/4.webp",
+        "sha256": "aad0db32f894844b19c006e67e6486585a09266124d0f7dd840d738142c7fdeb",
+        "size_bytes": 53686,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TOYOTA_AVALON_China_(145).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "toyota_avalon_xx50/5.webp",
+        "sha256": "2519a99a75f3fbcb77f0bfa26ab7b86ebdad114c6579461c95501907991eb85d",
+        "size_bytes": 65800,
+        "author": "Dinkun Chen",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:TOYOTA_AVALON_China_(148).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "nissan_maxima_a36": [
+      {
+        "file": "nissan_maxima_a36/1.webp",
+        "sha256": "ac41c48703c5e0899e1eba494d9b09cc43a4906686c400d40a4bf7dba7e67979",
+        "size_bytes": 45894,
+        "author": "Bull-Doser",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Nissan_Maxima.png",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "nissan_maxima_a36/2.webp",
+        "sha256": "40f4e4e75829f0fb2cc51475a58fd6e3af9554106909fdfd962edc562b317be4",
+        "size_bytes": 46430,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Maxima_3.5_SL,_rear_right,_03-29-2023.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_maxima_a36/3.webp",
+        "sha256": "fa8e72bb8a9e14945701b6138c8c0b6afd88422aa998593aaa41d9cce201d3df",
+        "size_bytes": 39514,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2018_Nissan_Maxima_3.5_SL,_rear_right.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_maxima_a36/4.webp",
+        "sha256": "17abe68d56c776fe0824cc36a428eeb724a0bfd52c81b596669456414e167878",
+        "size_bytes": 51688,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Maxima_SR_Midnight_Edition,_08-13-2022.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "nissan_maxima_a36/5.webp",
+        "sha256": "fab061bcb15365e8435390386509d0c4e257b8130dd2f53e31836683ef8c867e",
+        "size_bytes": 38284,
+        "author": "MercurySable99",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2017_Nissan_Maxima_SR_Midnight_Edition.jpg",
+        "attribution_required": true,
+        "share_alike": true,
         "modified": true
       }
     ]

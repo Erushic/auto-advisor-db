@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "db_version": 176,
+  "db_version": 178,
   "generated_at": "2027-01-01",
   "cars": [
     {
@@ -96404,6 +96404,650 @@
               "title": "Проверка Airmatic и подруливающей задней оси",
               "what_to_look": "Прогони пневму по уровням высоты и проверь манёвренность при развороте.",
               "bargain_usd": 600,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mercedes_eqs_v297",
+      "brand": "Mercedes-Benz",
+      "model": "EQS",
+      "generation": "V297 (2021–2026)",
+      "year_from": 2021,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "В обновлении 2024 года EQS получил классическую хромированную решётку со звездой на капоте (в исполнении Electric Art), увеличенную до 118 кВт·ч тяговую батарею, улучшенную рекуперацию и более мягкие задние кресла с дополнительной набивкой.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/mercedes_eqs_v297/1.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_eqs_v297/2.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_eqs_v297/3.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_eqs_v297/4.webp|https://erushic.github.io/auto-advisor-db/images/mercedes_eqs_v297/5.webp",
+      "market_context": {
+        "price_min_usd": 45000,
+        "price_max_usd": 98000,
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Один из самых выгодно дешевеющих флагманов на рынке Европы и США: 2–3-летний EQS 450+ / EQS 580 можно купить за половину цены нового. Обязательно проверяйте целостность гигантского экрана MBUX Hyperscreen, пневмоподвеску Airmatic и отсутствие вмятин на алюминиевом коробе батареи 108/118 кВт·ч.",
+        "competitor_ids": [
+          "tesla_model_s_palladium",
+          "porsche_taycan_j1_j12",
+          "mercedes_eqe_v295"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "EQS 450+ (333–360 л.с., задний привод, батарея 108.4 или 118 кВт·ч) с пневмоподвеской Airmatic и подруливающей задней осью (до 10°) — абсолютный чемпион по реальному запасу хода (600–700 км летом!) и плавности хода.",
+        "avoid_variants": [
+          "Битые экземпляры с аукционов США с разбитым экраном MBUX Hyperscreen (единое стекло 141 см стоит свыше $8000–12000) или повреждённым днищем батареи",
+          "Машины со сбоями высоковольтной изоляции или течами пневмостоек Airmatic"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 135,
+        "clearance_note": "Около 135 мм в стандарте (на стандартной пневмоподвеске Airmatic приподнимается на +25 мм на скорости до 40 км/ч) — беречь длинные свесы 5.2-метрового кузова.",
+        "trunk_liters": 610,
+        "trunk_note": "Огромный и очень удобный кузов лифтбэк: 610 л до полки и 1770 л со сложенным задним диваном."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузов гибридный (широкое применение алюминия и оцинкованных сталей) — коррозии не подвержен."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Фантастический запас хода (600–700 км летом на батарее 108–118 кВт·ч) и рекордная аэродинамика (Cd 0.20)",
+        "Абсолютная тишина в салоне, стандартная пневмоподвеска Airmatic и маневренность благодаря повороту задних колёс до 10°",
+        "Практичный огромный багажник лифтбэка (610 л) и колоссальная скидка на вторичке относительно прайса нового авто"
+      ],
+      "body_cons": [
+        "Космическая стоимость ремонта при повреждении стекла MBUX Hyperscreen, фар Digital Light и алюминиевых панелей кузова",
+        "Капот открывается только на сервисе (омывайка заливается через выдвижной лоток в левом переднем крыле)"
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках Xentry и остаточная ёмкость тяговой батареи (SOH).",
+        "Затёртый руль и складки на мягкой коже водительского кресла."
+      ],
+      "body_inspection": [
+        {
+          "zone": "INTERIOR",
+          "year_from": 2021,
+          "year_to": 2026,
+          "title": "Проверка экрана MBUX Hyperscreen и электроприводов дверей",
+          "what_to_look": "Убедись в отсутствии трещин, битых пикселей и зависаний на всех трёх дисплеях под единым стеклом Hyperscreen, а также проверь работу автоматических дверей и доводчиков.",
+          "bargain_usd": 1500,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2021,
+          "year_to": 2026,
+          "title": "Пневмоподвеска Airmatic, задняя подруливающая ось и днище ВВБ",
+          "what_to_look": "На подъёмнике осмотри защиту батареи 108/118 кВт·ч на вмятины, проверь работу пневмы во всех режимах и поворот задних колёс.",
+          "bargain_usd": 1500,
+          "severity": "CRITICAL"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "eqs450_plus_108_118kwh_rwd",
+          "label": "EQS 450+ (333–360 л.с.) • 108.4 / 118 кВт·ч RWD",
+          "is_recommended_default": true,
+          "fuel_type": "EV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "RWD (задний привод)",
+          "year_from": 2021,
+          "year_to": 2026,
+          "market_note": "EU / US / Official",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Главный дальнобойщик среди электромобилей бизнес- и представительского класса: огромная батарея (108.4 или 118 кВт·ч) и рекордный коэффициент обтекаемости Cd 0.20 позволяют уверенно ехать 600–700 км летом на одном заряде.",
+          "who_is_it_for": {
+            "ideal_for": "Для дальних путешествий и ценителей максимального комфорта, тишины и запаса хода Mercedes-Benz.",
+            "not_for": "Для ограниченных бюджетов на кузовной ремонт и парковки в тесных дворах (длина 5.22 м)."
+          },
+          "engine_code": "Single Rear eATS (245–265 кВт)",
+          "engine_plain": "Синхронный электромотор с одноступенчатым редуктором.",
+          "oil_consumption_note": null,
+          "transmission_code": "Одноступенчатый редуктор",
+          "transmission_plain": "Прямой привод без КПП.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при бережной эксплуатации.",
+          "real_world_metrics": {
+            "fuel_city_l": 0.0,
+            "fuel_highway_l": 0.0,
+            "fuel_note": "Расход: ~16–19 кВт·ч/100 км летом и ~21–26 кВт·ч/100 км зимой; реальный запас хода ~600–700 км летом и ~450–520 км зимой."
+          },
+          "hybrid_specs": null,
+          "ev_specs": {
+            "battery_kwh": 108.4,
+            "real_range_km": 640,
+            "fast_charge_kw": 207,
+            "charge_port_note": "Европа: CCS2 (AC 11 / опц. 22 кВт; DC до 207 кВт, 10–80% за 31 мин); США: CCS1."
+          },
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "MEDIUM",
+            "service_plain": "Плановое ТО минимально, но пневмостойки Airmatic, шины R20/R21, фары Digital Light и Hyperscreen стоят по-флагмански дорого.",
+            "first_maintenance_after_buy": "Диагностика ВВБ в Xentry, замена HEPA-фильтра салона, проверка 12В АКБ и тормозной жидкости.",
+            "expensive_parts": [
+              "Модули тяговой батареи 108.4 / 118 кВт·ч",
+              "Пневмостойки Airmatic и единое стекло MBUX Hyperscreen"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Рекордный запас хода 600–700 км летом",
+            "Эталонный комфорт, тишина и огромный лифтбэк-багажник (610 л)"
+          ],
+          "powertrain_cons": [
+            "Высокая стоимость кузовных деталей и опционального Hyperscreen",
+            "Громоздкие габариты (5.22 м)"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Диагностика ВВБ (SOH) в Xentry и тест быстрой зарядки (DC)",
+              "what_to_look": "Проверь баланс ячеек, отсутствие ошибок по изоляции и стабильную зарядку DC до 200+ кВт.",
+              "bargain_usd": 1500,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Проверка Airmatic и задней подруливающей оси",
+              "what_to_look": "Убедись в отсутствии стуков и ошибок при изменении клиренса и развороте.",
+              "bargain_usd": 700,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "volkswagen_id7",
+      "brand": "Volkswagen",
+      "model": "ID.7",
+      "generation": "I (MEB, 2023–2026)",
+      "year_from": 2023,
+      "year_to": 2026,
+      "restyling_year": null,
+      "restyling_note": "Электрический флагман VW (фактический преемник Passat в линейке ID) на модернизированной платформе MEB с новым более мощным и экономичным задним электромотором APP550 (286 л.с.), исправленной эргономикой (подсвеченные слайдеры климата, 15-дюймовый экран с физически понятным меню) и кузовами лифтбэк и универсал (ID.7 Tourer).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/volkswagen_id7/1.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_id7/2.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_id7/3.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_id7/4.webp|https://erushic.github.io/auto-advisor-db/images/volkswagen_id7/5.webp",
+      "market_context": {
+        "price_min_usd": 36000,
+        "price_max_usd": 58000,
+        "common_origins": [
+          "EUROPE",
+          "CHINA_IMPORT"
+        ],
+        "us_auction_risk_note": null,
+        "competitor_ids": [
+          "hyundai_ioniq_6_ce",
+          "bmw_i4_g26",
+          "tesla_model_3_highland"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "ID.7 Pro S (батарея 86 кВт·ч полезной, 286 л.с., задний привод) либо ID.7 Pro (77 кВт·ч) — идеальный семейный электрический лифтбэк/универсал с огромным салоном, проекцией с дополненной реальностью и реальным запасом хода 500–610 км летом.",
+        "avoid_variants": [
+          "Китайские версии ID.7 Vizzion (FAW-VW) без проверенного русификатора/переходника, если нужна официальная поддержка и европейский порт CCS2"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 145,
+        "clearance_note": "Около 145 мм (европейская настройка с длинной колёсной базой 2971 мм) — очень комфортен на автобане и в городе.",
+        "trunk_liters": 532,
+        "trunk_note": "Очень практичный лифтбэк: 532 л до полки (1586 л со сложенным диваном); у универсала Tourer — 605 л (1714 л)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Двухсторонняя оцинковка VAG — кузов отлично защищён от коррозии."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Колоссальный простор на заднем ряду (почти как в Skoda Superb / Audi A6) и удобный кузов лифтбэк",
+        "Новый высокоэффективный электромотор APP550 (286 л.с.) и реальный запас хода 500–610 км летом",
+        "Исправленное ПО мультимедиа, подсвеченные сенсорные слайдеры и проекционный дисплей с AR в базе"
+      ],
+      "body_cons": [
+        "Сенсорные кнопки на руле и совмещённый блок стеклоподъёмников (2 кнопки + переключатель Rear)",
+        "Барабанные задние тормоза (как на всём MEB — зато не ржавеют, но выглядят простовато)"
+      ],
+      "mileage_rollback_clues": [
+        "Остаточная ёмкость ВВБ (SOH) и история быстрых зарядок через ODIS / Car Scanner.",
+        "Затёртый руль и следы пескоструя на передней части."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2023,
+          "year_to": 2026,
+          "title": "Диагностика ВВБ, теплового насоса и тест быстрой зарядки (DC)",
+          "what_to_look": "Проверь разброс напряжения по ячейкам батареи, отсутствие ошибок по электросистеме и приём мощности на быстрой станции DC (175–200 кВт).",
+          "bargain_usd": 900,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2023,
+          "year_to": 2026,
+          "title": "Осмотр защиты батареи снизу и адаптивных стоек DCC",
+          "what_to_look": "На подъёмнике осмотри поддон ВВБ на отсутствие ударов и проверь сухость амортизаторов DCC (если установлены).",
+          "bargain_usd": 800,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "app550_77_86kwh_rwd",
+          "label": "Pro / Pro S (286 л.с.) • 77 / 86 кВт·ч RWD",
+          "is_recommended_default": true,
+          "fuel_type": "EV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "RWD (задний привод)",
+          "year_from": 2023,
+          "year_to": 2026,
+          "market_note": "EU (мотор APP550)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Лучшая силовая установка платформы VW MEB за всю историю: новый мотор APP550 (286 л.с., 545 Н·м) разгоняет огромный 5-метровый лифтбэк до 100 км/ч за 6.5 с и расходует минимум энергии на трассе.",
+          "who_is_it_for": {
+            "ideal_for": "Для семьи и дальних поездок по Европе, кому нужен просторный, тихий и надёжный электромобиль вместо Passat/Superb.",
+            "not_for": "Для тех, кому критичны физические кнопки на руле и передний привод."
+          },
+          "engine_code": "VW APP550 (PMSM, 210 кВт / 286 л.с.)",
+          "engine_plain": "Новый синхронный электромотор с повышенным КПД и одноступенчатым редуктором.",
+          "oil_consumption_note": null,
+          "transmission_code": "Одноступенчатый редуктор",
+          "transmission_plain": "Прямой привод без КПП.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при бережной эксплуатации.",
+          "real_world_metrics": {
+            "fuel_city_l": 0.0,
+            "fuel_highway_l": 0.0,
+            "fuel_note": "Расход: ~14–17 кВт·ч/100 км летом и ~19–23 кВт·ч/100 км зимой; реальный запас хода ~500–610 км летом и ~370–450 км зимой."
+          },
+          "hybrid_specs": null,
+          "ev_specs": {
+            "battery_kwh": 77.0,
+            "real_range_km": 520,
+            "fast_charge_kw": 175,
+            "charge_port_note": "Европа: CCS2 (AC 11 кВт / DC до 175 кВт на 77 кВт·ч и до 200 кВт на 86 кВт·ч)."
+          },
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Минимальные затраты на регулярное ТО, простая ходовая и доступные расходники VAG.",
+            "first_maintenance_after_buy": "Салонные фильтры, тормозная жидкость, диагностика ВВБ и проверка 12В АКБ.",
+            "expensive_parts": [
+              "Модули тяговой батареи 77 / 86 кВт·ч",
+              "Адаптивные амортизаторы DCC и фары IQ.Light Matrix"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Реальный запас хода 500–610 км летом и отличная тяга 545 Н·м",
+            "Европейский порт CCS2, огромный салон и исправленная мультимедиа"
+          ],
+          "powertrain_cons": [
+            "Нет переднего багажника (frunk)",
+            "Сенсорные кнопки на руле"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2023,
+              "year_to": 2026,
+              "title": "Проверка SOH батареи и ПО мультимедиа через ODIS",
+              "what_to_look": "Убедись в отсутствии ошибок по ВВБ и актуальной версии ПО.",
+              "bargain_usd": 700,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2023,
+              "year_to": 2026,
+              "title": "Тест быстрой зарядки (DC) и работа DCC",
+              "what_to_look": "Проверь приём мощности на быстрой станции и плавность подвески.",
+              "bargain_usd": 600,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "audi_etron_gt_a6_etron",
+      "brand": "Audi",
+      "model": "e-tron GT / A6 e-tron",
+      "generation": "e-tron GT (J1, 2021–2026) & A6 e-tron (PPE, 2024–2026)",
+      "year_from": 2021,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "Два флагманских электроседана Audi на 800-вольтовых архитектурах: спортивный гран-турер e-tron GT (технический близнец Porsche Taycan, в 2024 г. обновлён с батареей 105 кВт·ч и зарядкой 320 кВт) и практичный A6 Sportback / Avant e-tron на новой платформе PPE (Cd 0.21, батарея 100 кВт·ч, запас хода до 600+ км).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/audi_etron_gt_a6_etron/1.webp|https://erushic.github.io/auto-advisor-db/images/audi_etron_gt_a6_etron/2.webp|https://erushic.github.io/auto-advisor-db/images/audi_etron_gt_a6_etron/3.webp|https://erushic.github.io/auto-advisor-db/images/audi_etron_gt_a6_etron/4.webp|https://erushic.github.io/auto-advisor-db/images/audi_etron_gt_a6_etron/5.webp",
+      "market_context": {
+        "price_min_usd": 45000,
+        "price_max_usd": 115000,
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "На e-tron GT (2021–2024 гг.) проверяйте те же отзывные кампании VAG/Porsche, что и на Taycan J1 (ячейки ВВБ, тормозные шланги, высоковольтный нагреватель салона и 22 кВт ЗУ). A6 e-tron (PPE) — новейшая модель 2024–2026 гг.",
+        "competitor_ids": [
+          "porsche_taycan_j1_j12",
+          "mercedes_eqe_v295",
+          "tesla_model_s_palladium"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Audi A6 Sportback e-tron Performance (367 л.с., RWD, 100 кВт·ч, 800V) для максимального запаса хода (580–650 км) и практичности лифтбэка, либо обновлённый S e-tron GT (2024–2026 гг.) с батареей 105 кВт·ч и зарядкой до 320 кВт DC.",
+        "avoid_variants": [
+          "Ранние e-tron GT (2021–2023 гг.) без закрытых отзывных кампаний по ВВБ и с неработающим 22-киловаттным бортовым ЗУ",
+          "Битые экземпляры с вмятинами на алюминиевом коробе тяговой батареи снизу"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 132,
+        "clearance_note": "Низкий спортивный силуэт (~130–140 мм, на пневмоподвеске приподнимается на +20 мм).",
+        "trunk_liters": 502,
+        "trunk_note": "e-tron GT: 405 л сзади + 81 л спереди = 486 л; A6 Sportback e-tron: 502 л сзади + 27 л спереди."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Кузова гибридные (алюминий + высокопрочная оцинкованная сталь) — коррозии не подвержены."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "800-вольтовая архитектура со сверхбыстрой зарядкой (10–80% за 18–21 минуту)",
+        "Эффектный дизайн, роскошная шумоизоляция и фирменная эргономика Audi с физическими кнопками (на e-tron GT)",
+        "Выдающийся запас хода на новом A6 e-tron PPE (до 600–650 км летом)"
+      ],
+      "body_cons": [
+        "Высокая стоимость кузовных деталей, оптики Matrix/OLED и пневмоподвески",
+        "Отзывные кампании по ячейкам ВВБ и HV-нагревателю на ранних e-tron GT 2021–2023 гг."
+      ],
+      "mileage_rollback_clues": [
+        "Расхождение пробега в блоках ODIS и история отзывных кампаний у дилера Audi.",
+        "Затёртый руль и выработка на тормозных дисках."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2021,
+          "year_to": 2026,
+          "title": "Проверка отзывных кампаний по ВВБ, HV-нагревателю и тест зарядки (AC/DC)",
+          "what_to_look": "Проверь закрытие отзывных VAG по батарее (на e-tron GT), работу печки на горячую и приём мощности на быстрой зарядке DC.",
+          "bargain_usd": 1800,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2021,
+          "year_to": 2026,
+          "title": "Осмотр защиты батареи снизу и пневмоподвески",
+          "what_to_look": "Убедись в отсутствии вмятин на коробе ВВБ и подтёков на стойках подвески.",
+          "bargain_usd": 1500,
+          "severity": "CRITICAL"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "ppe_100kwh_800v_a6_etron_gt",
+          "label": "A6 e-tron / e-tron GT (367–680 л.с.) • 93.7 / 100 / 105 кВт·ч (800V)",
+          "is_recommended_default": true,
+          "fuel_type": "EV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "RWD / AWD (quattro)",
+          "year_from": 2021,
+          "year_to": 2026,
+          "market_note": "EU / US / Official (800V)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Эталон премиального электромобиля Audi: на A6 e-tron (платформа PPE) запас хода превышает 580–650 км летом при зарядке 270 кВт DC, а e-tron GT дарит эмоции и управляемость Porsche Taycan.",
+          "who_is_it_for": {
+            "ideal_for": "Для дальних трассовых поездок и ценителей дизайна, тишины и 800-вольтовых технологий Audi.",
+            "not_for": "Для бюджетного обслуживания и плохих грунтовых дорог."
+          },
+          "engine_code": "Single / Dual Motor PSM (800V)",
+          "engine_plain": "Синхронные электромоторы с редукторами (на e-tron GT сзади стоит 2-ступенчатая коробка).",
+          "oil_consumption_note": null,
+          "transmission_code": "1-ступ. / 2-ступ. редуктор (на e-tron GT)",
+          "transmission_plain": "Прямой привод с автоматическим переключением ступеней на задней оси у e-tron GT.",
+          "resource_km_min": 300000,
+          "resource_note": "300 000+ км при исправной системе терморегуляции.",
+          "real_world_metrics": {
+            "fuel_city_l": 0.0,
+            "fuel_highway_l": 0.0,
+            "fuel_note": "Расход: ~15–20 кВт·ч/100 км летом; реальный пробег ~450–650 км летом в зависимости от версии."
+          },
+          "hybrid_specs": null,
+          "ev_specs": {
+            "battery_kwh": 100.0,
+            "real_range_km": 580,
+            "fast_charge_kw": 270,
+            "charge_port_note": "Европа: CCS2 (AC 11 / 22 кВт; DC до 270–320 кВт); США: CCS1."
+          },
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "HIGH",
+            "service_plain": "Премиальный уровень затрат на пневмостойки, тормоза, шины и кузовные детали.",
+            "first_maintenance_after_buy": "Диагностика ВВБ в ODIS, тормозная жидкость, салонные фильтры, проверка 12В АКБ.",
+            "expensive_parts": [
+              "Модули тяговой батареи 800V и бортовое ЗУ 22 кВт",
+              "Пневмостойки и фары Matrix / OLED"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 3,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Сверхбыстрая зарядка 800V (10–80% за 18–21 минуту)",
+            "Отличная шумоизоляция и высокий реальный запас хода на A6 e-tron"
+          ],
+          "powertrain_cons": [
+            "Высокая стоимость кузовных деталей и оптики",
+            "Отзывные кампании на ранних e-tron GT"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Проверка SOH батареи и тест быстрой зарядки (DC)",
+              "what_to_look": "Убедись в отсутствии ошибок по изоляции и стабильной работе DC-зарядки.",
+              "bargain_usd": 1200,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2021,
+              "year_to": 2026,
+              "title": "Проверка пневмоподвески и работы печки (HV heater)",
+              "what_to_look": "Убедись в быстром прогреве салона и отсутствии ошибок по шасси.",
+              "bargain_usd": 800,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "polestar_2_lucid_air",
+      "brand": "Polestar / Lucid",
+      "model": "Polestar 2 / Lucid Air",
+      "generation": "Polestar 2 (2020–2026, рест. 2023) & Lucid Air (2021–2026)",
+      "year_from": 2020,
+      "year_to": 2026,
+      "restyling_year": 2023,
+      "restyling_note": "Два харизматичных альтернативных электроседана/лифтбэка: шведско-китайский Polestar 2 (в рестайлинге 2023 г. получил глухую решётку SmartZone, перешёл с переднего на задний привод в базе и получил батарею до 82 кВт·ч) и американский гипер-эффективный Lucid Air (запас хода до 680–830 км на батареях до 112–118 кВт·ч и зарядка 900V).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/polestar_2_lucid_air/1.webp|https://erushic.github.io/auto-advisor-db/images/polestar_2_lucid_air/2.webp|https://erushic.github.io/auto-advisor-db/images/polestar_2_lucid_air/3.webp|https://erushic.github.io/auto-advisor-db/images/polestar_2_lucid_air/4.webp|https://erushic.github.io/auto-advisor-db/images/polestar_2_lucid_air/5.webp",
+      "market_context": {
+        "price_min_usd": 21500,
+        "price_max_usd": 88000,
+        "common_origins": [
+          "EUROPE",
+          "USA_AUCTION"
+        ],
+        "us_auction_risk_note": "Polestar 2 массово везут из Европы (CCS2) и США (CCS1) — запчасти по ходовой и салону во многом унифицированы с Volvo XC40. Lucid Air — редкий и технологичный эксклюзив из США с огромным запасом хода, но сложным и дорогим кузовным ремонтом (нет дилерской сети в большинстве стран).",
+        "competitor_ids": [
+          "tesla_model_3_highland",
+          "bmw_i4_g26",
+          "mercedes_eqs_v297"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Polestar 2 Long Range Single Motor рестайлинг (2024–2026 гг., задний привод 299 л.с., батарея 82 кВт·ч — реальные 480–540 км летом!) либо Lucid Air Touring / Grand Touring (2023–2026 гг.) для ценителей рекордного запаса хода и американского люкса.",
+        "avoid_variants": [
+          "Polestar 2 без пакета Plus (нет теплового насоса — заметно хуже зимний пробег)",
+          "Битые экземпляры Lucid Air с повреждёнными цельными алюминиевыми панелями кузова или гигантским панорамным лобовым стеклом"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 146,
+        "clearance_note": "На Polestar 2 — около 146–151 мм (удачная скандинавская посадка); на Lucid Air — около 135 мм (низкий аэродинамичный седан).",
+        "trunk_liters": 446,
+        "trunk_note": "Polestar 2 (лифтбэк): 405 л сзади + 41 л спереди; Lucid Air (седан): гигантские 627 л сзади + 283 л спереди (самый большой франк среди седанов)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "EXCELLENT",
+        "rust_plain": "Обе модели имеют эталонную современную защиту от коррозии (Volvo CMA / алюминиевый кузов Lucid)."
+      },
+      "body_scores": {
+        "comfort_noise": 5,
+        "safety": 5
+      },
+      "body_pros": [
+        "Polestar 2 — скандинавское качество сборки, удобный кузов лифтбэк, встроенный Google (Android Automotive) и унификация с Volvo XC40",
+        "Lucid Air — мировой рекордсмен по реальному запасу хода (650–800 км) и гигантский передний багажник (283 л)"
+      ],
+      "body_cons": [
+        "Polestar 2 — тесноватый задний ряд и высокий центральный тоннель (наследие платформы Volvo CMA)",
+        "Lucid Air — крайний дефицит кузовных деталей и сервиса за пределами США"
+      ],
+      "mileage_rollback_clues": [
+        "Остаточная ёмкость тяговой батареи (SOH) и история быстрых зарядок в диагностике.",
+        "Затёртый руль и износ шин."
+      ],
+      "body_inspection": [
+        {
+          "zone": "DIAGNOSTICS",
+          "year_from": 2020,
+          "year_to": 2026,
+          "title": "Проверка SOH батареи и тест быстрой зарядки (DC)",
+          "what_to_look": "Убедись в отсутствии ошибок по высоковольтной системе, проверь работу Android Automotive / мультимедиа и стабильность приёма мощности на быстрой зарядке.",
+          "bargain_usd": 900,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2020,
+          "year_to": 2026,
+          "title": "Осмотр защиты батареи снизу и передних стоек/рычагов",
+          "what_to_look": "На подъёмнике осмотри поддон ВВБ на вмятины, а на Polestar 2 проверь передние опорные подшипники и задние приводы (на ранних авто бывали щелчки).",
+          "bargain_usd": 600,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "polestar2_lr_82kwh_rwd",
+          "label": "Polestar 2 LR Single Motor (299 л.с.) • 82 кВт·ч RWD",
+          "is_recommended_default": true,
+          "fuel_type": "EV",
+          "lpg_compatibility": "NOT_APPLICABLE",
+          "drive_type": "RWD (задний привод, с 2023 г.)",
+          "year_from": 2023,
+          "year_to": 2026,
+          "market_note": "EU / US (обновлённый Polestar 2)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Главный скрытый хит европейской вторички: после рестайлинга 2023 года Polestar 2 перешёл на задний привод (299 л.с.), получил батарею на 82 кВт·ч и быструю зарядку до 205 кВт DC, проезжая реальные 480–540 км летом при качестве сборки Volvo.",
+          "who_is_it_for": {
+            "ideal_for": "Для тех, кто хочет альтернативу Tesla Model 3 со скандинавским дизайном, удобным лифтбэком и обслуживанием на базе Volvo.",
+            "not_for": "Для высокой посадки или перевозки троих взрослых сзади."
+          },
+          "engine_code": "Single Rear PMSM (220 кВт / 299 л.с.)",
+          "engine_plain": "Синхронный электромотор с одноступенчатым редуктором.",
+          "oil_consumption_note": null,
+          "transmission_code": "Одноступенчатый редуктор",
+          "transmission_plain": "Прямой привод без КПП.",
+          "resource_km_min": 350000,
+          "resource_note": "350 000+ км при бережной эксплуатации.",
+          "real_world_metrics": {
+            "fuel_city_l": 0.0,
+            "fuel_highway_l": 0.0,
+            "fuel_note": "Расход: ~14–17 кВт·ч/100 км летом и ~19–23 кВт·ч/100 км зимой; реальный запас хода ~480–540 км летом и ~350–410 км зимой."
+          },
+          "hybrid_specs": null,
+          "ev_specs": {
+            "battery_kwh": 82.0,
+            "real_range_km": 510,
+            "fast_charge_kw": 205,
+            "charge_port_note": "Европа: CCS2 (AC 11 кВт / DC до 205 кВт); США: CCS1."
+          },
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Расходники по ходовой и тормозам унифицированы с массовым Volvo XC40.",
+            "first_maintenance_after_buy": "Салонные фильтры, проверка 12В АКБ, диагностика ВВБ и сход-развал.",
+            "expensive_parts": [
+              "Тяговая батарея 82 кВт·ч",
+              "Матричные фары Pixel LED и панорамная крыша"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 4,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Реальный запас хода 480–540 км и отличная быстрая зарядка 205 кВт DC",
+            "Удобный лифтбэк-кузов и запчасти ходовой от Volvo XC40"
+          ],
+          "powertrain_cons": [
+            "Высокий центральный тоннель сзади",
+            "Тесноватый салон для рослых пассажиров второго ряда"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2023,
+              "year_to": 2026,
+              "title": "Проверка SOH батареи и тест быстрой зарядки (DC)",
+              "what_to_look": "Убедись в отсутствии ошибок по ВВБ и проверь приём мощности на быстрой станции.",
+              "bargain_usd": 800,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "UNDERBODY",
+              "year_from": 2023,
+              "year_to": 2026,
+              "title": "Осмотр защиты батареи и задних приводов",
+              "what_to_look": "Проверь днище на вмятины и отсутствие щелчков при разгоне.",
+              "bargain_usd": 500,
               "severity": "MEDIUM"
             }
           ]

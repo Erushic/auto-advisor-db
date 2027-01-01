@@ -1,7 +1,7 @@
 {
-  "manifest_version": 50,
+  "manifest_version": 51,
   "base_url": "https://erushic.github.io/auto-advisor-db/images/",
-  "generated_at": "2027-01-01T18:58:14Z",
+  "generated_at": "2027-01-01T19:23:23Z",
   "cars": {
     "honda_crv_rw": [
       {
@@ -8325,68 +8325,7 @@
         "modified": true
       }
     ],
-    "genesis_gv90_2026": [
-      {
-        "file": "genesis_gv90_2026/1.webp",
-        "sha256": "ba6a353f31306252c91a099804cc6bd513e737b24d074712b24fa22a146e5390",
-        "size_bytes": 53110,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Blue_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/2.webp",
-        "sha256": "ddce6b7ab7bb4b396d80029ca1dc09e39d205a973532cbfaa8ead4ccffb22ef7",
-        "size_bytes": 62120,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(2).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/3.webp",
-        "sha256": "7643f52a061b3526d99aeaf60238d0dfa03983cdb7f31ff70159c4674aac8c92",
-        "size_bytes": 65334,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(3).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/4.webp",
-        "sha256": "b0de560a9005acb6155169aa77286cdf75c1e8a0eb17632cd1071125d515e6c4",
-        "size_bytes": 60654,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(4).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "genesis_gv90_2026/5.webp",
-        "sha256": "a1d2f702e6778cd3b83cf728f63e694b5be97447a8e481acaec50844a3821238",
-        "size_bytes": 63358,
-        "author": "Damian B Oh",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Genesis_GV90_%26_Neolun_JG1_Gray_(7).jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      }
-    ],
+    "genesis_gv90_2026": [],
     "acura_rsx_ev_2026": [],
     "mitsubishi_grandis_2026": [
       {
@@ -10409,30 +10348,6 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:2025_Porsche_Macan_Turbo_(United_States)_front_view.jpg",
         "attribution_required": true,
         "share_alike": false,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/4.webp",
-        "sha256": "321fbea3b087f48400c8cb9fc2a2a702a2dc61153e63f32d1d9f22a691589246",
-        "size_bytes": 63794,
-        "author": "Ethan Llamas",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_XAB_Jet_Black_Metallic_01.jpg",
-        "attribution_required": true,
-        "share_alike": true,
-        "modified": true
-      },
-      {
-        "file": "porsche_macan_electric_ppe/5.webp",
-        "sha256": "89598df91eb196689ce0ded47b8b85c894e96072b09ca2bfee43a26071933172",
-        "size_bytes": 89876,
-        "author": "Ethan Llamas",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Porsche_Macan_Electric_XAB_Jet_Black_Metallic_02.jpg",
-        "attribution_required": true,
-        "share_alike": true,
         "modified": true
       }
     ],
@@ -20546,6 +20461,54 @@
         "attribution_required": true,
         "share_alike": false,
         "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/2.webp",
+        "sha256": "8dd5933e588203fca52853d403c6d3a672201712087440b6fcb691ae8be3ab6f",
+        "size_bytes": 58300,
+        "author": "Q116983635 # Matti Blume",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gravity_Grand_Touring,_Frankfurt_(LRM_20260905_160244).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/3.webp",
+        "sha256": "e11fa30478db1a3fa5c28eaa4de32e6891c2d42041dcfae66e0b2299a86b0bea",
+        "size_bytes": 58448,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Insude_Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/4.webp",
+        "sha256": "1760010fa1407c362bf5dc9f79695dd09a3250d9d8ee1788444c3c9c5d6022b6",
+        "size_bytes": 67010,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "lucid_gravity_ev/5.webp",
+        "sha256": "15c793ba188eeee22f2ec5a3958c65840d856ab5e54f03f15b434b00aad859b2",
+        "size_bytes": 60024,
+        "author": "Premeditated",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lucid_Gravity_at_Lucid_Studio_Oslo_(2).jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
       }
     ],
     "luxeed_r7_huawei": [
@@ -24557,6 +24520,192 @@
         "source_url": "https://commons.wikimedia.org/wiki/File:2024_Porsche_Taycan_Cross_Turismo_IMG_9332.jpg",
         "attribution_required": true,
         "share_alike": true,
+        "modified": true
+      }
+    ],
+    "bmw_i4_g26": [
+      {
+        "file": "bmw_i4_g26/1.webp",
+        "sha256": "27c12b1da2b23ac4a2fcc55d5ca0d9789bbb8f4d050aab4bfe4e46ae96e5530b",
+        "size_bytes": 90256,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_i4_eDrive40_(G26,_2025)_(54859042685).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_i4_g26/2.webp",
+        "sha256": "adfcd5138b19e9645da09d0622404ac8aabdab6d5fe94712884e2c8d7e77ce23",
+        "size_bytes": 78014,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_i4_eDrive40_(G26,_2025)_(54865519531).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_i4_g26/3.webp",
+        "sha256": "11939fa2f46edf5f76332754df95c4af4dd0dc9b67e781688350c93b7bc00949",
+        "size_bytes": 105588,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:BMW_i4_eDrive40_(G26,_2024)_(54832849564).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "bmw_i4_g26/4.webp",
+        "sha256": "83e92f8ad319e37e024e29651e1c565368d34581cc401c429d7b61f4b216e702",
+        "size_bytes": 97640,
+        "author": "Alexander-93",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_BMW_i4_DSC_6007.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "bmw_i4_g26/5.webp",
+        "sha256": "0289cdcf29d126d6d6b62b568b25d6ce1182b8cfedb4536d69f3736b27f10d0c",
+        "size_bytes": 62414,
+        "author": "Alexander Migl",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2024_BMW_i4_DSC_7124.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      }
+    ],
+    "hyundai_ioniq_6_ce": [
+      {
+        "file": "hyundai_ioniq_6_ce/1.webp",
+        "sha256": "34c957d4b1bb2848f620ad8e222ee3de3b1e4bea64cfd0ff3c4d1017ca3bdb38",
+        "size_bytes": 69612,
+        "author": "MoCars",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Ioniq_6_77kWh_First_Edition_AWD_(Rear).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "hyundai_ioniq_6_ce/2.webp",
+        "sha256": "28d63358bc04fa05655c844b67ec3359f141d76f3d52c3f453f71a950d137334",
+        "size_bytes": 48072,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Ioniq_6_Limited,_front_4.27.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_ioniq_6_ce/3.webp",
+        "sha256": "772f47d31575d0fe5f95b84e80fd2f1f092745643a4b3f49dc41d6c995ffb95f",
+        "size_bytes": 46634,
+        "author": "Kevauto",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Ioniq_6_Limited,_rear_4.27.23.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_ioniq_6_ce/4.webp",
+        "sha256": "833104aa296a6a31922c56dcad1e40ff44faa37d2f6bf31a86a4aa1df4abf82a",
+        "size_bytes": 64402,
+        "author": "Alex Neman",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Ioniq_6,_Mandiri_Auto_Festival,_Pakuwon_Mall,_West_Surabaya.jpg",
+        "attribution_required": true,
+        "share_alike": true,
+        "modified": true
+      },
+      {
+        "file": "hyundai_ioniq_6_ce/5.webp",
+        "sha256": "26c0a69387c457025fc9b3dc20cb1f22acc9d07978606745512a619c283de55e",
+        "size_bytes": 109210,
+        "author": "Rutger van der Maar",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:2023_Hyundai_Ioniq_6.jpg",
+        "attribution_required": true,
+        "share_alike": false,
+        "modified": true
+      }
+    ],
+    "mercedes_eqe_v295": [
+      {
+        "file": "mercedes_eqe_v295/1.webp",
+        "sha256": "7c7b4d8b109ae32ca34b5dda9f441e131510a0ff50fed4c4f55769c3ad771d9a",
+        "size_bytes": 135912,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQE_43_AMG_4MATIC_(V295,_2025)_(54846508913).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_eqe_v295/2.webp",
+        "sha256": "9b11f659dcd638167184e94f69e5c8bc0c26739364ee129daf2976d2b2d3172c",
+        "size_bytes": 51952,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Mercedes-AMG_EQE_43_(V295)_white,_Sept_2025_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_eqe_v295/3.webp",
+        "sha256": "8abd2d875b11959e92494f8ba2e2ff78983ccf42c35ee603f86a19c71c191d44",
+        "size_bytes": 82158,
+        "author": "Retired electrician",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Moscow,_Mercedes-Benz_EQE_(X294)_July_2025_01.jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_eqe_v295/4.webp",
+        "sha256": "fe41c751737c3ae45f9dabbcc8776d26b001a0832db4fa1f448e6752cc5636be",
+        "size_bytes": 62304,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC0",
+        "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQE_350_(V295,_2024)_(54729969720).jpg",
+        "attribution_required": false,
+        "share_alike": false,
+        "modified": true
+      },
+      {
+        "file": "mercedes_eqe_v295/5.webp",
+        "sha256": "5fcfae188db8a524a206699619d06f01d344d24842450f44cbee3927fcf88302",
+        "size_bytes": 60866,
+        "author": "Charles from Port Chester, New York",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_EQE_350%2B_(V295,_2023)_(52922074581).jpg",
+        "attribution_required": true,
+        "share_alike": false,
         "modified": true
       }
     ]

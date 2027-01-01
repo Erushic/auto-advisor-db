@@ -41335,7 +41335,7 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "SUV",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/1.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/2.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/3.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/4.webp|https://erushic.github.io/auto-advisor-db/images/genesis_gv90_2026/5.webp",
+      "image_url": "",
       "market_context": {
         "price_min_usd": 78000,
         "price_max_usd": 125000,
@@ -51243,7 +51243,7 @@
       "restyling_year": null,
       "restyling_note": null,
       "body_type": "CROSSOVER",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/1.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/2.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/3.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/4.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/5.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/1.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/2.webp|https://erushic.github.io/auto-advisor-db/images/porsche_macan_electric_ppe/3.webp",
       "market_context": {
         "price_min_usd": 62000,
         "price_max_usd": 108000,
@@ -82806,7 +82806,7 @@
       "restyling_year": null,
       "restyling_note": "Первый полноразмерный 7-местный кроссовер от американского стартапа Lucid Motors (построен на эволюции 926-вольтовой платформы седана Lucid Air): отличается рекордной энергоэффективностью в классе, запасом хода более 700 км по циклу EPA, встроенным зарядным портом NACS и 34-дюймовым изогнутым OLED-дисплеем.",
       "body_type": "CROSSOVER",
-      "image_url": "https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/1.webp",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/1.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/2.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/3.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/4.webp|https://erushic.github.io/auto-advisor-db/images/lucid_gravity_ev/5.webp",
       "market_context": {
         "price_min_usd": 79900,
         "price_max_usd": 115000,

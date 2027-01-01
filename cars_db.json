@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "db_version": 170,
+  "db_version": 172,
   "generated_at": "2027-01-01",
   "cars": [
     {
@@ -94647,6 +94647,629 @@
               "what_to_look": "Через VCDS/ODIS сверь реальный пробег во всех блоках, проверь заполненность DPF и отсутствие ошибок по датчикам давления мехатроника.",
               "bargain_usd": 650,
               "severity": "CRITICAL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hyundai_accent_solaris",
+      "brand": "Hyundai",
+      "model": "Accent / Solaris / Verna",
+      "generation": "V (HC, 2017–2023) & VI (BN7, 2023–2026)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2023,
+      "restyling_note": "В 2020 году поколение HC получило рестайлинг (новая решётка, оптика, переход на вариатор IVT в США вместо 6AT), а в 2023 году вышло 6-е поколение BN7 (футуристичный дизайн со сплошной светодиодной полосой спереди, увеличенная база и 1.5/1.5 Turbo для Азии и рынков Ближнего Востока).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/hyundai_accent_solaris/1.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_accent_solaris/2.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_accent_solaris/3.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_accent_solaris/4.webp|https://erushic.github.io/auto-advisor-db/images/hyundai_accent_solaris/5.webp",
+      "market_context": {
+        "price_min_usd": 8500,
+        "price_max_usd": 17500,
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Из США везут преимущественно Accent V (HC, 2018–2022 гг., SE/SEL/Limited) с простым 1.6 GDI (или 1.6 Smartstream DPI с 2020 г.); на локальном рынке массово встречаются официальные машины с 1.4/1.6 MPI под ГБО.",
+        "competitor_ids": [
+          "kia_rio_k4",
+          "nissan_versa_ford_focus",
+          "chevrolet_cruze_ii"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Официальный Accent 1.4 или 1.6 MPI (G4LC / G4FG) с классическим 6-ступенчатым автоматом A6GF1 — копеечное ТО и идеальная работа на простом ГБО 4-го поколения, либо американский Accent 2018–2019 гг. (ещё с классическим 6AT).",
+        "avoid_variants": [
+          "Экземпляры после работы в такси с пробегами 300+ тыс. км и разрушенным катализатором (керамическая пыль задирает цилиндры)",
+          "Американские версии 2020–2022 гг. с вариатором IVT (Smartstream), если они дёргаются или воют при разгоне"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 160,
+        "clearance_note": "Около 155–160 мм — для бюджетного седана B-класса хороший показатель, спокойно справляется с бордюрами и зимней колеёй.",
+        "trunk_liters": 480,
+        "trunk_note": "480 л (один из самых вместительных багажников в B-классе) с широким проёмом и складывающейся спинкой."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Кузов оцинкован достойно для своего бюджета; слабые места — сколы на передней кромке крыши и крышке багажника."
+      },
+      "body_scores": {
+        "comfort_noise": 3,
+        "safety": 4
+      },
+      "body_pros": [
+        "Неубиваемая, простая конструкция и копеечные запчасти в наличии в каждом магазине",
+        "Классический 6-ступенчатый автомат (на большинстве версий) и идеальная совместимость 1.4/1.6 MPI с ГБО",
+        "Высочайшая ликвидность на вторичном рынке"
+      ],
+      "body_cons": [
+        "Очень скромная шумоизоляция колёсных арок и простенький жёсткий пластик салона",
+        "Тесноватый задний ряд для высоких пассажиров",
+        "Хрупкий катализатор на моторах Gamma 1.6 (риск задиров при разрушении)"
+      ],
+      "mileage_rollback_clues": [
+        "Затёртый пластиковый руль и промятая боковина водительского кресла (появляются после 120–150 тыс. км).",
+        "Следы работы в такси (плёнка, потёртый задний диван, стёртые ручки дверей)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Эндоскопия катализатора и стенок цилиндров",
+          "what_to_look": "На пробегах свыше 80–100 тыс. км обязательно загляни эндоскопом к катализатору: разрушающаяся керамика на 1.4/1.6 быстро попадает в цилиндры и оставляет задиры.",
+          "bargain_usd": 500,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2017,
+          "year_to": 2026,
+          "title": "Рулевая рейка, передние стойки и задняя балка",
+          "what_to_look": "Проверь отсутствие стуков в рулевой рейке на мелкой гребёнке и течей задних амортизаторов.",
+          "bargain_usd": 200,
+          "severity": "LOW"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "16_mpi_gamma_6at",
+          "label": "1.6 MPI (123 л.с.) • 6AT FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "EXCELLENT",
+          "drive_type": "FWD",
+          "year_from": 2017,
+          "year_to": 2023,
+          "market_note": "Official / US (до 2019 — 6AT)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Эталонный бюджетный седан на каждый день: простой цепной атмосферник с распределённым впрыском MPI и крепкий 6-ступенчатый гидроавтомат A6GF1. При своевременном контроле катализатора легко выхаживает 300–350+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для города, начинающих водителей и тех, кому нужна максимально неприхотливая машина под ГБО.",
+            "not_for": "Для дальних автобанных пробегов с требованием тишины и мягкости бизнес-класса."
+          },
+          "engine_code": "1.6 G4FG (Gamma) / 1.4 G4LC",
+          "engine_plain": "Простой цепной алюминиевый атмосферник с распределённым впрыском MPI. Гидрокомпенсаторов нет — при езде на ГБО регулировка клапанов каждые 50–60 тыс. км.",
+          "oil_consumption_note": "Масло не ест при замене раз в 7–8 тыс. км и живом катализаторе.",
+          "transmission_code": "Hyundai A6GF1 (6AT)",
+          "transmission_plain": "Надёжный классический 6-ступенчатый гидроавтомат; замена жидкости раз в 60 тыс. км.",
+          "resource_km_min": 300000,
+          "resource_note": "300 000+ км при регулярном ТО и контроле катализатора.",
+          "real_world_metrics": {
+            "fuel_city_l": 8.4,
+            "fuel_highway_l": 6.0,
+            "fuel_note": "7.6–9.2 л бензина (или 9.5–11 л газа) в городе; 5.5–6.5 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Самое дешёвое ТО и запчасти в классе.",
+            "first_maintenance_after_buy": "Масло ДВС, эндоскопия катализатора, проверка тепловых зазоров клапанов (если стоит ГБО), замена жидкости в 6AT.",
+            "expensive_parts": [
+              "Каталитический нейтрализатор",
+              "Цепь ГРМ (на пробегах 160–200 тыс. км)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Идеальная совместимость с простым ГБО 4-го поколения",
+            "Классический 6-ступенчатый автомат и копеечные расходники"
+          ],
+          "powertrain_cons": [
+            "Хрупкий катализатор (риск задиров при разрушении)",
+            "Скромная шумоизоляция"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2023,
+              "title": "Эндоскопия катализатора и прослушка холодного пуска",
+              "what_to_look": "Проверь состояние сот катализатора и отсутствие цокота/стука поршней на холодную.",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2017,
+              "year_to": 2023,
+              "title": "Плавность 6AT на прогретой коробке",
+              "what_to_look": "Не должно быть пинков при переходе 2–3 и задержек при включении R.",
+              "bargain_usd": 350,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kia_rio_k4",
+      "brand": "Kia",
+      "model": "Rio Sedan / K4",
+      "generation": "Rio IV (FB/YB, 2017–2023) & K4 (CL4, 2024–2026)",
+      "year_from": 2017,
+      "year_to": 2026,
+      "restyling_year": 2024,
+      "restyling_note": "Компактный седан Rio IV (соплатформенный брат Hyundai Accent V) выпускался до 2023 года. В 2024–2025 годах на смену Forte/Cerato пришёл совершенно новый фастбэк-седан Kia K4 (CL4) с футуристичной оптикой, панорамным дисплеем и моторами 2.0 MPI (147 л.с., IVT) и 1.6 Turbo (190 л.с., 8AT).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/kia_rio_k4/1.webp|https://erushic.github.io/auto-advisor-db/images/kia_rio_k4/2.webp|https://erushic.github.io/auto-advisor-db/images/kia_rio_k4/3.webp|https://erushic.github.io/auto-advisor-db/images/kia_rio_k4/4.webp|https://erushic.github.io/auto-advisor-db/images/kia_rio_k4/5.webp",
+      "market_context": {
+        "price_min_usd": 8500,
+        "price_max_usd": 24500,
+        "common_origins": [
+          "USA_AUCTION",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Rio IV из США (LX, S) часто идёт после лёгких ДТП или работы в прокате; новейший Kia K4 (2024–2026 гг.) поставляется в основном из США в богатых комплектациях LXS, EX, GT-Line и GT-Line Turbo.",
+        "competitor_ids": [
+          "hyundai_accent_solaris",
+          "nissan_sentra_b17_b18",
+          "nissan_versa_ford_focus"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Официальный Rio IV 1.6 MPI (123 л.с.) с классическим 6-ступенчатым автоматом под ГБО либо новейший Kia K4 GT-Line Turbo (1.6T, 190 л.с.) с классическим 8-ступенчатым автоматом вместо вариатора IVT.",
+        "avoid_variants": [
+          "Rio IV после такси с огромными пробегами и разрушенным катализатором",
+          "Американские версии с вариатором IVT, имеющие подёргивания или посторонний гул при плавном разгоне"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 155,
+        "clearance_note": "На Rio IV — около 155–160 мм; на новом широком фастбэке K4 — около 135–140 мм (для ровного асфальта).",
+        "trunk_liters": 480,
+        "trunk_note": "На Rio IV — 480 л; на новом K4 — 413 л с широким проёмом."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Оцинковка кузова достойная, критичной коррозии нет."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Rio IV — максимально простой, дешёвый в содержании и ликвидный седан с классическим 6AT",
+        "Kia K4 (2024+) — эффектнейший дизайн фастбэка, гигантский запас места сзади и 8AT на турбоверсии"
+      ],
+      "body_cons": [
+        "Скромная шумоизоляция арок на Rio IV и риск разрушения катализатора",
+        "Небольшой клиренс (~135 мм) и жёсткий пластик в нижней части салона на K4"
+      ],
+      "mileage_rollback_clues": [
+        "Затёртый руль и промятая боковина водительского кресла (на Rio к 120–150 тыс. км).",
+        "Следы работы в такси или каршеринге."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2017,
+          "year_to": 2023,
+          "title": "Эндоскопия катализатора (Rio IV 1.4 / 1.6)",
+          "what_to_look": "На пробегах от 80 тыс. км проверь состояние сот катализатора — разрушающаяся керамика ведёт к задирам цилиндров.",
+          "bargain_usd": 450,
+          "severity": "HIGH"
+        },
+        {
+          "zone": "BODY",
+          "year_from": 2024,
+          "year_to": 2026,
+          "title": "Качество восстановления морды и радара ADAS (Kia K4)",
+          "what_to_look": "На пригнанных из США K4 проверь целостность дорогой вертикальной LED-оптики и отсутствие ошибок систем безопасности.",
+          "bargain_usd": 600,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "16_mpi_6at_rio",
+          "label": "Rio IV • 1.6 MPI (123 л.с.) • 6AT FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "EXCELLENT",
+          "drive_type": "FWD",
+          "year_from": 2017,
+          "year_to": 2023,
+          "market_note": "Official / US (до 2019 — 6AT)",
+          "verdict_badge": "RECOMMENDED",
+          "wingman_verdict": "Простая и сверхнадёжная связка: цепной атмосферник 1.6 MPI и классический 6-ступенчатый автомат. Отлично дружит с ГБО 4-го поколения и легко выхаживает 300+ тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для ежедневной городской езды с минимальными затратами на обслуживание.",
+            "not_for": "Для любителей высокой скорости и премиального комфорта."
+          },
+          "engine_code": "1.6 G4FG (Gamma)",
+          "engine_plain": "Цепной алюминиевый атмосферник с распределённым впрыском MPI (без гидрокомпенсаторов — проверка клапанов на ГБО раз в 50–60 тыс. км).",
+          "oil_consumption_note": "Масло не ест при замене раз в 7–8 тыс. км и живом катализаторе.",
+          "transmission_code": "Kia A6GF1 (6AT)",
+          "transmission_plain": "Классический 6-ступенчатый гидроавтомат; замена жидкости раз в 60 тыс. км.",
+          "resource_km_min": 300000,
+          "resource_note": "300 000+ км при регулярном ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 8.4,
+            "fuel_highway_l": 6.0,
+            "fuel_note": "7.6–9.2 л бензина (или 9.5–11 л газа) в городе; 5.5–6.5 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Копеечные расходники и запчасти в любом магазине.",
+            "first_maintenance_after_buy": "Масло ДВС, эндоскопия катализатора, проверка зазоров клапанов (при ГБО), жидкость в 6AT.",
+            "expensive_parts": [
+              "Катализатор",
+              "Цепь ГРМ (на пробегах 160+ тыс. км)"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 5,
+            "maintenance_ease": 5,
+            "resale_value": 5
+          },
+          "powertrain_pros": [
+            "Надёжный 6-ступенчатый автомат и идеальная работа на ГБО 4-го поколения",
+            "Высочайшая ликвидность"
+          ],
+          "powertrain_cons": [
+            "Хрупкий катализатор",
+            "Скромная шумоизоляция"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2017,
+              "year_to": 2023,
+              "title": "Эндоскопия катализатора и холодный запуск",
+              "what_to_look": "Убедись в целостности катализатора и отсутствии стука поршней на холодную.",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2017,
+              "year_to": 2023,
+              "title": "Плавность 6AT",
+              "what_to_look": "Отсутствие пинков на переходе 2–3 и задержек при включении R.",
+              "bargain_usd": 350,
+              "severity": "MEDIUM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chevrolet_cruze_ii",
+      "brand": "Chevrolet",
+      "model": "Cruze",
+      "generation": "II (D2XX, 2016–2019)",
+      "year_from": 2016,
+      "year_to": 2019,
+      "restyling_year": 2019,
+      "restyling_note": "В последнем 2019 модельном году Cruze получил обновлённый передний бампер с решёткой, задние LED-фонари и новую мультимедиа Infotainment 3. Главный прорыв поколения D2XX — кузов стал легче на 113 кг, а проблемный атмосферник 1.8 и старый 1.4T (A14NET) заменили на новый 1.4 Turbo (LE2) и редкий 1.6 Turbo-Diesel.",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/chevrolet_cruze_ii/1.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_cruze_ii/2.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_cruze_ii/3.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_cruze_ii/4.webp|https://erushic.github.io/auto-advisor-db/images/chevrolet_cruze_ii/5.webp",
+      "market_context": {
+        "price_min_usd": 7800,
+        "price_max_usd": 14500,
+        "common_origins": [
+          "USA_AUCTION"
+        ],
+        "us_auction_risk_note": "Один из самых доступных свежих седанов C-класса с аукционов США (L, LS, LT, Premier). В отличие от первого поколения, машина стала заметно тише, экономичнее и современнее, но на ранних 1.4 Turbo (LE2, 2016–2017 гг.) критически важна эндоскопия поршней на трещины от эффекта LSPI!",
+        "competitor_ids": [
+          "nissan_sentra_b17_b18",
+          "hyundai_accent_solaris",
+          "nissan_versa_ford_focus"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Cruze II 2018–2019 гг. (1.4 Turbo LE2 с доработанными поршнями) в комплектации LT или Premier с классическим 6-ступенчатым автоматом 6T35 — экономичный, тихий и приятный городской седан за скромный бюджет.",
+        "avoid_variants": [
+          "Ранние 1.4 Turbo (2016–2017 гг.) без эндоскопии поршневой (высокий риск разрушения перегородок поршня 1-го цилиндра от детонации LSPI при езде на АИ-92 и старом масле)",
+          "Экземпляры с гудящей АКПП 6T35 или течами масла из вакуумного насоса и клапанной крышки"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 140,
+        "clearance_note": "Около 135–145 мм — низкий асфальтовый седан с длинным передним свесом.",
+        "trunk_liters": 420,
+        "trunk_note": "420 л правильной формы со складывающейся спинкой (у версии хэтчбек — 643 л до крыши)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Кузов на платформе D2XX защищён от ржавчины хорошо; на машинах из северных штатов США стоит проверять подрамники и выхлоп."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 5
+      },
+      "body_pros": [
+        "Очень низкая цена покупки при современном дизайне, хорошей шумоизоляции и поддержке Apple CarPlay / Android Auto",
+        "Экономичность (5.5–8.5 л/100 км) и классический 6-ступенчатый автомат вместо вариатора",
+        "Недорогие запчасти и доступные расходники по GM"
+      ],
+      "body_cons": [
+        "Риск разрушения перегородок поршней (LSPI) на ранних 1.4 Turbo (2016–2017 гг.)",
+        "Невысокая ликвидность (модель снята с производства в 2019 г.) и простенький пластик салона"
+      ],
+      "mileage_rollback_clues": [
+        "Затёртый руль и промятая левая боковина кресла (появляются после 120–150 тыс. км).",
+        "Расхождение пробега в блоках ECM, TCM и BCM через GDS2 / Launch."
+      ],
+      "body_inspection": [
+        {
+          "zone": "ENGINE",
+          "year_from": 2016,
+          "year_to": 2019,
+          "title": "Эндоскопия поршней, замер компрессии и осмотр вакуумного насоса",
+          "what_to_look": "На 1.4 LE2 обязательно замерь компрессию и осмотри поршни на трещины/нагар (особенно на 2016–2017 гг.), а также проверь отсутствие течи масла из вакуумного насоса тормозов.",
+          "bargain_usd": 700,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "TEST_DRIVE",
+          "year_from": 2016,
+          "year_to": 2019,
+          "title": "Плавность 6AT (6T35) и отсутствие течей антифриза",
+          "what_to_look": "На прогретой коробке не должно быть толчков и вибраций; проверь уровень антифриза и сухость радиатора/патрубков.",
+          "bargain_usd": 500,
+          "severity": "HIGH"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "14_turbo_le2_6t35",
+          "label": "1.4 Turbo LE2 (153 л.с.) • 6AT FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "NOT_RECOMMENDED",
+          "drive_type": "FWD",
+          "year_from": 2016,
+          "year_to": 2019,
+          "market_note": "US (единственный бензиновый мотор)",
+          "verdict_badge": "CAUTION",
+          "wingman_verdict": "Экономичный и довольно резвый мотор в лёгком кузове Cruze II, но требует строгого соблюдения допуска масла (5W-30 dexos1 Gen2/Gen3 против LSPI) и бензина не ниже АИ-95. Перед покупкой машин 2016–2017 гг. проверка компрессии и эндоскопия обязательны.",
+          "who_is_it_for": {
+            "ideal_for": "Для спокойной городской езды при ограниченном бюджете после тщательной проверки поршневой.",
+            "not_for": "Для заправки АИ-92 и установки дешёвого ГБО."
+          },
+          "engine_code": "1.4 Ecotec LE2",
+          "engine_plain": "Цепной алюминиевый турбомотор с прямым впрыском (не путать со старым чугунным A14NET!). ГБО не рекомендуется.",
+          "oil_consumption_note": "При замене раз в 6 тыс. км (5W-30 dexos1 Gen3) угара нет; при расходе масла — срочно проверять поршневую.",
+          "transmission_code": "GM 6T35 (6AT)",
+          "transmission_plain": "Классический 6-ступенчатый гидроавтомат; замена жидкости Dexron VI каждые 45–50 тыс. км.",
+          "resource_km_min": 200000,
+          "resource_note": "180 000–240 000 км при качественном топливе и масле dexos1.",
+          "real_world_metrics": {
+            "fuel_city_l": 8.2,
+            "fuel_highway_l": 5.8,
+            "fuel_note": "7.5–9.2 л в городе; 5.3–6.4 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Очень доступные расходники по каталогам GM.",
+            "first_maintenance_after_buy": "Масло ДВС 5W-30 dexos1 Gen3, свечи, проверка вакуумного насоса и замена масла в 6T35.",
+            "expensive_parts": [
+              "Поршневая группа (при LSPI) и турбокомпрессор",
+              "Вакуумный насос тормозов"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 3,
+            "maintenance_ease": 4,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Отличная экономичность (5.5–8.5 л/100 км) и классический автомат 6AT",
+            "Низкая цена покупки на вторичном рынке"
+          ],
+          "powertrain_cons": [
+            "Риск трещин перегородок поршней на 2016–2017 гг.",
+            "Прямой впрыск (не подходит под простое ГБО)"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "ENGINE",
+              "year_from": 2016,
+              "year_to": 2019,
+              "title": "Замер компрессии и эндоскопия цилиндров",
+              "what_to_look": "Убедись в ровной компрессии во всех 4 цилиндрах и отсутствии трещин/нагара на поршнях.",
+              "bargain_usd": 700,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2016,
+              "year_to": 2019,
+              "title": "Плавность 6T35 и отсутствие рывков",
+              "what_to_look": "Плавные переключения без задержек и гула под нагрузкой.",
+              "bargain_usd": 450,
+              "severity": "HIGH"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nissan_versa_ford_focus",
+      "brand": "Nissan / Ford",
+      "model": "Versa (N18) / Focus Sedan (Mk3 FL & Mk4)",
+      "generation": "Nissan Versa N18 (2019–2026) & Ford Focus Mk3 FL (2015–2018) / Mk4 (2018–2025)",
+      "year_from": 2015,
+      "year_to": 2026,
+      "restyling_year": 2019,
+      "restyling_note": "Два популярных бюджетных седана/хэтчбека: американский субкомпакт Nissan Versa N18 (простой атмосферник 1.6 HR16DE + вариатор/5MT) и эталонный по рулёжке Ford Focus — в США Mk3 FL (2015–2018 гг. с 2.0 GDI), в Европе Mk4 (2018–2025 гг. с 1.0 EcoBoost и 1.5 EcoBlue).",
+      "body_type": "SEDAN",
+      "image_url": "https://erushic.github.io/auto-advisor-db/images/nissan_versa_ford_focus/1.webp|https://erushic.github.io/auto-advisor-db/images/nissan_versa_ford_focus/2.webp|https://erushic.github.io/auto-advisor-db/images/nissan_versa_ford_focus/3.webp|https://erushic.github.io/auto-advisor-db/images/nissan_versa_ford_focus/4.webp|https://erushic.github.io/auto-advisor-db/images/nissan_versa_ford_focus/5.webp",
+      "market_context": {
+        "price_min_usd": 7500,
+        "price_max_usd": 17500,
+        "common_origins": [
+          "USA_AUCTION",
+          "EUROPE",
+          "OFFICIAL"
+        ],
+        "us_auction_risk_note": "Самые доступные варианты входа на аукционах США. На Ford Focus Mk3 FL (США) с «сухим» роботом PowerShift (DPS6) обязательно проверяйте сцепления и блок TCM (одна из самых массовых проблем Ford!); на Nissan Versa N18 проверяйте вариатор Jatco JF015E.",
+        "competitor_ids": [
+          "nissan_sentra_b17_b18",
+          "hyundai_accent_solaris",
+          "kia_rio_k4"
+        ]
+      },
+      "buying_cheat_sheet": {
+        "sweet_spot": "Nissan Versa N18 (2019–2026 гг.) на 5-ступенчатой механике (абсолютно неубиваемый атмосферник 1.6 HR16DE!) либо Ford Focus Mk3 FL 2.0 GDI на механике / Focus Mk4 (1.5 EcoBlue или 1.0 EcoBoost с классическим 8AT с 2019 г.).",
+        "avoid_variants": [
+          "Ford Focus Mk3 FL (США, 2015–2018 гг.) с «сухим» роботом PowerShift (DPS6) — хронические рывки, перегревы и выход из строя блока TCM",
+          "Nissan Versa N18 с гудящим или дёргающимся вариатором Jatco JF015E"
+        ]
+      },
+      "body_metrics": {
+        "clearance_mm": 135,
+        "clearance_note": "Около 135–140 мм на обеих моделях — чисто городские асфальтовые автомобили.",
+        "trunk_liters": 420,
+        "trunk_note": "На Versa N18 — 416 л; на Focus Mk3/Mk4 — 420 л в седане (или ~375 л в хэтчбеке)."
+      },
+      "body_and_rust": {
+        "rust_resistance": "GOOD",
+        "rust_plain": "Оцинковка кузова на Ford Focus отличная; на бюджетной Nissan Versa металл и ЛКП тоньше, поэтому на авто из северных штатов США стоит осмотреть днище."
+      },
+      "body_scores": {
+        "comfort_noise": 4,
+        "safety": 4
+      },
+      "body_pros": [
+        "Ford Focus — лучшая управляемость в классе, крепкий кузов и отличная эргономика",
+        "Nissan Versa N18 — минимальная цена покупки, сверхпростой 1.6 HR16DE и расход 5.5–7.5 л"
+      ],
+      "body_cons": [
+        "Проблемный «сухой» робот PowerShift (DPS6) на американских Focus Mk3 FL",
+        "Слабый вариатор Jatco JF015E на Nissan Versa N18 и простенький салон"
+      ],
+      "mileage_rollback_clues": [
+        "Счётчик старения масла вариатора (на Versa через CVTz50).",
+        "Расхождение пробега в блоках PCM, TCM и BCM (на Focus через FORScan)."
+      ],
+      "body_inspection": [
+        {
+          "zone": "TEST_DRIVE",
+          "year_from": 2015,
+          "year_to": 2026,
+          "title": "Диагностика PowerShift (Focus Mk3) или вариатора JF015E (Versa)",
+          "what_to_look": "На Focus с DPS6 плавно тронься в горку (дрожь и пинки — износ сцеплений/вилок или блока TCM); на Versa проверь давление в вариаторе через CVTz50.",
+          "bargain_usd": 900,
+          "severity": "CRITICAL"
+        },
+        {
+          "zone": "UNDERBODY",
+          "year_from": 2015,
+          "year_to": 2026,
+          "title": "Рулевая рейка, передние рычаги и задние сайлентблоки",
+          "what_to_look": "Проверь отсутствие стуков в рулевой рейке и люфта передних шаровых/стоек стабилизатора.",
+          "bargain_usd": 250,
+          "severity": "LOW"
+        }
+      ],
+      "powertrains": [
+        {
+          "powertrain_id": "16_hr16de_5mt_cvt_versa",
+          "label": "Versa N18 • 1.6i (122 л.с.) • 5MT / CVT FWD",
+          "is_recommended_default": true,
+          "fuel_type": "PETROL",
+          "lpg_compatibility": "EXCELLENT",
+          "drive_type": "FWD",
+          "year_from": 2019,
+          "year_to": 2026,
+          "market_note": "US (S / SV / SR)",
+          "verdict_badge": "GOOD_CHOICE",
+          "wingman_verdict": "Простой и неубиваемый цепной атмосферник HR16DE (ставился на миллионы Qashqai/Juke/Logan) с распределённым впрыском MPI отлично дружит с ГБО. На механике — вообще вечный бюджетник, на вариаторе — требует замены жидкости NS-3 каждые 35–40 тыс. км.",
+          "who_is_it_for": {
+            "ideal_for": "Для максимально бюджетной, экономичной городской езды.",
+            "not_for": "Для динамичных трассовых обгонов."
+          },
+          "engine_code": "1.6 HR16DE",
+          "engine_plain": "Цепной алюминиевый атмосферник с распределённым впрыском MPI (без гидрокомпенсаторов — регулировка клапанов на ГБО раз в 50 тыс. км).",
+          "oil_consumption_note": "Масло не ест при замене раз в 7–8 тыс. км.",
+          "transmission_code": "5MT (механика) или Jatco JF015E (CVT)",
+          "transmission_plain": "5MT вечна; вариатор JF015E требует щадящей эксплуатации и замены масла раз в 35–40 тыс. км.",
+          "resource_km_min": 300000,
+          "resource_note": "Мотор 300 000+ км; вариатор 150 000–180 000 км при частом ТО.",
+          "real_world_metrics": {
+            "fuel_city_l": 7.6,
+            "fuel_highway_l": 5.6,
+            "fuel_note": "7.0–8.4 л в городе; 5.2–6.2 л на трассе."
+          },
+          "hybrid_specs": null,
+          "ev_specs": null,
+          "diesel_specs": null,
+          "ownership_costs": {
+            "service_tier": "LOW",
+            "service_plain": "Копеечные расходники и простейшее обслуживание.",
+            "first_maintenance_after_buy": "Масло ДВС, жидкость NS-3 и фильтры вариатора (если CVT), проверка зазоров клапанов (при ГБО).",
+            "expensive_parts": [
+              "Вариатор Jatco JF015E",
+              "Катализатор"
+            ]
+          },
+          "powertrain_scores": {
+            "reliability": 4,
+            "maintenance_ease": 5,
+            "resale_value": 4
+          },
+          "powertrain_pros": [
+            "Простейший атмосферник 1.6 HR16DE с идеальной совместимостью с ГБО",
+            "Минимальная цена покупки и расход 5.5–7.5 л/100 км"
+          ],
+          "powertrain_cons": [
+            "Слабый вариатор JF015E",
+            "Очень простая отделка салона и шумные арки"
+          ],
+          "powertrain_inspection": [
+            {
+              "zone": "DIAGNOSTICS",
+              "year_from": 2019,
+              "year_to": 2026,
+              "title": "Проверка вариатора через CVTz50",
+              "what_to_look": "Проверь вторичное давление в вариаторе и отсутствие ошибок P0746 / P17F0.",
+              "bargain_usd": 800,
+              "severity": "CRITICAL"
+            },
+            {
+              "zone": "TEST_DRIVE",
+              "year_from": 2019,
+              "year_to": 2026,
+              "title": "Разгон без рывков и гула",
+              "what_to_look": "На прогретой коробке не должно быть подёргиваний и воя под нагрузкой.",
+              "bargain_usd": 700,
+              "severity": "HIGH"
             }
           ]
         }
